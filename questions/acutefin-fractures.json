@@ -1,0 +1,769 @@
+{
+  "topic": "acutefin-fractures",
+  "label": "Acute Final: Fractures & Repairs",
+  "questions": [
+    {
+      "stem": "A 34-year-old client arrives in the ED after falling onto an outstretched hand. The right wrist is swollen, bruised and visibly angulated, and the client rates pain 8/10. The provider has ordered a splint, X-ray and IV morphine. Which action should the nurse take before the splint is applied?",
+      "options": [
+        "Gently move the wrist through a short arc to confirm crepitus and guide the splint position",
+        "Assess and document neurovascular status in both hands and wrists for comparison",
+        "Apply the splint first, then complete a full neurovascular assessment once the pain is lower",
+        "Send the client for the X-ray so the fracture type is known before any further assessment"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: angulation, swelling, bruising and loss of function point to a fracture that is about to be immobilized. Analyze cues: neurovascular status is judged by trend and by comparison with the other limb, so a documented pre-splint baseline is what makes every later check meaningful. Generate solutions/Take action: assess pain, color/temperature, capillary refill, distal pulses, sensation and movement in BOTH wrists and hands and document them before immobilization, then recheck after. Evaluate outcomes: any post-splint change can now be recognized as new rather than pre-existing.",
+        "incorrect": [
+          "Unsafe given the cue: provoking crepitus or forcing movement can cause further soft-tissue, vessel or nerve injury. The fracture is already evident; confirmation comes from imaging, not manipulation.",
+          "Right action, wrong order: assessing only after immobilization leaves no baseline, so the nurse cannot tell whether numbness or poor refill was present before or was caused by the splint.",
+          "Imaging is ordered and needed, but it does not replace the bedside neurovascular baseline, and delaying assessment until after transport risks missing a compromised limb."
+        ]
+      }
+    },
+    {
+      "stem": "A client struck by a car has a deformed lower leg. The X-ray shows a displaced tibial shaft fracture. Over the fracture site there is a 3-mm puncture wound with a slow ooze of dark blood; the surrounding skin is intact. Vital signs: BP 132/80 mm Hg, HR 96/min. Which conclusion should guide the nurse's plan?",
+      "options": [
+        "This is a closed fracture with a minor abrasion; clean the puncture and apply a dry bandage",
+        "This is a comminuted fracture; the bone fragments caused the puncture, so prepare for ORIF",
+        "This is an open fracture; apply a sterile dressing and anticipate antibiotics and tetanus prophylaxis",
+        "This is an avulsion fracture; the oozing reflects a fragment pulled away by a ligament"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a skin break directly over the fracture site, however small. Analyze cues: an open fracture is defined by a wound that communicates with the fracture, not by the size of the wound or by visible bone, and it carries a high risk of deep infection. Prioritize hypotheses: treat this as an open fracture rather than a closed fracture with a minor abrasion. Generate solutions/Take action: cover with a sterile dressing, immobilize, give prescribed antibiotics and tetanus prophylaxis, and prepare for urgent orthopedic management.",
+        "incorrect": [
+          "Misreads the cue: the skin is not intact over the fracture. Labeling it closed would omit the prophylactic antibiotics and tetanus coverage that an open fracture needs.",
+          "Comminuted describes multiple fragments seen on imaging, which the X-ray did not report. The puncture tells the nurse the fracture is open, and the immediate infection-prevention steps come before surgical planning.",
+          "An avulsion fracture is a fragment pulled off at a tendon or ligament attachment, not a shaft fracture with a skin wound. This misclassifies the injury and misses the infection risk."
+        ]
+      }
+    },
+    {
+      "stem": "A 66-year-old client with metastatic breast cancer to bone fractures the left femur while stepping off a curb. The client did not fall hard and has no other injuries. Which conclusion should most influence the nurse's care?",
+      "options": [
+        "A stress fracture from repetitive loading; teach the client to limit walking distance",
+        "An impacted fracture from the curb impact; anticipate rapid healing because fragments are wedged",
+        "A greenstick fracture because the force was low; the bone is bent rather than fully broken",
+        "A pathologic fracture in weakened bone; support the limbs and joints carefully during every move"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a femur fracture from minimal force in a client with bone metastases. Analyze cues: a fracture occurring in bone already weakened by disease is a pathologic fracture. Prioritize hypotheses: other weakened bones may also fracture with routine handling. Generate solutions/Take action: support limbs and joints during turning and transfers, move the client with adequate help, and prevent falls. Evaluate outcomes: the client is repositioned without new pain or deformity.",
+        "incorrect": [
+          "Stress fractures follow repetitive load on otherwise healthy bone. A single low-force step in a client with metastases does not fit, and walking limits would not address fragile bone elsewhere.",
+          "Impacted describes fragments driven together, an imaging finding not given here. It misses the key cue of disease-weakened bone and wrongly predicts easy healing.",
+          "Greenstick is an incomplete break or bend, which is typical of pliable bone, not metastatic adult bone. Low force here signals weak bone, not an incomplete break."
+        ]
+      }
+    },
+    {
+      "stem": "Four hours after a long-arm cast is applied for a forearm fracture, the nurse compares findings with the baseline. Baseline: pain 4/10, capillary refill 2 seconds, radial pulse 2+, no tingling. Now: pain 8/10 despite oxycodone 1 hour ago, capillary refill 4 seconds, radial pulse 2+, new tingling in the fingers. Which conclusion is most accurate?",
+      "options": [
+        "Perfusion is adequate because the radial pulse is unchanged at 2+",
+        "The findings are expected swelling; elevate the arm higher and recheck in 1 hour",
+        "The findings suggest early compartment syndrome and need immediate reporting",
+        "The pain is undertreated, so the client needs a stronger opioid before reassessment"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pain doubling despite analgesia, slower capillary refill, and new paresthesia when compared with the baseline. Analyze cues: the trend matters more than any single value, and a palpable pulse does NOT exclude compartment syndrome because pulselessness is a late sign. Prioritize hypotheses: escalating cast pain with tingling points to acute compartment syndrome. Take action: notify the surgeon immediately, keep the limb at heart level and relieve constriction per protocol.",
+        "incorrect": [
+          "Anchors on one reassuring cue. Pulses often stay palpable in compartment syndrome until late, so a 2+ pulse cannot override the worsening pain, refill and sensation.",
+          "Treats a worsening trend as routine swelling. Waiting an hour delays care, and high elevation is the wrong position once compartment syndrome is suspected.",
+          "Pain out of proportion that increases despite analgesia is itself a warning sign. Simply giving more opioid masks the cue and delays fasciotomy."
+        ]
+      }
+    },
+    {
+      "stem": "A client is 2 hours post open reduction and internal fixation of a tibial fracture. Which actions are appropriate for the nurse's neurovascular assessment? Select all that apply.",
+      "options": [
+        "Compare color, temperature and capillary refill of both feet",
+        "Use a Doppler if the dorsalis pedis pulse cannot be palpated",
+        "Ask the client to wiggle the toes and identify which toe is touched",
+        "Gently flex the knee and ankle to check the repair for crepitus",
+        "Document perfusion as adequate whenever the distal pulse is palpable",
+        "Ask the client to rate pain and compare it with the previous rating"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions/Take action: a complete neurovascular check compares both limbs and covers pain, color/temperature, capillary refill, distal pulses (Doppler if not palpable), sensation and movement. Evaluate outcomes: findings are trended against the pre-op baseline. A palpable pulse does not rule out compartment syndrome, and the fracture is never manipulated to check for crepitus.",
+        "incorrect": [
+          "Correct—comparing with the unaffected limb shows what is normal for this client and reveals subtle change.",
+          "Correct—a Doppler confirms flow when swelling or dressings make the pulse hard to feel.",
+          "Correct—movement and sensation test nerve function, and new numbness or weakness is an early warning.",
+          "Incorrect—provoking crepitus or forcing movement can damage the repair and soft tissue. Alignment is checked with imaging.",
+          "Incorrect—a palpable pulse does NOT exclude compartment syndrome. Pain trend, refill, sensation and movement must also be weighed.",
+          "Correct—pain that rises out of proportion or despite analgesia is the earliest clue to compartment syndrome."
+        ]
+      }
+    },
+    {
+      "stem": "A client arrives after a motorcycle crash with an open femur fracture. Bone protrudes through the thigh wound, which is bleeding steadily. The client is talking in full sentences. BP 86/50 mm Hg, HR 132/min, RR 26/min, skin cool and pale. Which action should the nurse take first?",
+      "options": [
+        "Cover the exposed bone with a sterile dressing to reduce the risk of infection",
+        "Realign the thigh to its normal position so a traction splint can be applied",
+        "Arrange urgent femur and pelvis X-rays to identify the fracture pattern",
+        "Apply direct pressure to control bleeding and prepare for fluid resuscitation"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client is talking (airway and breathing are adequate for now), but steady bleeding, hypotension, tachycardia and cool, pale skin show hemorrhagic shock. Analyze/Prioritize hypotheses: after major long-bone trauma, ABCs, bleeding and shock outrank the fracture itself. Take action: control the hemorrhage with direct pressure around the wound and prepare for large-bore IV access and fluid or blood resuscitation. Evaluate outcomes: bleeding slows and BP and HR begin to improve.",
+        "incorrect": [
+          "Correct but not first: a sterile dressing is part of open-fracture care, but uncontrolled bleeding with shock threatens life sooner than infection does.",
+          "Unsafe: the nurse maintains alignment as found and does not attempt reduction. Manipulating an open fracture can worsen bleeding and pull contaminated bone back inside.",
+          "Imaging matters for definitive repair, but sending an unstable client out of the resuscitation area delays treatment of shock."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse receives these prescriptions for a client with an open, angulated tibial fracture. Which prescription should the nurse question?",
+      "options": [
+        "Give the prescribed IV antibiotic as soon as possible",
+        "Give tetanus prophylaxis based on the client's immunization history",
+        "Straighten the angulated leg before applying the splint",
+        "Splint the leg to immobilize the knee and the ankle"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an open, angulated fracture in the ED, before orthopedic management. Analyze cues: initial stabilization means immobilizing the joints above and below while keeping alignment as found, without attempting reduction. Exposed bone is never pushed back. Take action: question the order for bedside realignment by the nurse. Antibiotics, tetanus prophylaxis, analgesia and splinting are all expected.",
+        "incorrect": [
+          "Expected: open fractures communicate with the outside and carry a high infection risk, so early prescribed antibiotics are appropriate.",
+          "Expected: tetanus prophylaxis is indicated for open fractures when immunization status requires it.",
+          "Expected: immobilizing the joints above and below the fracture limits movement of the fragments and reduces pain and further injury."
+        ]
+      }
+    },
+    {
+      "stem": "A client's displaced distal radius fracture has just been treated with closed reduction under sedation, and a sugar-tong splint is in place. The client is now awake and the sedation recovery criteria are met. What is the nurse's most important next action related to the reduction?",
+      "options": [
+        "Recheck pain and distal neurovascular status and compare with pre-reduction findings",
+        "Teach the client to keep the splint dry and to avoid putting objects inside it",
+        "Apply ice directly over the reduced fracture site to limit swelling",
+        "Schedule follow-up imaging in the orthopedic clinic within 1 week"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the fracture fragments were just manipulated and then immobilized. Analyze cues: reduction can stretch or compress vessels and nerves, and a new splint can constrict a swelling limb. Generate solutions/Take action: closed reduction requires rechecking pain and distal neurovascular status and comparing with the pre-reduction findings. Evaluate outcomes: refill, sensation, movement and pain are unchanged or improved from baseline.",
+        "incorrect": [
+          "Splint teaching is needed before discharge, but it does not detect a reduction-related nerve or vascular injury, which is the immediate risk.",
+          "Ice must be protected rather than applied directly, and comfort measures come after confirming that the hand is perfused and innervated.",
+          "Follow-up imaging checks that position is maintained over time, but it is not the immediate priority right after manipulation."
+        ]
+      }
+    },
+    {
+      "stem": "A client is being discharged with an external fixator after open reduction of a tibial fracture. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll clean my pin sites exactly the way the surgeon's protocol describes.\"",
+        "\"I'll call if the redness or drainage around a pin keeps getting worse.\"",
+        "\"I'll check the color and movement of my toes each day and compare both feet.\"",
+        "\"If a clamp feels loose, I can tighten it a little to keep the bone lined up.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks each statement against the teaching for open reduction with an external frame. Analyze cues: hardware maintains the surgical alignment, and the client must never adjust it. Changes in alignment or a loose frame are reported to the surgeon. Take action: reteach that clamps and pins are adjusted only by the surgical team.",
+        "incorrect": [
+          "Correct understanding: pin-site care follows the ordered protocol, which lowers the risk of pin-tract infection.",
+          "Correct understanding: increasing redness, warmth or drainage can signal pin-site or deep infection and should be reported.",
+          "Correct understanding: ongoing neurovascular self-checks against the other foot are part of fixation care."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a casted tibial fracture reports pain of 9/10 that has risen steadily over 2 hours despite IV morphine 45 minutes ago. Passive extension of the toes causes severe pain, the calf feels tense, and the dorsalis pedis pulse is palpable. Which action should the nurse take?",
+      "options": [
+        "Give another PRN dose of morphine and reassess the pain in 30 minutes",
+        "Elevate the leg on pillows well above the heart and apply ice packs",
+        "Notify the surgeon at once and keep the leg at the level of the heart",
+        "Continue hourly checks and report if the pedal pulse weakens or is lost"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pain out of proportion that increases despite analgesia, pain with passive stretch, and a tense calf. Analyze cues: these are the early clues of acute compartment syndrome; paralysis and pulselessness are late, so a palpable pulse is not reassuring. Prioritize hypotheses: rising compartment pressure threatens the limb within hours. Take action: notify the surgeon immediately, keep the limb at heart level, relieve constriction per protocol or orders and prepare for urgent fasciotomy.",
+        "incorrect": [
+          "Simply giving more opioid treats the symptom and masks the key cue, which delays decompression while muscle and nerve damage progresses.",
+          "High elevation is for routine swelling. With suspected compartment syndrome it lowers arterial inflow and worsens ischemia, so the limb is kept at heart level.",
+          "Waiting for pulse loss means waiting for a late sign, by which point tissue damage may be irreversible."
+        ]
+      }
+    },
+    {
+      "stem": "A charge nurse observes a newly licensed nurse caring for a client with suspected compartment syndrome of the forearm. The surgeon has been notified and is on the way. Which action by the new nurse requires the charge nurse to intervene?",
+      "options": [
+        "Positioning the arm on two pillows so the hand sits well above the heart",
+        "Loosening the circumferential elastic wrap per the unit's protocol",
+        "Keeping the client NPO while the surgeon evaluates for possible fasciotomy",
+        "Reassessing pain, sensation and movement of the fingers every 15 to 30 minutes"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client has suspected compartment syndrome, not routine swelling. Analyze cues: suspected compartment syndrome overrides routine high elevation, because raising the limb above the heart reduces arterial perfusion pressure into an already compressed compartment. Take action: the charge nurse intervenes so the arm is lowered to heart level. Evaluate outcomes: the other actions match the guide's priority response.",
+        "incorrect": [
+          "Appropriate: relieving external constriction per protocol or orders is part of the priority response.",
+          "Appropriate: preparing for urgent fasciotomy includes keeping the client ready for the operating room.",
+          "Appropriate: close trending of neurovascular status documents progression while definitive care is arranged."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse receives report on four clients with casts. Which client should the nurse assess first?",
+      "options": [
+        "A client with a fiberglass leg cast who asks to shower before discharge",
+        "A client with a forearm cast whose pain keeps rising after oxycodone and whose fingers now tingle",
+        "A client with a new plaster cast that still feels damp and cool 8 hours after application",
+        "A client with a wrist cast reporting itching underneath who asks for a ruler to scratch"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: escalating pain unrelieved by analgesia plus new tingling in a casted limb. Analyze cues: escalating cast pain with tingling points to compartment syndrome, a limb-threatening emergency that evolves over hours. Prioritize hypotheses: this client is unstable; the other findings are expected or can wait. Take action: assess this client first and notify the surgeon.",
+        "incorrect": [
+          "A teaching need about keeping the padding dry; it is not time-sensitive.",
+          "Plaster can take time to dry fully; this needs protection from dents, not urgent assessment.",
+          "Important teaching to prevent skin injury, but itching is not a limb-threatening finding."
+        ]
+      }
+    },
+    {
+      "stem": "A 24-year-old client is 40 hours post fixation of a femoral shaft fracture. The client is newly restless and disoriented. SpO2 87% on room air, RR 30/min, HR 124/min, temperature 38.1°C. Small petechiae are noted across the chest and axillae. The last opioid dose was 5 hours ago. Which action should the nurse take first?",
+      "options": [
+        "Reorient the client and hold the next opioid dose because the confusion is likely medication-related",
+        "Apply oxygen and activate the rapid response team",
+        "Obtain a urine specimen to rule out a urinary tract infection as the cause of delirium",
+        "Give the prescribed PRN acetaminophen for the fever and recheck vital signs in 1 hour"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hypoxemia, acute confusion, petechiae, tachypnea and tachycardia within 24–72 hours after a long-bone fracture. Analyze cues: this is the classic picture of fat embolism syndrome; the opioid was given hours earlier, so medication does not explain the presentation. Prioritize hypotheses: impaired oxygenation is the immediate threat. Take action: support oxygenation and activate urgent evaluation, then monitor neurologic and respiratory status and prepare for critical care.",
+        "incorrect": [
+          "Dismissing confusion as medication-related is exactly the error the guide warns against. The confusion here comes with hypoxemia and petechiae.",
+          "Looks for a slower, less likely cause while the client is hypoxemic; it delays support of oxygenation.",
+          "Treats one minor cue and delays the emergency response to hypoxemia and new confusion."
+        ]
+      }
+    },
+    {
+      "stem": "On postoperative day 3 after a total knee replacement, a client reports a cramp in the left calf. The nurse notes the left calf is warmer and 3 cm larger in circumference than the right. The client has no dyspnea and SpO2 is 97%. Which action is most appropriate?",
+      "options": [
+        "Massage the calf gently to relieve the cramp and improve venous return",
+        "Walk the client in the hallway to promote circulation and relieve the cramp",
+        "Apply a warm pack to the calf and recheck the circumference in 4 hours",
+        "Report the findings to the provider and avoid massaging the calf"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: unilateral warmth, swelling and pain in the operative leg after surgery. Analyze cues: these are DVT signs, and dislodging the clot could cause a pulmonary embolism. Generate solutions/Take action: report the findings to the provider promptly, keep the leg at rest pending orders and do not massage the calf. Evaluate outcomes: watch for sudden dyspnea, chest pain or hypoxemia that would signal a PE.",
+        "incorrect": [
+          "Massaging a possible DVT can dislodge the thrombus and cause a pulmonary embolism.",
+          "Early safe mobility helps prevent DVT, but once DVT is suspected the findings must be reported before activity continues.",
+          "Treats the finding as a muscle cramp and delays reporting a possible DVT."
+        ]
+      }
+    },
+    {
+      "stem": "A client on postoperative day 2 after hip fracture repair suddenly reports sharp chest pain and says, \"I can't catch my breath.\" HR 128/min, RR 32/min, BP 104/66 mm Hg, SpO2 85% on room air. The client is anxious and diaphoretic. Which action should the nurse take first?",
+      "options": [
+        "Apply oxygen and call the rapid response team",
+        "Obtain a 12-lead ECG to rule out a myocardial infarction",
+        "Give the prescribed PRN morphine to relieve the chest pain",
+        "Draw the ordered D-dimer and notify the provider of the result"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sudden dyspnea, chest pain, tachycardia and hypoxemia after hip surgery. Analyze cues: immobility and orthopedic surgery raise VTE risk, so pulmonary embolism is the leading hypothesis. Prioritize hypotheses: hypoxemia threatens life now. Take action: start the emergency response and give oxygen and support while the team arrives. Diagnostic tests follow stabilization.",
+        "incorrect": [
+          "An ECG may be ordered, but obtaining it before giving oxygen and calling for help delays treatment of severe hypoxemia.",
+          "Analgesia does not correct hypoxemia, and an opioid may depress respirations further in an unstable client.",
+          "A lab test is a diagnostic step that should not delay an emergency response to collapse-level hypoxemia."
+        ]
+      }
+    },
+    {
+      "stem": "Six hours after open reduction and internal fixation of a pelvic fracture, a client's findings are BP 94/58 mm Hg (was 128/76), HR 122/min (was 88), skin pale, and the drain has collected 320 mL of bloody output in 2 hours. Hemoglobin is 8.9 g/dL (pre-op 12.6 g/dL). Which conclusion and action are most appropriate?",
+      "options": [
+        "The changes reflect hemodilution from IV fluids; continue to monitor and recheck labs in the morning",
+        "The findings indicate hemorrhage; assess the wound and circulation and escalate immediately",
+        "The findings suggest early infection; obtain wound cultures and give the prescribed antibiotic",
+        "The findings suggest fat embolism; apply oxygen and monitor for petechiae and confusion"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: falling BP, rising HR, pallor, heavy bloody drain output and a 3.7 g/dL drop in hemoglobin. Analyze cues: together these show active hemorrhage, a known risk after pelvic trauma and fixation. Prioritize hypotheses: hypovolemic deterioration is the immediate threat. Take action: assess the wound and circulation and escalate to the surgeon or rapid response now. Evaluate outcomes: watch for stabilizing vital signs and hemoglobin after intervention.",
+        "incorrect": [
+          "Hemodilution does not explain tachycardia, hypotension and 320 mL of bloody drainage. Waiting until morning delays treatment of active bleeding.",
+          "Infection presents with increasing redness, warmth, drainage and fever over days, not acute blood loss and a falling hemoglobin within hours.",
+          "Fat embolism presents with hypoxemia, confusion and petechiae, usually after 24 hours. It does not explain the bloody drain output or falling hemoglobin."
+        ]
+      }
+    },
+    {
+      "stem": "On day 4 after fixation of an open tibial fracture, a client has increasing redness and warmth around the incision, purulent drainage, pain that is worse than yesterday, and a temperature of 38.6°C. WBC is 15,800/mm3. The provider prescribes a wound culture, blood cultures and an IV antibiotic. Which action should the nurse take first?",
+      "options": [
+        "Hang the IV antibiotic, then collect the cultures once the infusion is running",
+        "Apply a warm, moist compress to the incision to promote drainage",
+        "Obtain the ordered cultures, then give the first antibiotic dose",
+        "Remove the surgical dressing and leave the incision open to air to dry it"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: rising local signs, fever and leukocytosis after fixation of an open fracture. Analyze cues: open fractures and fixation hardware carry a high risk of deep infection. Generate solutions/Take action: obtain the ordered cultures before the first antibiotic dose so the organism can be identified, then give the prescribed antibiotic without delay. Evaluate outcomes: falling temperature and WBC and less drainage show the therapy is working.",
+        "incorrect": [
+          "The antibiotic is urgent, but starting it first can sterilize the cultures and hide the organism needed to choose definitive therapy.",
+          "This is not ordered and does nothing to identify or treat a deep infection around hardware.",
+          "Leaving an infected surgical wound uncovered is not ordered and adds contamination risk without treating the infection."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews home care with a client who has a new fiberglass short-arm cast. Which statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll keep moving my fingers often so they don't get stiff or swollen.\"",
+        "\"Because the cast is fiberglass, I can let it get wet in the shower.\"",
+        "\"I'll put ice in a sealed bag, wrap it, and rest it on the cast over the fracture.\"",
+        "\"I'll call if I notice a bad smell or drainage coming through the cast.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse compares each statement with cast-care teaching. Analyze cues: fiberglass is NOT automatically waterproof, and wet padding under the cast can macerate the skin and cause breakdown or infection. Take action: reteach that the padding must stay dry unless the provider confirms a waterproof liner.",
+        "incorrect": [
+          "Correct understanding: moving exposed fingers promotes circulation and limits swelling.",
+          "Correct understanding: protected ice is appropriate for routine swelling.",
+          "Correct understanding: odor or drainage can signal skin breakdown or infection under the cast."
+        ]
+      }
+    },
+    {
+      "stem": "A plaster long-leg cast was applied 10 minutes ago and is still wet. Staff need to move the client from the procedure stretcher to the bed. Which approach should the nurse use?",
+      "options": [
+        "Grip the cast firmly with the fingertips at each end so the center is not disturbed",
+        "Rest the cast directly on the firm mattress so it keeps its shape while drying",
+        "Cover the cast with a warm blanket so the client stays warm and the plaster sets faster",
+        "Lift the cast with flat palms and rest it on a pillow, leaving it uncovered"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a plaster cast that has not yet dried. Analyze cues: fingertip pressure or a hard surface can dent wet plaster, and a dent becomes a pressure point on the skin underneath. Generate solutions/Take action: lift with the palms supporting the cast, rest it on a pillow and leave it uncovered so it can dry. Evaluate outcomes: the cast dries smooth, with no indentations and no new pressure pain.",
+        "incorrect": [
+          "Fingertips concentrate pressure and leave dents in wet plaster that can cause pressure injury under the cast.",
+          "A hard surface can flatten or dent wet plaster; it should be supported on a pillow.",
+          "Covering the cast traps heat and moisture and slows drying; plaster needs to be left open to the air."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is teaching a client who is going home with a short-leg cast and non-weight-bearing orders. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Elevate the leg as ordered and use ice wrapped in a towel over the cast",
+        "Sprinkle a little powder inside the top of the cast if the skin feels damp",
+        "Report numbness, worsening pain or a cast that suddenly feels tight",
+        "Begin putting weight on the cast once the pain has mostly settled",
+        "Report any cracks or soft spots in the cast",
+        "Slide a cotton swab under the edge to relieve itching"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions/Take action: cast teaching covers swelling control (elevation as ordered with protected ice), keeping padding dry, never putting objects, powders or lotions inside, and reporting worsening pain, numbness, impaired movement, odor, drainage, cracks or tightness. Weight bearing starts only when cleared by the provider. Evaluate outcomes: the client can state what to report.",
+        "incorrect": [
+          "Correct—elevation and protected ice manage routine swelling.",
+          "Incorrect—powders and lotions inside the cast can cake, trap moisture and cause skin breakdown.",
+          "Correct—these can signal nerve compression or compartment syndrome and need prompt evaluation.",
+          "Incorrect—weight bearing starts only when the provider clears it, not when the pain eases.",
+          "Correct—a damaged cast may no longer hold the fracture in position.",
+          "Incorrect—objects inside the cast can break the skin and cause infection or be lost in the cast."
+        ]
+      }
+    },
+    {
+      "stem": "A client in Buck's skin traction for a hip fracture has slid toward the foot of the bed, and the nurse finds the 5-lb weight resting on the floor. The client reports increased muscle spasm in the thigh. Which action should the nurse take?",
+      "options": [
+        "Lift the weight and set it on the foot of the bed until the client can be repositioned",
+        "Remove the traction boot, reposition the client, then reapply the boot and weight",
+        "With help, move the client up in bed, keeping the line of pull, so the weight hangs freely",
+        "Add a second weight to the rope so the pull is restored despite the client's low position in bed"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a weight on the floor and returning muscle spasm. Analyze cues: traction works only when weights hang freely and countertraction (the client's body weight) is intact; a grounded weight means the pull is lost. Generate solutions/Take action: with assistance, move the client up in bed while maintaining the prescribed line of pull so the weight hangs freely again. Evaluate outcomes: the spasm eases and the client is centered and aligned.",
+        "incorrect": [
+          "A weight resting on the bed is no more effective than one on the floor, because the pull is lost either way.",
+          "Removing traction interrupts alignment and is done only with an order. Repositioning can be done with the traction in place.",
+          "Changing the amount of weight requires a prescription and does not fix the lost countertraction from the client's position."
+        ]
+      }
+    },
+    {
+      "stem": "A client is in balanced skeletal traction with a tibial pin for a femoral shaft fracture. Which action by a nursing student requires the nurse to intervene?",
+      "options": [
+        "Checking that each rope runs in its pulley groove and that the knots are clear of the pulleys",
+        "Cleaning the pin sites using the method in the unit's pin-care protocol",
+        "Coaching the client to use the incentive spirometer every hour while awake",
+        "Lifting the weights onto the bed briefly so the bottom sheet can be changed"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: skeletal traction is attached directly to bone through pins. Analyze cues: removing the weights interrupts the pull on bone and can displace the fracture and cause pain and muscle spasm; weights are not removed or skeletal traction interrupted without an order or emergency protocol. Take action: the nurse stops the student and keeps the weights hanging freely while the linens are changed. The other actions are correct traction care.",
+        "incorrect": [
+          "Correct: ropes in grooves and knots clear of pulleys keep the pull continuous.",
+          "Correct: pin-site care follows the protocol and reduces pin-tract infection.",
+          "Correct: pulmonary hygiene is part of traction care because immobility raises the risk of atelectasis and pneumonia."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is planning care for an older adult in Buck's skin traction. Which interventions should the nurse include? Select all that apply.",
+      "options": [
+        "Inspect the heel and the skin under the boot for redness or breakdown",
+        "Smooth the boot and straps so they do not wrinkle or slip",
+        "Turn the client fully onto either side every 2 hours to relieve the sacrum",
+        "Check sensation and movement of the foot and compare both feet",
+        "Monitor bowel pattern and follow the prescribed bowel regimen",
+        "Rest the weights on the bed frame during meals to make the client more comfortable"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: skin traction needs inspection of skin, heels and pressure points, a smooth, well-fitted boot without wrinkles or slipping, and monitoring for nerve injury. All traction needs neurovascular checks, pressure-injury prevention, pulmonary hygiene, bowel care, prescribed exercises and VTE prevention. Take action: avoid unapproved side-to-side turning, and keep weights hanging freely.",
+        "incorrect": [
+          "Correct—skin traction applies pressure through the skin, especially over the heel and bony points.",
+          "Correct—wrinkles create pressure points, and slipping loses the line of pull and damages skin.",
+          "Incorrect—unapproved side-to-side turning disrupts alignment; reposition with help within the prescribed line of pull.",
+          "Correct—neurovascular checks detect nerve compression from the boot or straps.",
+          "Correct—immobility and opioids cause constipation, so bowel care is part of traction care.",
+          "Incorrect—weights must hang freely; resting them anywhere stops the traction and lets the fragments move."
+        ]
+      }
+    },
+    {
+      "stem": "An 81-year-old client is found on the floor at a care facility. In the ED, the client cannot bear weight, reports severe right groin pain, and the right leg is shortened and externally rotated. Which action should the nurse take while awaiting imaging?",
+      "options": [
+        "Gently rotate the leg to neutral and align it with the other leg before transfer",
+        "Support the leg as found and assess neurovascular status in both legs",
+        "Help the client stand with a walker to see whether weight bearing is possible",
+        "Apply a heating pad to the groin to relax the muscle spasm before imaging"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pain, inability to bear weight and a shortened, externally rotated leg. Analyze cues: the picture strongly suggests a hip fracture. Generate solutions/Take action: do not force the leg into normal position; support it as found, assess and compare neurovascular status, and give prescribed analgesia. Evaluate outcomes: pain is controlled and distal perfusion is maintained before surgery.",
+        "incorrect": [
+          "Forcing the leg into normal position can displace the fragments and further disrupt the femoral-head blood supply.",
+          "The client already cannot bear weight; testing it risks a fall and further displacement.",
+          "Heat is not indicated for an acute fracture and does not address the priority of protecting alignment and circulation."
+        ]
+      }
+    },
+    {
+      "stem": "An 84-year-old client is admitted with a hip fracture and is scheduled for surgery the next morning. Overnight the client becomes intermittently confused, pulls at the IV, rates pain 8/10 and has taken only sips of fluid. Which plan best addresses the client's needs?",
+      "options": [
+        "Treat the pain on schedule, promote fluids, reorient and use fall precautions",
+        "Request a postponement of surgery until the confusion has fully resolved",
+        "Hold all opioids because they are the most likely cause of the new confusion",
+        "Apply soft wrist restraints so the client cannot remove the IV line overnight"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new fluctuating confusion, severe pain and poor intake in an older adult with a hip fracture. Analyze cues: untreated pain, dehydration and the hospital setting all drive delirium, and confusion raises fall risk. Generate solutions/Take action: give prescribed analgesia on time, encourage and track fluids and nutrition, reorient, use fall precautions and keep surgical preparation on schedule. Evaluate outcomes: pain falls, intake improves and the client is calmer and safer.",
+        "incorrect": [
+          "Timely surgical preparation is a priority; delays prolong pain and immobility, which can worsen delirium.",
+          "Undertreated pain itself drives delirium in older adults with hip fracture. Withholding analgesia is likely to worsen agitation and confusion.",
+          "Restraints raise agitation, injury and delirium risk and do not treat the causes. Less restrictive measures come first."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a displaced femoral-neck fracture asks, \"Why can't they just let it heal in bed like my wrist did?\" Which explanation by the nurse is most accurate?",
+      "options": [
+        "\"Bed rest is avoided mainly because the hip bone heals more slowly than the wrist.\"",
+        "\"This kind of break can cut off blood flow to the ball of the hip, so the bone could die.\"",
+        "\"Surgery is needed because a hip fracture usually breaks through the skin and gets infected.\"",
+        "\"The hip is surrounded by large arteries, so the fracture is likely to cause major bleeding.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: a femoral-neck fracture can disrupt the blood supply to the femoral head. Prioritize hypotheses: without timely repair, the head can lose its blood supply and die (avascular necrosis). Generate solutions: explain why timely surgery is planned. Evaluate outcomes: the client can state why surgery is needed.",
+        "incorrect": [
+          "Healing speed is not the key concern; it misses the vascular risk that makes the femoral neck different.",
+          "Most hip fractures are closed; infection is not the reason for timely repair.",
+          "Bleeding is a concern with pelvic and femoral shaft injuries, but the specific risk of a femoral-neck fracture is avascular necrosis."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is completing a preoperative check for a client scheduled for an elective total hip replacement in 2 hours. Which finding should the nurse report to the surgeon before surgery?",
+      "options": [
+        "The client took their apixaban this morning although the plan said to hold it",
+        "The client says they feel nervous about how long the hip recovery will take",
+        "The client completed a prehabilitation exercise program over the past 6 weeks",
+        "The client already has a walker and a raised toilet seat set up in the home"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a medication plan was set for surgery, and the client did not follow it. Analyze cues: preoperative care requires verifying consent, tests, comorbidities and the medication plan; an anticoagulant taken against the plan raises the risk of surgical and neuraxial bleeding. Take action: report it so the surgeon and anesthesia can decide whether to proceed. The other findings are expected or are addressed with routine teaching.",
+        "incorrect": [
+          "Anxiety is addressed with teaching and support; it does not change surgical safety.",
+          "Prehabilitation is expected and beneficial before elective joint replacement.",
+          "This shows good preparation of home supports and mobility equipment."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is caring for four clients after joint replacement surgery. Which client should the nurse assess first?",
+      "options": [
+        "A client 1 day after knee replacement rating pain 5/10 during the CPM session",
+        "A client 6 hours after hip replacement with 60 mL of drain output over the last 4 hours",
+        "A client 8 hours after knee replacement on hydromorphone PCA, RR 8/min and hard to rouse",
+        "A client 1 day after hip replacement with a temperature of 37.8°C who is using the spirometer"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a slow respiratory rate with difficulty rousing in a client using opioid PCA. Analyze cues: opioid-related sedation leads to respiratory depression, which threatens the airway and breathing. Prioritize hypotheses: this outranks expected postoperative findings. Take action: assess this client first, stimulate and support breathing, and follow the opioid-reversal protocol.",
+        "incorrect": [
+          "Moderate pain with movement is expected; it needs reassessment and analgesia, not emergency care.",
+          "Modest drain output after arthroplasty is expected; it is monitored and trended.",
+          "A low-grade temperature on day 1 is common and is being addressed with pulmonary hygiene; it is not the priority."
+        ]
+      }
+    },
+    {
+      "stem": "After a total knee replacement, a client is using morphine PCA. The nurse finds the client asleep and the client's spouse pressing the PCA button, saying, \"I don't want them to wake up in pain.\" After assessing the client's sedation level and respirations, which action should the nurse take?",
+      "options": [
+        "Thank the spouse and document the added doses as the client's own demand doses",
+        "Explain that only the client should press the button because it protects against oversedation",
+        "Increase the basal rate so the spouse no longer needs to press the button",
+        "Remove the PCA and switch the client to oral opioids without consulting the provider"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: someone other than the client is activating the PCA. Analyze cues: the safety of PCA depends on a sedated client being unable to press the button; when someone else presses it, that safeguard is lost and respiratory depression can follow. Take action: assess respirations and sedation, then explain to the spouse that only the client presses the button, and report concerns per policy. Evaluate outcomes: the client is rousable with an adequate respiratory rate.",
+        "incorrect": [
+          "This endorses PCA by proxy and records doses inaccurately, while the risk of oversedation persists.",
+          "Changing the PCA settings requires a prescription and adds continuous opioid to a sleeping client, which raises the risk of respiratory depression.",
+          "Changing the analgesic regimen requires a prescription; the safety problem is solved by teaching, not by stopping prescribed therapy."
+        ]
+      }
+    },
+    {
+      "stem": "A client is going home after a posterior-approach total hip replacement with posterior hip precautions ordered. Which statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll use a raised toilet seat so my hips stay higher than my knees.\"",
+        "\"I'll use the reacher to pick up things that I drop on the floor.\"",
+        "\"When I sit in my recliner, I'll cross my legs at the ankles instead of the knees.\"",
+        "\"I'll take small steps to turn rather than pivoting on my planted foot.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks each statement against posterior precautions: avoid flexion beyond 90°, adduction or crossing the legs, and internal rotation. Analyze cues: crossing the legs, even at the ankles, adducts the hip and can cause posterior dislocation. Take action: reteach to keep the legs apart, using an abduction pillow as prescribed.",
+        "incorrect": [
+          "Correct understanding: elevated seating keeps hip flexion within 90°.",
+          "Correct understanding: a reacher avoids bending past 90°.",
+          "Correct understanding: twisting on a planted foot internally rotates the hip."
+        ]
+      }
+    },
+    {
+      "stem": "A client is admitted after an anterior-approach total hip replacement. The surgeon's orders state weight bearing as tolerated and list no hip precautions. A float nurse places an abduction pillow and tells the client never to bend past 90°. Which response by the charge nurse is best?",
+      "options": [
+        "\"Keep the posterior precautions in place, since they are safest for every hip replacement.\"",
+        "\"Use the posterior precautions only at night, when the client is most likely to cross the legs.\"",
+        "\"Keep the client on bed rest until the surgeon can clarify which precautions are needed.\"",
+        "\"Follow this surgeon's orders for the anterior approach, and clarify with the surgeon if unsure.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: anterior approach, no precautions ordered, and a nurse applying posterior rules. Analyze cues: precautions and their duration vary with surgical approach and surgeon, so posterior rules should not be applied to every hip client. Take action: follow this surgeon's orders and clarify with the surgeon if there is any doubt. Evaluate outcomes: the client is mobilized per the actual orders without unnecessary restriction.",
+        "incorrect": [
+          "Applying posterior rules to every client ignores approach-specific orders and can limit rehabilitation without reason.",
+          "This still applies restrictions that were not ordered; any precautions come from the surgeon's orders.",
+          "Bed rest contradicts the weight-bearing order and raises VTE and deconditioning risk; clarifying does not require stopping mobility."
+        ]
+      }
+    },
+    {
+      "stem": "On postoperative day 1 after a posterior-approach hip replacement, a client twists while reaching for the phone and feels a \"pop.\" The client now has sudden, severe hip pain, cannot move the leg, and the operative leg appears shorter and internally rotated. Before surgery, the leg was shortened and externally rotated from the fracture. Which action should the nurse take?",
+      "options": [
+        "Pull gently on the leg to realign it, then place an abduction pillow between the legs",
+        "Give the prescribed PRN opioid and reassess pain and position in 30 minutes",
+        "Stop the activity, support the leg as it is and notify the surgeon urgently",
+        "Document the shortening as expected, since the leg was shortened before surgery"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sudden severe pain, new shortening, internal rotation and inability to move after a twisting motion. Analyze cues: this is a new postoperative change, different from the original fracture's external rotation, and it points to hip dislocation. Take action: stop the activity, support the limb in position and notify the surgeon urgently; do not attempt reduction. Evaluate outcomes: neurovascular status is checked and documented while awaiting the surgeon.",
+        "incorrect": [
+          "The nurse does not attempt reduction; manipulation can injure the sciatic nerve or vessels and damage the prosthesis.",
+          "Analgesia may be given, but delaying notification for 30 minutes leaves a dislocation, and its neurovascular risk, unaddressed.",
+          "This confuses the original fracture findings with a new postoperative change; the internal rotation and sudden pain are new."
+        ]
+      }
+    },
+    {
+      "stem": "A client is recovering from a total knee replacement, and continuous passive motion (CPM) has been ordered. Which statement indicates a need for further teaching?",
+      "options": [
+        "\"Since the CPM machine bends my knee for me, I can skip my own exercises.\"",
+        "\"I'll do my quad sets and walk with the walker as the therapist showed me.\"",
+        "\"I'll avoid keeping my knee bent on a pillow for long periods.\"",
+        "\"I'll only put as much weight on the leg as my surgeon has ordered.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks each statement against knee rehabilitation teaching. Analyze cues: CPM is used only if ordered and does not replace active rehabilitation; quadriceps exercises and ambulation build the strength and range needed for function. Take action: reteach that ordered exercises continue alongside the CPM.",
+        "incorrect": [
+          "Correct understanding: active quadriceps work and ambulation are the core of knee rehab.",
+          "Correct understanding: prolonged flexed-knee positioning risks a flexion contracture.",
+          "Correct understanding: mobilization follows the weight-bearing order."
+        ]
+      }
+    },
+    {
+      "stem": "A client is 18 hours post total knee replacement with an epidural catheter in place for analgesia. Enoxaparin for VTE prophylaxis is due now. Which action by the nurse is most appropriate?",
+      "options": [
+        "Give the enoxaparin now, because VTE prophylaxis takes priority over the catheter",
+        "Hold the enoxaparin until the epidural catheter has been removed",
+        "Verify the timing with anesthesia or the epidural protocol before giving the dose",
+        "Give half the dose now and the remainder after the catheter is removed"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a scheduled anticoagulant and an indwelling epidural catheter. Analyze cues: giving anticoagulants around neuraxial catheters carries a risk of spinal hematoma, and safe timing depends on the drug, the dose and when the catheter is placed or removed. Take action: verify the timing with anesthesia or the institutional protocol before giving the dose. Evaluate outcomes: VTE prophylaxis is given at a safe time without unnecessary delay.",
+        "incorrect": [
+          "VTE prophylaxis matters, but giving it without checking timing ignores the spinal hematoma risk.",
+          "A blanket \"catheter must be out\" rule is not correct; holding without verification can leave the client unprotected from VTE.",
+          "Changing the dose is outside the nurse's scope and does not match any protocol."
+        ]
+      }
+    },
+    {
+      "stem": "Four hours after an above-the-knee amputation, a client's residual-limb dressing is saturated with bright red blood that is spreading quickly. HR 118/min (was 86), BP 98/60 mm Hg (was 132/78). Which action should the nurse take first?",
+      "options": [
+        "Apply direct pressure to the residual limb and call for emergency help",
+        "Remove the dressing to locate the bleeding source and document its size",
+        "Reinforce the dressing and recheck the vital signs and dressing in 1 hour",
+        "Elevate the residual limb on two pillows and give the PRN analgesic"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: rapidly spreading bright red drainage, tachycardia and a falling BP. Analyze cues: this is active hemorrhage from the residual limb. Prioritize hypotheses: bleeding with early shock is the immediate threat. Take action: apply direct pressure over the dressing and escalate to the surgeon or rapid response. Evaluate outcomes: bleeding slows and vital signs stabilize.",
+        "incorrect": [
+          "Removing the dressing loses compression and delays control of bleeding; escalation comes first.",
+          "Reinforcing and waiting is acceptable for minor oozing, but not for rapidly spreading bleeding with signs of shock.",
+          "Elevation does not control arterial bleeding, and prolonged pillow positioning risks hip flexion contracture."
+        ]
+      }
+    },
+    {
+      "stem": "Two days after a below-the-knee amputation, a client reports burning, cramping pain in the \"missing toes\" and says, \"I must be going crazy.\" The residual-limb dressing is dry and intact, and vital signs are stable. Which response by the nurse is best?",
+      "options": [
+        "\"This is phantom pain; it is your mind remembering the leg, and it should fade on its own.\"",
+        "\"Let's focus on something else; distraction is the best way to handle this kind of pain.\"",
+        "\"I'll remove the dressing so we can check whether the wound is causing this pain.\"",
+        "\"This is phantom limb pain and it is real; let's describe it and treat it as prescribed.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pain felt in the absent part of the limb, with a stable residual-limb assessment. Analyze cues: phantom limb pain is real pain, not imagined. Generate solutions/Take action: validate the experience, assess the pain's characteristics and treat it with the prescribed multimodal therapy. Evaluate outcomes: pain ratings fall and the client engages in rehabilitation.",
+        "incorrect": [
+          "Dismisses real pain as psychological and leaves it untreated, which can slow rehabilitation.",
+          "Distraction may help as an adjunct, but it does not replace assessment and prescribed multimodal treatment.",
+          "The dressing is dry and intact with stable vital signs; the pain is felt in the absent limb, so removing the dressing is not indicated."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is planning care for a client on day 3 after a below-the-knee amputation for peripheral arterial disease. Which interventions are appropriate? Select all that apply.",
+      "options": [
+        "Assess pulses, color and skin of the intact leg as well as the residual limb",
+        "Keep a pillow under the residual knee at all times to reduce swelling",
+        "Apply residual-limb compression or a shrinker as prescribed",
+        "Encourage the client to express grief and concerns about body image",
+        "Postpone physical therapy until the client has fully accepted the amputation",
+        "Perform the ordered hip and knee range-of-motion exercises"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: assess the residual limb (wound, bleeding, perfusion, infection, pain) and the intact limb; support nutrition, body image and grief; prevent hip and knee flexion contractures through ordered positioning and ROM; use residual-limb compression or shaping and begin prosthetic training as prescribed. Take action: avoid a pillow continuously under the knee, and do not delay rehabilitation.",
+        "incorrect": [
+          "Correct—the same arterial disease threatens the remaining limb, so it is assessed every shift.",
+          "Incorrect—continuous knee flexion causes a flexion contracture that interferes with prosthetic fitting.",
+          "Correct—compression and shaping control edema and prepare the limb for a prosthesis.",
+          "Correct—grief and body-image changes are expected, and support improves engagement in rehabilitation.",
+          "Incorrect—rehabilitation begins as prescribed; delaying it raises contracture and deconditioning risk.",
+          "Correct—ordered ROM prevents hip and knee flexion contractures."
+        ]
+      }
+    },
+    {
+      "stem": "A client is discharged from the ED with a grade II ankle sprain; X-rays show no fracture. Which statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll keep the ankle still in the splint for a month, until all the pain is gone.\"",
+        "\"I'll put wrapped ice on it and keep it raised on pillows for the first couple of days.\"",
+        "\"I'll use the compression wrap but loosen it if my toes get numb or cold.\"",
+        "\"I'll slowly add more walking as the therapist's plan allows.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks each statement against the sprain plan. Analyze cues: a sprain is a ligament injury, managed with protection, relative rest, ice, compression and elevation, followed by progressive loading; prolonged immobilization should be avoided. Take action: reteach that gradual, guided activity is part of recovery.",
+        "incorrect": [
+          "Correct understanding: ice and elevation are part of PRICE and limit swelling.",
+          "Correct understanding: compression helps, but neurovascular changes mean it is too tight.",
+          "Correct understanding: progressive loading as the plan allows supports recovery."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is returning calls to four clients who are being treated for acute low back pain with activity and analgesics. Which client requires emergency evaluation?",
+      "options": [
+        "A client whose pain is 6/10 and worse after sitting at a desk for several hours",
+        "A client who has not urinated since morning and has numbness between the legs",
+        "A client whose back pain spreads into the buttock but who walks without weakness",
+        "A client who has been constipated for 2 days while taking an opioid for the pain"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new urinary retention with saddle numbness. Analyze cues: these are red flags for cauda equina compression, which can cause permanent bladder, bowel and leg dysfunction if decompression is delayed. Prioritize hypotheses: this is a neurosurgical emergency. Take action: direct the client to emergency evaluation now. The other clients have expected findings or need routine follow-up.",
+        "incorrect": [
+          "Positional mechanical pain is expected; it is managed with activity, body mechanics and prescribed analgesia.",
+          "Pain radiating to the buttock without weakness or bladder change is not a red flag; it is monitored for progression.",
+          "Opioid-related constipation needs a bowel regimen, but it is not an emergency or a sign of nerve compression."
+        ]
+      }
+    },
+    {
+      "stem": "A 45-year-old client felt a sudden \"pop\" in the back of the lower calf while playing tennis. There is a palpable gap above the heel, and the client cannot rise onto their toes. Pedal pulses are 2+ and sensation is intact. Which conclusion should guide the nurse's next step?",
+      "options": [
+        "This is a ligament sprain; start PRICE and progressive loading at home",
+        "This is a mild calf strain; ice, compression and gentle stretching are enough",
+        "This suggests a tendon rupture; immobilize and report it for orthopedic evaluation",
+        "This suggests compartment syndrome; notify the surgeon for urgent fasciotomy"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a sudden pop, a palpable gap and loss of push-off strength. Analyze cues: a strain is a muscle or tendon injury, but complete loss of function with a gap suggests a tendon rupture rather than a simple strain; the assessment must exclude fracture or tendon rupture before PRICE alone is used. Take action: immobilize the leg, keep the client non-weight-bearing, and report for imaging and orthopedic evaluation.",
+        "incorrect": [
+          "A sprain is a ligament (bone-to-bone) injury, usually at a joint. The gap and loss of push-off point to the tendon, and home loading is unsafe until rupture is excluded.",
+          "Treating this as a simple strain overlooks the red flags (gap, loss of function) that require the nurse to exclude tendon rupture.",
+          "Pain with a pop and a gap fits a structural tendon injury; compartment syndrome presents with escalating pain, pain on passive stretch and tense swelling."
+        ]
+      }
+    }
+  ]
+}

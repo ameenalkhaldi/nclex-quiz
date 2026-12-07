@@ -12,8 +12,8 @@ way to drill practice questions with clear rationales for every answer choice.
 
 ## What's inside
 
-The app currently has **1,892 practice questions** across 47 topic banks,
-organized into ten courses you can switch between with tabs on the start
+The app currently has **2,052 practice questions** across 51 topic banks,
+organized into eleven courses you can switch between with tabs on the start
 screen. Each course can be studied topic by topic, or "mixed" — every question
 in that course, shuffled.
 
@@ -113,6 +113,15 @@ in that course, shuffled.
 | Week 7 — Cardiovascular | 50 |
 | Week 8 — Neurologic | 50 |
 | Week 9 — Musculoskeletal | 50 |
+
+**Acute Care Final**
+
+| Topic | Questions |
+| --- | --- |
+| Blood Transfusions | 40 |
+| Urinary & Renal | 40 |
+| Acute Endocrine | 40 |
+| Fractures & Repairs | 40 |
 
 The banks are kept separate by course — for example, the Med-Surg Lower GI bank
 is distinct from the Pathopharm Lower GI bank, and the Pathofarm Final Endocrine

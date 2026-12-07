@@ -1,0 +1,769 @@
+{
+  "topic": "acutefin-renal",
+  "label": "Acute Final: Urinary & Renal",
+  "questions": [
+    {
+      "stem": "The nurse reviews hourly urine output for four adult clients in a surgical step-down unit. Each client's output has stayed at the listed rate for the past 7 hours. Which client's output should the nurse report as meeting the urine-output criterion for acute kidney injury?",
+      "options": [
+        "A client who weighs 45 kg with a steady output of 25 mL/hr",
+        "A client who weighs 100 kg with a steady output of 40 mL/hr",
+        "A client who weighs 60 kg with a steady output of 32 mL/hr",
+        "A client who weighs 70 kg with a steady output of 38 mL/hr"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: each output must be read against the client's weight and duration, not against the 30 mL/hr bedside reference. Analyze cues: the AKI urine criterion is <0.5 mL/kg/hr for ≥6 hours. 40 mL/hr ÷ 100 kg = 0.40 mL/kg/hr for 7 hours, which meets the criterion even though 40 mL/hr looks reassuring. Prioritize hypotheses: this client has early AKI that a single 30 mL/hr cutoff would miss. Take action: report the trend and assess perfusion, volume status and obstruction.",
+        "incorrect": [
+          "25 mL/hr is below the 30 mL/hr bedside reference, but 25 ÷ 45 kg = 0.56 mL/kg/hr, which is above 0.5. This option anchors on a single cutoff instead of interpreting output by weight.",
+          "32 ÷ 60 kg = 0.53 mL/kg/hr, which is above the 0.5 mL/kg/hr threshold. It needs continued trending but does not meet the AKI criterion.",
+          "38 ÷ 70 kg = 0.54 mL/kg/hr, which stays above 0.5 mL/kg/hr. It is a borderline value to watch, not one that meets the criterion."
+        ]
+      }
+    },
+    {
+      "stem": "A 70-kg client is 10 hours after abdominal aortic surgery. Urine output over the last 3 hours was 18, 16 and 15 mL. This morning's serum creatinine is 1.0 mg/dL (preoperative 0.9 mg/dL). The charge nurse says the kidneys must be fine because the creatinine is normal. Which conclusion should guide the nurse's next action?",
+      "options": [
+        "The creatinine has risen by only 0.1 mg/dL, so the low output most likely reflects normal postoperative fluid retention",
+        "The creatinine should be redrawn in 1 hour, because it is the earliest and most reliable sign of a new kidney injury",
+        "The output is low for this client's weight, so the nurse should increase the IV rate and recheck output in 4 hours",
+        "Creatinine can lag behind injury, so the falling output trend is the earlier warning and needs prompt reporting"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: three consecutive hours of falling output (about 0.2–0.26 mL/kg/hr) after aortic surgery. Analyze cues: creatinine may lag behind kidney injury, so a near-normal value does not rule out AKI; output trend relative to weight is the earlier signal. Prioritize hypotheses: evolving AKI (perfusion-related or otherwise) is the dangerous explanation. Take action: report the trend and assess perfusion, volume status and obstruction rather than waiting for the creatinine to confirm it.",
+        "incorrect": [
+          "A small creatinine change does not exclude injury because creatinine lags behind it. Calling a sustained output drop 'normal retention' dismisses the most time-sensitive cue.",
+          "Creatinine is not the earliest marker; it lags behind injury. Repeating it in 1 hour delays action on the output trend that is already abnormal.",
+          "Raising the IV rate is automatic fluid loading. Falling output first requires assessment of perfusion, volume status and obstruction, and a 4-hour wait is too long for this trend."
+        ]
+      }
+    },
+    {
+      "stem": "A client with long-standing type 2 diabetes and an eGFR of 11 mL/min/1.73 m² is admitted. Which findings should the nurse attribute to the loss of kidney regulatory or endocrine functions? Select all that apply.",
+      "options": [
+        "Hemoglobin 8.4 g/dL with fatigue",
+        "Serum bicarbonate 15 mEq/L",
+        "Phosphorus 7.1 mg/dL with calcium 7.9 mg/dL",
+        "BP 176/98 mm Hg with 2+ ankle edema",
+        "WBC 16,200/mm³ with increased bands",
+        "Blood glucose 312 mg/dL"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: anemia, low bicarbonate, high phosphorus with low calcium, and hypertension with edema. Analyze cues: kidneys produce erythropoietin, regulate acid–base balance, activate vitamin D and regulate fluid, sodium and BP. Loss of these functions produces anemia, acidosis, bone-mineral problems and edema/HTN. Prioritize hypotheses: leukocytosis and hyperglycemia point to separate problems (infection, diabetes control) that need their own work-up.",
+        "incorrect": [
+          "Correct—low erythropoietin production causes anemia and fatigue.",
+          "Correct—failing kidneys cannot excrete acid or regenerate bicarbonate, causing metabolic acidosis.",
+          "Correct—phosphate retention and low active vitamin D cause the bone-mineral pattern of high phosphorus and low calcium.",
+          "Correct—sodium and water retention cause edema and hypertension.",
+          "Incorrect—leukocytosis with bands suggests infection. It is a separate, important cue, not a product of lost kidney function.",
+          "Incorrect—hyperglycemia reflects diabetes control. Diabetes can cause kidney disease, but loss of kidney function does not raise glucose."
+        ]
+      }
+    },
+    {
+      "stem": "A client with acute kidney injury weighed 74.2 kg yesterday and 75.8 kg this morning on the same bed scale. Intake exceeded output by 1,400 mL. The client now has new bibasilar crackles, RR 26/min and SpO2 90% on room air. Which action should the nurse take first?",
+      "options": [
+        "Reweigh the client on a standing scale to confirm the overnight gain",
+        "Raise the head of the bed and apply oxygen per protocol",
+        "Recalculate the intake and output record for missed entries",
+        "Give the PRN IV furosemide ordered for weight gain over 1 kg"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: 1.6-kg overnight gain, positive fluid balance, new crackles, tachypnea and SpO2 90%. Analyze cues: these cues together indicate fluid overload progressing to pulmonary congestion with hypoxemia. Prioritize hypotheses: impaired gas exchange is the immediate threat (breathing before anything else). Take action: position upright and oxygenate first, then notify the provider and carry out ordered treatment. Evaluate outcomes: SpO2, work of breathing and lung sounds.",
+        "incorrect": [
+          "Daily weight is the best trend for fluid status, but confirming the number does not treat hypoxemia. The same scale was already used, so the trend is reliable.",
+          "Accurate I&O matters, but recalculating it is a documentation step. The respiratory findings already show overload that needs action now.",
+          "Diuresis may be appropriate next, but it takes time to work. Breathing support comes first, and the provider must hear about new hypoxemia, not only the weight."
+        ]
+      }
+    },
+    {
+      "stem": "A 34-year-old client presents to the ED with temperature 39.2°C (102.6°F), shaking chills, right costovertebral-angle tenderness, dysuria and frequency. Urinalysis shows pyuria and bacteriuria; WBC is 17,000/mm³. BP 118/74 mm Hg, HR 104/min. Which conclusion and nursing focus are most appropriate?",
+      "options": [
+        "Acute glomerulonephritis; monitor BP closely and begin sodium and fluid limits",
+        "Postrenal kidney injury from a stone; prepare to relieve the obstruction",
+        "Pyelonephritis; obtain a urine culture, start antibiotics and watch for sepsis",
+        "Lower urinary tract infection; push oral fluids and give a short oral antibiotic"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: fever, chills, flank/CVA tenderness, dysuria and frequency, pyuria, bacteriuria and leukocytosis. Analyze cues: flank pain plus fever favors pyelonephritis, an upper urinary infection. Prioritize hypotheses: pyelonephritis with risk of progressing to sepsis (HR already 104). Generate solutions/Take action: obtain the culture before antibiotics when feasible without delaying care, give prescribed antibiotics, and monitor hydration, pain and sepsis signs.",
+        "incorrect": [
+          "GN presents with hematuria, proteinuria, edema and HTN. This client is normotensive with infectious cues, so sodium/fluid limits are not the focus.",
+          "Imaging may later look for obstruction, but fever, pyuria and bacteriuria point to infection. Nothing in the stem shows reduced output or retention.",
+          "Flank/CVA tenderness, high fever and leukocytosis indicate upper-tract infection. Treating it as a simple lower UTI underestimates severity and sepsis risk."
+        ]
+      }
+    },
+    {
+      "stem": "A 22-year-old client who had a sore throat 2 weeks ago reports cola-colored urine and puffy eyes. Findings: BP 168/100 mm Hg, 2+ ankle edema, afebrile, no flank tenderness, urinalysis with hematuria and proteinuria, creatinine 1.9 mg/dL. Which nursing plan best fits these data?",
+      "options": [
+        "Trend BP, weight and output, and apply ordered sodium and fluid limits",
+        "Obtain a urine culture and give IV antibiotics before anything else",
+        "Encourage 3 L of oral fluids daily to flush the urinary tract",
+        "Prepare the client for urgent dialysis for the elevated creatinine"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: recent infection, hematuria, proteinuria, edema, HTN and azotemia with no fever or flank pain. Analyze cues: hematuria plus edema plus HTN favors postinfectious glomerulonephritis, an inflammatory glomerular injury. Generate solutions: assess urine, renal labs, BP and fluid balance; control BP and edema with ordered sodium/fluid limits. Evaluate outcomes: falling BP and weight with stable or improving output.",
+        "incorrect": [
+          "Antibiotics in GN are given only when indicated. The inflammation is immune-mediated, and nothing here shows an active infection that needs culture-first treatment.",
+          "Pushing fluids fits infection, not GN. With edema, HTN and reduced GFR, extra fluid worsens overload.",
+          "Dialysis is for severe complications. A creatinine of 1.9 without refractory hyperkalemia, overload or uremic signs does not call for it."
+        ]
+      }
+    },
+    {
+      "stem": "A client with pyelonephritis has temperature 39.6°C (103.3°F), BP 84/48 mm Hg, HR 128/min and new confusion. The client has not voided, and attempts to obtain a urine specimen have failed. The first dose of IV antibiotic is ready. What should the nurse do?",
+      "options": [
+        "Hold the antibiotic until a clean-catch specimen can be collected for culture",
+        "Give the antibiotic now and collect the culture as soon as a sample is available",
+        "Push oral fluids for 1 hour so the client can void a culture specimen",
+        "Send the client for imaging first to rule out obstruction before antibiotics"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: high fever, hypotension, tachycardia and new confusion in pyelonephritis. Analyze cues: this is infection with hypotension, a sepsis picture that must be escalated immediately. Prioritize hypotheses: septic shock is the immediate threat. Take action: a culture before antibiotics is preferred only when it does not delay urgent care, so the antibiotic goes in now and the specimen is collected as soon as possible. Evaluate outcomes: BP, mental status, output and temperature.",
+        "incorrect": [
+          "Culture-first is the rule only when feasible without delaying urgent care. Holding antibiotics in a hypotensive, confused client is unsafe.",
+          "A confused client with sepsis signs should not rely on oral intake, and an hour's wait delays the most important treatment.",
+          "Imaging assesses obstruction and complications, but it does not come before antibiotics in a client showing sepsis."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse provides discharge teaching to a client treated for pyelonephritis who will finish oral antibiotics at home. Which client statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll empty my bladder regularly during the day instead of holding it.\"",
+        "\"I'll drink the amount of fluid my provider recommended each day.\"",
+        "\"Once my fever and back pain are gone, I can stop the pills early.\"",
+        "\"My course is shorter than my friend's, and that can still be correct.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the teaching goal is completion of the prescribed antibiotic course. Analyze cues: symptoms often resolve before the infection is cleared, so stopping when fever and flank pain resolve risks relapse or resistance. Take action: reinforce taking every prescribed dose and calling the provider if symptoms return or new problems develop.",
+        "incorrect": [
+          "Voiding regularly is correct self-care in the guide's teaching and shows understanding.",
+          "Maintaining the prescribed hydration is correct teaching and shows understanding.",
+          "This is accurate: antibiotic selection and duration vary with culture, agent and severity, so not every pyelonephritis regimen is 2 weeks."
+        ]
+      }
+    },
+    {
+      "stem": "A client admitted with acute glomerulonephritis has BP 172/104 mm Hg, weight up 2.1 kg in 3 days, periorbital edema and urine output 0.4 mL/kg/hr. Which prescription should the nurse question before implementing?",
+      "options": [
+        "Daily weight before breakfast on the same scale",
+        "Sodium-restricted diet with a daily fluid limit",
+        "Infuse 0.9% sodium chloride 1,000 mL over 1 hour",
+        "Measure BP every 2 hours and report SBP >160"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: severe HTN, rapid weight gain, edema and low output in GN. Analyze cues: GN causes sodium and water retention with a reduced GFR, so the client is volume-overloaded. Prioritize hypotheses: a fast saline bolus would worsen overload and could precipitate pulmonary edema. Take action: question the bolus and clarify it; GN care centers on controlling BP and edema with sodium/fluid limits.",
+        "incorrect": [
+          "Daily weight is the best trend for fluid balance in GN and is appropriate.",
+          "Sodium and fluid limits are the expected management for GN edema and HTN.",
+          "Frequent BP checks with a reporting parameter fit a client with severe GN-related hypertension."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reinforces discharge teaching with a client recovering from glomerulonephritis. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"If I'm making less urine, the swelling must be going down, so I won't call.\"",
+        "\"I'll weigh myself every morning and report a gain like the one I had before admission.\"",
+        "\"If I get short of breath lying down or my ankles swell more, I'll call my provider.\"",
+        "\"I'll keep following my sodium and fluid limits until my provider changes them.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the client must recognize signs of worsening GN. Analyze cues: falling urine output in GN signals worsening glomerular function and fluid retention, not resolving edema. Take action: re-teach that falling urine output, worsening edema or dyspnea must be reported.",
+        "incorrect": [
+          "Daily weights and reporting gains are correct monitoring for fluid retention.",
+          "Dyspnea and worsening edema are reportable GN warning signs, so this statement is correct.",
+          "Continuing prescribed sodium/fluid limits until the provider adjusts them is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A 61-year-old client has had type 2 diabetes for 18 years. Over 3 years the eGFR has drifted from 66 to 52 mL/min/1.73 m², and the urine albumin-to-creatinine ratio has stayed elevated. There is no hematuria, fever or recent infection. A student nurse calls this glomerulonephritis. Which response by the nurse is most accurate?",
+      "options": [
+        "\"It is postinfectious GN, because protein in the urine means the glomeruli are inflamed.\"",
+        "\"It is likely pyelonephritis, because diabetes raises the risk of upper urinary infection.\"",
+        "\"It is acute kidney injury, because the eGFR is now lower than the client's baseline.\"",
+        "\"It is more consistent with diabetic kidney disease, a chronic process, than classic GN.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: long-standing diabetes, slow eGFR decline over years, persistent albuminuria, no hematuria or recent infection. Analyze cues: diabetes commonly causes diabetic kidney disease, not classic inflammatory GN, which presents with hematuria, edema and HTN. Prioritize hypotheses: this is CKD from diabetes (eGFR 52 = G3a). Generate solutions: slow progression and manage cardiovascular risk.",
+        "incorrect": [
+          "Albuminuria alone does not make it GN. There is no hematuria or preceding infection, and diabetes is a major cause of chronic kidney damage.",
+          "Pyelonephritis would present with fever, flank pain, pyuria and bacteriuria; none are present.",
+          "AKI is a rapid loss of function over hours to days. A slow decline over 3 years fits a chronic process."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews serum creatinine trends for four hospitalized clients. Which client meets a diagnostic criterion for acute kidney injury?",
+      "options": [
+        "Creatinine rose from 1.1 to 1.3 mg/dL over 24 hours",
+        "Creatinine rose from 0.9 to 1.2 mg/dL over 6 days",
+        "Creatinine rose from 1.0 to 1.4 mg/dL over 40 hours",
+        "Output averaged 45 mL/hr for 6 hours in an 80-kg client"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: AKI is a creatinine rise ≥0.3 mg/dL within 48 hours, ≥1.5 times baseline within 7 days, OR urine output <0.5 mL/kg/hr for ≥6 hours. A rise of 0.4 mg/dL within 40 hours meets the first criterion. Take action: report it, look for prerenal, intrarenal and postrenal causes, and monitor potassium and fluid status.",
+        "incorrect": [
+          "A rise of 0.2 mg/dL is below 0.3, and 1.3 ÷ 1.1 is about 1.18 times baseline, so neither creatinine criterion is met yet.",
+          "The 0.3 mg/dL rise happened over 6 days, not within 48 hours, and 1.2 ÷ 0.9 is about 1.33 times baseline, below 1.5.",
+          "45 mL/hr ÷ 80 kg = 0.56 mL/kg/hr, which is above the 0.5 mL/kg/hr threshold."
+        ]
+      }
+    },
+    {
+      "stem": "A 72-year-old client has had vomiting and diarrhea for 3 days. BP 92/58 mm Hg, HR 114/min, dry mucous membranes, urine output 15 mL/hr, BUN 48 mg/dL, creatinine 1.8 mg/dL (baseline 0.9). Lungs are clear and there is no edema. Which intervention should the nurse anticipate first?",
+      "options": [
+        "IV furosemide to increase the hourly urine output",
+        "Prescribed IV fluids, watching for signs of overload",
+        "A strict fluid restriction for the oliguric phase of AKI",
+        "Preparation for urgent hemodialysis to clear the azotemia"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: GI fluid loss, hypotension, tachycardia, dry mucosa, low output, creatinine doubled from baseline, clear lungs. Analyze cues: this is prerenal AKI from low perfusion (dehydration). Generate solutions/Take action: restore perfusion with prescribed fluids while assessing overload risk. Evaluate outcomes: rising BP and output, falling HR, and creatinine trending back toward baseline.",
+        "incorrect": [
+          "A diuretic in a volume-depleted client worsens hypoperfusion. More urine would not mean better filtration.",
+          "Fluid restriction fits an overloaded oliguric client. This client is dry, and restricting fluid deepens the prerenal injury.",
+          "Urgent dialysis is for refractory electrolyte, acid–base, fluid or uremic complications. Prerenal AKI from dehydration is treated by restoring perfusion first."
+        ]
+      }
+    },
+    {
+      "stem": "A postoperative client with an indwelling urinary catheter had output of 50–60 mL/hr until 2 hours ago; since then the bag shows 0 mL. The client reports lower abdominal pressure. BP 136/82 mm Hg, HR 92/min, lungs clear. What should the nurse do first?",
+      "options": [
+        "Infuse an IV fluid bolus to restore renal perfusion",
+        "Notify the provider that the client is anuric",
+        "Give the prescribed PRN IV furosemide",
+        "Check the catheter and tubing for kinks or clots"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: abrupt drop to zero output with lower abdominal pressure and stable vital signs. Analyze cues: a sudden stop in a catheterized client with bladder discomfort suggests outflow obstruction (postrenal), not hypoperfusion. Prioritize hypotheses: a kinked or clotted catheter. Take action: check catheter patency and retention first and relieve the obstruction as ordered. Evaluate outcomes: return of drainage and relief of pressure.",
+        "incorrect": [
+          "Falling output requires assessment of perfusion, volume and obstruction, not automatic fluid loading. Stable vital signs and bladder pressure point to obstruction.",
+          "Reporting may be needed, but the nurse should first rule out a correctable catheter problem. 'Anuria' may simply be a blocked catheter.",
+          "A diuretic cannot help when the outflow is blocked and may increase bladder distention."
+        ]
+      }
+    },
+    {
+      "stem": "A client in the ICU had prolonged hypotension after cardiac arrest 4 days ago, received IV contrast for CT yesterday and is on IV vancomycin. Creatinine has risen from 0.8 to 2.9 mg/dL. BP is now 128/76 mm Hg, lungs have fine crackles, and a bladder scan shows 40 mL. Which action best addresses the likely cause?",
+      "options": [
+        "Request an increase in maintenance IV fluids to flush the kidneys",
+        "Prepare the client for insertion of a new urinary catheter",
+        "Review the medication list with the provider for nephrotoxic drugs",
+        "Restrict dietary protein completely until the creatinine falls"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: prolonged ischemia, contrast and vancomycin exposure, rising creatinine, now-adequate BP, crackles and an empty bladder. Analyze cues: perfusion has been restored and there is no obstruction, so this is intrarenal AKI, likely acute tubular necrosis from ischemia and nephrotoxins. Generate solutions/Take action: treat the cause by reviewing and stopping or adjusting nephrotoxic drugs as ordered, and support fluid/electrolyte balance.",
+        "incorrect": [
+          "Perfusion is already restored and crackles suggest fluid excess. Extra fluid will not reverse tubular injury and adds overload risk.",
+          "A bladder scan of 40 mL rules out retention, so a new catheter does not address the cause.",
+          "Nutrition must support recovery; protein is individualized, not eliminated. Complete restriction impairs healing."
+        ]
+      }
+    },
+    {
+      "stem": "A client with heart failure is admitted with pneumonia. Urine output has fallen to 15 mL/hr over 3 hours. BP 138/84 mm Hg, HR 96/min, JVD present, bibasilar crackles and 2+ leg edema. A protocol allows a 500-mL bolus for output <30 mL/hr. Which action is most appropriate?",
+      "options": [
+        "Hold the bolus and report the overload findings with the output trend",
+        "Give the bolus as the protocol allows and recheck output in 1 hour",
+        "Give half of the bolus over 2 hours to limit the risk of overload",
+        "Increase the maintenance IV rate instead of giving a fluid bolus"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: low output alongside JVD, crackles, edema and normal BP. Analyze cues: falling output requires assessment of perfusion, volume status and obstruction, not automatic fluid loading. This client is volume-overloaded with adequate BP. Prioritize hypotheses: a bolus risks pulmonary edema. Take action: hold the bolus and escalate the combined picture to the provider; monitor respiratory status and potassium.",
+        "incorrect": [
+          "Following a bolus protocol without reading the second set of cues is unsafe. The 30 mL/hr bedside number does not override clear overload signs.",
+          "A smaller bolus is still fluid loading in a client who already has crackles and JVD.",
+          "Raising the maintenance rate is the same mistake spread over more time; it adds volume to an overloaded client."
+        ]
+      }
+    },
+    {
+      "stem": "A client with AKI from sepsis now has urine output of 3.8 L in 24 hours. Creatinine is 3.4 mg/dL (peak 3.9). The family says, \"All that urine means the kidneys are healed.\" Which conclusion should the nurse use to answer?",
+      "options": [
+        "The kidneys are recovering fully, so lab monitoring can be reduced to weekly",
+        "The client is in the oliguric phase and will soon retain potassium and fluid",
+        "The high output reflects overhydration and the IV fluids should be stopped",
+        "The client is in the diuretic phase, and filtration and clearance remain poor"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: high output with creatinine still near its peak. Analyze cues: this is the diuretic phase. More urine does not prove normal filtration; rising output in AKI can still mean poor clearance. Prioritize hypotheses: dehydration and electrolyte losses are now the main risks. Take action: monitor weight, I&O, BP and electrolytes closely. Recovery takes weeks to months.",
+        "incorrect": [
+          "Creatinine remains high, so clearance has not recovered. Reducing monitoring during the diuretic phase misses dehydration and electrolyte losses.",
+          "The oliguric phase comes before the diuretic phase and is marked by low output with retained potassium, fluid and wastes.",
+          "The output reflects the diuretic phase of AKI. Stopping fluids on this assumption can cause dehydration and further kidney injury."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse discusses nutrition with the family of a client recovering from acute kidney injury. Which statement by a family member indicates a need for further teaching?",
+      "options": [
+        "\"The dietitian will adjust the protein based on the labs and treatment.\"",
+        "\"The fluid limit may change as urine output and weight change.\"",
+        "\"Potassium foods are limited only while the potassium stays high.\"",
+        "\"Cutting out all protein will help the kidneys heal more quickly.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the family must understand that nutrition supports recovery. Analyze cues: protein, fluid and electrolyte intake are individualized; eliminating protein impairs healing and recovery. Take action: re-teach with renal dietitian guidance.",
+        "incorrect": [
+          "Individualized protein guided by labs and treatment reflects correct understanding.",
+          "Fluid intake is individualized to volume status and output, so this is correct.",
+          "Electrolyte limits are tailored to labs, so this statement is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client is in the oliguric phase of acute kidney injury. Which actions should the nurse include in the plan of care? Select all that apply.",
+      "options": [
+        "Trend serum potassium and monitor the ECG",
+        "Auscultate lung sounds and monitor SpO2",
+        "Weigh daily on the same scale at the same time",
+        "Give fluid boluses whenever output is below 30 mL/hr",
+        "Encourage high-potassium foods to replace losses",
+        "Review all medications for nephrotoxicity and dosing"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: in the oliguric phase, potassium, fluid and wastes are retained. Generate solutions: monitor potassium/ECG and respiratory status, trend daily weight, and review nephrotoxic drugs and renal dosing. Take action: avoid automatic fluid loading and avoid potassium loading.",
+        "incorrect": [
+          "Correct—retained potassium can cause dysrhythmias, so potassium and ECG monitoring are priorities.",
+          "Correct—retained fluid can cause pulmonary edema, so respiratory status is monitored.",
+          "Correct—daily weight on the same scale is the best trend for fluid retention.",
+          "Incorrect—falling output requires assessment of perfusion, volume and obstruction, not automatic fluid loading.",
+          "Incorrect—potassium is retained in the oliguric phase; potassium losses are a risk of the diuretic phase.",
+          "Correct—nephrotoxic drugs are reviewed and stopped as ordered, and doses adjusted for reduced clearance."
+        ]
+      }
+    },
+    {
+      "stem": "A client with hypertension has had eGFR values of 41, 39 and 38 mL/min/1.73 m² over the past 5 months. Which conclusion should the nurse document?",
+      "options": [
+        "CKD category G3b, because the eGFR has stayed between 30 and 44 for over 3 months",
+        "CKD category G3a, because the eGFR has stayed between 30 and 59 for over 3 months",
+        "CKD category G4, because the eGFR has fallen below 45 and continues to decline",
+        "Not yet CKD, because a urine marker of kidney damage is also needed to diagnose it"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: three eGFR values between 38 and 41 over 5 months. Analyze cues: CKD is kidney damage OR eGFR <60 for at least 3 months; both are not required. Values of 30–44 are G3b. Prioritize hypotheses: moderate-to-severe CKD in a client with HTN, a major cause, and high cardiovascular risk. Generate solutions: slow progression, review drug dosing and avoid NSAIDs.",
+        "incorrect": [
+          "G3a is 45–59; G3 is split into G3a and G3b, and these values fall in G3b.",
+          "G4 is 15–29. The eGFR has not fallen below 30.",
+          "CKD can be diagnosed by eGFR <60 for 3 months alone. A damage marker is needed only for G1/G2."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews four outpatient records. Which client meets the definition of chronic kidney disease?",
+      "options": [
+        "eGFR 82 mL/min/1.73 m² for 6 months, normal urine albumin and normal imaging",
+        "eGFR 68 mL/min/1.73 m² with albuminuria persisting for 4 months",
+        "eGFR 55 mL/min/1.73 m² measured once, 2 weeks after an episode of dehydration",
+        "eGFR 50 mL/min/1.73 m² on two readings taken 6 weeks apart"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: CKD requires kidney damage OR eGFR <60 for at least 3 months. Persistent albuminuria is evidence of kidney damage, so an eGFR of 68 (G2) with albuminuria for 4 months meets the definition. G1/G2 require evidence of damage. Take action: assess eGFR and urine albumin-to-creatinine ratio, since early CKD may be silent.",
+        "incorrect": [
+          "An eGFR in the G1/G2 range with no evidence of kidney damage does not meet the CKD definition.",
+          "A single value after dehydration does not show 3 months of reduced function and may reflect a transient prerenal drop.",
+          "eGFR <60 must persist for at least 3 months. Six weeks is not long enough, so this needs repeat testing."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD learns that today's eGFR is 14 mL/min/1.73 m². The client is alert, eating well, and has stable potassium, bicarbonate and weight. The client says, \"This means I have to start dialysis tomorrow.\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"Yes, dialysis must start once the eGFR is below 15, whatever your symptoms are.\"",
+        "\"No, dialysis does not start until the eGFR falls below 5 or you can no longer urinate.\"",
+        "\"This means kidney failure, but timing also depends on your symptoms and complications.\"",
+        "\"This means kidney failure, so a transplant evaluation will replace any need for dialysis.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: eGFR 14 (G5) with no uremic symptoms and stable labs and weight. Analyze cues: G5 indicates kidney failure, but dialysis decisions also depend on symptoms and complications, not eGFR alone. Generate solutions: continue monitoring for refractory electrolyte, acid–base, fluid or uremic complications and plan kidney replacement therapy with the team.",
+        "incorrect": [
+          "This treats an eGFR number as the only trigger. The guide states dialysis decisions also depend on symptoms and complications.",
+          "There is no fixed eGFR of 5 or anuria requirement; waiting for these could delay needed treatment.",
+          "Transplant is one kidney replacement option but does not automatically replace dialysis, and many clients need dialysis while awaiting a donor."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD G4 is scheduled to receive epoetin alfa. Today's data: hemoglobin 9.2 g/dL, BP 186/108 mm Hg, ferritin and transferrin saturation within target, and fatigue on exertion. Which finding should prompt the nurse to hold the dose and contact the provider?",
+      "options": [
+        "The hemoglobin of 9.2 g/dL",
+        "The fatigue on exertion",
+        "The iron study results",
+        "The BP of 186/108 mm Hg"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: markedly elevated BP before an epoetin dose. Analyze cues: epoetin can raise BP, which is why the guide pairs it with monitoring hemoglobin, BP and iron status. Prioritize hypotheses: giving it with uncontrolled hypertension adds cardiovascular risk in a client who already has high CV risk. Take action: hold and report the BP for orders.",
+        "incorrect": [
+          "Low hemoglobin from reduced erythropoietin is the indication for the drug, not a reason to hold it.",
+          "Fatigue from anemia is the symptom the drug is meant to treat.",
+          "Iron stores within target support a good response; low iron, not adequate iron, would limit effectiveness."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD G3b started lisinopril 2 weeks ago. Potassium has risen from 4.6 to 5.9 mEq/L and creatinine from 1.8 to 2.1 mg/dL. The client has no weakness, and the ECG is unchanged. The next dose is due now. What should the nurse do?",
+      "options": [
+        "Give the dose, since potassium and creatinine changes are expected with this drug",
+        "Hold the dose and report the potassium and creatinine results to the provider",
+        "Give the dose and teach the client to choose potassium-rich foods less often",
+        "Tell the client to stop the medicine at home until the potassium normalizes"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: potassium now 5.9 and a creatinine rise after starting an ACE inhibitor. Analyze cues: ACE inhibitors and ARBs require monitoring of potassium and creatinine in CKD, and this change crosses into hyperkalemia. Prioritize hypotheses: worsening hyperkalemia if the dose is given. Take action: hold and report so the provider can adjust therapy. Evaluate outcomes: repeat potassium and creatinine.",
+        "incorrect": [
+          "Some creatinine rise can be expected, but a potassium of 5.9 is not a benign change, and giving the dose before reporting is unsafe.",
+          "Diet advice may be part of the plan, but giving the dose first ignores a lab result that needs a provider decision.",
+          "Clients should not independently stop prescribed medicines. The provider decides whether to hold, adjust or replace the drug."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD has just started hemodialysis 3 times a week. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll take my sevelamer with my meals, not on an empty stomach.\"",
+        "\"I'll ask my renal dietitian before using a salt substitute.\"",
+        "\"I'll keep cutting back on protein as I did before dialysis.\"",
+        "\"I'll use acetaminophen, not ibuprofen, when my back hurts.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: diet must change with treatment. Analyze cues: protein may be moderated before dialysis, but protein needs increase on dialysis. Continuing pre-dialysis restriction risks malnutrition. Take action: re-teach with the renal dietitian's individualized plan.",
+        "incorrect": [
+          "Phosphate binders such as sevelamer are taken with meals so they bind dietary phosphate; this is correct.",
+          "Salt substitutes are usually potassium-based, so checking with the renal dietitian is correct, since potassium limits are individualized to labs.",
+          "Avoiding NSAIDs in CKD is correct; acetaminophen is the usual alternative."
+        ]
+      }
+    },
+    {
+      "stem": "Ninety minutes into a hemodialysis session, a client reports leg cramps and dizziness. BP is 84/50 mm Hg (pre-dialysis 142/80), HR 108/min. Which action should the nurse take first?",
+      "options": [
+        "Massage the cramping calf muscles and reassess the BP in 30 minutes",
+        "Place the client flat and alert the dialysis nurse to reduce fluid removal",
+        "Give the client's scheduled oral antihypertensive to stabilize the BP",
+        "Encourage the client to drink 500 mL of water to replace lost volume"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: cramps, dizziness, a 58 mm Hg SBP drop and tachycardia during HD. Analyze cues: pressure-driven ultrafiltration removes water; removing it faster than the vascular space refills causes hypotension and cramps, the expected HD complications. Prioritize hypotheses: intradialytic hypotension. Take action: position to support perfusion and have ultrafiltration adjusted per protocol. Evaluate outcomes: BP, symptoms and the pre/post weight goal.",
+        "incorrect": [
+          "Massage may ease the cramp, but it ignores the hypotension that is causing it; a 30-minute wait is too long.",
+          "An antihypertensive would deepen the hypotension. Medication timing around dialysis must be reviewed for this reason.",
+          "Oral fluid in a client on fluid limits is not the first response, and it does not stop the ongoing fluid removal."
+        ]
+      }
+    },
+    {
+      "stem": "A client returns to the medical unit after hemodialysis through a left forearm AV fistula. Which actions should the nurse take? Select all that apply.",
+      "options": [
+        "Compare the post-dialysis weight with the pre-dialysis weight",
+        "Check BP and ask about dizziness before getting the client up",
+        "Inspect the needle sites for bleeding and confirm the thrill",
+        "Check the BP on the left arm to compare with pre-dialysis values",
+        "Give the held morning antihypertensive as soon as the client arrives",
+        "Encourage generous oral fluids to replace the volume removed"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: after HD, compare pre/post weights and BP, monitor for hypotension, bleeding and access problems. Take action: protect the access arm from BP cuffs, and give held medications only after reviewing BP and timing with the plan. Evaluate outcomes: weight change reflects fluid removed.",
+        "incorrect": [
+          "Correct—pre/post weight comparison shows how much fluid was removed.",
+          "Correct—hypotension is a common HD complication, so BP is checked before mobilizing.",
+          "Correct—bleeding and access patency (thrill/bruit) are monitored after HD.",
+          "Incorrect—BP cuffs are avoided on the access arm because compression can damage the fistula.",
+          "Incorrect—medication timing around dialysis is reviewed; giving an antihypertensive without checking post-HD BP risks hypotension.",
+          "Incorrect—fluid was removed deliberately to treat retention; fluid limits continue."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse receives report on four clients receiving peritoneal dialysis. Which client should the nurse assess first?",
+      "options": [
+        "A client whose clear effluent volume exceeded the instilled volume by 150 mL",
+        "A client with diabetes whose glucose is 188 mg/dL after overnight exchanges",
+        "A client with cloudy effluent, diffuse abdominal pain and temperature 38.2°C",
+        "A client who reports mild abdominal fullness during the dwell with clear return"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: cloudy effluent, abdominal pain and fever. Analyze cues: this triad suggests peritonitis, which the guide says to report immediately. Prioritize hypotheses: infection that can progress to sepsis. Take action: assess first, report, and follow orders for specimen and treatment.",
+        "incorrect": [
+          "Drainage greater than the instilled volume with clear fluid means fluid was removed as intended.",
+          "Dextrose dialysate raises glucose, so it is tracked and reported if trending up, but a single value of 188 is less urgent than suspected peritonitis.",
+          "Mild fullness during a dwell with clear effluent is expected from the fluid in the abdomen."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 2 diabetes began automated peritoneal dialysis 1 week ago. Fasting glucose values have risen from the 130s to the 240s mg/dL with no change in diet or diabetes medicine. Which conclusion should guide the nurse's report?",
+      "options": [
+        "Glucose from the dextrose dialysate is being absorbed and the plan may need adjustment",
+        "The rise reflects peritonitis, so a sample of effluent should be cultured right away",
+        "The client is likely eating more because the dialysis has improved their appetite",
+        "Dialysis is removing the client's insulin, so the dose should simply be doubled"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a steady glucose rise beginning with PD and no other change. Analyze cues: PD uses dextrose dialysate to draw water by osmosis, and some glucose is absorbed, which is why glucose is tracked. Prioritize hypotheses: dialysate glucose load. Take action: report the trend for adjustment of diabetes therapy or dialysate. Evaluate outcomes: glucose trend.",
+        "incorrect": [
+          "Peritonitis presents with cloudy effluent, abdominal pain or fever, none of which are described.",
+          "This assumes a cause the data do not show; the stem states that diet has not changed.",
+          "The nurse does not change insulin doses independently, and the explanation misreads the cause of the rise."
+        ]
+      }
+    },
+    {
+      "stem": "A client in the ICU with septic shock has MAP 60 mm Hg on norepinephrine, urine output 10 mL/hr, potassium 6.1 mEq/L and weight up 6 kg from fluid resuscitation. Which kidney replacement therapy should the nurse anticipate?",
+      "options": [
+        "Intermittent hemodialysis for 3–4 hours to remove fluid quickly",
+        "Continuous kidney replacement therapy for slow, steady removal",
+        "Peritoneal dialysis exchanges to avoid vascular access in sepsis",
+        "No dialysis; a 2-L crystalloid bolus to restore urine output"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: vasopressor-dependent hypotension, oliguria, hyperkalemia and fluid overload. Analyze cues: CKRT provides slow, continuous removal for critically ill clients, often with unstable BP. Generate solutions: anticipate CKRT and monitor fluid balance, electrolytes, temperature, catheter and circuit. Evaluate outcomes: potassium, net fluid balance and hemodynamic stability.",
+        "incorrect": [
+          "Intermittent HD removes fluid over a short session, which risks worsening hypotension in a client already on vasopressors.",
+          "PD is a daily exchange therapy suited to stable clients; it is not the expected choice for unstable ICU clients who need controlled continuous removal.",
+          "The client is already 6 kg overloaded with hyperkalemia. More fluid worsens overload and does not treat potassium."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews teaching with a client 3 months after a kidney transplant. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll take my antirejection medicines at the same times every day.\"",
+        "\"I'll call if I have a fever, since I can get infections more easily.\"",
+        "\"I'll keep every lab appointment so changes are found early.\"",
+        "\"Once my creatinine stays normal, I can taper my antirejection pills.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: transplant requires ongoing antirejection medicines and monitoring for infection and rejection. Analyze cues: a normal creatinine shows the graft is working because of the medicines; tapering them independently invites rejection. Take action: re-teach that only the transplant team changes these doses, and that prescribed medicines are not stopped on one's own.",
+        "incorrect": [
+          "Consistent dosing of antirejection medicines is correct.",
+          "Immunosuppression raises infection risk, so reporting fever is correct.",
+          "Ongoing lab monitoring detects rejection early and is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client on hemodialysis asks, \"If dialysis cleans my blood, why do I still need epoetin shots and an active vitamin D pill?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"Dialysis filters these medicines out of the blood, so they must be replaced after each session.\"",
+        "\"Dialysis removes wastes and fluid, but it can't make the hormones healthy kidneys make.\"",
+        "\"These are only needed for a few months until dialysis clears the toxins from your marrow.\"",
+        "\"They replace the blood and calcium lost in the dialysis tubing during each treatment.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: kidneys produce erythropoietin and activate vitamin D. Dialysis removes wastes and fluid but does not replace all kidney endocrine functions. Generate solutions: anemia and bone-mineral disease still need epoetin, vitamin D and phosphate management. Evaluate outcomes: hemoglobin, calcium and phosphorus trends.",
+        "incorrect": [
+          "This gives the wrong reason; the need comes from absent hormone production, not removal of the drug by dialysis.",
+          "Clearing toxins does not restore erythropoietin or vitamin D activation, so the need does not go away.",
+          "Some blood loss can occur with HD, but that does not explain the need for active vitamin D, and it misses the endocrine loss."
+        ]
+      }
+    },
+    {
+      "stem": "Before a scheduled hemodialysis session, the nurse assesses a client's right upper-arm AV graft and finds no thrill on palpation and no bruit on auscultation. Yesterday both were present. What should the nurse do?",
+      "options": [
+        "Report the finding promptly so graft flow can be evaluated",
+        "Apply a warm compress and reassess the graft in 4 hours",
+        "Flush the graft with saline to restore flow through it",
+        "Document it and let the dialysis staff check at the session"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a new loss of both thrill and bruit. Analyze cues: AV grafts carry a greater clot risk, and absent flow means the access is likely thrombosed. Prioritize hypotheses: loss of the client's dialysis access. Take action: absent or decreased flow requires prompt reporting so the access can be saved.",
+        "incorrect": [
+          "Warmth does not treat a clot, and a 4-hour delay lowers the chance of restoring flow.",
+          "An AV graft is not a catheter to be flushed by the nurse; this is outside the nurse's scope and could dislodge a clot.",
+          "Waiting for the session delays reporting a finding the guide says needs prompt action."
+        ]
+      }
+    },
+    {
+      "stem": "A client has a functioning left forearm AV fistula and is admitted with cellulitis of the right foot. Which prescription should the nurse question?",
+      "options": [
+        "Measure BP on the right arm every 4 hours",
+        "Assess the fistula for thrill and bruit each shift",
+        "Insert a peripheral IV in the left hand for antibiotics",
+        "Obtain blood cultures from a right-arm venipuncture"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a left-arm fistula and an order for a left-hand IV. Analyze cues: venipuncture, IVs, BP cuffs and compression are avoided on the access arm to protect the fistula from damage, clotting and infection. Take action: question the order and request a site on the right arm.",
+        "incorrect": [
+          "BP on the non-access arm is the correct way to protect the fistula.",
+          "Assessing thrill and bruit each shift is the expected access check.",
+          "Venipuncture on the non-access arm protects the fistula and is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "Two days after creation of a left radiocephalic AV fistula, a client reports that the left hand is painful and cold. The fingers are pale, capillary refill is 4 seconds, and a thrill is present at the fistula. What should the nurse do?",
+      "options": [
+        "Elevate the arm on pillows and reassess the hand in 1 hour",
+        "Report the findings promptly to the provider",
+        "Give the PRN analgesic and reassess pain in 30 minutes",
+        "Apply a warm pack to the hand to improve circulation"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a cold, pale, painful hand with slow capillary refill despite a working fistula. Analyze cues: the fistula may be diverting arterial blood away from the hand. Prioritize hypotheses: hand ischemia threatens tissue even though the access works. Take action: a cold or painful hand requires prompt reporting.",
+        "incorrect": [
+          "Elevation can reduce arterial inflow further, and an hour's delay is too long for possible ischemia.",
+          "Treating the pain alone masks a sign of ischemia and delays reporting.",
+          "Applying heat to an ischemic hand with reduced sensation risks a burn and does not fix the cause."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD G5 had a left forearm AV fistula created 1 week ago. Today the potassium is 6.6 mEq/L with peaked T waves, and the provider orders urgent hemodialysis. Which vascular access should the nurse anticipate for this treatment?",
+      "options": [
+        "Cannulation of the new AV fistula with smaller needles",
+        "A peripheral IV catheter in each forearm for inflow and outflow",
+        "A central venous catheter placed for urgent dialysis access",
+        "A new AV graft in the right arm for use the same day"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hyperkalemia with ECG changes needing urgent dialysis, and a fistula only 1 week old. Analyze cues: AV fistula maturation takes weeks to months, so it cannot be used yet. Generate solutions: a central venous catheter provides urgent access. Take action: prepare for catheter placement while the emergency hyperkalemia is managed.",
+        "incorrect": [
+          "An immature fistula cannot support dialysis; using it early risks damaging the access.",
+          "Peripheral IVs cannot deliver the flow hemodialysis requires.",
+          "A graft must be surgically placed and is not the route for emergency same-day access."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD who missed two dialysis sessions has potassium 6.9 mEq/L, peaked T waves and new leg weakness. Which action should the nurse take first?",
+      "options": [
+        "Redraw the potassium to rule out a hemolyzed specimen",
+        "Start continuous ECG monitoring and escalate for emergency orders",
+        "Give the oral potassium binder and recheck potassium in 4 hours",
+        "Restrict dietary potassium and review the client's food choices"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: potassium 6.9 with ECG changes and weakness after missed dialysis. Analyze cues: hyperkalemia with ECG changes or weakness is an emergency to escalate immediately. Prioritize hypotheses: risk of a lethal dysrhythmia. Take action: stabilize ABCs with continuous cardiac monitoring, escalate, follow emergency orders and anticipate urgent dialysis. Evaluate outcomes: ECG and repeat potassium.",
+        "incorrect": [
+          "Hemolysis can falsely raise potassium, but the ECG changes and weakness confirm a true emergency; redrawing delays treatment.",
+          "An oral binder alone acts slowly; a 4-hour recheck is unsafe with ECG changes present.",
+          "Diet review is a long-term step that does not treat the current emergency."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse on a renal unit receives report on four clients. Which client should the nurse see first?",
+      "options": [
+        "A client with CKD and hemoglobin 8.8 g/dL who is due for epoetin alfa today",
+        "A client after hemodialysis whose cramps have resolved and whose BP is 104/62",
+        "A client with pyelonephritis on IV antibiotics, temperature 38.4°C, BP 122/76",
+        "A client with AKI, pH 7.16, bicarbonate 11 mEq/L and deep respirations at 30/min"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pH 7.16, bicarbonate 11 and deep, rapid respirations. Analyze cues: this is severe metabolic acidosis from lost kidney acid–base regulation, with respiratory compensation that can fail. Prioritize hypotheses: severe acidosis is listed as an escalate-immediately emergency and may require urgent dialysis. Take action: assess first and escalate.",
+        "incorrect": [
+          "Anemia needs treatment today, but it is chronic and stable; it can wait behind an emergency.",
+          "Post-HD BP of 104/62 with resolved cramps shows the earlier problem has improved; it needs monitoring, not first priority.",
+          "Fever with a normal BP while on antibiotics is expected early in treatment; infection with hypotension would raise the priority."
+        ]
+      }
+    },
+    {
+      "stem": "A client with CKD G5 who has missed three dialysis sessions reports sharp chest pain that worsens when lying flat and eases when leaning forward. The nurse hears a friction rub. BUN is 142 mg/dL, and the client is slow to answer questions. Which conclusion should guide the nurse's action?",
+      "options": [
+        "Uremic pericarditis and confusion that need immediate escalation",
+        "Stable angina that should improve with rest and a nitrate",
+        "Musculoskeletal chest wall pain from fluid overload and coughing",
+        "Pneumonia with pleuritic pain that requires a chest X-ray first"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: positional chest pain relieved by leaning forward, a friction rub, a very high BUN, slowed mentation and missed dialysis. Analyze cues: this cluster fits uremic pericarditis with uremic confusion. Prioritize hypotheses: both are emergencies to escalate immediately, and refractory uremic complications may require urgent dialysis. Take action: stabilize ABCs, escalate, and follow emergency orders.",
+        "incorrect": [
+          "Angina is not relieved by leaning forward and does not cause a friction rub; a nitrate does not treat uremia.",
+          "Chest wall pain does not explain the friction rub, the BUN of 142 or the change in mentation.",
+          "Pleuritic pain changes with breathing, not with leaning forward; there are no fever or sputum cues, and a chest X-ray delays escalation."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is caring for clients with kidney injury. Which findings require immediate escalation because they may signal a need for urgent dialysis? Select all that apply.",
+      "options": [
+        "Potassium 6.7 mEq/L with a widening QRS that persists after emergency treatment",
+        "SpO2 85% with crackles that continue after diuretic therapy",
+        "Arterial pH 7.12 that persists despite treatment",
+        "Creatinine rising from 2.4 to 2.8 mg/dL with no new symptoms",
+        "Urine output 0.6 mL/kg/hr with stable weight and clear lungs",
+        "New confusion with a pericardial friction rub in a uremic client"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hyperkalemia with ECG changes, pulmonary edema with hypoxemia, severe acidosis, and uremic confusion/pericarditis. Analyze cues: refractory electrolyte, fluid, acid–base or uremic complications may require urgent dialysis. Take action: stabilize ABCs, escalate and follow emergency orders.",
+        "incorrect": [
+          "Correct—hyperkalemia with ECG changes that persists after emergency treatment is refractory.",
+          "Correct—pulmonary edema with hypoxemia that does not respond to diuretics is a fluid complication needing urgent action.",
+          "Correct—severe acidosis that persists despite treatment may require urgent dialysis.",
+          "Incorrect—a rising creatinine needs trending, but a number without complications is not an emergency indication.",
+          "Incorrect—0.6 mL/kg/hr is above the 0.5 threshold, and stable weight and clear lungs show no overload.",
+          "Correct—uremic confusion and pericarditis are emergencies that call for escalation and dialysis."
+        ]
+      }
+    }
+  ]
+}

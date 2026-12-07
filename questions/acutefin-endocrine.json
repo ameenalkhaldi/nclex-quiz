@@ -1,0 +1,768 @@
+{
+  "topic": "acutefin-endocrine",
+  "label": "Acute Final: Acute Endocrine",
+  "questions": [
+    {
+      "stem": "A 54-year-old client admitted for cellulitis has no history of diabetes. Admission labs: A1C 6.1%, fasting plasma glucose 118 mg/dL. The client has no polyuria or polydipsia and asks, \"Do I have diabetes now?\" Which conclusion should guide the nurse's response?",
+      "options": [
+        "The fasting glucose of 118 mg/dL meets the diabetes threshold, so the diagnosis is established",
+        "Both values reflect the stress of acute illness and are normal, so no follow-up testing is needed",
+        "Both values fall in the prediabetes range, so risk reduction and follow-up testing are indicated",
+        "The A1C of 6.1% meets the diabetes threshold, but the fasting value must be repeated to confirm it"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: A1C 6.1% and fasting glucose 118 mg/dL in a client with no classic symptoms. Analyze cues: diabetes requires an A1C ≥6.5% or a fasting glucose ≥126 mg/dL; prediabetes is an A1C of 5.7–6.4% or a fasting glucose of 100–125 mg/dL, and both values sit in those bands. Prioritize hypotheses: this is prediabetes, neither diabetes nor a normal result. Take action: explain the result accurately, reinforce risk reduction, and make sure follow-up testing is arranged.",
+        "incorrect": [
+          "This misreads the cutoff. The fasting threshold for diabetes is ≥126 mg/dL; 118 mg/dL falls in the 100–125 mg/dL prediabetes band.",
+          "Dismissing both values skips Analyze cues. An A1C of 5.7–6.4% and a fasting glucose of 100–125 mg/dL are prediabetes findings that call for follow-up, not reassurance.",
+          "The A1C threshold for diabetes is ≥6.5%. An A1C of 6.1% is prediabetes, so there is no diabetic-range value here to confirm."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews results for four clients who have no prior diabetes diagnosis. Which client's result meets the diagnostic criteria for diabetes without the need for a confirming repeat test?",
+      "options": [
+        "An asymptomatic client with a single fasting glucose of 131 mg/dL on a routine panel",
+        "A client reporting fatigue whose 2-hour 75-g OGTT glucose is 188 mg/dL",
+        "A client with an A1C of 6.4% and a fasting glucose of 122 mg/dL",
+        "A client with polyuria and polydipsia whose random glucose is 286 mg/dL"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: classic symptoms (polyuria, polydipsia) together with a random glucose of 286 mg/dL. Analyze cues: a random glucose ≥200 mg/dL with classic symptoms or a hyperglycemic crisis qualifies as diabetes on its own; other abnormal results need to be confirmed. Prioritize hypotheses: this client has diabetes and needs treatment and teaching now. Evaluate outcomes: the other three results either need a confirming test or fall in the prediabetes range.",
+        "incorrect": [
+          "A fasting value of 131 mg/dL is in the diabetic range (≥126), but it is a single result in an asymptomatic client. It is correct but not yet a diagnosis: it must be confirmed.",
+          "A 2-hour OGTT value of 140–199 mg/dL is prediabetes, not diabetes. Fatigue alone does not change the classification.",
+          "Both values are in the prediabetes bands (A1C 5.7–6.4%, fasting 100–125 mg/dL). An A1C of 6.4% is the top of prediabetes, not the ≥6.5% diabetes threshold."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 2 diabetes received rapid-acting insulin 45 minutes ago, but the meal tray is delayed. The client is diaphoretic and tremulous, HR 114/min, and says, \"I feel shaky and really hungry.\" The client is alert and swallowing normally, and a glucose meter is at the bedside. What should the nurse do first?",
+      "options": [
+        "Check the client's capillary blood glucose immediately",
+        "Give 15 g of fast-acting carbohydrate and recheck in 15 minutes",
+        "Call the dietary department to send the meal tray right away",
+        "Notify the provider that the client is having an insulin reaction"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sweating, tremor, hunger, and tachycardia after insulin with a delayed meal. Analyze cues: these are early adrenergic signs of hypoglycemia (<70 mg/dL), but they are not specific. Prioritize hypotheses: hypoglycemia is the most likely and most dangerous explanation. Take action: the guide's first step is to check glucose immediately; with a meter at the bedside this takes under a minute, confirms the problem, and gives a baseline for the 15-minute recheck. Treatment follows at once if the value is <70 mg/dL.",
+        "incorrect": [
+          "This is the right treatment for an alert client who swallows safely, but it is correct but not yet. With a meter at hand, the glucose value comes first and sets the baseline that the 15-minute recheck is judged against.",
+          "A meal is slower than fast carbohydrate and is given after the glucose has been brought back above 70 mg/dL. Waiting for the tray delays both assessment and treatment.",
+          "The provider should be informed, but notifying first is right action, wrong priority. It delays confirming and treating a problem the nurse can manage with the hypoglycemia protocol."
+        ]
+      }
+    },
+    {
+      "stem": "A client's glucose was 56 mg/dL. The client is alert and swallowing safely and drank 15 g of fast-acting carbohydrate. Fifteen minutes later the client is still diaphoretic and the glucose is 64 mg/dL. Which action should the nurse take next?",
+      "options": [
+        "Serve the client's meal now, since its protein and complex carbohydrate will prevent another drop",
+        "Give another 15 g of fast-acting carbohydrate and recheck the glucose in 15 minutes",
+        "Give the prescribed glucagon, since oral treatment did not raise the glucose above 70",
+        "Wait 15 more minutes for the first dose to finish acting, then recheck the glucose"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the recheck is still below 70 mg/dL and symptoms persist. Analyze cues: the guide's sequence for an alert client is 15 g of fast carbohydrate, recheck in 15 minutes, and repeat if the value is still <70. Generate solutions: repeat the same step, because the client can still swallow safely. Take action: give another 15 g and recheck in 15 minutes. Evaluate outcomes: once glucose is ≥70 mg/dL, give a meal or snack as needed.",
+        "incorrect": [
+          "A meal or snack comes after glucose is back above 70 mg/dL. Serving it now is correct but not yet, because a meal raises glucose more slowly than fast carbohydrate.",
+          "Glucagon is for a client who cannot swallow safely or is unconscious with no IV access. This client is alert, so repeating oral treatment is the safer and correct step.",
+          "Waiting leaves a symptomatic client below 70 mg/dL untreated. The protocol says to repeat treatment when the 15-minute recheck is still low, not to extend the wait."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 1 diabetes is found unresponsive and diaphoretic with snoring respirations. Capillary glucose is 34 mg/dL. The client has no IV access. Which action should the nurse take?",
+      "options": [
+        "Place glucose gel between the cheek and gum, then recheck the glucose in 15 minutes",
+        "Give 15 g of juice by oral syringe into the side of the mouth, then recheck the glucose",
+        "Hold the next scheduled insulin dose and notify the provider for new prescriptions",
+        "Give the prescribed glucagon, support the airway, and turn the client onto their side"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: unresponsiveness, snoring respirations, and a glucose of 34 mg/dL. Analyze cues: this is severe hypoglycemia with an unsafe swallow and a threatened airway. Prioritize hypotheses: neuroglycopenia and aspiration are both immediate threats. Take action: give nothing by mouth; give glucagon because there is no IV (IV dextrose per protocol is used when access exists), support the airway, and place the client side-lying. Evaluate outcomes: recheck glucose and cognition, because hypoglycemia can recur.",
+        "incorrect": [
+          "Gel in the cheek is still oral intake. An unresponsive client cannot protect the airway, so this risks aspiration and the guide says no oral intake when the swallow is unsafe.",
+          "Juice by syringe into the mouth of an unresponsive client is unsafe given the second cue, snoring respirations, and risks aspiration.",
+          "Holding insulin and notifying the provider are reasonable follow-ups, but they are right actions at the wrong priority. They do not treat a glucose of 34 mg/dL in an unresponsive client."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 2 diabetes received an evening dose of intermediate-acting (NPH) insulin 3 hours ago and was then found confused with a glucose of 42 mg/dL. After prescribed IV dextrose, the client is alert and oriented, swallowing safely, with a glucose of 104 mg/dL. Which action is most appropriate next?",
+      "options": [
+        "Document that the episode has resolved, since the glucose is now above 70 mg/dL",
+        "Give a snack or meal now, and recheck the glucose and mental status at intervals",
+        "Keep the client NPO until morning so that intake does not cause rebound hyperglycemia",
+        "Recheck the glucose at the next routine scheduled check before breakfast"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the glucose has been corrected with IV dextrose, but the insulin that caused the low was given only 3 hours ago. Analyze cues: the insulin is still acting, and IV dextrose wears off, so the guide warns that recurrence is possible. Generate solutions: supply longer-lasting carbohydrate and keep watching. Take action: give a meal or snack now that the client can swallow safely. Evaluate outcomes: recheck glucose and cognition at intervals rather than relying on one normal value.",
+        "incorrect": [
+          "One value above 70 mg/dL does not end the risk while the insulin is still active. Documenting the episode as resolved skips Evaluate outcomes and misses a recurrence.",
+          "Withholding food while insulin is still active makes a repeat low more likely. Preventing rebound hyperglycemia is a lower-priority concern than recurrent hypoglycemia.",
+          "Waiting until the morning check could miss a recurrence overnight. The guide calls for rechecking glucose and cognition after treatment, not resuming the routine schedule."
+        ]
+      }
+    },
+    {
+      "stem": "A 76-year-old client with type 2 diabetes is brought in after 6 days of increasing thirst followed by lethargy and confusion. Labs: glucose 940 mg/dL, total serum osmolality 356 mOsm/kg, pH 7.36, HCO₃ 21 mmol/L, β-hydroxybutyrate 0.8 mmol/L. Which interpretation is most accurate?",
+      "options": [
+        "DKA, because the glucose is far above 200 mg/dL and the client has known diabetes",
+        "Mixed DKA/HHS, because the glucose exceeds 600 mg/dL and some ketones are present",
+        "HHS, because glucose and osmolality are very high without significant ketoacidosis",
+        "Early DKA, because the pH and bicarbonate will fall as the ketones keep building"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: glucose 940 mg/dL, total osmolality 356 mOsm/kg, pH 7.36, HCO₃ 21, β-hydroxybutyrate 0.8, a days-long onset, type 2 diabetes, and neurologic change. Analyze cues: HHS criteria are glucose ≥600 mg/dL, total osmolality >320 mOsm/kg (or effective >300), β-hydroxybutyrate <3 mmol/L, pH ≥7.3, and HCO₃ ≥15; every criterion is met. Prioritize hypotheses: HHS with profound dehydration is the working diagnosis. Generate solutions: fluid replacement, neurologic monitoring, and an insulin rate suited to HHS without acidosis.",
+        "incorrect": [
+          "A glucose ≥200 mg/dL is only one DKA criterion. DKA also needs β-hydroxybutyrate ≥3 mmol/L (or urine ketones ≥2+) and pH <7.3 and/or HCO₃ <18, and none of these is met.",
+          "A β-hydroxybutyrate of 0.8 mmol/L is below 3, which is little or no significant ketosis. A mixed crisis would also have to meet DKA's acidosis criteria, and the pH and HCO₃ are normal.",
+          "This anchors on a prediction instead of the data. A days-long course with normal pH and bicarbonate fits HHS, not evolving DKA, which typically develops over hours."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 2 diabetes who takes an SGLT2 inhibitor had surgery yesterday and has been vomiting with abdominal pain. Respirations are deep at 30/min. Labs: glucose 214 mg/dL, pH 7.17, HCO₃ 11 mmol/L, β-hydroxybutyrate 5.4 mmol/L. A colleague says, \"The glucose is barely over 200, so this can't be DKA.\" Which response by the nurse is best?",
+      "options": [
+        "\"These results meet DKA criteria; with an SGLT2 inhibitor, a lower glucose does not exclude DKA.\"",
+        "\"You're right; DKA needs a glucose above 250, so a postoperative ileus is the more likely cause.\"",
+        "\"This fits HHS better, because type 2 diabetes and recent surgery are typical HHS triggers.\"",
+        "\"This is likely ketosis from vomiting, so dextrose fluids alone should correct the problem.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: Kussmaul-type breathing, vomiting, abdominal pain, pH 7.17, HCO₃ 11, β-hydroxybutyrate 5.4, and an SGLT2 inhibitor. Analyze cues: current DKA criteria are glucose ≥200 mg/dL or known diabetes, β-hydroxybutyrate ≥3 mmol/L or urine ketones ≥2+, and pH <7.3 and/or HCO₃ <18, so every criterion is met. Prioritize hypotheses: DKA, which can occur at lower glucose levels with SGLT2 inhibitors; glucose alone does not exclude it. Take action: escalate so the DKA protocol (fluids, potassium check, insulin) starts without delay.",
+        "incorrect": [
+          "A glucose of 250 mg/dL is the older slide cutoff; the guide's updated criteria use ≥200 mg/dL or known diabetes. An ileus also does not explain a pH of 7.17 with a β-hydroxybutyrate of 5.4.",
+          "HHS requires a glucose ≥600 mg/dL, β-hydroxybutyrate <3, and pH ≥7.3. This client has the opposite picture: modest glucose with marked ketoacidosis.",
+          "This anchors on the vomiting. A β-hydroxybutyrate of 5.4 with a pH of 7.17 meets DKA criteria and needs the full DKA protocol, including insulin, not dextrose alone."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 1 diabetes arrives in the ED in DKA: BP 86/52 mm Hg, HR 128/min, dry mucous membranes, glucose 512 mg/dL, pH 7.09. Two large-bore IVs are in place, the cardiac monitor shows sinus tachycardia, and the potassium result is pending. Which prescription should the nurse implement first?",
+      "options": [
+        "Start the regular insulin infusion at 0.1 units/kg/hr",
+        "Infuse the prescribed isotonic saline bolus",
+        "Give potassium chloride 20 mEq IV over 1 hour",
+        "Give sodium bicarbonate IV for the pH of 7.09"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hypotension, tachycardia, and dry mucous membranes in DKA, with IV access and ECG monitoring already in place. Analyze cues: osmotic diuresis has caused severe volume depletion that is threatening perfusion. Prioritize hypotheses: hypovolemia is the most immediate threat, and the potassium level is unknown. Take action: begin the prescribed isotonic saline (or balanced crystalloid) as the guide's sequence directs. Evaluate outcomes: reassess lungs, perfusion, and urine output, and check the potassium before insulin.",
+        "incorrect": [
+          "Insulin before the potassium is known is unsafe. Insulin drives potassium into cells, and the guide says to check potassium before insulin because a falling level can cause lethal dysrhythmias.",
+          "Replacement follows the protocol based on the measured level. Giving potassium blind is unsafe, because the serum level may be high on arrival and perfusion and urine output are not yet confirmed.",
+          "Bicarbonate is not routine in DKA. The acidosis is corrected by fluids and insulin, so this treats a number rather than the cause."
+        ]
+      }
+    },
+    {
+      "stem": "A 70-kg client with DKA has these results: glucose 468 mg/dL, pH 7.14, potassium 3.1 mEq/L, and urine output 60 mL/hr after the first liter of saline. Which prescription should the nurse question?",
+      "options": [
+        "Continue 0.9% sodium chloride per the fluid protocol",
+        "Add potassium chloride to the IV fluids per protocol",
+        "Check capillary blood glucose every hour",
+        "Start the regular insulin infusion at 7 units/hr now"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: potassium 3.1 mEq/L before insulin has started. Analyze cues: the dose itself is correct (0.1 units/kg/hr × 70 kg = 7 units/hr), but insulin shifts potassium into cells and will lower an already low level. Prioritize hypotheses: a lethal dysrhythmia from worsening hypokalemia. Take action: current consensus delays insulin when K is <3.5 mEq/L (the slides use <3.3) until potassium is replaced above 3.5, so the nurse questions starting insulin now. Evaluate outcomes: recheck potassium and the ECG before insulin begins.",
+        "incorrect": [
+          "Isotonic fluid continues to be appropriate while potassium is replaced. Nothing in the data makes this prescription unsafe.",
+          "Potassium replacement is exactly what a level of 3.1 mEq/L needs, and urine output of 60 mL/hr supports giving it. This is the treatment, not the error.",
+          "Hourly glucose monitoring follows the course protocol for DKA. It is appropriate and does not need to be questioned."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse receives report on four clients in the step-down unit. Which client should the nurse assess first?",
+      "options": [
+        "A client with DKA on an insulin infusion whose newest potassium is 3.2 mEq/L",
+        "A client with DKA admitted 1 hour ago, insulin not yet started, with a potassium of 5.6 mEq/L",
+        "A client with DKA whose glucose is 238 mg/dL and whose IV fluid now contains dextrose",
+        "A client recovering from DKA who received subcutaneous glargine 90 minutes before the drip stops"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a potassium of 3.2 mEq/L while insulin is still infusing. Analyze cues: insulin keeps pushing potassium into cells, so the level will keep falling unless the infusion and replacement are addressed. Prioritize hypotheses: a lethal dysrhythmia is the most time-sensitive risk on this list, which the guide names as an urgent who-first finding. Take action: assess the client and ECG, notify the provider, and follow the potassium protocol, which may include holding insulin while potassium is replaced.",
+        "incorrect": [
+          "A high potassium on arrival is expected in DKA, because total-body potassium is depleted even when the serum level is high. It will fall once insulin starts, so it needs monitoring, but it is not the most urgent finding.",
+          "Adding dextrose as glucose falls below 250 mg/dL is the expected plan; it lets insulin continue until the ketoacidosis resolves. This is a stable, on-protocol client.",
+          "Giving basal insulin 1–2 hours before stopping the drip is the correct overlap. This client is following the plan and can be seen later."
+        ]
+      }
+    },
+    {
+      "stem": "A client with DKA has been on an insulin infusion for 6 hours. Glucose is now 236 mg/dL; pH 7.22, HCO₃ 13 mmol/L, β-hydroxybutyrate 3.9 mmol/L. The provider adds dextrose to the IV fluids, and the client's partner asks why sugar is being given. Which explanation is accurate?",
+      "options": [
+        "\"The dextrose lets the insulin drip be stopped now without the glucose rebounding upward.\"",
+        "\"The dextrose works directly to neutralize the acid that built up while insulin was lacking.\"",
+        "\"The dextrose prevents low glucose so insulin can keep running until the acidosis clears.\"",
+        "\"The dextrose raises the glucose back toward 300 to protect the brain from swelling.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: glucose has fallen below 250 mg/dL, but the pH of 7.22, HCO₃ of 13, and β-hydroxybutyrate of 3.9 show ongoing ketoacidosis. Analyze cues: glucose corrects faster than ketosis, and insulin is what stops ketone production. Generate solutions: keep insulin running while preventing hypoglycemia. Take action: the guide says to add dextrose as glucose falls below 250 so insulin can continue until metabolic resolution. Evaluate outcomes: follow serial pH, bicarbonate, and ketones, not glucose alone.",
+        "incorrect": [
+          "Stopping insulin now would let ketone production restart while the client is still acidotic. Dextrose is added so insulin can continue, not so it can stop.",
+          "Dextrose has no direct buffering effect. The acidosis clears because insulin stops ketone production; dextrose just makes that safe.",
+          "The aim is to avoid hypoglycemia and rapid osmotic shifts while insulin continues, not to push glucose back up to 300 mg/dL. This misstates the purpose."
+        ]
+      }
+    },
+    {
+      "stem": "A client is being treated for DKA. Which set of results best indicates that the ketoacidosis has resolved and planning for transition to subcutaneous insulin can begin?",
+      "options": [
+        "pH 7.35, HCO₃ 20 mmol/L, β-hydroxybutyrate 0.4 mmol/L, glucose 188 mg/dL",
+        "Glucose 162 mg/dL, pH 7.24, HCO₃ 14 mmol/L, β-hydroxybutyrate 2.8 mmol/L",
+        "Glucose 148 mg/dL, potassium 4.1 mEq/L, urine output 70 mL/hr, pH 7.27",
+        "Glucose 240 mg/dL, pH 7.29, HCO₃ 17 mmol/L, β-hydroxybutyrate 3.2 mmol/L"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: resolution is judged by the acid–base markers, not by glucose. This set shows a pH above 7.3, a bicarbonate of 20, and a β-hydroxybutyrate well below 3 (0.4 mmol/L), so it no longer meets any DKA criterion. Analyze cues: the guide continues insulin until metabolic resolution, then overlaps basal insulin before stopping the drip. Take action: the nurse can now anticipate the transition plan.",
+        "incorrect": [
+          "The glucose is lower, but a pH of 7.24 and an HCO₃ of 14 mean the client is still acidotic. Normal glucose does not equal resolution.",
+          "A pH of 7.27 is still below 7.3, so the acidosis has not resolved. Good potassium and urine output are favorable but do not show metabolic resolution.",
+          "A β-hydroxybutyrate of 3.2 (≥3), an HCO₃ of 17 (<18), and a pH of 7.29 (<7.3) all still meet DKA criteria. Insulin must continue."
+        ]
+      }
+    },
+    {
+      "stem": "A client whose DKA has resolved is now eating. Prescriptions read: \"Discontinue insulin infusion at 1400. Give insulin glargine 18 units subcutaneously at 1400.\" It is now 1130. What should the nurse do?",
+      "options": [
+        "Stop the infusion and give the glargine together at 1400, as prescribed",
+        "Stop the infusion now, since the client is eating, and give the glargine at 1400",
+        "Give the glargine at 1400 and continue the infusion until the next morning's labs",
+        "Clarify the timing so the glargine is given 1–2 hours before the infusion stops"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the order stops the IV insulin at the same moment the basal insulin is given. Analyze cues: IV regular insulin stops acting within minutes, while subcutaneous basal insulin takes time to begin working, which leaves a gap with no insulin. Prioritize hypotheses: rebound hyperglycemia and a return of ketoacidosis. Take action: clarify the order so the prescribed basal insulin is given 1–2 hours before the infusion stops, as the guide directs.",
+        "incorrect": [
+          "Giving both at the same time creates the very gap in insulin coverage that the overlap is meant to prevent. The order should be clarified, not carried out as written.",
+          "Stopping the drip early with no basal insulin on board leaves the client without insulin for hours. Eating does not replace the need for insulin coverage.",
+          "Continuing both overnight without a plan risks hypoglycemia and keeps the client on an infusion longer than needed. The fix is the correct 1–2 hour overlap."
+        ]
+      }
+    },
+    {
+      "stem": "A client with severe DKA is receiving an IV regular insulin infusion and potassium replacement per protocol. Which actions should the nurse include in the plan of care? Select all that apply.",
+      "options": [
+        "Check capillary blood glucose every hour",
+        "Maintain continuous ECG monitoring",
+        "Track serial electrolytes, pH, and ketones",
+        "Give IV sodium bicarbonate with each fluid bag",
+        "Stop the insulin infusion once glucose is below 250 mg/dL",
+        "Monitor strict intake and output and mental status"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions / Take action: the guide's monitoring bundle is hourly glucose, serial electrolytes/pH/ketones, ECG, I&O, and mentation. Evaluate outcomes: insulin continues (with dextrose added) until metabolic resolution, and bicarbonate is not routine.",
+        "incorrect": [
+          "Correct—hourly glucose per the course protocol guides insulin titration and the switch to dextrose-containing fluid.",
+          "Correct—potassium shifts with insulin can cause lethal dysrhythmias, so the ECG is watched continuously.",
+          "Correct—serial potassium, pH, bicarbonate, and ketones show whether the acidosis is resolving and guide potassium replacement.",
+          "Incorrect—bicarbonate is not routine in DKA; fluids and insulin correct the acidosis.",
+          "Incorrect—glucose below 250 mg/dL is the cue to add dextrose, not to stop insulin. The infusion continues until the ketoacidosis resolves.",
+          "Correct—urine output tracks perfusion and fluid response, and changes in mentation can signal an osmotic shift or worsening illness."
+        ]
+      }
+    },
+    {
+      "stem": "A 72-year-old client with HHS and a history of heart failure has received 2 L of isotonic saline. The nurse now finds new bibasilar crackles, RR 28/min, and SpO₂ 89% on room air; glucose is 610 mg/dL. Which action should the nurse take?",
+      "options": [
+        "Continue the fluid boluses, since profound dehydration is the main threat in HHS",
+        "Slow the infusion, raise the head of the bed, and notify the provider promptly",
+        "Increase the insulin infusion so glucose falls faster and less fluid is needed",
+        "Switch the fluid to 0.45% saline at the same rate, since glucose is still high"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new crackles, tachypnea, and hypoxemia after 2 L of fluid in a client with heart failure. Analyze cues: these point to fluid overload and pulmonary edema. Prioritize hypotheses: the respiratory compromise is now the immediate threat, even though the client is still hyperglycemic. Take action: the guide says to reassess lungs, perfusion, and urine output during fluid replacement, especially with heart or kidney disease; slow the infusion, position for breathing, and notify the provider so the fluid plan can be individualized.",
+        "incorrect": [
+          "Dehydration is the main problem in HHS, but continuing boluses despite new crackles and hypoxemia ignores a second cue that makes more fluid unsafe.",
+          "Lowering glucose quickly risks a rapid osmotic shift, which the guide says to avoid, and it does nothing for the pulmonary edema. Insulin rates are not the nurse's to change.",
+          "Changing the fluid type at the same volume does not reduce the fluid load. This addresses fluid composition when the problem is the amount of fluid."
+        ]
+      }
+    },
+    {
+      "stem": "An 80-kg client with HHS has a glucose of 860 mg/dL, pH 7.36, β-hydroxybutyrate 0.7 mmol/L, and potassium 4.4 mEq/L, and fluid resuscitation is under way. The nurse is verifying the IV regular insulin order. Which initial infusion rate is consistent with typical dosing for this client?",
+      "options": [
+        "2 units/hr",
+        "4 units/hr",
+        "8 units/hr",
+        "16 units/hr"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: HHS with a normal pH and no significant ketosis, potassium above 3.5, and fluids already started. Analyze cues: the guide's typical initial rate is 0.05 units/kg/hr for HHS without acidosis, compared with 0.1 units/kg/hr for DKA or a mixed crisis. Take action: 0.05 units/kg/hr × 80 kg = 4 units/hr. Evaluate outcomes: monitor glucose hourly and avoid a rapid fall that could cause an osmotic shift.",
+        "incorrect": [
+          "2 units/hr is 0.025 units/kg/hr, half of the typical HHS rate. It would correct the hyperglycemia more slowly than intended.",
+          "8 units/hr is 0.1 units/kg/hr, the DKA or mixed-crisis rate. This client has no acidosis, so it is a calculation based on the wrong condition.",
+          "16 units/hr is 0.2 units/kg/hr, four times the HHS rate. It would risk a rapid osmotic shift and hypoglycemia."
+        ]
+      }
+    },
+    {
+      "stem": "Six hours after pituitary tumor resection, a client's urine output has been 450 mL/hr for 2 consecutive hours, and the client keeps asking for water. Serum sodium is 149 mEq/L, and urine specific gravity is 1.003. Which conclusion and action are most appropriate?",
+      "options": [
+        "Expected diuresis of intraoperative fluids; continue hourly intake and output",
+        "Possible SIADH; begin a fluid restriction and recheck the serum sodium",
+        "Osmotic diuresis from hyperglycemia; obtain a capillary glucose and recheck",
+        "Likely diabetes insipidus; report promptly and anticipate fluid replacement"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a new output of 450 mL/hr, thirst, sodium rising to 149, and very dilute urine (specific gravity 1.003) after pituitary surgery. Analyze cues: large volumes of dilute urine with rising sodium mean ADH effect is lacking. Prioritize hypotheses: central DI, which the guide names as the cause of new high output with thirst after pituitary surgery. Take action: report promptly, keep strict I&O, weight, and sodium checks, and anticipate prescribed fluids and desmopressin.",
+        "incorrect": [
+          "Postoperative diuresis does not raise the sodium. A rising sodium with dilute urine shows free-water loss, not removal of excess fluid.",
+          "SIADH causes low sodium and concentrated urine, the opposite of this picture. A fluid restriction here would worsen dehydration and the high sodium.",
+          "Glucose in the urine raises the specific gravity, so osmotic diuresis would not give a reading of 1.003. Checking glucose delays reporting the likely DI."
+        ]
+      }
+    },
+    {
+      "stem": "A client with pneumonia has a new headache and confusion. Labs: serum sodium 123 mEq/L, serum osmolality 258 mOsm/kg, urine osmolality 510 mOsm/kg. There is no peripheral edema, and BP is 128/76 mm Hg. Which prescription should the nurse anticipate?",
+      "options": [
+        "Fluid restriction with serial sodium levels and seizure precautions",
+        "Desmopressin to concentrate the urine and correct the low sodium",
+        "Continuous 0.45% saline at 125 mL/hr to restore circulating volume",
+        "Dextrose 5% in water at 100 mL/hr to treat the dehydration"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: low sodium, low serum osmolality, concentrated urine, no edema, and new neurologic symptoms. Analyze cues: concentrated urine while the blood is dilute means excess ADH effect, which is SIADH. Prioritize hypotheses: dilutional hyponatremia that can progress from headache and confusion to seizures. Take action: the guide's priorities are prescribed fluid restriction, neuro and seizure precautions, and serial sodium and I&O. Evaluate outcomes: the sodium should rise gradually, not rapidly.",
+        "incorrect": [
+          "Desmopressin is an ADH analog and treats DI. In SIADH it would add more water retention and lower the sodium further.",
+          "Hypotonic saline adds free water to a client who is already retaining it. This misreads the cue: the client is not volume depleted, and the sodium would fall further.",
+          "D5W is effectively free water once the glucose is used. It would worsen the dilutional hyponatremia and raise the seizure risk."
+        ]
+      }
+    },
+    {
+      "stem": "A client with suspected DI is undergoing a supervised water-deprivation test. Baseline: weight 70 kg, BP 118/74 mm Hg. After 6 hours: weight 67.2 kg, BP 94/60 mm Hg, HR 122/min, the client is restless, the urine remains dilute, and serum sodium is 151 mEq/L. Which action should the nurse take?",
+      "options": [
+        "Continue the test, since persistently dilute urine is needed to confirm the diagnosis",
+        "Allow small sips of water to ease thirst and continue the test for 2 more hours",
+        "Stop the test and notify the provider of the hemodynamic and sodium changes",
+        "Recheck the vital signs in 1 hour, since some tachycardia is expected during the test"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a 2.8-kg (4%) weight loss, BP down to 94/60, HR 122, restlessness, and sodium 151 while urine stays dilute. Analyze cues: the client cannot concentrate urine and is becoming dangerously dehydrated and hypernatremic. Prioritize hypotheses: hypovolemia with worsening hypernatremia, which is why the guide says water-deprivation testing requires supervision. Take action: stop the test and notify the provider. Evaluate outcomes: reassess BP, HR, sodium, and mental status once fluids are given as prescribed.",
+        "incorrect": [
+          "The persistently dilute urine already answers the test's question. Continuing despite hypotension and a rising sodium puts the result ahead of safety.",
+          "Giving water partway through ruins the test, and continuing for 2 more hours ignores the hemodynamic decline. This tries to split the difference instead of acting on the cues.",
+          "Waiting an hour treats the tachycardia as expected and misses the cluster of hypotension, weight loss, and hypernatremia that shows the client is no longer tolerating the test."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse on an endocrine unit receives report on four clients. Which client should the nurse attend to first?",
+      "options": [
+        "A client with SIADH, sodium 128 mEq/L, who is upset about a 1,000 mL/day fluid restriction",
+        "A client with SIADH, sodium 116 mEq/L, who is having a generalized tonic-clonic seizure",
+        "A client with central DI on desmopressin, sodium 141 mEq/L, who is asking for water",
+        "A client 1 day after transsphenoidal surgery with a 4/10 headache and nasal packing in place"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a sodium of 116 mEq/L with an active generalized seizure. Analyze cues: severe dilutional hyponatremia has progressed to its most dangerous neurologic stage. Prioritize hypotheses: airway compromise and ongoing seizure activity are immediate threats; the guide names severe hyponatremia with seizure as an emergency-response finding. Take action: protect the airway and keep the client safe, call for emergency help, and anticipate carefully monitored 3% saline.",
+        "incorrect": [
+          "Frustration with a fluid restriction needs support and teaching, and a sodium of 128 needs monitoring, but neither is an emergency.",
+          "A normal sodium on desmopressin with thirst is stable. Offering fluids as ordered can wait for the seizing client to be managed.",
+          "A moderate headache with packing in place is expected on day 1 after transsphenoidal surgery. It needs assessment, but not ahead of an active seizure."
+        ]
+      }
+    },
+    {
+      "stem": "A client with SIADH had a seizure and is receiving 3% saline. Serum sodium was 114 mEq/L at 0600 and is 126 mEq/L at 1800. The client is now alert and seizure-free, and the 3% saline is still infusing. Which action should the nurse take?",
+      "options": [
+        "Continue the infusion, since the sodium is still below the normal range of 135 mEq/L",
+        "Document the improvement and reduce sodium checks to once daily",
+        "Tighten the fluid restriction further so that the sodium keeps rising",
+        "Notify the provider promptly that the sodium is correcting too rapidly"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a 12 mEq/L rise in 12 hours while hypertonic saline is still running, now that the seizure has stopped. Analyze cues: the guide warns to avoid overly rapid sodium correction because it can cause osmotic demyelination; this rate already exceeds usual daily limits. Prioritize hypotheses: iatrogenic overcorrection is now the main risk. Take action: notify the provider promptly so the 3% saline can be stopped or adjusted. Evaluate outcomes: continue serial sodium levels and neurologic checks.",
+        "incorrect": [
+          "The goal is not to reach 135 quickly. The seizure has stopped, and pushing the sodium up faster increases the risk of osmotic demyelination.",
+          "Fewer checks during a rapid rise is the opposite of what is needed. The guide calls for serial sodium levels, most of all while 3% saline is running.",
+          "Restricting fluid even more would speed the rise further. The cue that matters is that the sodium is already climbing too fast."
+        ]
+      }
+    },
+    {
+      "stem": "A client with central DI started desmopressin 2 days ago. Urine output has fallen from 350 mL/hr to 60 mL/hr. Today the client reports a headache and mild nausea; weight is up 2.1 kg since yesterday, and serum sodium is 129 mEq/L. Which conclusion is most accurate?",
+      "options": [
+        "The client has excess desmopressin effect with water retention and hyponatremia",
+        "The drug is working well, because the urine output is back in the normal range",
+        "The client has developed SIADH from the pituitary disease and needs 3% saline",
+        "The headache and nausea are expected side effects that will fade over time"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a 2.1-kg overnight weight gain, sodium 129, and headache with nausea, even though urine output looks normal. Analyze cues: desmopressin acts like ADH, so too much causes water retention and dilutional hyponatremia. Prioritize hypotheses: excess desmopressin effect. Take action: hold the next dose and notify the provider, as prescribed. Evaluate outcomes: the guide says to judge treatment response by sodium, weight, and symptoms, not urine output alone.",
+        "incorrect": [
+          "This judges the drug by urine output alone, which the guide warns against. The weight gain and falling sodium show the effect has overshot.",
+          "The cause here is the ADH-like drug being given, not a new SIADH. Starting 3% saline is not the first step when the likely fix is adjusting the desmopressin.",
+          "Headache and nausea with a sodium of 129 are early signs of hyponatremia, not harmless side effects. Waiting risks progression to confusion and seizures."
+        ]
+      }
+    },
+    {
+      "stem": "A client with untreated Graves disease develops pneumonia. T 40.3°C (104.5°F), HR 162/min in atrial fibrillation, BP 96/58 mm Hg, and the client is agitated and disoriented. Which action should the nurse take first?",
+      "options": [
+        "Give the prescribed oral potassium iodide solution to block hormone release",
+        "Obtain TSH and free T4 levels so treatment can be matched to the results",
+        "Assess airway and hemodynamics, start cooling, and begin continuous ECG",
+        "Give the prescribed propranolol now to slow the rapid ventricular rate"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: high fever, a rapid irregular rhythm, borderline BP, and delirium in a client with hyperthyroidism and an infection. Analyze cues: this is thyroid storm, an emergency. Prioritize hypotheses: cardiovascular collapse and hyperthermia are the immediate threats. Take action: the guide's emergency order starts with ABCs, cooling, fluids, and ECG, followed by the prescribed antithyroid drug, beta-blockade with hemodynamic assessment, and a glucocorticoid, while the trigger (pneumonia) is treated.",
+        "incorrect": [
+          "Iodine is given at least 1 hour after the thionamide, not first. Giving it now is the wrong sequence.",
+          "Storm is a clinical emergency, and treatment does not wait for lab results. Sending labs is fine, but delaying stabilization is not.",
+          "Beta-blockade is part of storm care, but the guide pairs it with hemodynamic assessment. With a BP of 96/58 and possible heart failure, the assessment comes first."
+        ]
+      }
+    },
+    {
+      "stem": "At 0900 the nurse receives these prescriptions for a client in thyroid storm. Which prescription should the nurse clarify?",
+      "options": [
+        "Propylthiouracil by nasogastric tube at 0900, first dose",
+        "Potassium iodide solution at 0900, with the thionamide",
+        "IV hydrocortisone at 0900 as the prescribed glucocorticoid",
+        "Cooling blanket and continuous ECG monitoring"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: iodine is scheduled at the same time as the thionamide. Analyze cues: the guide says to give iodine at least 1 hour AFTER the thionamide, so that hormone synthesis is blocked before iodine is given. Take action: clarify the timing so the iodine is given at 1000 or later. Evaluate outcomes: follow heart rate, temperature, and mental status as the storm treatment takes effect.",
+        "incorrect": [
+          "A thionamide (antithyroid drug) is a core storm therapy and is given first. The timing is correct.",
+          "A glucocorticoid is part of the guide's storm treatment. Nothing about this order needs clarifying.",
+          "Cooling and ECG monitoring are first-line supportive measures in storm. These orders are appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "Four months after pituitary surgery, a client reports fatigue, cold intolerance, and constipation. HR is 54/min. Labs: TSH 1.1 mIU/L (reference 0.4–4.0), free T4 low. Levothyroxine is prescribed. Which conclusion and teaching are most appropriate?",
+      "options": [
+        "The normal TSH rules out hypothyroidism; teach the client to report these symptoms to the surgeon",
+        "Primary hypothyroidism is likely; teach the client to take levothyroxine with breakfast",
+        "Subclinical disease is likely; teach the client to take levothyroxine on days with symptoms",
+        "Central hypothyroidism is likely; teach to take levothyroxine on an empty stomach with lab follow-up"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hypothyroid symptoms and bradycardia with a low free T4 but a normal TSH after pituitary surgery. Analyze cues: the guide notes that central (pituitary) disease may show a low or normal TSH with a low free T4, because the pituitary cannot respond. Prioritize hypotheses: central hypothyroidism. Take action: teach routine levothyroxine on an empty stomach with ongoing lab monitoring.",
+        "incorrect": [
+          "A normal TSH does not rule out central disease. Anchoring on TSH alone misses a low free T4.",
+          "Primary hypothyroidism shows a HIGH TSH. Taking levothyroxine with food also goes against the empty-stomach teaching.",
+          "The free T4 is low and the client has symptoms, so this is not subclinical. Levothyroxine is taken daily, not only when symptoms appear."
+        ]
+      }
+    },
+    {
+      "stem": "A client with long-standing hypothyroidism who stopped taking levothyroxine months ago is admitted lethargic and hard to arouse. T 34.6°C (94.3°F), HR 46/min, BP 84/50 mm Hg, RR 8/min and shallow; ABG pH 7.24, PaCO₂ 66 mm Hg. Which action is the nurse's priority?",
+      "options": [
+        "Prepare to support ventilation and secure the airway",
+        "Give the prescribed IV levothyroxine and glucocorticoid",
+        "Apply warm blankets and recheck the core temperature",
+        "Start an isotonic fluid bolus for the low blood pressure"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: RR 8 and shallow, PaCO₂ 66 with a pH of 7.24, decreased consciousness, hypothermia, bradycardia, and hypotension. Analyze cues: this is myxedema crisis with hypoventilation causing respiratory acidosis. Prioritize hypotheses: respiratory failure is the most immediate threat to life. Take action: the guide says to prioritize ventilation, ECG, and supportive care, then IV thyroid hormone and glucocorticoid per orders.",
+        "incorrect": [
+          "IV thyroid hormone and a glucocorticoid are the definitive treatment, but they act over hours. They come after the airway and ventilation are supported.",
+          "Warming is supportive care, but hypothermia is less immediately life-threatening than hypoventilation with a PaCO₂ of 66.",
+          "Hypotension needs attention, but it is circulation. The ABC order puts the failing ventilation first."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is caring for four clients after total thyroidectomy. Which client should the nurse assess first?",
+      "options": [
+        "A client reporting tingling of the fingertips 24 hours after surgery",
+        "A client with incision pain rated 5/10 who is asking for an analgesic",
+        "A client with new noisy, high-pitched breathing and a tight-feeling dressing",
+        "A client whose voice is mildly hoarse and who is breathing comfortably"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new noisy, high-pitched breathing (stridor) and a tight-feeling dressing, which suggests neck swelling or bleeding. Analyze cues: a hematoma or edema is compressing the airway. Prioritize hypotheses: airway compromise is urgent; the guide names post-thyroidectomy stridor as an airway emergency. Take action: assess at once, call for emergency help, and prepare for airway support while notifying the surgeon.",
+        "incorrect": [
+          "Fingertip tingling suggests hypocalcemia and needs prompt follow-up, but it is not yet airway compromise. It is the second priority.",
+          "Moderate incision pain is expected after surgery and can be treated after the airway emergency.",
+          "New voice changes should be reported, but a client who is breathing comfortably is more stable than one with stridor."
+        ]
+      }
+    },
+    {
+      "stem": "On the evening after a total thyroidectomy, a client reports numbness and tingling around the mouth and in the fingers. Which actions should the nurse take? Select all that apply.",
+      "options": [
+        "Assess for Chvostek and Trousseau signs",
+        "Reassure the client that tingling is expected and recheck in 4 hours",
+        "Notify the provider of the findings",
+        "Give prescribed IV potassium chloride",
+        "Prepare the prescribed IV calcium",
+        "Have the client breathe into a paper bag to ease the tingling"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: perioral and fingertip tingling after thyroidectomy. Analyze cues: these point to hypocalcemia from parathyroid injury or removal. Take action: the guide says to check Chvostek and Trousseau signs, notify the provider, and prepare the prescribed IV calcium, while continuing to watch the airway.",
+        "incorrect": [
+          "Correct—Chvostek and Trousseau signs confirm the neuromuscular irritability of hypocalcemia.",
+          "Incorrect—this treats an early warning sign as normal. Hypocalcemia can progress to tetany, and a 4-hour delay is unsafe.",
+          "Correct—the guide says to notify the provider when tingling or tetany suggests hypocalcemia.",
+          "Incorrect—the problem is calcium, not potassium. This misreads the cue.",
+          "Correct—IV calcium is the prescribed treatment for symptomatic hypocalcemia, so the nurse has it ready.",
+          "Incorrect—rebreathing treats tingling from hyperventilation. It misreads the cue and delays calcium replacement."
+        ]
+      }
+    },
+    {
+      "stem": "A client with hyperthyroidism is starting an antithyroid medication. Which statement by the client indicates the need for further teaching?",
+      "options": [
+        "\"I'm going to cut back on my coffee and energy drinks for now.\"",
+        "\"I'll eat regular, high-calorie meals, since I've been losing weight.\"",
+        "\"I'll keep my lab appointments so my thyroid levels can be checked.\"",
+        "\"If I get pregnant, radioactive iodine will still be my backup option.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide states that radioactive iodine is contraindicated in pregnancy, so this client misunderstands a safety limit on a future treatment option. Take action: correct this, and advise the client to tell the provider about pregnancy or plans for pregnancy so that treatment choices can be reviewed.",
+        "incorrect": [
+          "Avoiding excess caffeine is part of hyperthyroidism care, because caffeine worsens tachycardia and tremor. This shows understanding.",
+          "Hypermetabolism causes weight loss, and the guide includes adequate nutrition in hyperthyroidism care. This is correct.",
+          "Ongoing lab monitoring shows whether the antithyroid therapy is working and guides dose changes. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client who took prednisone 20 mg daily for 6 months stopped it abruptly 4 days ago. The client is vomiting and confused; BP 74/40 mm Hg, HR 126/min, glucose 58 mg/dL, sodium 129 mEq/L. A random cortisol level has been drawn. Which action should the nurse anticipate first?",
+      "options": [
+        "Hold treatment until the cortisol result confirms adrenal insufficiency",
+        "Give IV hydrocortisone and isotonic saline, with dextrose for the low glucose",
+        "Give 15 g of oral glucose and restart the usual prednisone dose by mouth",
+        "Start a vasopressor infusion as the first step to restore blood pressure"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: shock, vomiting, confusion, hypoglycemia, and hyponatremia after abrupt withdrawal of long-term steroids. Analyze cues: the client's own adrenal response is suppressed, which causes adrenal crisis. Prioritize hypotheses: the guide names shock after stopping steroids as a suspected adrenal crisis. Take action: do not delay emergency hydrocortisone for testing; give IV isotonic saline, dextrose for hypoglycemia, and ECG and electrolyte monitoring. Evaluate outcomes: BP, glucose, sodium, and mental status.",
+        "incorrect": [
+          "The guide is explicit that hydrocortisone is not delayed for testing. Waiting for the cortisol result in shock is unsafe.",
+          "A vomiting, confused client cannot take oral glucose or tablets safely, and oral prednisone would not act fast enough in shock.",
+          "Vasopressors do little while cortisol is missing and volume is depleted. Hydrocortisone and saline treat the cause and come first."
+        ]
+      }
+    },
+    {
+      "stem": "A client reports months of fatigue and weight loss. Assessment shows bronze pigmentation of the skin; BP 92/58 mm Hg, sodium 128 mEq/L, potassium 6.0 mEq/L, glucose 64 mg/dL. Which interpretation is most accurate?",
+      "options": [
+        "Secondary adrenal insufficiency, since low ACTH output has caused low cortisol",
+        "Cushing syndrome from an adrenal tumor, since cortisol excess raises potassium",
+        "Primary adrenal insufficiency, since cortisol and aldosterone are both deficient",
+        "SIADH, since dilutional hyponatremia with low glucose fits excess ADH effect"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: bronzing, hypotension, low sodium, high potassium, and low glucose. Analyze cues: high potassium and low sodium point to aldosterone loss, low glucose and hypotension to cortisol loss, and bronzing to the high ACTH of primary disease. Prioritize hypotheses: primary adrenal insufficiency (Addison disease). Generate solutions: hormone replacement, ECG and electrolyte monitoring, and teaching to prevent crisis.",
+        "incorrect": [
+          "In secondary insufficiency, aldosterone is usually preserved, so hyperkalemia and bronzing are less typical. The high potassium and pigmentation point away from it.",
+          "Cushing syndrome is cortisol EXCESS, with hypertension and hyperglycemia, and potassium may fall. Every cue here points the opposite way.",
+          "SIADH does not cause hyperkalemia, hypoglycemia, or bronzing. This explains only the low sodium."
+        ]
+      }
+    },
+    {
+      "stem": "A client with primary adrenal insufficiency is being discharged on daily hydrocortisone and fludrocortisone. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Skip your doses on days when vomiting keeps you from eating",
+        "Follow your stress-dose plan when you have a fever or illness",
+        "Wear a medical alert bracelet or carry an emergency ID card",
+        "Take the medicine only on days when you feel weak or dizzy",
+        "Learn how to give your emergency hydrocortisone injection",
+        "Stop the hydrocortisone once your energy and weight are back to normal"
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions / Take action: the guide's long-term plan is lifelong hormone replacement, a stress-dose plan, a medical alert ID, and emergency injection teaching. Evaluate outcomes: the client should be able to say how to prevent a crisis and when to use the emergency injection.",
+        "incorrect": [
+          "Incorrect—vomiting means oral doses will not be absorbed, which is a crisis risk. The client uses the emergency injection and seeks care rather than skipping doses.",
+          "Correct—illness raises the body's cortisol needs, and a stress-dose plan prevents adrenal crisis.",
+          "Correct—a medical alert ID tells emergency staff that the client needs steroids if they cannot speak for themselves.",
+          "Incorrect—replacement is daily and ongoing. Taking it only when symptoms appear lets cortisol levels fall too low.",
+          "Correct—the guide includes emergency injection teaching for when oral doses fail or a crisis begins.",
+          "Incorrect—feeling well means the replacement is working. Stopping it can cause adrenal crisis."
+        ]
+      }
+    },
+    {
+      "stem": "A client has developed Cushing syndrome from long-term prednisone for an autoimmune disorder, and the provider plans a gradual taper. Which statement by the client indicates the need for further teaching?",
+      "options": [
+        "\"I'll check my blood sugar more often, since steroids can raise it.\"",
+        "\"I'll use a night-light and remove loose rugs so I don't fall.\"",
+        "\"Once my face looks less round, I can just stop the prednisone.\"",
+        "\"I'll report a fever or a sore that is slow to heal right away.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide says prescribed steroids are tapered and never stopped abruptly. Analyze cues: long-term steroids suppress the client's own adrenal response, so stopping suddenly can cause adrenal crisis. Take action: reteach that the taper follows the provider's schedule, regardless of how the client looks.",
+        "incorrect": [
+          "Hyperglycemia is a hallmark of cortisol excess, and the guide includes glucose monitoring. This is correct.",
+          "Weakness and fragile bones raise the risk of falls and fractures, so bone safety is part of Cushing care. This is correct.",
+          "Infection risk and poor healing are expected with cortisol excess, and reporting them early is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client with suspected pheochromocytoma has BP 198/112 mm Hg, HR 118/min, a pounding headache, and diaphoresis. Which action by a nursing student requires the nurse to intervene?",
+      "options": [
+        "Performing deep palpation of the abdomen during the assessment",
+        "Dimming the lights and limiting visitors to reduce stimulation",
+        "Checking the BP and cardiac rhythm at frequent intervals",
+        "Asking about chest pain, vision changes, or one-sided weakness"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: severe hypertension, tachycardia, headache, and sweating from a catecholamine-secreting tumor. Analyze cues: pressure on the tumor can release a surge of catecholamines. Prioritize hypotheses: a hypertensive crisis leading to stroke or MI. Take action: the guide says do NOT deeply palpate the abdomen, so the nurse stops the student.",
+        "incorrect": [
+          "Reducing stimulation is part of the guide's priority care for pheochromocytoma. This is appropriate.",
+          "BP and ECG monitoring are named priorities, given the risk of dysrhythmia and hypertensive crisis. This is appropriate.",
+          "Screening for chest pain and stroke symptoms targets the guide's named complications (stroke and MI). This is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client with pheochromocytoma is scheduled for adrenalectomy. Which prescription should the nurse question?",
+      "options": [
+        "Continuous BP and ECG monitoring throughout the preoperative period",
+        "Frequent capillary glucose checks during the first postoperative day",
+        "Close BP monitoring for hypotension after the tumor is removed",
+        "Start propranolol today; add an alpha-blocker later if BP stays high"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a beta-blocker is ordered before any alpha-blockade. Analyze cues: catecholamines act on both receptor types; blocking beta-mediated vasodilation first leaves alpha vasoconstriction unopposed, which can sharply worsen hypertension. Take action: the guide states alpha-blockade comes BEFORE beta-blockade, so the nurse questions this order. Evaluate outcomes: BP control before surgery.",
+        "incorrect": [
+          "BP and ECG monitoring are named priorities for pheochromocytoma. This is appropriate.",
+          "Postoperative hypoglycemia is a named risk after the catecholamine source is removed, so frequent glucose checks are appropriate.",
+          "Postoperative hypotension is expected once the catecholamine excess stops, and the guide lists it for monitoring. This is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client is 1 day post transsphenoidal pituitary surgery. Which actions should the nurse include in the plan of care? Select all that apply.",
+      "options": [
+        "Keep the head of the bed elevated as prescribed",
+        "Teach the client to blow the nose gently to clear crusted drainage",
+        "Report persistent clear drainage from the nose",
+        "Teach the client to sneeze with the mouth open",
+        "Wait for a positive halo sign before reporting nasal drainage",
+        "Monitor intake and output and the serum sodium"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions / Take action: the guide's transsphenoidal care is HOB elevated per orders, airway and neuro assessment, sodium and I&O, reporting clear nasal drainage, avoiding nose blowing and straining, and sneezing with the mouth open. Evaluate outcomes: watch for DI early and SIADH later.",
+        "incorrect": [
+          "Correct—elevating the head of the bed per orders is part of routine post-op care.",
+          "Incorrect—any nose blowing raises pressure at the surgical site and can cause or worsen a CSF leak. It is avoided.",
+          "Correct—clear nasal drainage may be a CSF leak and is reported.",
+          "Correct—sneezing with the mouth open lowers the pressure on the operative site.",
+          "Incorrect—the guide states the halo sign alone is not diagnostic. Waiting for it delays reporting a possible leak.",
+          "Correct—pituitary surgery can cause DI and later SIADH, so I&O and sodium are tracked."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 1 diabetes is reviewing a sick-day plan before discharge. Which statement indicates the need for further teaching?",
+      "options": [
+        "\"If I can't eat, I'll skip my long-acting insulin until I'm better.\"",
+        "\"I'll check my glucose and ketones more often while I'm sick.\"",
+        "\"I'll call for help if I keep vomiting or my ketones stay up.\"",
+        "\"I'll keep sipping fluids and follow my individualized plan.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide states do not omit basal insulin in type 1 diabetes. Analyze cues: illness raises insulin needs, and a client with type 1 diabetes without basal insulin is at high risk for DKA even when not eating. Take action: reteach that basal insulin continues and that the individualized plan guides any dose changes.",
+        "incorrect": [
+          "More frequent glucose and ketone checks are in the guide's sick-day plan. This is correct.",
+          "Persistent vomiting or ketones means seeking care, as the guide states. This is correct.",
+          "Following the individualized plan is the guide's first sick-day principle, and fluids help prevent dehydration. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client with type 2 diabetes and peripheral neuropathy is preparing for discharge. Which statement indicates the need for further teaching?",
+      "options": [
+        "\"I'll look at the tops and bottoms of my feet every day.\"",
+        "\"I'll soak my feet in hot water each night to help circulation.\"",
+        "\"I'll keep up with my yearly eye exam and kidney screening.\"",
+        "\"I'll wear shoes or slippers, even when I'm inside the house.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide says to avoid hot soaking and to test water temperature safely. Analyze cues: with neuropathy, the client may not feel a burn, and soaking damages the skin and raises the risk of infection. Take action: reteach daily inspection, testing water temperature safely, and reporting any wound.",
+        "incorrect": [
+          "Daily foot inspection is in the guide's prevention teaching. This is correct.",
+          "Eye exams and kidney screening are in the guide's prevention plan. This is correct.",
+          "Avoiding barefoot walking prevents unnoticed injury and is in the guide. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client using evening intermediate-acting insulin has had fasting glucose readings of 190–220 mg/dL every morning for a week. The provider is considering a change to the evening dose. Which action should the nurse take first?",
+      "options": [
+        "Review the overnight glucose or CGM data for lows before the dose is changed",
+        "Recommend raising the evening dose, since the fasting values are consistently high",
+        "Explain that this is Somogyi rebound, so the evening dose should be lowered",
+        "Explain that this is dawn phenomenon, so a bedtime snack should be added"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: repeated high fasting values, with no overnight data. Analyze cues: the guide says to review overnight glucose or CGM before changing insulin. Dawn phenomenon occurs without preceding hypoglycemia, and Somogyi rebound is a proposed mechanism, not a diagnosis that can be made from the morning value alone. Prioritize hypotheses: the cause cannot be known without the overnight pattern. Take action: gather the overnight data first.",
+        "incorrect": [
+          "Raising the dose without overnight data could worsen any unrecognized nighttime hypoglycemia. This acts before the cues are analyzed.",
+          "The guide says Somogyi rebound cannot be diagnosed from morning glucose alone. Lowering the dose now is a premature conclusion.",
+          "Calling it dawn phenomenon also needs overnight data showing no preceding low, and a bedtime snack would raise the morning glucose further."
+        ]
+      }
+    }
+  ]
+}

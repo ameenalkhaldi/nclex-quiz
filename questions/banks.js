@@ -47,7 +47,11 @@ window.NCLEX_DATA = {
     "peds2-wk6-immuno-sensory": "Peds 2: Week 6 — Immunologic & Sensory",
     "peds2-wk7-cardiovascular": "Peds 2: Week 7 — Cardiovascular",
     "peds2-wk8-neurologic": "Peds 2: Week 8 — Neurologic",
-    "peds2-wk9-musculoskeletal": "Peds 2: Week 9 — Musculoskeletal"
+    "peds2-wk9-musculoskeletal": "Peds 2: Week 9 — Musculoskeletal",
+    "acutefin-blood": "Acute Final: Blood Transfusions",
+    "acutefin-renal": "Acute Final: Urinary & Renal",
+    "acutefin-endocrine": "Acute Final: Acute Endocrine",
+    "acutefin-fractures": "Acute Final: Fractures & Repairs"
   },
   "banks": {
     "upper-gi": [
@@ -31965,6 +31969,2730 @@ window.NCLEX_DATA = {
           "CJMM — Recognize cues: morning stiffness lasting more than 30 minutes that improves with activity, a swollen, warm joint, no fever, and no trauma. Analyze cues: the guide's limping-child chart pairs \"morning stiffness >30 min, swollen warm joint\" with JIA (from Week 6). Prioritize hypotheses: the absence of fever argues against osteomyelitis, the age rules out SCFE, and the absence of trauma argues against fracture. Take action: support function and coordinate care for JIA.",
           "SCFE occurs in adolescents (11–16) and causes hip or knee pain with weight bearing, not morning stiffness in a preschooler.",
           "A fracture follows a fall or injury and causes point tenderness. Stiffness that eases through the day does not fit."
+        ]
+      }
+    ],
+    "acutefin-blood": [
+      {
+        "stem": "A 62-year-old client in the ED with an upper GI bleed reports dizziness when sitting up. HR 118/min, BP 98/60 mm Hg, Hgb 6.9 g/dL, platelets 210,000/mm3, INR 1.1, fibrinogen 290 mg/dL. The provider asks the nurse to prepare for a transfusion. Which product should the nurse expect to administer?",
+        "options": [
+          "Fresh frozen plasma, to replace clotting factors lost with the bleeding",
+          "Platelets, to help form a clot at the bleeding site in the stomach",
+          "Cryoprecipitate, to supply fibrinogen for stable clot formation",
+          "Packed red blood cells, to restore oxygen-carrying capacity"
+        ],
+        "answer": 3,
+        "explanations": [
+          "FFP corrects multiple coagulation factor deficiencies, but the INR of 1.1 shows the factors are not deficient. Giving it misreads the cue and adds volume without fixing the oxygen deficit.",
+          "Platelets treat thrombocytopenia or platelet dysfunction. A count of 210,000/mm3 is normal, so platelets would not raise oxygen delivery.",
+          "Cryoprecipitate mainly replaces fibrinogen. The fibrinogen level is normal, so this product targets a problem the client does not have.",
+          "CJMM — Recognize cues: Hgb 6.9 g/dL with tachycardia, soft BP and orthostatic dizziness after blood loss. Analyze cues: the platelet count, INR and fibrinogen are all within normal limits, so clotting is intact and the deficit is oxygen-carrying capacity. Prioritize hypotheses: symptomatic anemia from significant blood loss. Generate solutions/Take action: packed RBCs are the product whose main purpose is restoring oxygen-carrying capacity. Evaluate outcomes: a rise in Hgb with falling HR and resolved dizziness."
+        ]
+      },
+      {
+        "stem": "A client with end-stage liver disease has oozing from venipuncture sites and blood in the urine. Labs: INR 2.9, aPTT prolonged, platelets 135,000/mm3, fibrinogen 220 mg/dL, Hgb 10.2 g/dL. The client is scheduled for an urgent invasive procedure. Which blood product best addresses the cause of the bleeding?",
+        "options": [
+          "Fresh frozen plasma",
+          "Cryoprecipitate",
+          "Packed red blood cells",
+          "Platelets"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: oozing from puncture sites, hematuria, INR 2.9 and a prolonged aPTT. Analyze cues: both the extrinsic and intrinsic pathways are prolonged while the platelet count and fibrinogen are adequate, which points to multiple coagulation factor deficiencies from the failing liver. Prioritize hypotheses: factor deficiency, not platelet or fibrinogen loss, is driving the bleeding. Take action: FFP contains all coagulation factors and plasma proteins. Evaluate outcomes: a falling INR and less oozing.",
+          "Cryoprecipitate primarily replaces fibrinogen (plus factors VIII, XIII and von Willebrand factor). It does not replace the full set of factors, and the fibrinogen here is adequate.",
+          "The Hgb of 10.2 g/dL does not show symptomatic anemia, and RBCs carry oxygen; they do not correct a coagulopathy.",
+          "Platelets treat thrombocytopenia or platelet dysfunction. A count of 135,000/mm3 is not low enough to explain the bleeding, while the INR and aPTT are markedly prolonged."
+        ]
+      },
+      {
+        "stem": "A client receiving chemotherapy for leukemia has new gum bleeding and scattered petechiae on the legs. Labs: platelets 9,000/mm3, Hgb 9.6 g/dL, INR 1.0, fibrinogen 310 mg/dL. HR 86/min, BP 124/76 mm Hg. Which transfusion should the nurse anticipate?",
+        "options": [
+          "Packed red blood cells, because chemotherapy has suppressed the marrow",
+          "Platelets, to prevent or treat bleeding from the low platelet count",
+          "Fresh frozen plasma, to replace factors consumed by the gum bleeding",
+          "Cryoprecipitate, to strengthen clots with fibrinogen and factor VIII"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Marrow suppression affects every cell line, but the Hgb of 9.6 g/dL with a normal HR and BP is not symptomatic anemia. RBCs would not stop platelet-type bleeding.",
+          "CJMM — Recognize cues: petechiae and mucosal bleeding with a platelet count of 9,000/mm3. Analyze cues: the INR and fibrinogen are normal, so the clotting factors are intact; the defect is thrombocytopenia. Prioritize hypotheses: bleeding risk from severe thrombocytopenia. Take action: platelets are used to prevent or treat bleeding from thrombocytopenia. Evaluate outcomes: a higher post-transfusion platelet count and no new petechiae or bleeding.",
+          "The INR of 1.0 shows the coagulation factors are adequate. FFP corrects multiple factor deficiencies, which this client does not have.",
+          "Cryoprecipitate replaces fibrinogen and selected factors. The fibrinogen is normal, so it would not correct bleeding caused by too few platelets."
+        ]
+      },
+      {
+        "stem": "A trauma client has received 8 units of packed RBCs and 4 units of FFP. Diffuse oozing continues from wounds and line sites. Current labs: Hgb 9.1 g/dL, platelets 112,000/mm3, INR 1.4, fibrinogen 82 mg/dL. Which product should the nurse anticipate next?",
+        "options": [
+          "Additional packed RBCs, to keep pace with the ongoing blood loss",
+          "Platelets, because massive transfusion dilutes the platelet count",
+          "Cryoprecipitate, to replace the depleted fibrinogen",
+          "Additional FFP, to finish correcting the remaining INR elevation"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The Hgb of 9.1 g/dL shows oxygen-carrying capacity has been restored. More RBCs would not fix the clotting defect causing the oozing.",
+          "Dilution of platelets is a real risk in massive transfusion, but 112,000/mm3 is not the most deranged value here. This chooses a plausible problem over the one the labs show.",
+          "CJMM — Recognize cues: diffuse oozing after massive transfusion, with a fibrinogen of 82 mg/dL while the Hgb, platelets and INR are near target. Analyze cues: fibrinogen is the one value that is critically low, and without it a stable clot cannot form. Prioritize hypotheses: hypofibrinogenemia is the main driver of the ongoing oozing. Take action: cryoprecipitate primarily replaces fibrinogen and gives it in a small volume. Evaluate outcomes: a rising fibrinogen level and less oozing.",
+          "FFP does contain fibrinogen, but the INR of 1.4 is only mildly raised. The disproportionately low fibrinogen is better targeted by cryoprecipitate."
+        ]
+      },
+      {
+        "stem": "A client with liver failure and an INR of 2.7 receives 2 units of fresh frozen plasma before a paracentesis. Which finding best indicates the transfusion achieved its intended effect?",
+        "options": [
+          "The platelet count rises from 88,000/mm3 to 104,000/mm3",
+          "The hemoglobin rises from 9.0 g/dL to 9.8 g/dL with a lower HR",
+          "The urine output increases from 30 mL/hr to 55 mL/hr",
+          "The INR falls to 1.5 and the oozing at the IV site stops"
+        ],
+        "answer": 3,
+        "explanations": [
+          "FFP does not contain platelets. A rising platelet count is the expected outcome of a platelet transfusion and does not measure factor replacement.",
+          "A rise in Hgb with a slower HR is the outcome measured after packed RBCs. It does not show whether the coagulopathy was corrected.",
+          "Better urine output may reflect added volume, but it is not the purpose of FFP and does not show that the client is safer for the procedure.",
+          "CJMM — Evaluate outcomes: FFP is given to correct multiple coagulation factor deficiencies, so the outcome to measure is coagulation. A falling INR shows the factors were replaced, and the end of oozing shows the clinical bleeding has responded. Recognize/Analyze cues: each option is a lab or vital-sign change, but only one matches the purpose of the product given."
+        ]
+      },
+      {
+        "stem": "The nurse reviews transfusion prescriptions for four clients. Which prescription should the nurse question before contacting the blood bank?",
+        "options": [
+          "Cryoprecipitate for a client with fibrinogen 74 mg/dL and oozing after cardiac surgery",
+          "Packed RBCs for a client with Hgb 6.6 g/dL, HR 124/min and exertional chest tightness",
+          "Fresh frozen plasma for a client with platelets 11,000/mm3, epistaxis and an INR of 1.0",
+          "Platelets for a client with platelets 7,000/mm3 and new petechiae on the trunk"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Cryoprecipitate primarily replaces fibrinogen, and a fibrinogen of 74 mg/dL with postoperative oozing matches that purpose.",
+          "Packed RBCs restore oxygen-carrying capacity, and an Hgb of 6.6 g/dL with tachycardia and chest tightness is symptomatic anemia.",
+          "CJMM — Recognize cues: epistaxis with a platelet count of 11,000/mm3 and a normal INR. Analyze cues: the normal INR shows the coagulation factors are intact, so the bleeding comes from thrombocytopenia. Prioritize hypotheses: FFP, which corrects multiple factor deficiencies, does not match this lab picture and would add volume without stopping the bleeding. Take action: question the prescription and clarify whether platelets were intended.",
+          "Platelets prevent or treat bleeding from thrombocytopenia, and 7,000/mm3 with new petechiae matches that indication."
+        ]
+      },
+      {
+        "stem": "A client whose blood type is B-negative has an Hgb of 6.5 g/dL with dyspnea on exertion. The blood bank has no B-negative units available. Which unit of packed RBCs can the nurse safely expect the blood bank to issue?",
+        "options": [
+          "B-positive",
+          "O-negative",
+          "AB-negative",
+          "O-positive"
+        ],
+        "answer": 1,
+        "explanations": [
+          "B-positive matches the ABO type, but it exposes an Rh-negative client to the D antigen. Rh-negative recipients generally receive Rh-negative RBCs.",
+          "CJMM — Analyze cues: a type B recipient has anti-A antibodies, so donor RBCs must lack the A antigen, which leaves B or O. The client is Rh-negative and can form anti-D after exposure to Rh-positive RBCs, so Rh-negative RBCs are preferred. Generate solutions/Take action: O-negative RBCs lack A, B and D antigens and are compatible. Evaluate outcomes: confirm the unit against the compatibility record before hanging.",
+          "AB-negative cells carry the A antigen, which the client's anti-A antibodies would attack. Matching the Rh factor does not make a unit ABO-compatible.",
+          "O-positive is ABO-compatible, but it carries the D antigen. It is reserved for emergency protocols, not a planned transfusion for a known Rh-negative client."
+        ]
+      },
+      {
+        "stem": "A client with blood type B-positive is to receive 2 units of packed RBCs. During the two-nurse bedside check, which unit label requires the nurses to stop and contact the blood bank?",
+        "options": [
+          "A unit labeled O-negative",
+          "A unit labeled B-positive",
+          "A unit labeled A-positive",
+          "A unit labeled O-positive"
+        ],
+        "answer": 2,
+        "explanations": [
+          "O-negative RBCs have no A, B or D antigens, so they are compatible with any ABO/Rh type, including B-positive.",
+          "B-positive is an exact ABO and Rh match for this client.",
+          "CJMM — Recognize cues: the donor type on the label must be checked against the recipient's type. Analyze cues: a type B recipient has anti-A antibodies, which would attack A antigen on donor cells and cause acute hemolysis. Compatible donor RBC types for B are B or O, and an Rh-positive client may receive Rh-positive or Rh-negative cells. Take action: do not start the A-positive unit; resolve the discrepancy with the blood bank.",
+          "O cells lack A and B antigens, and an Rh-positive recipient will not form anti-D from D antigen, so O-positive is compatible."
+        ]
+      },
+      {
+        "stem": "A nursing student caring for a client receiving blood products makes four statements about compatibility. Which statement indicates the student needs further teaching?",
+        "options": [
+          "\"A client with type A blood has anti-B antibodies, so B or AB red cells would be attacked.\"",
+          "\"An Rh-negative client can form anti-D after receiving Rh-positive red cells.\"",
+          "\"Group O is the universal donor, so group O plasma is safe to give to any client.\"",
+          "\"An AB-positive client can receive red cells of any ABO and Rh type, subject to other antibodies.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is accurate: type A plasma carries anti-B, which would attack B antigens on B or AB donor cells.",
+          "This is accurate: exposure to D antigen can sensitize an Rh-negative client, which is why Rh-negative recipients generally receive Rh-negative RBCs.",
+          "CJMM — Analyze cues: the universal-donor rule describes red cells only. O-negative RBCs lack A, B and D antigens, but group O plasma contains both anti-A and anti-B antibodies, which can attack the red cells of an A, B or AB recipient. The guide states that the RBC rules do not apply to plasma. Take action: correct the student's assumption before it reaches practice.",
+          "This is accurate: AB-positive red cells carry A, B and D, so the client has no anti-A, anti-B or anti-D, although other clinically significant antibodies still matter."
+        ]
+      },
+      {
+        "stem": "A client scheduled for surgery has a type and screen that identifies a clinically significant red cell antibody. The surgeon asks the nurse to have 2 units of packed RBCs ready. Which response by the nurse is most appropriate?",
+        "options": [
+          "\"I'll ask for O-negative units, since those are compatible with any antibody.\"",
+          "\"The blood bank must find antigen-negative, crossmatched units, which may take longer.\"",
+          "\"I'll request type-specific units, since an exact ABO and Rh match prevents a reaction.\"",
+          "\"We can give the first unit slowly and premedicate, then watch closely for a reaction.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "O-negative only lacks A, B and D antigens. Donor cells can still carry the other antigen the client has an antibody against, so 'universal donor' does not cover other antibodies.",
+          "CJMM — Recognize cues: the antibody screen found an unexpected, clinically significant antibody. Analyze cues: type and screen identifies ABO/Rh and unexpected antibodies; crossmatch confirms donor–recipient compatibility. Clinically significant antibodies require antigen-negative, compatible units. Generate solutions/Take action: communicate that compatible units must be found and crossmatched, and plan the surgical timing around that.",
+          "ABO/Rh matching alone does not protect against an unexpected antibody. The unit must also be negative for the specific antigen and crossmatch-compatible.",
+          "Slow infusion and observation do not make an incompatible unit safe. Hemolysis can still occur, so the compatibility problem must be solved before the unit is issued."
+        ]
+      },
+      {
+        "stem": "An unidentified adult arrives in the ED after a motorcycle crash with an unstable pelvic fracture. BP 74/40 mm Hg, HR 138/min. The provider activates emergency release of blood. Which plan should the nurse anticipate?",
+        "options": [
+          "Give uncrossmatched group O RBCs now, then switch to type-specific blood when authorized",
+          "Infuse crystalloid until the crossmatch is complete, since giving uncrossmatched blood risks acute hemolysis",
+          "Draw a type and screen and expect type-specific blood to arrive within about 10 minutes",
+          "Give group O fresh frozen plasma as the first product, since group O is compatible for every recipient"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: hemorrhagic shock with an unknown blood type. Prioritize hypotheses: waiting for full testing risks death from blood loss. Generate solutions/Take action: in emergency hemorrhage, uncrossmatched group O RBCs may be released. A specimen to the blood bank allows a transition to type-specific blood when authorized. Evaluate outcomes: monitor perfusion and watch for reactions, since the units were not crossmatched.",
+          "Delaying blood in hemorrhagic shock is the greater risk. Group O RBCs lack A and B antigens, which is why they may be released uncrossmatched in an emergency.",
+          "There is no guaranteed 10-minute turnaround for type-specific blood. Planning around that assumption delays life-saving RBCs.",
+          "The group O universal rule applies to red cells, not plasma. Group O plasma contains anti-A and anti-B and is not compatible with every recipient."
+        ]
+      },
+      {
+        "stem": "During a mass-casualty event, the blood bank has a limited supply of O-negative RBCs and will release O-positive units per protocol. Four bleeding clients of unknown Rh type need emergency RBCs. For which client is reserving O-negative units most important?",
+        "options": [
+          "A 70-year-old man with a ruptured spleen and BP 82/50 mm Hg",
+          "A 55-year-old man with a femur fracture who received blood 2 years ago",
+          "A 24-year-old woman with a liver laceration and BP 80/48 mm Hg",
+          "A 63-year-old woman with a scalp laceration and HR 112/min"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This client is unstable and needs blood, but an older man faces the lowest consequence if anti-D forms. Protocols commonly allow O-positive units for him.",
+          "A previous transfusion raises the chance of other antibodies, but it does not change his low-consequence status for Rh. He can receive O-positive per protocol.",
+          "CJMM — Analyze cues: Rh-negative clients can form anti-D after exposure to Rh-positive RBCs, and O-positive use depends on recipient risk and blood-bank protocol. Prioritize hypotheses: anti-D formation carries the greatest long-term consequence for a female of childbearing potential, because anti-D can harm a future Rh-positive fetus. Take action: reserve O-negative units for the young woman.",
+          "Tachycardia with a scalp laceration may need blood, but her age places her outside the group protocols protect most from anti-D sensitization."
+        ]
+      },
+      {
+        "stem": "A client with blood type A-positive needs packed RBCs. Which donor units are compatible? Select all that apply.",
+        "options": [
+          "A-positive",
+          "O-negative",
+          "AB-positive",
+          "O-positive",
+          "A-negative",
+          "B-positive"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "explanations": [
+          "Correct—an exact ABO and Rh match.",
+          "Correct—O-negative cells lack A, B and D antigens and are compatible with all recipients.",
+          "Incorrect—AB cells carry the B antigen, which the client's anti-B antibodies would attack.",
+          "Correct—O cells lack A and B antigens, and an Rh-positive client can receive Rh-positive cells.",
+          "Correct—A cells match the ABO type, and an Rh-positive recipient can safely receive Rh-negative cells.",
+          "Incorrect—B cells carry the B antigen, which the recipient's anti-B would destroy."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "Two nurses perform the bedside check for a unit of packed RBCs. The client's name, date of birth, medical record number and ABO/Rh match on the wristband, bag and compatibility record. The unit number on the bag ends in 4471, but the compatibility record lists 4417. What should the nurse do?",
+        "options": [
+          "Start the transfusion, since both client identifiers and ABO/Rh match on every document",
+          "Correct the record to match the bag, with the second nurse cosigning the change",
+          "Begin the unit at a slow rate and monitor closely for 15 minutes for any reaction",
+          "Hold the unit and contact the blood bank to resolve the mismatch before starting"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A matching name and ABO/Rh does not prove this is the crossmatched unit. The check requires every element to match, including the unit number.",
+          "Nurses cannot change the compatibility record at the bedside. Editing the paperwork hides the discrepancy rather than resolving it with the blood bank.",
+          "Close observation in the first 15 minutes detects a reaction; it does not prevent one. Starting an unverified unit exposes the client to possible ABO incompatibility.",
+          "CJMM — Recognize cues: one element of the bedside check, the unit number, does not match. Analyze cues: the unit number links this bag to the crossmatch; a transposed number may mean the bag was crossmatched for a different client or is a different unit. Take action: every discrepancy must be resolved before starting, so the unit is held and the blood bank contacted."
+        ]
+      },
+      {
+        "stem": "A client with a GI bleed has prescriptions for 1 unit of packed RBCs. Which of the following prescriptions should the nurse question?",
+        "options": [
+          "Prime filtered blood tubing with 0.9% sodium chloride",
+          "Infuse IV pantoprazole through the Y-site of the blood tubing",
+          "Obtain vital signs and SpO2 before the transfusion begins",
+          "Recheck the hemoglobin after the transfusion is complete"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Filtered blood tubing primed with compatible 0.9% normal saline is the required setup.",
+          "CJMM — Recognize cues: a medication is ordered to run through the blood tubing. Analyze cues: medications must not be added to blood or infused through the blood line; they can damage the cells, and a reaction could not be attributed to the right cause. Take action: question the prescription and give the pantoprazole through a separate line or at a separate time.",
+          "Baseline vital signs and oxygen saturation are part of the pre-transfusion check, so reactions can be compared with them.",
+          "Reassessing ordered laboratory values after the transfusion is how the nurse evaluates the response."
+        ]
+      },
+      {
+        "stem": "A unit of packed RBCs is ready for pickup for a stable client with Hgb 7.0 g/dL and fatigue. While preparing, the nurse reviews the record. Which finding must be resolved before the nurse obtains the unit from the blood bank?",
+        "options": [
+          "The only signed consent in the chart is for the client's colonoscopy",
+          "The client's baseline temperature is 37.4°C (99.3°F) and the HR is 98/min",
+          "The client has a patent 20-gauge IV in the forearm with good blood return",
+          "The client reports feeling anxious after a relative had a reaction years ago"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the only consent on file is for a different procedure. Analyze cues: informed consent is a required element of the pre-transfusion check, and this is a non-emergency transfusion. Prioritize hypotheses: without consent, the transfusion cannot legally proceed. Take action: notify the provider to obtain consent before picking up the unit, so the 4-hour clock does not start on blood that cannot yet be hung.",
+          "A slightly raised temperature and mild tachycardia should be recorded as the baseline, which is what later vital signs are compared against. They are not a barrier to starting.",
+          "A patent IV with good blood return meets the requirement for IV access.",
+          "Anxiety deserves teaching and reassurance, including telling the client to report chills, itching, pain or breathing difficulty immediately, but it does not stop the transfusion."
+        ]
+      },
+      {
+        "stem": "Before starting a transfusion of packed RBCs, the nurse teaches the client what to report. Which client statement indicates a need for further teaching?",
+        "options": [
+          "\"If I start shaking or feel cold, I'll press the call light right away.\"",
+          "\"You'll be checking on me most closely during the first part of the unit.\"",
+          "\"If I get a little itchy, I'll wait until the bag finishes so it isn't stopped.\"",
+          "\"If my back starts to hurt or I get short of breath, I'll tell you at once.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Chills and shaking can signal a febrile or hemolytic reaction, and the client correctly plans to report them immediately.",
+          "This is accurate: the nurse observes most closely during the first 15 minutes, when serious reactions often begin.",
+          "CJMM — Evaluate outcomes: the teaching goal is that the client reports chills, itching, pain or breathing difficulty immediately. Waiting until the bag is finished could let an allergic reaction progress toward anaphylaxis, or delay recognition of another reaction. Take action: re-teach that any itching is reported right away.",
+          "Back or flank pain and dyspnea can signal hemolysis, TACO or TRALI, and the client correctly plans to report them immediately."
+        ]
+      },
+      {
+        "stem": "The charge nurse observes staff during blood administration. Which action requires the charge nurse to intervene?",
+        "options": [
+          "The second nurse verifies the unit number and blood type at the nurses' station",
+          "The nurse inspects the bag for clots, leaks and discoloration before spiking it",
+          "The nurse compares the identifiers on the wristband with those on the compatibility record",
+          "The nurse confirms the product type and expiration date on the bag at the bedside"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: part of the two-person check is happening away from the client. Analyze cues: two qualified staff must independently check at the bedside, comparing identifiers on the wristband with the unit and record. A check done at the station cannot confirm that this bag is going into this client. Take action: stop and repeat the check with both nurses at the bedside.",
+          "Inspecting the bag is part of the required bedside check.",
+          "Comparing the wristband identifiers with the compatibility record is the core of the bedside identity check.",
+          "Product type and expiration date are required elements of the bedside check."
+        ]
+      },
+      {
+        "stem": "The nurse has completed the bedside check for a unit of packed RBCs for a hemodynamically stable client with chronic anemia. The prescribed infusion time is 2 hours. How should the nurse begin the transfusion?",
+        "options": [
+          "Start at the full prescribed rate, check vital signs at 30 minutes, and then hourly",
+          "Start slowly, stay to observe closely for the first 15 minutes, then adjust the rate",
+          "Start slowly, then leave and recheck vital signs once the first hour is complete",
+          "Start at the full prescribed rate and stay with the client for the first 5 minutes"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Infusing at full rate exposes the client to more incompatible blood if a reaction occurs, and a 30-minute first check misses the closest-observation period.",
+          "CJMM — Generate solutions/Take action: when clinically appropriate, start slowly and observe closely during the first 15 minutes, because serious reactions such as acute hemolysis and anaphylaxis often appear early and a smaller volume limits exposure. Vital signs are then taken every 15 minutes during the first hour. Evaluate outcomes: compare each set with the baseline before increasing to the prescribed rate.",
+          "A slow start is correct, but leaving for the first hour removes the close observation that the first 15 minutes require.",
+          "Five minutes of observation at full rate is too short and exposes the client to a larger volume before an early reaction can be detected."
+        ]
+      },
+      {
+        "stem": "A unit of packed RBCs was spiked at 0900 for a client with heart failure. At 1300, about 120 mL remain in the bag, and the client's vital signs are at baseline. What is the nurse's best action?",
+        "options": [
+          "Increase the rate so the remaining volume infuses within the next 15 minutes",
+          "Continue at the current rate, since the client is tolerating the transfusion well",
+          "Stop the unit, notify the provider and handle the remainder per blood bank policy",
+          "Hang the remaining blood with new filtered tubing to continue the transfusion"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Rapidly infusing 120 mL into a client with heart failure risks circulatory overload (TACO), and it still breaks the 4-hour limit.",
+          "Good tolerance does not extend the time limit. The 4-hour limit is a safety rule, not a tolerance-based guideline.",
+          "CJMM — Recognize cues: the unit has been hanging for 4 hours. Analyze cues: each unit must be completed within 4 hours or before its labeled expiration, whichever is sooner; beyond that the risk of bacterial growth rises. Take action: stop the unit, notify the provider and follow policy for the remainder. Evaluate outcomes: document the volume infused, the times and the client's tolerance.",
+          "New tubing does not reset the time the blood has been out of controlled storage. The unit itself has reached its limit."
+        ]
+      },
+      {
+        "stem": "A client with Hgb 6.7 g/dL is prescribed 2 units of packed RBCs, each to infuse over 2 hours. Which actions should the nurse include in the monitoring plan? Select all that apply.",
+        "options": [
+          "Take vital signs every 15 minutes during the first hour of each unit",
+          "Compare each set of vital signs and symptoms with the pre-transfusion baseline",
+          "Hang both units together on Y-tubing so the second is ready when the first ends",
+          "Complete each unit within 4 hours or before its labeled expiration, whichever is sooner",
+          "Lengthen each unit to 6 hours to lower the risk of circulatory overload",
+          "Reassess the ordered hemoglobin after the transfusion to evaluate the response"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—every 15 minutes during the first hour is the course schedule, then follow facility policy.",
+          "Correct—changes from baseline, not single readings, are how a reaction is recognized.",
+          "Incorrect—the second unit would be sitting out of controlled storage, using up its 4-hour window, and two units running at once makes it harder to tell which caused a reaction.",
+          "Correct—this is the time limit for each unit.",
+          "Incorrect—slowing the rate helps prevent TACO, but no unit may run longer than 4 hours, so any slowing must stay within that limit.",
+          "Correct—rechecking the Hgb evaluates whether oxygen-carrying capacity was restored."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client admitted with Hgb 6.8 g/dL, HR 122/min and dyspnea when walking to the bathroom has received 2 units of packed RBCs. Which finding best shows the transfusion met its goal?",
+        "options": [
+          "Temperature stayed at 37.0°C (98.6°F) throughout both units",
+          "No hives or itching developed during the second unit",
+          "BP increased from 112/70 to 148/92 mm Hg after the second unit",
+          "Hgb 8.6 g/dL, HR 90/min, and the client walks without dyspnea"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A stable temperature shows that no febrile or hemolytic reaction was detected. It is a safety finding, not evidence that oxygen delivery improved.",
+          "No allergic findings is a safety outcome. It does not show that the anemia was treated.",
+          "A sharp BP rise after transfusion is a cue for circulatory overload (TACO) and needs assessment of lungs, neck veins and fluid balance. It is not a sign of benefit.",
+          "CJMM — Evaluate outcomes: packed RBCs are given to restore oxygen-carrying capacity in symptomatic anemia. The outcome is shown by a higher Hgb together with resolution of the cues that prompted the transfusion: the tachycardia and exertional dyspnea. Recognize cues: the other options describe the absence of a reaction or a new problem, not the intended effect."
+        ]
+      },
+      {
+        "stem": "The nurse is preparing to transfuse packed RBCs to four clients. Which pre-transfusion finding is most important to report to the provider before starting?",
+        "options": [
+          "A 79-year-old with heart failure, bibasilar crackles and a +1.8 L fluid balance",
+          "A 50-year-old with an Hgb of 6.9 g/dL, HR 104/min and fatigue when walking",
+          "A 41-year-old who had itching during a transfusion 3 years ago that resolved quickly",
+          "A 66-year-old with a baseline SpO2 of 95% on room air and clear lung sounds"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: an older adult with heart failure who already has crackles and a positive fluid balance. Analyze cues: older adults and cardiac or renal clients are at increased risk of TACO, and baseline fluid status is part of the pre-transfusion check. Prioritize hypotheses: this client is close to overload before any blood is given. Generate solutions: report so the provider can plan prevention, such as a slower rate and an ordered diuretic.",
+          "Low Hgb with tachycardia and fatigue is the indication for the transfusion, an expected finding rather than one to report.",
+          "A previous reaction should be reviewed and noted, but a mild, resolved itching episode does not create the same immediate risk as an already overloaded client.",
+          "A normal SpO2 with clear lungs is a reassuring baseline to compare later readings against."
+        ]
+      },
+      {
+        "stem": "Ten minutes into a unit of packed RBCs, a client reports chills and low back pain. Temperature has risen from 37.0°C to 38.6°C (101.5°F), BP has fallen from 128/76 to 92/58 mm Hg, and the urine in the catheter bag is dark. Which reaction should the nurse suspect?",
+        "options": [
+          "Febrile nonhemolytic reaction",
+          "Transfusion-related acute lung injury",
+          "Anaphylactic reaction",
+          "Acute hemolytic reaction"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Febrile nonhemolytic reaction is fever and chills without established hemolysis. Back pain, dark urine and hypotension are signs of hemolysis, so this label would be premature and dangerous.",
+          "TRALI causes hypoxemia and noncardiogenic pulmonary edema. The client has no respiratory findings, and TRALI does not explain dark urine or back pain.",
+          "Anaphylaxis causes hypotension with airway swelling, wheezing or stridor. It does not cause fever, flank pain or dark urine.",
+          "CJMM — Recognize cues: onset within minutes, with fever, chills, back pain, dark urine and hypotension. Analyze cues: new flank or back pain plus dark urine signals hemolysis; ABO incompatibility destroys the donor cells, releasing hemoglobin into the urine. Prioritize hypotheses: acute hemolytic reaction, which can progress to shock, AKI or DIC. Take action: stop the transfusion, support circulation, monitor urine output and obtain ordered hemolysis studies."
+        ]
+      },
+      {
+        "stem": "A 78-year-old client with heart failure is receiving a second unit of packed RBCs. The client becomes short of breath with crackles to the mid-lung fields. BP 172/94 mm Hg (baseline 136/80), neck veins distended, and intake exceeds output by 2.1 L since admission. SpO2 89%. Which conclusion is best supported?",
+        "options": [
+          "Transfusion-related acute lung injury from donor plasma",
+          "Transfusion-associated circulatory overload",
+          "An anaphylactic reaction affecting the lower airways",
+          "An acute hemolytic reaction from ABO incompatibility"
+        ],
+        "answer": 1,
+        "explanations": [
+          "TRALI also causes hypoxemia and pulmonary edema, but without fluid overload and often with hypotension. Hypertension, distended neck veins and a positive fluid balance point away from TRALI.",
+          "CJMM — Recognize cues: dyspnea, crackles, hypertension, raised neck veins and a positive fluid balance in an older client with heart failure. Analyze cues: dyspnea plus hypertension plus fluid excess is the TACO pattern, and older adults and cardiac clients are at increased risk. Prioritize hypotheses: TACO. Take action: stop the transfusion, sit the client upright, give oxygen and the ordered diuretic.",
+          "Anaphylaxis causes wheezing or stridor with airway swelling and hypotension. Crackles with hypertension and fluid excess do not fit.",
+          "Acute hemolysis causes fever, flank pain, dark urine and hypotension, not hypertension with signs of volume overload."
+        ]
+      },
+      {
+        "stem": "Three hours after receiving fresh frozen plasma, a client develops severe dyspnea. SpO2 84% on 4 L/min nasal cannula, BP 94/58 mm Hg (baseline 122/74), neck veins flat, lungs with diffuse crackles, and fluid balance is even. The chest x-ray shows bilateral infiltrates. Which prescription should the nurse question?",
+        "options": [
+          "Apply a nonrebreather mask and titrate oxygen to the target SpO2",
+          "Prepare for possible intubation and mechanical ventilation",
+          "Obtain an arterial blood gas now",
+          "Give furosemide 40 mg IV push now"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Oxygen is a core treatment for TRALI's hypoxemia.",
+          "Ventilatory support is part of TRALI care, and an SpO2 of 84% on supplemental oxygen may need it.",
+          "An ABG helps quantify the hypoxemia and guide ventilatory support.",
+          "CJMM — Recognize cues: hypoxemia and bilateral pulmonary edema within 6 hours of plasma, with hypotension, flat neck veins and no positive fluid balance. Analyze cues: hypoxemia without overload points to TRALI, a noncardiogenic pulmonary edema. Prioritize hypotheses: TRALI, not TACO. Take action: give oxygen and ventilatory support; diuretics are not routine and could worsen the hypotension."
+        ]
+      },
+      {
+        "stem": "Forty minutes into a platelet transfusion, a client reports itching and has a few raised hives on the chest. BP 126/78 mm Hg, HR 84/min, RR 16/min, SpO2 97%, lungs clear, no lip or tongue swelling. The nurse stops the transfusion and keeps the IV open with normal saline. Which plan should the nurse expect next?",
+        "options": [
+          "Give the ordered antihistamine and watch for progression; restart only if authorized",
+          "Give IM epinephrine and call the rapid response team to support the airway",
+          "Give the antihistamine and restart the unit at a slower rate once the itching eases",
+          "Obtain blood and urine for hemolysis studies and discard the remaining platelets"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: isolated itching and hives with stable vital signs, clear lungs and no airway swelling. Analyze cues: this is a mild allergic reaction, with no airway or circulatory compromise. Take action: antihistamine as ordered and observation for progression to anaphylaxis. A mild isolated reaction may allow restarting, but only after clinical review and authorization. Evaluate outcomes: hives fading with stable airway and vital signs.",
+          "Epinephrine and emergency response are for anaphylaxis, with airway swelling, wheezing or stridor, dyspnea or hypotension. None of these are present, so this overtreats.",
+          "Antihistamine is correct, but the nurse may not restart on their own. Restarting needs clinical review and authorization under policy.",
+          "Hemolysis studies match a suspected hemolytic reaction. Isolated hives without fever, flank pain or dark urine do not suggest hemolysis, and the bag is returned as directed, not discarded."
+        ]
+      },
+      {
+        "stem": "Five minutes into a platelet transfusion, a client becomes anxious and reports that their throat feels tight. Audible stridor and wheezing, lips swelling, BP 78/42 mm Hg, HR 132/min, SpO2 86%. The nurse has stopped the transfusion. What is the priority action?",
+        "options": [
+          "Give the ordered IV diphenhydramine and recheck vital signs in 15 minutes",
+          "Sit the client upright, apply oxygen and give the ordered IV furosemide",
+          "Send blood and urine specimens and return the bag and tubing to the blood bank",
+          "Activate the emergency response and give epinephrine per protocol with oxygen"
+        ],
+        "answer": 3,
+        "explanations": [
+          "An antihistamine is the treatment for a mild allergic reaction. It is too slow and too weak for airway swelling with hypotension.",
+          "Sitting upright with a diuretic treats TACO. Furosemide would worsen the hypotension in anaphylaxis.",
+          "Specimens and returning the bag are required steps, but they come after the airway and circulation are stabilized.",
+          "CJMM — Recognize cues: airway swelling, stridor, wheezing, hypotension and hypoxemia within minutes. Analyze cues: this is anaphylaxis, which threatens airway and circulation. Prioritize hypotheses: airway loss and shock are imminent. Take action: activate the emergency response and give epinephrine, oxygen and airway support per protocol. Evaluate outcomes: falling stridor, rising BP and SpO2."
+        ]
+      },
+      {
+        "stem": "Ninety minutes into a unit of packed RBCs, a client's temperature rises from 37.1°C to 38.3°C (100.9°F) with chills. BP 124/78 mm Hg (baseline 126/80), no back or flank pain, urine light yellow, lungs clear. The nurse stops the transfusion. Which conclusion is most accurate?",
+        "options": [
+          "This is a benign febrile reaction, so the nurse can give acetaminophen and resume the unit",
+          "It may be febrile nonhemolytic, but hemolysis and contamination must be excluded first",
+          "A stable BP excludes bacterial contamination, so only hemolysis needs to be ruled out",
+          "Hemolysis is ruled out because the fever started after 90 minutes rather than at once"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Fever is not automatically benign, and the nurse may not restart the unit on their own. Hemolysis and contamination have not yet been excluded.",
+          "CJMM — Recognize cues: new fever and chills with otherwise stable findings. Analyze cues: febrile nonhemolytic reaction is defined as fever and chills without established hemolysis, so it is a diagnosis made after excluding other causes. Prioritize hypotheses: fever is not automatically benign; hemolysis and bacterial contamination must be excluded first. Take action: keep the transfusion stopped, notify the provider and blood bank, and give an antipyretic as ordered.",
+          "Normal vital signs early on do not exclude a contaminated unit. Both hemolysis and contamination must be excluded.",
+          "Acute hemolysis is often immediate but not always. Timing alone cannot rule it out; the ordered hemolysis studies do."
+        ]
+      },
+      {
+        "stem": "The nurse is caring for four clients receiving blood products. Which client should the nurse assess first?",
+        "options": [
+          "A client 15 minutes into packed RBCs with new flank pain and dark urine in the catheter bag",
+          "A client receiving platelets who reports mild itching on one forearm with stable vital signs",
+          "A client 2 hours into packed RBCs with a temperature of 37.6°C (99.7°F), up from 37.2°C",
+          "A client awaiting packed RBCs who has an Hgb of 6.9 g/dL and an HR of 108/min"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: new flank pain and dark urine early in an RBC transfusion. Analyze cues: this pattern signals acute hemolysis, which can progress to shock, AKI or DIC. Prioritize hypotheses: the most time-critical, life-threatening problem. Take action: assess and stop this transfusion first.",
+          "Mild, localized itching with stable vital signs suggests a mild allergic reaction. It needs prompt attention but is not immediately life-threatening.",
+          "A small temperature rise should be compared with baseline and watched, but it does not meet the pattern or urgency of hemolysis.",
+          "Tachycardia with a low Hgb is the expected reason for the pending transfusion. Starting it is important but less urgent than an active hemolytic reaction."
+        ]
+      },
+      {
+        "stem": "A client develops respiratory distress during a transfusion. Which findings support transfusion-associated circulatory overload (TACO) rather than transfusion-related acute lung injury (TRALI)? Select all that apply.",
+        "options": [
+          "BP 176/98 mm Hg, up from a baseline of 134/78 mm Hg",
+          "SpO2 of 86% on room air",
+          "Jugular venous distention with the head of bed at 45 degrees",
+          "Intake exceeding output by 2 L over the past 24 hours",
+          "BP 86/50 mm Hg, down from a baseline of 120/76 mm Hg",
+          "A history of heart failure and chronic kidney disease"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—hypertension is a TACO finding.",
+          "Incorrect—hypoxemia occurs in both, so it does not tell them apart.",
+          "Correct—raised neck veins reflect the volume excess of TACO.",
+          "Correct—a positive fluid balance supports TACO; TRALI occurs without fluid overload.",
+          "Incorrect—hypotension fits TRALI, not TACO.",
+          "Correct—cardiac and renal clients are at increased risk for TACO."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "Twenty minutes into a unit of packed RBCs, a client reports feeling cold and shaky and says their lower back aches. What should the nurse do first?",
+        "options": [
+          "Recheck the vital signs and compare them with the baseline",
+          "Notify the provider and the blood bank about the symptoms",
+          "Recheck the client's identification against the unit label",
+          "Stop the transfusion"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Rechecking vital signs is part of the first step, but the transfusion is stopped before the assessment so no more blood enters.",
+          "Prompt notification is required, but it comes after stopping the transfusion and stabilizing the client.",
+          "Rechecking identification is a later step, done after the infusion is stopped and the client is assessed.",
+          "CJMM — Recognize cues: chills and back pain early in an RBC transfusion. Analyze cues: these symptoms can signal acute hemolysis, and every additional milliliter of incompatible blood worsens the reaction. Take action: for any suspected reaction, the first step is to stop the transfusion immediately, then assess ABCs, recheck vital signs, keep the IV open, and notify the provider and blood bank."
+        ]
+      },
+      {
+        "stem": "The nurse stops a unit of packed RBCs because the client developed fever and chills. Which action should the nurse take to maintain IV access?",
+        "options": [
+          "Open the normal saline on the blood tubing's Y-set to keep the vein open",
+          "Attach new tubing with normal saline at the IV hub, removing the blood tubing",
+          "Flush the blood tubing with normal saline so the vein stays patent",
+          "Remove the IV catheter and start a new site in the other arm"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The existing Y-set and line still contain the suspect blood, so running saline through it pushes that blood into the client.",
+          "CJMM — Take action: after stopping the transfusion, IV access is maintained with normal saline through new tubing per protocol, so residual blood in the line is not flushed into the client. Keeping access open allows fluids and emergency medications if the reaction worsens.",
+          "Flushing the blood tubing delivers the residual blood into the client, which the protocol says not to do.",
+          "Removing a working IV during a possible reaction loses access needed for fluids and emergency medications."
+        ]
+      },
+      {
+        "stem": "A client's transfusion has been stopped for a suspected acute hemolytic reaction. The client's airway is open and the BP is 96/60 mm Hg. Which actions should the nurse take next? Select all that apply.",
+        "options": [
+          "Recheck the client's identifiers against the unit label and compatibility record",
+          "Return the blood bag and tubing to the blood bank as directed",
+          "Discard the blood bag and tubing in a biohazard container",
+          "Obtain the ordered blood and urine specimens",
+          "Monitor urine output and its color closely",
+          "Restart the unit at a slower rate once the BP returns to baseline"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "explanations": [
+          "Correct—a clerical mismatch is a common cause of ABO incompatibility, and rechecking identification is a required step.",
+          "Correct—the blood bank needs the bag and tubing to investigate the reaction.",
+          "Incorrect—discarding the bag destroys the evidence the blood bank needs.",
+          "Correct—ordered blood and urine specimens look for evidence of hemolysis.",
+          "Correct—hemolysis can progress to AKI, so urine output is monitored.",
+          "Incorrect—a severe reaction such as acute hemolysis requires discontinuation, and the nurse does not restart on their own."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client's transfusion was stopped for isolated itching. After the ordered antihistamine, the hives have faded and vital signs are at baseline. The client says, \"I feel fine now. Can you start the blood back up?\" Which response by the nurse is most appropriate?",
+        "options": [
+          "\"The provider needs to review your reaction and decide before it can be restarted.\"",
+          "\"Since the hives are gone, I'll restart it at a slower rate and check on you often.\"",
+          "\"Once any reaction happens, that unit can't be used, so we'll order a new one.\"",
+          "\"I'll restart it after another nurse checks your vital signs and agrees it's safe.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Generate solutions/Take action: the nurse does not restart a transfusion on their own. A mild, isolated reaction may permit restarting, but only after clinical review and authorization under policy. Evaluate outcomes: if restarted, the client is observed for recurrence or progression.",
+          "Resolved symptoms do not give the nurse authority to restart. Restarting without clinical review breaks policy, even at a slower rate.",
+          "Severe reactions require discontinuation, but a mild isolated reaction may permit restarting with authorization. Saying the unit can never be used is inaccurate.",
+          "A second nurse's agreement does not replace clinical review and authorization by the provider under policy."
+        ]
+      },
+      {
+        "stem": "A new graduate nurse describes how they would manage a suspected transfusion reaction. Which statement indicates the need for further teaching?",
+        "options": [
+          "\"I'd stop the transfusion first, then check airway, breathing and circulation.\"",
+          "\"I'd keep the IV open with normal saline through new tubing.\"",
+          "\"I'd notify the blood bank once the provider confirms a reaction occurred.\"",
+          "\"I'd document the symptoms, timing, what I did and how the client responded.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is accurate: stop the transfusion immediately, then assess ABCs.",
+          "This is accurate: new tubing keeps access without flushing residual blood into the client.",
+          "CJMM — Evaluate outcomes: the guide requires the provider AND the blood bank to be notified promptly. Waiting for the provider to confirm a reaction delays the blood bank's investigation, which may find a clerical error that puts another client at risk of receiving a mismatched unit. Take action: re-teach that both are notified promptly.",
+          "This is accurate: documentation of symptoms, timing, actions and response is required."
+        ]
+      },
+      {
+        "stem": "The nurse stops a unit of packed RBCs when the client develops chills and dyspnea. On reassessment, BP 78/44 mm Hg, HR 136/min, SpO2 85%, and the client is becoming confused. What should the nurse do next?",
+        "options": [
+          "Recheck the client's wristband against the unit and the compatibility record",
+          "Call the blood bank to report the reaction and ask for further direction",
+          "Obtain the ordered blood and urine specimens for the reaction work-up",
+          "Activate the emergency response team and support airway and breathing"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Rechecking identification is required, but it is a later step and does not treat the shock or hypoxemia.",
+          "The blood bank must be notified promptly, but not before emergency help is activated for an unstable client.",
+          "Specimens are part of the work-up, but they come after the client's airway and circulation are supported.",
+          "CJMM — Recognize cues: hypotension, tachycardia, hypoxemia and new confusion. Analyze cues: the client is unstable, with failing circulation and oxygenation. Prioritize hypotheses: threats to airway, breathing and circulation come first. Take action: after stopping the transfusion, assess ABCs and activate emergency help for instability. The other reaction steps follow once the client is supported."
+        ]
+      },
+      {
+        "stem": "One hour into a unit of packed RBCs, an 81-year-old client with chronic kidney disease becomes short of breath. BP 168/92 mm Hg (baseline 140/82), new crackles at both bases, and neck veins distended. What is the nurse's first action?",
+        "options": [
+          "Slow the infusion rate and raise the head of the bed",
+          "Give the ordered IV furosemide and apply oxygen",
+          "Stop the transfusion",
+          "Sit the client upright with the legs dependent"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Slowing the infusion is a way to prevent TACO, not the first response once a reaction is present. The transfusion must be stopped.",
+          "Furosemide and oxygen are correct TACO treatments, but they follow stopping the transfusion. Otherwise volume keeps entering while treatment begins.",
+          "CJMM — Recognize cues: dyspnea, hypertension, crackles and distended neck veins. Analyze cues: this is the TACO pattern, and older and renal clients are at increased risk. Prioritize hypotheses: circulatory overload while volume is still running in. Take action: for any suspected reaction, the first step is to stop the transfusion. Then sit the client upright and give oxygen and the ordered diuretic.",
+          "Upright positioning helps breathing in TACO, but positioning without stopping the infusion lets the overload continue."
+        ]
+      },
+      {
+        "stem": "The nurse teaches a client who is being discharged after an outpatient transfusion of 2 units of packed RBCs. Which client statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll call if my skin or the whites of my eyes start to look yellow.\"",
+          "\"A fever in the next few days is probably a cold, so I'll just rest.\"",
+          "\"If my urine turns dark like tea, I'll let my provider know.\"",
+          "\"If I get more tired than I was before the transfusion, I'll call.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This is accurate: jaundice is a delayed sign to report.",
+          "CJMM — Evaluate outcomes: discharge teaching should lead the client to report delayed fever, jaundice, dark urine or worsening fatigue after discharge, because these can signal delayed hemolysis or an infection. Fever is not automatically benign. Take action: re-teach that a fever in the days after a transfusion is reported, not self-managed.",
+          "This is accurate: dark urine can signal hemolysis and should be reported.",
+          "This is accurate: worsening fatigue may mean the transfused cells are being destroyed and should be reported."
+        ]
+      },
+      {
+        "stem": "A client returns to the clinic 6 days after receiving 2 units of packed RBCs. The client reports increasing fatigue and dark urine, and the sclerae are yellow. Hgb has dropped from 9.4 g/dL at discharge to 7.8 g/dL. There is no evidence of bleeding. Which conclusion should guide the nurse's action?",
+        "options": [
+          "Delayed hemolysis of the transfused cells is likely and should be reported promptly",
+          "Transfusion-transmitted hepatitis is most likely, given the jaundice and dark urine",
+          "The client's anemia is following its expected course, so rest should be reinforced",
+          "Transfusion-associated circulatory overload is developing, and a diuretic is needed"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: worsening fatigue, dark urine, jaundice and a falling Hgb without bleeding, days after transfusion. Analyze cues: these are the delayed findings clients are taught to report, and together they point to destruction of the transfused red cells. Prioritize hypotheses: delayed hemolysis. Take action: report promptly and anticipate ordered hemolysis studies and an antibody screen.",
+          "Transfusion-transmitted hepatitis develops over weeks to months, not 6 days, and it does not explain an Hgb that fell without bleeding.",
+          "A 1.6 g/dL drop with jaundice and dark urine is not an expected course. Reassurance misses a reportable complication.",
+          "TACO occurs during or up to 12 hours after transfusion, with dyspnea, crackles and hypertension. It does not cause jaundice or a falling Hgb."
+        ]
+      }
+    ],
+    "acutefin-renal": [
+      {
+        "stem": "The nurse reviews hourly urine output for four adult clients in a surgical step-down unit. Each client's output has stayed at the listed rate for the past 7 hours. Which client's output should the nurse report as meeting the urine-output criterion for acute kidney injury?",
+        "options": [
+          "A client who weighs 45 kg with a steady output of 25 mL/hr",
+          "A client who weighs 100 kg with a steady output of 40 mL/hr",
+          "A client who weighs 60 kg with a steady output of 32 mL/hr",
+          "A client who weighs 70 kg with a steady output of 38 mL/hr"
+        ],
+        "answer": 1,
+        "explanations": [
+          "25 mL/hr is below the 30 mL/hr bedside reference, but 25 ÷ 45 kg = 0.56 mL/kg/hr, which is above 0.5. This option anchors on a single cutoff instead of interpreting output by weight.",
+          "CJMM — Recognize cues: each output must be read against the client's weight and duration, not against the 30 mL/hr bedside reference. Analyze cues: the AKI urine criterion is <0.5 mL/kg/hr for ≥6 hours. 40 mL/hr ÷ 100 kg = 0.40 mL/kg/hr for 7 hours, which meets the criterion even though 40 mL/hr looks reassuring. Prioritize hypotheses: this client has early AKI that a single 30 mL/hr cutoff would miss. Take action: report the trend and assess perfusion, volume status and obstruction.",
+          "32 ÷ 60 kg = 0.53 mL/kg/hr, which is above the 0.5 mL/kg/hr threshold. It needs continued trending but does not meet the AKI criterion.",
+          "38 ÷ 70 kg = 0.54 mL/kg/hr, which stays above 0.5 mL/kg/hr. It is a borderline value to watch, not one that meets the criterion."
+        ]
+      },
+      {
+        "stem": "A 70-kg client is 10 hours after abdominal aortic surgery. Urine output over the last 3 hours was 18, 16 and 15 mL. This morning's serum creatinine is 1.0 mg/dL (preoperative 0.9 mg/dL). The charge nurse says the kidneys must be fine because the creatinine is normal. Which conclusion should guide the nurse's next action?",
+        "options": [
+          "The creatinine has risen by only 0.1 mg/dL, so the low output most likely reflects normal postoperative fluid retention",
+          "The creatinine should be redrawn in 1 hour, because it is the earliest and most reliable sign of a new kidney injury",
+          "The output is low for this client's weight, so the nurse should increase the IV rate and recheck output in 4 hours",
+          "Creatinine can lag behind injury, so the falling output trend is the earlier warning and needs prompt reporting"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A small creatinine change does not exclude injury because creatinine lags behind it. Calling a sustained output drop 'normal retention' dismisses the most time-sensitive cue.",
+          "Creatinine is not the earliest marker; it lags behind injury. Repeating it in 1 hour delays action on the output trend that is already abnormal.",
+          "Raising the IV rate is automatic fluid loading. Falling output first requires assessment of perfusion, volume status and obstruction, and a 4-hour wait is too long for this trend.",
+          "CJMM — Recognize cues: three consecutive hours of falling output (about 0.2–0.26 mL/kg/hr) after aortic surgery. Analyze cues: creatinine may lag behind kidney injury, so a near-normal value does not rule out AKI; output trend relative to weight is the earlier signal. Prioritize hypotheses: evolving AKI (perfusion-related or otherwise) is the dangerous explanation. Take action: report the trend and assess perfusion, volume status and obstruction rather than waiting for the creatinine to confirm it."
+        ]
+      },
+      {
+        "stem": "A client with long-standing type 2 diabetes and an eGFR of 11 mL/min/1.73 m² is admitted. Which findings should the nurse attribute to the loss of kidney regulatory or endocrine functions? Select all that apply.",
+        "options": [
+          "Hemoglobin 8.4 g/dL with fatigue",
+          "Serum bicarbonate 15 mEq/L",
+          "Phosphorus 7.1 mg/dL with calcium 7.9 mg/dL",
+          "BP 176/98 mm Hg with 2+ ankle edema",
+          "WBC 16,200/mm³ with increased bands",
+          "Blood glucose 312 mg/dL"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—low erythropoietin production causes anemia and fatigue.",
+          "Correct—failing kidneys cannot excrete acid or regenerate bicarbonate, causing metabolic acidosis.",
+          "Correct—phosphate retention and low active vitamin D cause the bone-mineral pattern of high phosphorus and low calcium.",
+          "Correct—sodium and water retention cause edema and hypertension.",
+          "Incorrect—leukocytosis with bands suggests infection. It is a separate, important cue, not a product of lost kidney function.",
+          "Incorrect—hyperglycemia reflects diabetes control. Diabetes can cause kidney disease, but loss of kidney function does not raise glucose."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client with acute kidney injury weighed 74.2 kg yesterday and 75.8 kg this morning on the same bed scale. Intake exceeded output by 1,400 mL. The client now has new bibasilar crackles, RR 26/min and SpO2 90% on room air. Which action should the nurse take first?",
+        "options": [
+          "Reweigh the client on a standing scale to confirm the overnight gain",
+          "Raise the head of the bed and apply oxygen per protocol",
+          "Recalculate the intake and output record for missed entries",
+          "Give the PRN IV furosemide ordered for weight gain over 1 kg"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Daily weight is the best trend for fluid status, but confirming the number does not treat hypoxemia. The same scale was already used, so the trend is reliable.",
+          "CJMM — Recognize cues: 1.6-kg overnight gain, positive fluid balance, new crackles, tachypnea and SpO2 90%. Analyze cues: these cues together indicate fluid overload progressing to pulmonary congestion with hypoxemia. Prioritize hypotheses: impaired gas exchange is the immediate threat (breathing before anything else). Take action: position upright and oxygenate first, then notify the provider and carry out ordered treatment. Evaluate outcomes: SpO2, work of breathing and lung sounds.",
+          "Accurate I&O matters, but recalculating it is a documentation step. The respiratory findings already show overload that needs action now.",
+          "Diuresis may be appropriate next, but it takes time to work. Breathing support comes first, and the provider must hear about new hypoxemia, not only the weight."
+        ]
+      },
+      {
+        "stem": "A 34-year-old client presents to the ED with temperature 39.2°C (102.6°F), shaking chills, right costovertebral-angle tenderness, dysuria and frequency. Urinalysis shows pyuria and bacteriuria; WBC is 17,000/mm³. BP 118/74 mm Hg, HR 104/min. Which conclusion and nursing focus are most appropriate?",
+        "options": [
+          "Acute glomerulonephritis; monitor BP closely and begin sodium and fluid limits",
+          "Postrenal kidney injury from a stone; prepare to relieve the obstruction",
+          "Pyelonephritis; obtain a urine culture, start antibiotics and watch for sepsis",
+          "Lower urinary tract infection; push oral fluids and give a short oral antibiotic"
+        ],
+        "answer": 2,
+        "explanations": [
+          "GN presents with hematuria, proteinuria, edema and HTN. This client is normotensive with infectious cues, so sodium/fluid limits are not the focus.",
+          "Imaging may later look for obstruction, but fever, pyuria and bacteriuria point to infection. Nothing in the stem shows reduced output or retention.",
+          "CJMM — Recognize cues: fever, chills, flank/CVA tenderness, dysuria and frequency, pyuria, bacteriuria and leukocytosis. Analyze cues: flank pain plus fever favors pyelonephritis, an upper urinary infection. Prioritize hypotheses: pyelonephritis with risk of progressing to sepsis (HR already 104). Generate solutions/Take action: obtain the culture before antibiotics when feasible without delaying care, give prescribed antibiotics, and monitor hydration, pain and sepsis signs.",
+          "Flank/CVA tenderness, high fever and leukocytosis indicate upper-tract infection. Treating it as a simple lower UTI underestimates severity and sepsis risk."
+        ]
+      },
+      {
+        "stem": "A 22-year-old client who had a sore throat 2 weeks ago reports cola-colored urine and puffy eyes. Findings: BP 168/100 mm Hg, 2+ ankle edema, afebrile, no flank tenderness, urinalysis with hematuria and proteinuria, creatinine 1.9 mg/dL. Which nursing plan best fits these data?",
+        "options": [
+          "Trend BP, weight and output, and apply ordered sodium and fluid limits",
+          "Obtain a urine culture and give IV antibiotics before anything else",
+          "Encourage 3 L of oral fluids daily to flush the urinary tract",
+          "Prepare the client for urgent dialysis for the elevated creatinine"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: recent infection, hematuria, proteinuria, edema, HTN and azotemia with no fever or flank pain. Analyze cues: hematuria plus edema plus HTN favors postinfectious glomerulonephritis, an inflammatory glomerular injury. Generate solutions: assess urine, renal labs, BP and fluid balance; control BP and edema with ordered sodium/fluid limits. Evaluate outcomes: falling BP and weight with stable or improving output.",
+          "Antibiotics in GN are given only when indicated. The inflammation is immune-mediated, and nothing here shows an active infection that needs culture-first treatment.",
+          "Pushing fluids fits infection, not GN. With edema, HTN and reduced GFR, extra fluid worsens overload.",
+          "Dialysis is for severe complications. A creatinine of 1.9 without refractory hyperkalemia, overload or uremic signs does not call for it."
+        ]
+      },
+      {
+        "stem": "A client with pyelonephritis has temperature 39.6°C (103.3°F), BP 84/48 mm Hg, HR 128/min and new confusion. The client has not voided, and attempts to obtain a urine specimen have failed. The first dose of IV antibiotic is ready. What should the nurse do?",
+        "options": [
+          "Hold the antibiotic until a clean-catch specimen can be collected for culture",
+          "Give the antibiotic now and collect the culture as soon as a sample is available",
+          "Push oral fluids for 1 hour so the client can void a culture specimen",
+          "Send the client for imaging first to rule out obstruction before antibiotics"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Culture-first is the rule only when feasible without delaying urgent care. Holding antibiotics in a hypotensive, confused client is unsafe.",
+          "CJMM — Recognize cues: high fever, hypotension, tachycardia and new confusion in pyelonephritis. Analyze cues: this is infection with hypotension, a sepsis picture that must be escalated immediately. Prioritize hypotheses: septic shock is the immediate threat. Take action: a culture before antibiotics is preferred only when it does not delay urgent care, so the antibiotic goes in now and the specimen is collected as soon as possible. Evaluate outcomes: BP, mental status, output and temperature.",
+          "A confused client with sepsis signs should not rely on oral intake, and an hour's wait delays the most important treatment.",
+          "Imaging assesses obstruction and complications, but it does not come before antibiotics in a client showing sepsis."
+        ]
+      },
+      {
+        "stem": "The nurse provides discharge teaching to a client treated for pyelonephritis who will finish oral antibiotics at home. Which client statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll empty my bladder regularly during the day instead of holding it.\"",
+          "\"I'll drink the amount of fluid my provider recommended each day.\"",
+          "\"Once my fever and back pain are gone, I can stop the pills early.\"",
+          "\"My course is shorter than my friend's, and that can still be correct.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Voiding regularly is correct self-care in the guide's teaching and shows understanding.",
+          "Maintaining the prescribed hydration is correct teaching and shows understanding.",
+          "CJMM — Evaluate outcomes: the teaching goal is completion of the prescribed antibiotic course. Analyze cues: symptoms often resolve before the infection is cleared, so stopping when fever and flank pain resolve risks relapse or resistance. Take action: reinforce taking every prescribed dose and calling the provider if symptoms return or new problems develop.",
+          "This is accurate: antibiotic selection and duration vary with culture, agent and severity, so not every pyelonephritis regimen is 2 weeks."
+        ]
+      },
+      {
+        "stem": "A client admitted with acute glomerulonephritis has BP 172/104 mm Hg, weight up 2.1 kg in 3 days, periorbital edema and urine output 0.4 mL/kg/hr. Which prescription should the nurse question before implementing?",
+        "options": [
+          "Daily weight before breakfast on the same scale",
+          "Sodium-restricted diet with a daily fluid limit",
+          "Infuse 0.9% sodium chloride 1,000 mL over 1 hour",
+          "Measure BP every 2 hours and report SBP >160"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Daily weight is the best trend for fluid balance in GN and is appropriate.",
+          "Sodium and fluid limits are the expected management for GN edema and HTN.",
+          "CJMM — Recognize cues: severe HTN, rapid weight gain, edema and low output in GN. Analyze cues: GN causes sodium and water retention with a reduced GFR, so the client is volume-overloaded. Prioritize hypotheses: a fast saline bolus would worsen overload and could precipitate pulmonary edema. Take action: question the bolus and clarify it; GN care centers on controlling BP and edema with sodium/fluid limits.",
+          "Frequent BP checks with a reporting parameter fit a client with severe GN-related hypertension."
+        ]
+      },
+      {
+        "stem": "The nurse reinforces discharge teaching with a client recovering from glomerulonephritis. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"If I'm making less urine, the swelling must be going down, so I won't call.\"",
+          "\"I'll weigh myself every morning and report a gain like the one I had before admission.\"",
+          "\"If I get short of breath lying down or my ankles swell more, I'll call my provider.\"",
+          "\"I'll keep following my sodium and fluid limits until my provider changes them.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the client must recognize signs of worsening GN. Analyze cues: falling urine output in GN signals worsening glomerular function and fluid retention, not resolving edema. Take action: re-teach that falling urine output, worsening edema or dyspnea must be reported.",
+          "Daily weights and reporting gains are correct monitoring for fluid retention.",
+          "Dyspnea and worsening edema are reportable GN warning signs, so this statement is correct.",
+          "Continuing prescribed sodium/fluid limits until the provider adjusts them is correct."
+        ]
+      },
+      {
+        "stem": "A 61-year-old client has had type 2 diabetes for 18 years. Over 3 years the eGFR has drifted from 66 to 52 mL/min/1.73 m², and the urine albumin-to-creatinine ratio has stayed elevated. There is no hematuria, fever or recent infection. A student nurse calls this glomerulonephritis. Which response by the nurse is most accurate?",
+        "options": [
+          "\"It is postinfectious GN, because protein in the urine means the glomeruli are inflamed.\"",
+          "\"It is likely pyelonephritis, because diabetes raises the risk of upper urinary infection.\"",
+          "\"It is acute kidney injury, because the eGFR is now lower than the client's baseline.\"",
+          "\"It is more consistent with diabetic kidney disease, a chronic process, than classic GN.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Albuminuria alone does not make it GN. There is no hematuria or preceding infection, and diabetes is a major cause of chronic kidney damage.",
+          "Pyelonephritis would present with fever, flank pain, pyuria and bacteriuria; none are present.",
+          "AKI is a rapid loss of function over hours to days. A slow decline over 3 years fits a chronic process.",
+          "CJMM — Recognize cues: long-standing diabetes, slow eGFR decline over years, persistent albuminuria, no hematuria or recent infection. Analyze cues: diabetes commonly causes diabetic kidney disease, not classic inflammatory GN, which presents with hematuria, edema and HTN. Prioritize hypotheses: this is CKD from diabetes (eGFR 52 = G3a). Generate solutions: slow progression and manage cardiovascular risk."
+        ]
+      },
+      {
+        "stem": "The nurse reviews serum creatinine trends for four hospitalized clients. Which client meets a diagnostic criterion for acute kidney injury?",
+        "options": [
+          "Creatinine rose from 1.1 to 1.3 mg/dL over 24 hours",
+          "Creatinine rose from 0.9 to 1.2 mg/dL over 6 days",
+          "Creatinine rose from 1.0 to 1.4 mg/dL over 40 hours",
+          "Output averaged 45 mL/hr for 6 hours in an 80-kg client"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A rise of 0.2 mg/dL is below 0.3, and 1.3 ÷ 1.1 is about 1.18 times baseline, so neither creatinine criterion is met yet.",
+          "The 0.3 mg/dL rise happened over 6 days, not within 48 hours, and 1.2 ÷ 0.9 is about 1.33 times baseline, below 1.5.",
+          "CJMM — Analyze cues: AKI is a creatinine rise ≥0.3 mg/dL within 48 hours, ≥1.5 times baseline within 7 days, OR urine output <0.5 mL/kg/hr for ≥6 hours. A rise of 0.4 mg/dL within 40 hours meets the first criterion. Take action: report it, look for prerenal, intrarenal and postrenal causes, and monitor potassium and fluid status.",
+          "45 mL/hr ÷ 80 kg = 0.56 mL/kg/hr, which is above the 0.5 mL/kg/hr threshold."
+        ]
+      },
+      {
+        "stem": "A 72-year-old client has had vomiting and diarrhea for 3 days. BP 92/58 mm Hg, HR 114/min, dry mucous membranes, urine output 15 mL/hr, BUN 48 mg/dL, creatinine 1.8 mg/dL (baseline 0.9). Lungs are clear and there is no edema. Which intervention should the nurse anticipate first?",
+        "options": [
+          "IV furosemide to increase the hourly urine output",
+          "Prescribed IV fluids, watching for signs of overload",
+          "A strict fluid restriction for the oliguric phase of AKI",
+          "Preparation for urgent hemodialysis to clear the azotemia"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A diuretic in a volume-depleted client worsens hypoperfusion. More urine would not mean better filtration.",
+          "CJMM — Recognize cues: GI fluid loss, hypotension, tachycardia, dry mucosa, low output, creatinine doubled from baseline, clear lungs. Analyze cues: this is prerenal AKI from low perfusion (dehydration). Generate solutions/Take action: restore perfusion with prescribed fluids while assessing overload risk. Evaluate outcomes: rising BP and output, falling HR, and creatinine trending back toward baseline.",
+          "Fluid restriction fits an overloaded oliguric client. This client is dry, and restricting fluid deepens the prerenal injury.",
+          "Urgent dialysis is for refractory electrolyte, acid–base, fluid or uremic complications. Prerenal AKI from dehydration is treated by restoring perfusion first."
+        ]
+      },
+      {
+        "stem": "A postoperative client with an indwelling urinary catheter had output of 50–60 mL/hr until 2 hours ago; since then the bag shows 0 mL. The client reports lower abdominal pressure. BP 136/82 mm Hg, HR 92/min, lungs clear. What should the nurse do first?",
+        "options": [
+          "Infuse an IV fluid bolus to restore renal perfusion",
+          "Notify the provider that the client is anuric",
+          "Give the prescribed PRN IV furosemide",
+          "Check the catheter and tubing for kinks or clots"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Falling output requires assessment of perfusion, volume and obstruction, not automatic fluid loading. Stable vital signs and bladder pressure point to obstruction.",
+          "Reporting may be needed, but the nurse should first rule out a correctable catheter problem. 'Anuria' may simply be a blocked catheter.",
+          "A diuretic cannot help when the outflow is blocked and may increase bladder distention.",
+          "CJMM — Recognize cues: abrupt drop to zero output with lower abdominal pressure and stable vital signs. Analyze cues: a sudden stop in a catheterized client with bladder discomfort suggests outflow obstruction (postrenal), not hypoperfusion. Prioritize hypotheses: a kinked or clotted catheter. Take action: check catheter patency and retention first and relieve the obstruction as ordered. Evaluate outcomes: return of drainage and relief of pressure."
+        ]
+      },
+      {
+        "stem": "A client in the ICU had prolonged hypotension after cardiac arrest 4 days ago, received IV contrast for CT yesterday and is on IV vancomycin. Creatinine has risen from 0.8 to 2.9 mg/dL. BP is now 128/76 mm Hg, lungs have fine crackles, and a bladder scan shows 40 mL. Which action best addresses the likely cause?",
+        "options": [
+          "Request an increase in maintenance IV fluids to flush the kidneys",
+          "Prepare the client for insertion of a new urinary catheter",
+          "Review the medication list with the provider for nephrotoxic drugs",
+          "Restrict dietary protein completely until the creatinine falls"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Perfusion is already restored and crackles suggest fluid excess. Extra fluid will not reverse tubular injury and adds overload risk.",
+          "A bladder scan of 40 mL rules out retention, so a new catheter does not address the cause.",
+          "CJMM — Recognize cues: prolonged ischemia, contrast and vancomycin exposure, rising creatinine, now-adequate BP, crackles and an empty bladder. Analyze cues: perfusion has been restored and there is no obstruction, so this is intrarenal AKI, likely acute tubular necrosis from ischemia and nephrotoxins. Generate solutions/Take action: treat the cause by reviewing and stopping or adjusting nephrotoxic drugs as ordered, and support fluid/electrolyte balance.",
+          "Nutrition must support recovery; protein is individualized, not eliminated. Complete restriction impairs healing."
+        ]
+      },
+      {
+        "stem": "A client with heart failure is admitted with pneumonia. Urine output has fallen to 15 mL/hr over 3 hours. BP 138/84 mm Hg, HR 96/min, JVD present, bibasilar crackles and 2+ leg edema. A protocol allows a 500-mL bolus for output <30 mL/hr. Which action is most appropriate?",
+        "options": [
+          "Hold the bolus and report the overload findings with the output trend",
+          "Give the bolus as the protocol allows and recheck output in 1 hour",
+          "Give half of the bolus over 2 hours to limit the risk of overload",
+          "Increase the maintenance IV rate instead of giving a fluid bolus"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: low output alongside JVD, crackles, edema and normal BP. Analyze cues: falling output requires assessment of perfusion, volume status and obstruction, not automatic fluid loading. This client is volume-overloaded with adequate BP. Prioritize hypotheses: a bolus risks pulmonary edema. Take action: hold the bolus and escalate the combined picture to the provider; monitor respiratory status and potassium.",
+          "Following a bolus protocol without reading the second set of cues is unsafe. The 30 mL/hr bedside number does not override clear overload signs.",
+          "A smaller bolus is still fluid loading in a client who already has crackles and JVD.",
+          "Raising the maintenance rate is the same mistake spread over more time; it adds volume to an overloaded client."
+        ]
+      },
+      {
+        "stem": "A client with AKI from sepsis now has urine output of 3.8 L in 24 hours. Creatinine is 3.4 mg/dL (peak 3.9). The family says, \"All that urine means the kidneys are healed.\" Which conclusion should the nurse use to answer?",
+        "options": [
+          "The kidneys are recovering fully, so lab monitoring can be reduced to weekly",
+          "The client is in the oliguric phase and will soon retain potassium and fluid",
+          "The high output reflects overhydration and the IV fluids should be stopped",
+          "The client is in the diuretic phase, and filtration and clearance remain poor"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Creatinine remains high, so clearance has not recovered. Reducing monitoring during the diuretic phase misses dehydration and electrolyte losses.",
+          "The oliguric phase comes before the diuretic phase and is marked by low output with retained potassium, fluid and wastes.",
+          "The output reflects the diuretic phase of AKI. Stopping fluids on this assumption can cause dehydration and further kidney injury.",
+          "CJMM — Recognize cues: high output with creatinine still near its peak. Analyze cues: this is the diuretic phase. More urine does not prove normal filtration; rising output in AKI can still mean poor clearance. Prioritize hypotheses: dehydration and electrolyte losses are now the main risks. Take action: monitor weight, I&O, BP and electrolytes closely. Recovery takes weeks to months."
+        ]
+      },
+      {
+        "stem": "The nurse discusses nutrition with the family of a client recovering from acute kidney injury. Which statement by a family member indicates a need for further teaching?",
+        "options": [
+          "\"The dietitian will adjust the protein based on the labs and treatment.\"",
+          "\"The fluid limit may change as urine output and weight change.\"",
+          "\"Potassium foods are limited only while the potassium stays high.\"",
+          "\"Cutting out all protein will help the kidneys heal more quickly.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Individualized protein guided by labs and treatment reflects correct understanding.",
+          "Fluid intake is individualized to volume status and output, so this is correct.",
+          "Electrolyte limits are tailored to labs, so this statement is correct.",
+          "CJMM — Evaluate outcomes: the family must understand that nutrition supports recovery. Analyze cues: protein, fluid and electrolyte intake are individualized; eliminating protein impairs healing and recovery. Take action: re-teach with renal dietitian guidance."
+        ]
+      },
+      {
+        "stem": "A client is in the oliguric phase of acute kidney injury. Which actions should the nurse include in the plan of care? Select all that apply.",
+        "options": [
+          "Trend serum potassium and monitor the ECG",
+          "Auscultate lung sounds and monitor SpO2",
+          "Weigh daily on the same scale at the same time",
+          "Give fluid boluses whenever output is below 30 mL/hr",
+          "Encourage high-potassium foods to replace losses",
+          "Review all medications for nephrotoxicity and dosing"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explanations": [
+          "Correct—retained potassium can cause dysrhythmias, so potassium and ECG monitoring are priorities.",
+          "Correct—retained fluid can cause pulmonary edema, so respiratory status is monitored.",
+          "Correct—daily weight on the same scale is the best trend for fluid retention.",
+          "Incorrect—falling output requires assessment of perfusion, volume and obstruction, not automatic fluid loading.",
+          "Incorrect—potassium is retained in the oliguric phase; potassium losses are a risk of the diuretic phase.",
+          "Correct—nephrotoxic drugs are reviewed and stopped as ordered, and doses adjusted for reduced clearance."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client with hypertension has had eGFR values of 41, 39 and 38 mL/min/1.73 m² over the past 5 months. Which conclusion should the nurse document?",
+        "options": [
+          "CKD category G3b, because the eGFR has stayed between 30 and 44 for over 3 months",
+          "CKD category G3a, because the eGFR has stayed between 30 and 59 for over 3 months",
+          "CKD category G4, because the eGFR has fallen below 45 and continues to decline",
+          "Not yet CKD, because a urine marker of kidney damage is also needed to diagnose it"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: three eGFR values between 38 and 41 over 5 months. Analyze cues: CKD is kidney damage OR eGFR <60 for at least 3 months; both are not required. Values of 30–44 are G3b. Prioritize hypotheses: moderate-to-severe CKD in a client with HTN, a major cause, and high cardiovascular risk. Generate solutions: slow progression, review drug dosing and avoid NSAIDs.",
+          "G3a is 45–59; G3 is split into G3a and G3b, and these values fall in G3b.",
+          "G4 is 15–29. The eGFR has not fallen below 30.",
+          "CKD can be diagnosed by eGFR <60 for 3 months alone. A damage marker is needed only for G1/G2."
+        ]
+      },
+      {
+        "stem": "The nurse reviews four outpatient records. Which client meets the definition of chronic kidney disease?",
+        "options": [
+          "eGFR 82 mL/min/1.73 m² for 6 months, normal urine albumin and normal imaging",
+          "eGFR 68 mL/min/1.73 m² with albuminuria persisting for 4 months",
+          "eGFR 55 mL/min/1.73 m² measured once, 2 weeks after an episode of dehydration",
+          "eGFR 50 mL/min/1.73 m² on two readings taken 6 weeks apart"
+        ],
+        "answer": 1,
+        "explanations": [
+          "An eGFR in the G1/G2 range with no evidence of kidney damage does not meet the CKD definition.",
+          "CJMM — Analyze cues: CKD requires kidney damage OR eGFR <60 for at least 3 months. Persistent albuminuria is evidence of kidney damage, so an eGFR of 68 (G2) with albuminuria for 4 months meets the definition. G1/G2 require evidence of damage. Take action: assess eGFR and urine albumin-to-creatinine ratio, since early CKD may be silent.",
+          "A single value after dehydration does not show 3 months of reduced function and may reflect a transient prerenal drop.",
+          "eGFR <60 must persist for at least 3 months. Six weeks is not long enough, so this needs repeat testing."
+        ]
+      },
+      {
+        "stem": "A client with CKD learns that today's eGFR is 14 mL/min/1.73 m². The client is alert, eating well, and has stable potassium, bicarbonate and weight. The client says, \"This means I have to start dialysis tomorrow.\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"Yes, dialysis must start once the eGFR is below 15, whatever your symptoms are.\"",
+          "\"No, dialysis does not start until the eGFR falls below 5 or you can no longer urinate.\"",
+          "\"This means kidney failure, but timing also depends on your symptoms and complications.\"",
+          "\"This means kidney failure, so a transplant evaluation will replace any need for dialysis.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This treats an eGFR number as the only trigger. The guide states dialysis decisions also depend on symptoms and complications.",
+          "There is no fixed eGFR of 5 or anuria requirement; waiting for these could delay needed treatment.",
+          "CJMM — Recognize cues: eGFR 14 (G5) with no uremic symptoms and stable labs and weight. Analyze cues: G5 indicates kidney failure, but dialysis decisions also depend on symptoms and complications, not eGFR alone. Generate solutions: continue monitoring for refractory electrolyte, acid–base, fluid or uremic complications and plan kidney replacement therapy with the team.",
+          "Transplant is one kidney replacement option but does not automatically replace dialysis, and many clients need dialysis while awaiting a donor."
+        ]
+      },
+      {
+        "stem": "A client with CKD G4 is scheduled to receive epoetin alfa. Today's data: hemoglobin 9.2 g/dL, BP 186/108 mm Hg, ferritin and transferrin saturation within target, and fatigue on exertion. Which finding should prompt the nurse to hold the dose and contact the provider?",
+        "options": [
+          "The hemoglobin of 9.2 g/dL",
+          "The fatigue on exertion",
+          "The iron study results",
+          "The BP of 186/108 mm Hg"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Low hemoglobin from reduced erythropoietin is the indication for the drug, not a reason to hold it.",
+          "Fatigue from anemia is the symptom the drug is meant to treat.",
+          "Iron stores within target support a good response; low iron, not adequate iron, would limit effectiveness.",
+          "CJMM — Recognize cues: markedly elevated BP before an epoetin dose. Analyze cues: epoetin can raise BP, which is why the guide pairs it with monitoring hemoglobin, BP and iron status. Prioritize hypotheses: giving it with uncontrolled hypertension adds cardiovascular risk in a client who already has high CV risk. Take action: hold and report the BP for orders."
+        ]
+      },
+      {
+        "stem": "A client with CKD G3b started lisinopril 2 weeks ago. Potassium has risen from 4.6 to 5.9 mEq/L and creatinine from 1.8 to 2.1 mg/dL. The client has no weakness, and the ECG is unchanged. The next dose is due now. What should the nurse do?",
+        "options": [
+          "Give the dose, since potassium and creatinine changes are expected with this drug",
+          "Hold the dose and report the potassium and creatinine results to the provider",
+          "Give the dose and teach the client to choose potassium-rich foods less often",
+          "Tell the client to stop the medicine at home until the potassium normalizes"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Some creatinine rise can be expected, but a potassium of 5.9 is not a benign change, and giving the dose before reporting is unsafe.",
+          "CJMM — Recognize cues: potassium now 5.9 and a creatinine rise after starting an ACE inhibitor. Analyze cues: ACE inhibitors and ARBs require monitoring of potassium and creatinine in CKD, and this change crosses into hyperkalemia. Prioritize hypotheses: worsening hyperkalemia if the dose is given. Take action: hold and report so the provider can adjust therapy. Evaluate outcomes: repeat potassium and creatinine.",
+          "Diet advice may be part of the plan, but giving the dose first ignores a lab result that needs a provider decision.",
+          "Clients should not independently stop prescribed medicines. The provider decides whether to hold, adjust or replace the drug."
+        ]
+      },
+      {
+        "stem": "A client with CKD has just started hemodialysis 3 times a week. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll take my sevelamer with my meals, not on an empty stomach.\"",
+          "\"I'll ask my renal dietitian before using a salt substitute.\"",
+          "\"I'll keep cutting back on protein as I did before dialysis.\"",
+          "\"I'll use acetaminophen, not ibuprofen, when my back hurts.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Phosphate binders such as sevelamer are taken with meals so they bind dietary phosphate; this is correct.",
+          "Salt substitutes are usually potassium-based, so checking with the renal dietitian is correct, since potassium limits are individualized to labs.",
+          "CJMM — Evaluate outcomes: diet must change with treatment. Analyze cues: protein may be moderated before dialysis, but protein needs increase on dialysis. Continuing pre-dialysis restriction risks malnutrition. Take action: re-teach with the renal dietitian's individualized plan.",
+          "Avoiding NSAIDs in CKD is correct; acetaminophen is the usual alternative."
+        ]
+      },
+      {
+        "stem": "Ninety minutes into a hemodialysis session, a client reports leg cramps and dizziness. BP is 84/50 mm Hg (pre-dialysis 142/80), HR 108/min. Which action should the nurse take first?",
+        "options": [
+          "Massage the cramping calf muscles and reassess the BP in 30 minutes",
+          "Place the client flat and alert the dialysis nurse to reduce fluid removal",
+          "Give the client's scheduled oral antihypertensive to stabilize the BP",
+          "Encourage the client to drink 500 mL of water to replace lost volume"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Massage may ease the cramp, but it ignores the hypotension that is causing it; a 30-minute wait is too long.",
+          "CJMM — Recognize cues: cramps, dizziness, a 58 mm Hg SBP drop and tachycardia during HD. Analyze cues: pressure-driven ultrafiltration removes water; removing it faster than the vascular space refills causes hypotension and cramps, the expected HD complications. Prioritize hypotheses: intradialytic hypotension. Take action: position to support perfusion and have ultrafiltration adjusted per protocol. Evaluate outcomes: BP, symptoms and the pre/post weight goal.",
+          "An antihypertensive would deepen the hypotension. Medication timing around dialysis must be reviewed for this reason.",
+          "Oral fluid in a client on fluid limits is not the first response, and it does not stop the ongoing fluid removal."
+        ]
+      },
+      {
+        "stem": "A client returns to the medical unit after hemodialysis through a left forearm AV fistula. Which actions should the nurse take? Select all that apply.",
+        "options": [
+          "Compare the post-dialysis weight with the pre-dialysis weight",
+          "Check BP and ask about dizziness before getting the client up",
+          "Inspect the needle sites for bleeding and confirm the thrill",
+          "Check the BP on the left arm to compare with pre-dialysis values",
+          "Give the held morning antihypertensive as soon as the client arrives",
+          "Encourage generous oral fluids to replace the volume removed"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explanations": [
+          "Correct—pre/post weight comparison shows how much fluid was removed.",
+          "Correct—hypotension is a common HD complication, so BP is checked before mobilizing.",
+          "Correct—bleeding and access patency (thrill/bruit) are monitored after HD.",
+          "Incorrect—BP cuffs are avoided on the access arm because compression can damage the fistula.",
+          "Incorrect—medication timing around dialysis is reviewed; giving an antihypertensive without checking post-HD BP risks hypotension.",
+          "Incorrect—fluid was removed deliberately to treat retention; fluid limits continue."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "The nurse receives report on four clients receiving peritoneal dialysis. Which client should the nurse assess first?",
+        "options": [
+          "A client whose clear effluent volume exceeded the instilled volume by 150 mL",
+          "A client with diabetes whose glucose is 188 mg/dL after overnight exchanges",
+          "A client with cloudy effluent, diffuse abdominal pain and temperature 38.2°C",
+          "A client who reports mild abdominal fullness during the dwell with clear return"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Drainage greater than the instilled volume with clear fluid means fluid was removed as intended.",
+          "Dextrose dialysate raises glucose, so it is tracked and reported if trending up, but a single value of 188 is less urgent than suspected peritonitis.",
+          "CJMM — Recognize cues: cloudy effluent, abdominal pain and fever. Analyze cues: this triad suggests peritonitis, which the guide says to report immediately. Prioritize hypotheses: infection that can progress to sepsis. Take action: assess first, report, and follow orders for specimen and treatment.",
+          "Mild fullness during a dwell with clear effluent is expected from the fluid in the abdomen."
+        ]
+      },
+      {
+        "stem": "A client with type 2 diabetes began automated peritoneal dialysis 1 week ago. Fasting glucose values have risen from the 130s to the 240s mg/dL with no change in diet or diabetes medicine. Which conclusion should guide the nurse's report?",
+        "options": [
+          "Glucose from the dextrose dialysate is being absorbed and the plan may need adjustment",
+          "The rise reflects peritonitis, so a sample of effluent should be cultured right away",
+          "The client is likely eating more because the dialysis has improved their appetite",
+          "Dialysis is removing the client's insulin, so the dose should simply be doubled"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a steady glucose rise beginning with PD and no other change. Analyze cues: PD uses dextrose dialysate to draw water by osmosis, and some glucose is absorbed, which is why glucose is tracked. Prioritize hypotheses: dialysate glucose load. Take action: report the trend for adjustment of diabetes therapy or dialysate. Evaluate outcomes: glucose trend.",
+          "Peritonitis presents with cloudy effluent, abdominal pain or fever, none of which are described.",
+          "This assumes a cause the data do not show; the stem states that diet has not changed.",
+          "The nurse does not change insulin doses independently, and the explanation misreads the cause of the rise."
+        ]
+      },
+      {
+        "stem": "A client in the ICU with septic shock has MAP 60 mm Hg on norepinephrine, urine output 10 mL/hr, potassium 6.1 mEq/L and weight up 6 kg from fluid resuscitation. Which kidney replacement therapy should the nurse anticipate?",
+        "options": [
+          "Intermittent hemodialysis for 3–4 hours to remove fluid quickly",
+          "Continuous kidney replacement therapy for slow, steady removal",
+          "Peritoneal dialysis exchanges to avoid vascular access in sepsis",
+          "No dialysis; a 2-L crystalloid bolus to restore urine output"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Intermittent HD removes fluid over a short session, which risks worsening hypotension in a client already on vasopressors.",
+          "CJMM — Recognize cues: vasopressor-dependent hypotension, oliguria, hyperkalemia and fluid overload. Analyze cues: CKRT provides slow, continuous removal for critically ill clients, often with unstable BP. Generate solutions: anticipate CKRT and monitor fluid balance, electrolytes, temperature, catheter and circuit. Evaluate outcomes: potassium, net fluid balance and hemodynamic stability.",
+          "PD is a daily exchange therapy suited to stable clients; it is not the expected choice for unstable ICU clients who need controlled continuous removal.",
+          "The client is already 6 kg overloaded with hyperkalemia. More fluid worsens overload and does not treat potassium."
+        ]
+      },
+      {
+        "stem": "The nurse reviews teaching with a client 3 months after a kidney transplant. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll take my antirejection medicines at the same times every day.\"",
+          "\"I'll call if I have a fever, since I can get infections more easily.\"",
+          "\"I'll keep every lab appointment so changes are found early.\"",
+          "\"Once my creatinine stays normal, I can taper my antirejection pills.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Consistent dosing of antirejection medicines is correct.",
+          "Immunosuppression raises infection risk, so reporting fever is correct.",
+          "Ongoing lab monitoring detects rejection early and is correct.",
+          "CJMM — Evaluate outcomes: transplant requires ongoing antirejection medicines and monitoring for infection and rejection. Analyze cues: a normal creatinine shows the graft is working because of the medicines; tapering them independently invites rejection. Take action: re-teach that only the transplant team changes these doses, and that prescribed medicines are not stopped on one's own."
+        ]
+      },
+      {
+        "stem": "A client on hemodialysis asks, \"If dialysis cleans my blood, why do I still need epoetin shots and an active vitamin D pill?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"Dialysis filters these medicines out of the blood, so they must be replaced after each session.\"",
+          "\"Dialysis removes wastes and fluid, but it can't make the hormones healthy kidneys make.\"",
+          "\"These are only needed for a few months until dialysis clears the toxins from your marrow.\"",
+          "\"They replace the blood and calcium lost in the dialysis tubing during each treatment.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This gives the wrong reason; the need comes from absent hormone production, not removal of the drug by dialysis.",
+          "CJMM — Analyze cues: kidneys produce erythropoietin and activate vitamin D. Dialysis removes wastes and fluid but does not replace all kidney endocrine functions. Generate solutions: anemia and bone-mineral disease still need epoetin, vitamin D and phosphate management. Evaluate outcomes: hemoglobin, calcium and phosphorus trends.",
+          "Clearing toxins does not restore erythropoietin or vitamin D activation, so the need does not go away.",
+          "Some blood loss can occur with HD, but that does not explain the need for active vitamin D, and it misses the endocrine loss."
+        ]
+      },
+      {
+        "stem": "Before a scheduled hemodialysis session, the nurse assesses a client's right upper-arm AV graft and finds no thrill on palpation and no bruit on auscultation. Yesterday both were present. What should the nurse do?",
+        "options": [
+          "Report the finding promptly so graft flow can be evaluated",
+          "Apply a warm compress and reassess the graft in 4 hours",
+          "Flush the graft with saline to restore flow through it",
+          "Document it and let the dialysis staff check at the session"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a new loss of both thrill and bruit. Analyze cues: AV grafts carry a greater clot risk, and absent flow means the access is likely thrombosed. Prioritize hypotheses: loss of the client's dialysis access. Take action: absent or decreased flow requires prompt reporting so the access can be saved.",
+          "Warmth does not treat a clot, and a 4-hour delay lowers the chance of restoring flow.",
+          "An AV graft is not a catheter to be flushed by the nurse; this is outside the nurse's scope and could dislodge a clot.",
+          "Waiting for the session delays reporting a finding the guide says needs prompt action."
+        ]
+      },
+      {
+        "stem": "A client has a functioning left forearm AV fistula and is admitted with cellulitis of the right foot. Which prescription should the nurse question?",
+        "options": [
+          "Measure BP on the right arm every 4 hours",
+          "Assess the fistula for thrill and bruit each shift",
+          "Insert a peripheral IV in the left hand for antibiotics",
+          "Obtain blood cultures from a right-arm venipuncture"
+        ],
+        "answer": 2,
+        "explanations": [
+          "BP on the non-access arm is the correct way to protect the fistula.",
+          "Assessing thrill and bruit each shift is the expected access check.",
+          "CJMM — Recognize cues: a left-arm fistula and an order for a left-hand IV. Analyze cues: venipuncture, IVs, BP cuffs and compression are avoided on the access arm to protect the fistula from damage, clotting and infection. Take action: question the order and request a site on the right arm.",
+          "Venipuncture on the non-access arm protects the fistula and is appropriate."
+        ]
+      },
+      {
+        "stem": "Two days after creation of a left radiocephalic AV fistula, a client reports that the left hand is painful and cold. The fingers are pale, capillary refill is 4 seconds, and a thrill is present at the fistula. What should the nurse do?",
+        "options": [
+          "Elevate the arm on pillows and reassess the hand in 1 hour",
+          "Report the findings promptly to the provider",
+          "Give the PRN analgesic and reassess pain in 30 minutes",
+          "Apply a warm pack to the hand to improve circulation"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Elevation can reduce arterial inflow further, and an hour's delay is too long for possible ischemia.",
+          "CJMM — Recognize cues: a cold, pale, painful hand with slow capillary refill despite a working fistula. Analyze cues: the fistula may be diverting arterial blood away from the hand. Prioritize hypotheses: hand ischemia threatens tissue even though the access works. Take action: a cold or painful hand requires prompt reporting.",
+          "Treating the pain alone masks a sign of ischemia and delays reporting.",
+          "Applying heat to an ischemic hand with reduced sensation risks a burn and does not fix the cause."
+        ]
+      },
+      {
+        "stem": "A client with CKD G5 had a left forearm AV fistula created 1 week ago. Today the potassium is 6.6 mEq/L with peaked T waves, and the provider orders urgent hemodialysis. Which vascular access should the nurse anticipate for this treatment?",
+        "options": [
+          "Cannulation of the new AV fistula with smaller needles",
+          "A peripheral IV catheter in each forearm for inflow and outflow",
+          "A central venous catheter placed for urgent dialysis access",
+          "A new AV graft in the right arm for use the same day"
+        ],
+        "answer": 2,
+        "explanations": [
+          "An immature fistula cannot support dialysis; using it early risks damaging the access.",
+          "Peripheral IVs cannot deliver the flow hemodialysis requires.",
+          "CJMM — Recognize cues: hyperkalemia with ECG changes needing urgent dialysis, and a fistula only 1 week old. Analyze cues: AV fistula maturation takes weeks to months, so it cannot be used yet. Generate solutions: a central venous catheter provides urgent access. Take action: prepare for catheter placement while the emergency hyperkalemia is managed.",
+          "A graft must be surgically placed and is not the route for emergency same-day access."
+        ]
+      },
+      {
+        "stem": "A client with CKD who missed two dialysis sessions has potassium 6.9 mEq/L, peaked T waves and new leg weakness. Which action should the nurse take first?",
+        "options": [
+          "Redraw the potassium to rule out a hemolyzed specimen",
+          "Start continuous ECG monitoring and escalate for emergency orders",
+          "Give the oral potassium binder and recheck potassium in 4 hours",
+          "Restrict dietary potassium and review the client's food choices"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Hemolysis can falsely raise potassium, but the ECG changes and weakness confirm a true emergency; redrawing delays treatment.",
+          "CJMM — Recognize cues: potassium 6.9 with ECG changes and weakness after missed dialysis. Analyze cues: hyperkalemia with ECG changes or weakness is an emergency to escalate immediately. Prioritize hypotheses: risk of a lethal dysrhythmia. Take action: stabilize ABCs with continuous cardiac monitoring, escalate, follow emergency orders and anticipate urgent dialysis. Evaluate outcomes: ECG and repeat potassium.",
+          "An oral binder alone acts slowly; a 4-hour recheck is unsafe with ECG changes present.",
+          "Diet review is a long-term step that does not treat the current emergency."
+        ]
+      },
+      {
+        "stem": "The nurse on a renal unit receives report on four clients. Which client should the nurse see first?",
+        "options": [
+          "A client with CKD and hemoglobin 8.8 g/dL who is due for epoetin alfa today",
+          "A client after hemodialysis whose cramps have resolved and whose BP is 104/62",
+          "A client with pyelonephritis on IV antibiotics, temperature 38.4°C, BP 122/76",
+          "A client with AKI, pH 7.16, bicarbonate 11 mEq/L and deep respirations at 30/min"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Anemia needs treatment today, but it is chronic and stable; it can wait behind an emergency.",
+          "Post-HD BP of 104/62 with resolved cramps shows the earlier problem has improved; it needs monitoring, not first priority.",
+          "Fever with a normal BP while on antibiotics is expected early in treatment; infection with hypotension would raise the priority.",
+          "CJMM — Recognize cues: pH 7.16, bicarbonate 11 and deep, rapid respirations. Analyze cues: this is severe metabolic acidosis from lost kidney acid–base regulation, with respiratory compensation that can fail. Prioritize hypotheses: severe acidosis is listed as an escalate-immediately emergency and may require urgent dialysis. Take action: assess first and escalate."
+        ]
+      },
+      {
+        "stem": "A client with CKD G5 who has missed three dialysis sessions reports sharp chest pain that worsens when lying flat and eases when leaning forward. The nurse hears a friction rub. BUN is 142 mg/dL, and the client is slow to answer questions. Which conclusion should guide the nurse's action?",
+        "options": [
+          "Uremic pericarditis and confusion that need immediate escalation",
+          "Stable angina that should improve with rest and a nitrate",
+          "Musculoskeletal chest wall pain from fluid overload and coughing",
+          "Pneumonia with pleuritic pain that requires a chest X-ray first"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: positional chest pain relieved by leaning forward, a friction rub, a very high BUN, slowed mentation and missed dialysis. Analyze cues: this cluster fits uremic pericarditis with uremic confusion. Prioritize hypotheses: both are emergencies to escalate immediately, and refractory uremic complications may require urgent dialysis. Take action: stabilize ABCs, escalate, and follow emergency orders.",
+          "Angina is not relieved by leaning forward and does not cause a friction rub; a nitrate does not treat uremia.",
+          "Chest wall pain does not explain the friction rub, the BUN of 142 or the change in mentation.",
+          "Pleuritic pain changes with breathing, not with leaning forward; there are no fever or sputum cues, and a chest X-ray delays escalation."
+        ]
+      },
+      {
+        "stem": "The nurse is caring for clients with kidney injury. Which findings require immediate escalation because they may signal a need for urgent dialysis? Select all that apply.",
+        "options": [
+          "Potassium 6.7 mEq/L with a widening QRS that persists after emergency treatment",
+          "SpO2 85% with crackles that continue after diuretic therapy",
+          "Arterial pH 7.12 that persists despite treatment",
+          "Creatinine rising from 2.4 to 2.8 mg/dL with no new symptoms",
+          "Urine output 0.6 mL/kg/hr with stable weight and clear lungs",
+          "New confusion with a pericardial friction rub in a uremic client"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explanations": [
+          "Correct—hyperkalemia with ECG changes that persists after emergency treatment is refractory.",
+          "Correct—pulmonary edema with hypoxemia that does not respond to diuretics is a fluid complication needing urgent action.",
+          "Correct—severe acidosis that persists despite treatment may require urgent dialysis.",
+          "Incorrect—a rising creatinine needs trending, but a number without complications is not an emergency indication.",
+          "Incorrect—0.6 mL/kg/hr is above the 0.5 threshold, and stable weight and clear lungs show no overload.",
+          "Correct—uremic confusion and pericarditis are emergencies that call for escalation and dialysis."
+        ],
+        "type": "sata"
+      }
+    ],
+    "acutefin-endocrine": [
+      {
+        "stem": "A 54-year-old client admitted for cellulitis has no history of diabetes. Admission labs: A1C 6.1%, fasting plasma glucose 118 mg/dL. The client has no polyuria or polydipsia and asks, \"Do I have diabetes now?\" Which conclusion should guide the nurse's response?",
+        "options": [
+          "The fasting glucose of 118 mg/dL meets the diabetes threshold, so the diagnosis is established",
+          "Both values reflect the stress of acute illness and are normal, so no follow-up testing is needed",
+          "Both values fall in the prediabetes range, so risk reduction and follow-up testing are indicated",
+          "The A1C of 6.1% meets the diabetes threshold, but the fasting value must be repeated to confirm it"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This misreads the cutoff. The fasting threshold for diabetes is ≥126 mg/dL; 118 mg/dL falls in the 100–125 mg/dL prediabetes band.",
+          "Dismissing both values skips Analyze cues. An A1C of 5.7–6.4% and a fasting glucose of 100–125 mg/dL are prediabetes findings that call for follow-up, not reassurance.",
+          "CJMM — Recognize cues: A1C 6.1% and fasting glucose 118 mg/dL in a client with no classic symptoms. Analyze cues: diabetes requires an A1C ≥6.5% or a fasting glucose ≥126 mg/dL; prediabetes is an A1C of 5.7–6.4% or a fasting glucose of 100–125 mg/dL, and both values sit in those bands. Prioritize hypotheses: this is prediabetes, neither diabetes nor a normal result. Take action: explain the result accurately, reinforce risk reduction, and make sure follow-up testing is arranged.",
+          "The A1C threshold for diabetes is ≥6.5%. An A1C of 6.1% is prediabetes, so there is no diabetic-range value here to confirm."
+        ]
+      },
+      {
+        "stem": "The nurse reviews results for four clients who have no prior diabetes diagnosis. Which client's result meets the diagnostic criteria for diabetes without the need for a confirming repeat test?",
+        "options": [
+          "An asymptomatic client with a single fasting glucose of 131 mg/dL on a routine panel",
+          "A client reporting fatigue whose 2-hour 75-g OGTT glucose is 188 mg/dL",
+          "A client with an A1C of 6.4% and a fasting glucose of 122 mg/dL",
+          "A client with polyuria and polydipsia whose random glucose is 286 mg/dL"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A fasting value of 131 mg/dL is in the diabetic range (≥126), but it is a single result in an asymptomatic client. It is correct but not yet a diagnosis: it must be confirmed.",
+          "A 2-hour OGTT value of 140–199 mg/dL is prediabetes, not diabetes. Fatigue alone does not change the classification.",
+          "Both values are in the prediabetes bands (A1C 5.7–6.4%, fasting 100–125 mg/dL). An A1C of 6.4% is the top of prediabetes, not the ≥6.5% diabetes threshold.",
+          "CJMM — Recognize cues: classic symptoms (polyuria, polydipsia) together with a random glucose of 286 mg/dL. Analyze cues: a random glucose ≥200 mg/dL with classic symptoms or a hyperglycemic crisis qualifies as diabetes on its own; other abnormal results need to be confirmed. Prioritize hypotheses: this client has diabetes and needs treatment and teaching now. Evaluate outcomes: the other three results either need a confirming test or fall in the prediabetes range."
+        ]
+      },
+      {
+        "stem": "A client with type 2 diabetes received rapid-acting insulin 45 minutes ago, but the meal tray is delayed. The client is diaphoretic and tremulous, HR 114/min, and says, \"I feel shaky and really hungry.\" The client is alert and swallowing normally, and a glucose meter is at the bedside. What should the nurse do first?",
+        "options": [
+          "Check the client's capillary blood glucose immediately",
+          "Give 15 g of fast-acting carbohydrate and recheck in 15 minutes",
+          "Call the dietary department to send the meal tray right away",
+          "Notify the provider that the client is having an insulin reaction"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: sweating, tremor, hunger, and tachycardia after insulin with a delayed meal. Analyze cues: these are early adrenergic signs of hypoglycemia (<70 mg/dL), but they are not specific. Prioritize hypotheses: hypoglycemia is the most likely and most dangerous explanation. Take action: the guide's first step is to check glucose immediately; with a meter at the bedside this takes under a minute, confirms the problem, and gives a baseline for the 15-minute recheck. Treatment follows at once if the value is <70 mg/dL.",
+          "This is the right treatment for an alert client who swallows safely, but it is correct but not yet. With a meter at hand, the glucose value comes first and sets the baseline that the 15-minute recheck is judged against.",
+          "A meal is slower than fast carbohydrate and is given after the glucose has been brought back above 70 mg/dL. Waiting for the tray delays both assessment and treatment.",
+          "The provider should be informed, but notifying first is right action, wrong priority. It delays confirming and treating a problem the nurse can manage with the hypoglycemia protocol."
+        ]
+      },
+      {
+        "stem": "A client's glucose was 56 mg/dL. The client is alert and swallowing safely and drank 15 g of fast-acting carbohydrate. Fifteen minutes later the client is still diaphoretic and the glucose is 64 mg/dL. Which action should the nurse take next?",
+        "options": [
+          "Serve the client's meal now, since its protein and complex carbohydrate will prevent another drop",
+          "Give another 15 g of fast-acting carbohydrate and recheck the glucose in 15 minutes",
+          "Give the prescribed glucagon, since oral treatment did not raise the glucose above 70",
+          "Wait 15 more minutes for the first dose to finish acting, then recheck the glucose"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A meal or snack comes after glucose is back above 70 mg/dL. Serving it now is correct but not yet, because a meal raises glucose more slowly than fast carbohydrate.",
+          "CJMM — Recognize cues: the recheck is still below 70 mg/dL and symptoms persist. Analyze cues: the guide's sequence for an alert client is 15 g of fast carbohydrate, recheck in 15 minutes, and repeat if the value is still <70. Generate solutions: repeat the same step, because the client can still swallow safely. Take action: give another 15 g and recheck in 15 minutes. Evaluate outcomes: once glucose is ≥70 mg/dL, give a meal or snack as needed.",
+          "Glucagon is for a client who cannot swallow safely or is unconscious with no IV access. This client is alert, so repeating oral treatment is the safer and correct step.",
+          "Waiting leaves a symptomatic client below 70 mg/dL untreated. The protocol says to repeat treatment when the 15-minute recheck is still low, not to extend the wait."
+        ]
+      },
+      {
+        "stem": "A client with type 1 diabetes is found unresponsive and diaphoretic with snoring respirations. Capillary glucose is 34 mg/dL. The client has no IV access. Which action should the nurse take?",
+        "options": [
+          "Place glucose gel between the cheek and gum, then recheck the glucose in 15 minutes",
+          "Give 15 g of juice by oral syringe into the side of the mouth, then recheck the glucose",
+          "Hold the next scheduled insulin dose and notify the provider for new prescriptions",
+          "Give the prescribed glucagon, support the airway, and turn the client onto their side"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Gel in the cheek is still oral intake. An unresponsive client cannot protect the airway, so this risks aspiration and the guide says no oral intake when the swallow is unsafe.",
+          "Juice by syringe into the mouth of an unresponsive client is unsafe given the second cue, snoring respirations, and risks aspiration.",
+          "Holding insulin and notifying the provider are reasonable follow-ups, but they are right actions at the wrong priority. They do not treat a glucose of 34 mg/dL in an unresponsive client.",
+          "CJMM — Recognize cues: unresponsiveness, snoring respirations, and a glucose of 34 mg/dL. Analyze cues: this is severe hypoglycemia with an unsafe swallow and a threatened airway. Prioritize hypotheses: neuroglycopenia and aspiration are both immediate threats. Take action: give nothing by mouth; give glucagon because there is no IV (IV dextrose per protocol is used when access exists), support the airway, and place the client side-lying. Evaluate outcomes: recheck glucose and cognition, because hypoglycemia can recur."
+        ]
+      },
+      {
+        "stem": "A client with type 2 diabetes received an evening dose of intermediate-acting (NPH) insulin 3 hours ago and was then found confused with a glucose of 42 mg/dL. After prescribed IV dextrose, the client is alert and oriented, swallowing safely, with a glucose of 104 mg/dL. Which action is most appropriate next?",
+        "options": [
+          "Document that the episode has resolved, since the glucose is now above 70 mg/dL",
+          "Give a snack or meal now, and recheck the glucose and mental status at intervals",
+          "Keep the client NPO until morning so that intake does not cause rebound hyperglycemia",
+          "Recheck the glucose at the next routine scheduled check before breakfast"
+        ],
+        "answer": 1,
+        "explanations": [
+          "One value above 70 mg/dL does not end the risk while the insulin is still active. Documenting the episode as resolved skips Evaluate outcomes and misses a recurrence.",
+          "CJMM — Recognize cues: the glucose has been corrected with IV dextrose, but the insulin that caused the low was given only 3 hours ago. Analyze cues: the insulin is still acting, and IV dextrose wears off, so the guide warns that recurrence is possible. Generate solutions: supply longer-lasting carbohydrate and keep watching. Take action: give a meal or snack now that the client can swallow safely. Evaluate outcomes: recheck glucose and cognition at intervals rather than relying on one normal value.",
+          "Withholding food while insulin is still active makes a repeat low more likely. Preventing rebound hyperglycemia is a lower-priority concern than recurrent hypoglycemia.",
+          "Waiting until the morning check could miss a recurrence overnight. The guide calls for rechecking glucose and cognition after treatment, not resuming the routine schedule."
+        ]
+      },
+      {
+        "stem": "A 76-year-old client with type 2 diabetes is brought in after 6 days of increasing thirst followed by lethargy and confusion. Labs: glucose 940 mg/dL, total serum osmolality 356 mOsm/kg, pH 7.36, HCO₃ 21 mmol/L, β-hydroxybutyrate 0.8 mmol/L. Which interpretation is most accurate?",
+        "options": [
+          "DKA, because the glucose is far above 200 mg/dL and the client has known diabetes",
+          "Mixed DKA/HHS, because the glucose exceeds 600 mg/dL and some ketones are present",
+          "HHS, because glucose and osmolality are very high without significant ketoacidosis",
+          "Early DKA, because the pH and bicarbonate will fall as the ketones keep building"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A glucose ≥200 mg/dL is only one DKA criterion. DKA also needs β-hydroxybutyrate ≥3 mmol/L (or urine ketones ≥2+) and pH <7.3 and/or HCO₃ <18, and none of these is met.",
+          "A β-hydroxybutyrate of 0.8 mmol/L is below 3, which is little or no significant ketosis. A mixed crisis would also have to meet DKA's acidosis criteria, and the pH and HCO₃ are normal.",
+          "CJMM — Recognize cues: glucose 940 mg/dL, total osmolality 356 mOsm/kg, pH 7.36, HCO₃ 21, β-hydroxybutyrate 0.8, a days-long onset, type 2 diabetes, and neurologic change. Analyze cues: HHS criteria are glucose ≥600 mg/dL, total osmolality >320 mOsm/kg (or effective >300), β-hydroxybutyrate <3 mmol/L, pH ≥7.3, and HCO₃ ≥15; every criterion is met. Prioritize hypotheses: HHS with profound dehydration is the working diagnosis. Generate solutions: fluid replacement, neurologic monitoring, and an insulin rate suited to HHS without acidosis.",
+          "This anchors on a prediction instead of the data. A days-long course with normal pH and bicarbonate fits HHS, not evolving DKA, which typically develops over hours."
+        ]
+      },
+      {
+        "stem": "A client with type 2 diabetes who takes an SGLT2 inhibitor had surgery yesterday and has been vomiting with abdominal pain. Respirations are deep at 30/min. Labs: glucose 214 mg/dL, pH 7.17, HCO₃ 11 mmol/L, β-hydroxybutyrate 5.4 mmol/L. A colleague says, \"The glucose is barely over 200, so this can't be DKA.\" Which response by the nurse is best?",
+        "options": [
+          "\"These results meet DKA criteria; with an SGLT2 inhibitor, a lower glucose does not exclude DKA.\"",
+          "\"You're right; DKA needs a glucose above 250, so a postoperative ileus is the more likely cause.\"",
+          "\"This fits HHS better, because type 2 diabetes and recent surgery are typical HHS triggers.\"",
+          "\"This is likely ketosis from vomiting, so dextrose fluids alone should correct the problem.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: Kussmaul-type breathing, vomiting, abdominal pain, pH 7.17, HCO₃ 11, β-hydroxybutyrate 5.4, and an SGLT2 inhibitor. Analyze cues: current DKA criteria are glucose ≥200 mg/dL or known diabetes, β-hydroxybutyrate ≥3 mmol/L or urine ketones ≥2+, and pH <7.3 and/or HCO₃ <18, so every criterion is met. Prioritize hypotheses: DKA, which can occur at lower glucose levels with SGLT2 inhibitors; glucose alone does not exclude it. Take action: escalate so the DKA protocol (fluids, potassium check, insulin) starts without delay.",
+          "A glucose of 250 mg/dL is the older slide cutoff; the guide's updated criteria use ≥200 mg/dL or known diabetes. An ileus also does not explain a pH of 7.17 with a β-hydroxybutyrate of 5.4.",
+          "HHS requires a glucose ≥600 mg/dL, β-hydroxybutyrate <3, and pH ≥7.3. This client has the opposite picture: modest glucose with marked ketoacidosis.",
+          "This anchors on the vomiting. A β-hydroxybutyrate of 5.4 with a pH of 7.17 meets DKA criteria and needs the full DKA protocol, including insulin, not dextrose alone."
+        ]
+      },
+      {
+        "stem": "A client with type 1 diabetes arrives in the ED in DKA: BP 86/52 mm Hg, HR 128/min, dry mucous membranes, glucose 512 mg/dL, pH 7.09. Two large-bore IVs are in place, the cardiac monitor shows sinus tachycardia, and the potassium result is pending. Which prescription should the nurse implement first?",
+        "options": [
+          "Start the regular insulin infusion at 0.1 units/kg/hr",
+          "Infuse the prescribed isotonic saline bolus",
+          "Give potassium chloride 20 mEq IV over 1 hour",
+          "Give sodium bicarbonate IV for the pH of 7.09"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Insulin before the potassium is known is unsafe. Insulin drives potassium into cells, and the guide says to check potassium before insulin because a falling level can cause lethal dysrhythmias.",
+          "CJMM — Recognize cues: hypotension, tachycardia, and dry mucous membranes in DKA, with IV access and ECG monitoring already in place. Analyze cues: osmotic diuresis has caused severe volume depletion that is threatening perfusion. Prioritize hypotheses: hypovolemia is the most immediate threat, and the potassium level is unknown. Take action: begin the prescribed isotonic saline (or balanced crystalloid) as the guide's sequence directs. Evaluate outcomes: reassess lungs, perfusion, and urine output, and check the potassium before insulin.",
+          "Replacement follows the protocol based on the measured level. Giving potassium blind is unsafe, because the serum level may be high on arrival and perfusion and urine output are not yet confirmed.",
+          "Bicarbonate is not routine in DKA. The acidosis is corrected by fluids and insulin, so this treats a number rather than the cause."
+        ]
+      },
+      {
+        "stem": "A 70-kg client with DKA has these results: glucose 468 mg/dL, pH 7.14, potassium 3.1 mEq/L, and urine output 60 mL/hr after the first liter of saline. Which prescription should the nurse question?",
+        "options": [
+          "Continue 0.9% sodium chloride per the fluid protocol",
+          "Add potassium chloride to the IV fluids per protocol",
+          "Check capillary blood glucose every hour",
+          "Start the regular insulin infusion at 7 units/hr now"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Isotonic fluid continues to be appropriate while potassium is replaced. Nothing in the data makes this prescription unsafe.",
+          "Potassium replacement is exactly what a level of 3.1 mEq/L needs, and urine output of 60 mL/hr supports giving it. This is the treatment, not the error.",
+          "Hourly glucose monitoring follows the course protocol for DKA. It is appropriate and does not need to be questioned.",
+          "CJMM — Recognize cues: potassium 3.1 mEq/L before insulin has started. Analyze cues: the dose itself is correct (0.1 units/kg/hr × 70 kg = 7 units/hr), but insulin shifts potassium into cells and will lower an already low level. Prioritize hypotheses: a lethal dysrhythmia from worsening hypokalemia. Take action: current consensus delays insulin when K is <3.5 mEq/L (the slides use <3.3) until potassium is replaced above 3.5, so the nurse questions starting insulin now. Evaluate outcomes: recheck potassium and the ECG before insulin begins."
+        ]
+      },
+      {
+        "stem": "The nurse receives report on four clients in the step-down unit. Which client should the nurse assess first?",
+        "options": [
+          "A client with DKA on an insulin infusion whose newest potassium is 3.2 mEq/L",
+          "A client with DKA admitted 1 hour ago, insulin not yet started, with a potassium of 5.6 mEq/L",
+          "A client with DKA whose glucose is 238 mg/dL and whose IV fluid now contains dextrose",
+          "A client recovering from DKA who received subcutaneous glargine 90 minutes before the drip stops"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a potassium of 3.2 mEq/L while insulin is still infusing. Analyze cues: insulin keeps pushing potassium into cells, so the level will keep falling unless the infusion and replacement are addressed. Prioritize hypotheses: a lethal dysrhythmia is the most time-sensitive risk on this list, which the guide names as an urgent who-first finding. Take action: assess the client and ECG, notify the provider, and follow the potassium protocol, which may include holding insulin while potassium is replaced.",
+          "A high potassium on arrival is expected in DKA, because total-body potassium is depleted even when the serum level is high. It will fall once insulin starts, so it needs monitoring, but it is not the most urgent finding.",
+          "Adding dextrose as glucose falls below 250 mg/dL is the expected plan; it lets insulin continue until the ketoacidosis resolves. This is a stable, on-protocol client.",
+          "Giving basal insulin 1–2 hours before stopping the drip is the correct overlap. This client is following the plan and can be seen later."
+        ]
+      },
+      {
+        "stem": "A client with DKA has been on an insulin infusion for 6 hours. Glucose is now 236 mg/dL; pH 7.22, HCO₃ 13 mmol/L, β-hydroxybutyrate 3.9 mmol/L. The provider adds dextrose to the IV fluids, and the client's partner asks why sugar is being given. Which explanation is accurate?",
+        "options": [
+          "\"The dextrose lets the insulin drip be stopped now without the glucose rebounding upward.\"",
+          "\"The dextrose works directly to neutralize the acid that built up while insulin was lacking.\"",
+          "\"The dextrose prevents low glucose so insulin can keep running until the acidosis clears.\"",
+          "\"The dextrose raises the glucose back toward 300 to protect the brain from swelling.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Stopping insulin now would let ketone production restart while the client is still acidotic. Dextrose is added so insulin can continue, not so it can stop.",
+          "Dextrose has no direct buffering effect. The acidosis clears because insulin stops ketone production; dextrose just makes that safe.",
+          "CJMM — Recognize cues: glucose has fallen below 250 mg/dL, but the pH of 7.22, HCO₃ of 13, and β-hydroxybutyrate of 3.9 show ongoing ketoacidosis. Analyze cues: glucose corrects faster than ketosis, and insulin is what stops ketone production. Generate solutions: keep insulin running while preventing hypoglycemia. Take action: the guide says to add dextrose as glucose falls below 250 so insulin can continue until metabolic resolution. Evaluate outcomes: follow serial pH, bicarbonate, and ketones, not glucose alone.",
+          "The aim is to avoid hypoglycemia and rapid osmotic shifts while insulin continues, not to push glucose back up to 300 mg/dL. This misstates the purpose."
+        ]
+      },
+      {
+        "stem": "A client is being treated for DKA. Which set of results best indicates that the ketoacidosis has resolved and planning for transition to subcutaneous insulin can begin?",
+        "options": [
+          "pH 7.35, HCO₃ 20 mmol/L, β-hydroxybutyrate 0.4 mmol/L, glucose 188 mg/dL",
+          "Glucose 162 mg/dL, pH 7.24, HCO₃ 14 mmol/L, β-hydroxybutyrate 2.8 mmol/L",
+          "Glucose 148 mg/dL, potassium 4.1 mEq/L, urine output 70 mL/hr, pH 7.27",
+          "Glucose 240 mg/dL, pH 7.29, HCO₃ 17 mmol/L, β-hydroxybutyrate 3.2 mmol/L"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: resolution is judged by the acid–base markers, not by glucose. This set shows a pH above 7.3, a bicarbonate of 20, and a β-hydroxybutyrate well below 3 (0.4 mmol/L), so it no longer meets any DKA criterion. Analyze cues: the guide continues insulin until metabolic resolution, then overlaps basal insulin before stopping the drip. Take action: the nurse can now anticipate the transition plan.",
+          "The glucose is lower, but a pH of 7.24 and an HCO₃ of 14 mean the client is still acidotic. Normal glucose does not equal resolution.",
+          "A pH of 7.27 is still below 7.3, so the acidosis has not resolved. Good potassium and urine output are favorable but do not show metabolic resolution.",
+          "A β-hydroxybutyrate of 3.2 (≥3), an HCO₃ of 17 (<18), and a pH of 7.29 (<7.3) all still meet DKA criteria. Insulin must continue."
+        ]
+      },
+      {
+        "stem": "A client whose DKA has resolved is now eating. Prescriptions read: \"Discontinue insulin infusion at 1400. Give insulin glargine 18 units subcutaneously at 1400.\" It is now 1130. What should the nurse do?",
+        "options": [
+          "Stop the infusion and give the glargine together at 1400, as prescribed",
+          "Stop the infusion now, since the client is eating, and give the glargine at 1400",
+          "Give the glargine at 1400 and continue the infusion until the next morning's labs",
+          "Clarify the timing so the glargine is given 1–2 hours before the infusion stops"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Giving both at the same time creates the very gap in insulin coverage that the overlap is meant to prevent. The order should be clarified, not carried out as written.",
+          "Stopping the drip early with no basal insulin on board leaves the client without insulin for hours. Eating does not replace the need for insulin coverage.",
+          "Continuing both overnight without a plan risks hypoglycemia and keeps the client on an infusion longer than needed. The fix is the correct 1–2 hour overlap.",
+          "CJMM — Recognize cues: the order stops the IV insulin at the same moment the basal insulin is given. Analyze cues: IV regular insulin stops acting within minutes, while subcutaneous basal insulin takes time to begin working, which leaves a gap with no insulin. Prioritize hypotheses: rebound hyperglycemia and a return of ketoacidosis. Take action: clarify the order so the prescribed basal insulin is given 1–2 hours before the infusion stops, as the guide directs."
+        ]
+      },
+      {
+        "stem": "A client with severe DKA is receiving an IV regular insulin infusion and potassium replacement per protocol. Which actions should the nurse include in the plan of care? Select all that apply.",
+        "options": [
+          "Check capillary blood glucose every hour",
+          "Maintain continuous ECG monitoring",
+          "Track serial electrolytes, pH, and ketones",
+          "Give IV sodium bicarbonate with each fluid bag",
+          "Stop the insulin infusion once glucose is below 250 mg/dL",
+          "Monitor strict intake and output and mental status"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explanations": [
+          "Correct—hourly glucose per the course protocol guides insulin titration and the switch to dextrose-containing fluid.",
+          "Correct—potassium shifts with insulin can cause lethal dysrhythmias, so the ECG is watched continuously.",
+          "Correct—serial potassium, pH, bicarbonate, and ketones show whether the acidosis is resolving and guide potassium replacement.",
+          "Incorrect—bicarbonate is not routine in DKA; fluids and insulin correct the acidosis.",
+          "Incorrect—glucose below 250 mg/dL is the cue to add dextrose, not to stop insulin. The infusion continues until the ketoacidosis resolves.",
+          "Correct—urine output tracks perfusion and fluid response, and changes in mentation can signal an osmotic shift or worsening illness."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 72-year-old client with HHS and a history of heart failure has received 2 L of isotonic saline. The nurse now finds new bibasilar crackles, RR 28/min, and SpO₂ 89% on room air; glucose is 610 mg/dL. Which action should the nurse take?",
+        "options": [
+          "Continue the fluid boluses, since profound dehydration is the main threat in HHS",
+          "Slow the infusion, raise the head of the bed, and notify the provider promptly",
+          "Increase the insulin infusion so glucose falls faster and less fluid is needed",
+          "Switch the fluid to 0.45% saline at the same rate, since glucose is still high"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Dehydration is the main problem in HHS, but continuing boluses despite new crackles and hypoxemia ignores a second cue that makes more fluid unsafe.",
+          "CJMM — Recognize cues: new crackles, tachypnea, and hypoxemia after 2 L of fluid in a client with heart failure. Analyze cues: these point to fluid overload and pulmonary edema. Prioritize hypotheses: the respiratory compromise is now the immediate threat, even though the client is still hyperglycemic. Take action: the guide says to reassess lungs, perfusion, and urine output during fluid replacement, especially with heart or kidney disease; slow the infusion, position for breathing, and notify the provider so the fluid plan can be individualized.",
+          "Lowering glucose quickly risks a rapid osmotic shift, which the guide says to avoid, and it does nothing for the pulmonary edema. Insulin rates are not the nurse's to change.",
+          "Changing the fluid type at the same volume does not reduce the fluid load. This addresses fluid composition when the problem is the amount of fluid."
+        ]
+      },
+      {
+        "stem": "An 80-kg client with HHS has a glucose of 860 mg/dL, pH 7.36, β-hydroxybutyrate 0.7 mmol/L, and potassium 4.4 mEq/L, and fluid resuscitation is under way. The nurse is verifying the IV regular insulin order. Which initial infusion rate is consistent with typical dosing for this client?",
+        "options": [
+          "2 units/hr",
+          "4 units/hr",
+          "8 units/hr",
+          "16 units/hr"
+        ],
+        "answer": 1,
+        "explanations": [
+          "2 units/hr is 0.025 units/kg/hr, half of the typical HHS rate. It would correct the hyperglycemia more slowly than intended.",
+          "CJMM — Recognize cues: HHS with a normal pH and no significant ketosis, potassium above 3.5, and fluids already started. Analyze cues: the guide's typical initial rate is 0.05 units/kg/hr for HHS without acidosis, compared with 0.1 units/kg/hr for DKA or a mixed crisis. Take action: 0.05 units/kg/hr × 80 kg = 4 units/hr. Evaluate outcomes: monitor glucose hourly and avoid a rapid fall that could cause an osmotic shift.",
+          "8 units/hr is 0.1 units/kg/hr, the DKA or mixed-crisis rate. This client has no acidosis, so it is a calculation based on the wrong condition.",
+          "16 units/hr is 0.2 units/kg/hr, four times the HHS rate. It would risk a rapid osmotic shift and hypoglycemia."
+        ]
+      },
+      {
+        "stem": "Six hours after pituitary tumor resection, a client's urine output has been 450 mL/hr for 2 consecutive hours, and the client keeps asking for water. Serum sodium is 149 mEq/L, and urine specific gravity is 1.003. Which conclusion and action are most appropriate?",
+        "options": [
+          "Expected diuresis of intraoperative fluids; continue hourly intake and output",
+          "Possible SIADH; begin a fluid restriction and recheck the serum sodium",
+          "Osmotic diuresis from hyperglycemia; obtain a capillary glucose and recheck",
+          "Likely diabetes insipidus; report promptly and anticipate fluid replacement"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Postoperative diuresis does not raise the sodium. A rising sodium with dilute urine shows free-water loss, not removal of excess fluid.",
+          "SIADH causes low sodium and concentrated urine, the opposite of this picture. A fluid restriction here would worsen dehydration and the high sodium.",
+          "Glucose in the urine raises the specific gravity, so osmotic diuresis would not give a reading of 1.003. Checking glucose delays reporting the likely DI.",
+          "CJMM — Recognize cues: a new output of 450 mL/hr, thirst, sodium rising to 149, and very dilute urine (specific gravity 1.003) after pituitary surgery. Analyze cues: large volumes of dilute urine with rising sodium mean ADH effect is lacking. Prioritize hypotheses: central DI, which the guide names as the cause of new high output with thirst after pituitary surgery. Take action: report promptly, keep strict I&O, weight, and sodium checks, and anticipate prescribed fluids and desmopressin."
+        ]
+      },
+      {
+        "stem": "A client with pneumonia has a new headache and confusion. Labs: serum sodium 123 mEq/L, serum osmolality 258 mOsm/kg, urine osmolality 510 mOsm/kg. There is no peripheral edema, and BP is 128/76 mm Hg. Which prescription should the nurse anticipate?",
+        "options": [
+          "Fluid restriction with serial sodium levels and seizure precautions",
+          "Desmopressin to concentrate the urine and correct the low sodium",
+          "Continuous 0.45% saline at 125 mL/hr to restore circulating volume",
+          "Dextrose 5% in water at 100 mL/hr to treat the dehydration"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: low sodium, low serum osmolality, concentrated urine, no edema, and new neurologic symptoms. Analyze cues: concentrated urine while the blood is dilute means excess ADH effect, which is SIADH. Prioritize hypotheses: dilutional hyponatremia that can progress from headache and confusion to seizures. Take action: the guide's priorities are prescribed fluid restriction, neuro and seizure precautions, and serial sodium and I&O. Evaluate outcomes: the sodium should rise gradually, not rapidly.",
+          "Desmopressin is an ADH analog and treats DI. In SIADH it would add more water retention and lower the sodium further.",
+          "Hypotonic saline adds free water to a client who is already retaining it. This misreads the cue: the client is not volume depleted, and the sodium would fall further.",
+          "D5W is effectively free water once the glucose is used. It would worsen the dilutional hyponatremia and raise the seizure risk."
+        ]
+      },
+      {
+        "stem": "A client with suspected DI is undergoing a supervised water-deprivation test. Baseline: weight 70 kg, BP 118/74 mm Hg. After 6 hours: weight 67.2 kg, BP 94/60 mm Hg, HR 122/min, the client is restless, the urine remains dilute, and serum sodium is 151 mEq/L. Which action should the nurse take?",
+        "options": [
+          "Continue the test, since persistently dilute urine is needed to confirm the diagnosis",
+          "Allow small sips of water to ease thirst and continue the test for 2 more hours",
+          "Stop the test and notify the provider of the hemodynamic and sodium changes",
+          "Recheck the vital signs in 1 hour, since some tachycardia is expected during the test"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The persistently dilute urine already answers the test's question. Continuing despite hypotension and a rising sodium puts the result ahead of safety.",
+          "Giving water partway through ruins the test, and continuing for 2 more hours ignores the hemodynamic decline. This tries to split the difference instead of acting on the cues.",
+          "CJMM — Recognize cues: a 2.8-kg (4%) weight loss, BP down to 94/60, HR 122, restlessness, and sodium 151 while urine stays dilute. Analyze cues: the client cannot concentrate urine and is becoming dangerously dehydrated and hypernatremic. Prioritize hypotheses: hypovolemia with worsening hypernatremia, which is why the guide says water-deprivation testing requires supervision. Take action: stop the test and notify the provider. Evaluate outcomes: reassess BP, HR, sodium, and mental status once fluids are given as prescribed.",
+          "Waiting an hour treats the tachycardia as expected and misses the cluster of hypotension, weight loss, and hypernatremia that shows the client is no longer tolerating the test."
+        ]
+      },
+      {
+        "stem": "The nurse on an endocrine unit receives report on four clients. Which client should the nurse attend to first?",
+        "options": [
+          "A client with SIADH, sodium 128 mEq/L, who is upset about a 1,000 mL/day fluid restriction",
+          "A client with SIADH, sodium 116 mEq/L, who is having a generalized tonic-clonic seizure",
+          "A client with central DI on desmopressin, sodium 141 mEq/L, who is asking for water",
+          "A client 1 day after transsphenoidal surgery with a 4/10 headache and nasal packing in place"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Frustration with a fluid restriction needs support and teaching, and a sodium of 128 needs monitoring, but neither is an emergency.",
+          "CJMM — Recognize cues: a sodium of 116 mEq/L with an active generalized seizure. Analyze cues: severe dilutional hyponatremia has progressed to its most dangerous neurologic stage. Prioritize hypotheses: airway compromise and ongoing seizure activity are immediate threats; the guide names severe hyponatremia with seizure as an emergency-response finding. Take action: protect the airway and keep the client safe, call for emergency help, and anticipate carefully monitored 3% saline.",
+          "A normal sodium on desmopressin with thirst is stable. Offering fluids as ordered can wait for the seizing client to be managed.",
+          "A moderate headache with packing in place is expected on day 1 after transsphenoidal surgery. It needs assessment, but not ahead of an active seizure."
+        ]
+      },
+      {
+        "stem": "A client with SIADH had a seizure and is receiving 3% saline. Serum sodium was 114 mEq/L at 0600 and is 126 mEq/L at 1800. The client is now alert and seizure-free, and the 3% saline is still infusing. Which action should the nurse take?",
+        "options": [
+          "Continue the infusion, since the sodium is still below the normal range of 135 mEq/L",
+          "Document the improvement and reduce sodium checks to once daily",
+          "Tighten the fluid restriction further so that the sodium keeps rising",
+          "Notify the provider promptly that the sodium is correcting too rapidly"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The goal is not to reach 135 quickly. The seizure has stopped, and pushing the sodium up faster increases the risk of osmotic demyelination.",
+          "Fewer checks during a rapid rise is the opposite of what is needed. The guide calls for serial sodium levels, most of all while 3% saline is running.",
+          "Restricting fluid even more would speed the rise further. The cue that matters is that the sodium is already climbing too fast.",
+          "CJMM — Recognize cues: a 12 mEq/L rise in 12 hours while hypertonic saline is still running, now that the seizure has stopped. Analyze cues: the guide warns to avoid overly rapid sodium correction because it can cause osmotic demyelination; this rate already exceeds usual daily limits. Prioritize hypotheses: iatrogenic overcorrection is now the main risk. Take action: notify the provider promptly so the 3% saline can be stopped or adjusted. Evaluate outcomes: continue serial sodium levels and neurologic checks."
+        ]
+      },
+      {
+        "stem": "A client with central DI started desmopressin 2 days ago. Urine output has fallen from 350 mL/hr to 60 mL/hr. Today the client reports a headache and mild nausea; weight is up 2.1 kg since yesterday, and serum sodium is 129 mEq/L. Which conclusion is most accurate?",
+        "options": [
+          "The client has excess desmopressin effect with water retention and hyponatremia",
+          "The drug is working well, because the urine output is back in the normal range",
+          "The client has developed SIADH from the pituitary disease and needs 3% saline",
+          "The headache and nausea are expected side effects that will fade over time"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a 2.1-kg overnight weight gain, sodium 129, and headache with nausea, even though urine output looks normal. Analyze cues: desmopressin acts like ADH, so too much causes water retention and dilutional hyponatremia. Prioritize hypotheses: excess desmopressin effect. Take action: hold the next dose and notify the provider, as prescribed. Evaluate outcomes: the guide says to judge treatment response by sodium, weight, and symptoms, not urine output alone.",
+          "This judges the drug by urine output alone, which the guide warns against. The weight gain and falling sodium show the effect has overshot.",
+          "The cause here is the ADH-like drug being given, not a new SIADH. Starting 3% saline is not the first step when the likely fix is adjusting the desmopressin.",
+          "Headache and nausea with a sodium of 129 are early signs of hyponatremia, not harmless side effects. Waiting risks progression to confusion and seizures."
+        ]
+      },
+      {
+        "stem": "A client with untreated Graves disease develops pneumonia. T 40.3°C (104.5°F), HR 162/min in atrial fibrillation, BP 96/58 mm Hg, and the client is agitated and disoriented. Which action should the nurse take first?",
+        "options": [
+          "Give the prescribed oral potassium iodide solution to block hormone release",
+          "Obtain TSH and free T4 levels so treatment can be matched to the results",
+          "Assess airway and hemodynamics, start cooling, and begin continuous ECG",
+          "Give the prescribed propranolol now to slow the rapid ventricular rate"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Iodine is given at least 1 hour after the thionamide, not first. Giving it now is the wrong sequence.",
+          "Storm is a clinical emergency, and treatment does not wait for lab results. Sending labs is fine, but delaying stabilization is not.",
+          "CJMM — Recognize cues: high fever, a rapid irregular rhythm, borderline BP, and delirium in a client with hyperthyroidism and an infection. Analyze cues: this is thyroid storm, an emergency. Prioritize hypotheses: cardiovascular collapse and hyperthermia are the immediate threats. Take action: the guide's emergency order starts with ABCs, cooling, fluids, and ECG, followed by the prescribed antithyroid drug, beta-blockade with hemodynamic assessment, and a glucocorticoid, while the trigger (pneumonia) is treated.",
+          "Beta-blockade is part of storm care, but the guide pairs it with hemodynamic assessment. With a BP of 96/58 and possible heart failure, the assessment comes first."
+        ]
+      },
+      {
+        "stem": "At 0900 the nurse receives these prescriptions for a client in thyroid storm. Which prescription should the nurse clarify?",
+        "options": [
+          "Propylthiouracil by nasogastric tube at 0900, first dose",
+          "Potassium iodide solution at 0900, with the thionamide",
+          "IV hydrocortisone at 0900 as the prescribed glucocorticoid",
+          "Cooling blanket and continuous ECG monitoring"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A thionamide (antithyroid drug) is a core storm therapy and is given first. The timing is correct.",
+          "CJMM — Recognize cues: iodine is scheduled at the same time as the thionamide. Analyze cues: the guide says to give iodine at least 1 hour AFTER the thionamide, so that hormone synthesis is blocked before iodine is given. Take action: clarify the timing so the iodine is given at 1000 or later. Evaluate outcomes: follow heart rate, temperature, and mental status as the storm treatment takes effect.",
+          "A glucocorticoid is part of the guide's storm treatment. Nothing about this order needs clarifying.",
+          "Cooling and ECG monitoring are first-line supportive measures in storm. These orders are appropriate."
+        ]
+      },
+      {
+        "stem": "Four months after pituitary surgery, a client reports fatigue, cold intolerance, and constipation. HR is 54/min. Labs: TSH 1.1 mIU/L (reference 0.4–4.0), free T4 low. Levothyroxine is prescribed. Which conclusion and teaching are most appropriate?",
+        "options": [
+          "The normal TSH rules out hypothyroidism; teach the client to report these symptoms to the surgeon",
+          "Primary hypothyroidism is likely; teach the client to take levothyroxine with breakfast",
+          "Subclinical disease is likely; teach the client to take levothyroxine on days with symptoms",
+          "Central hypothyroidism is likely; teach to take levothyroxine on an empty stomach with lab follow-up"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A normal TSH does not rule out central disease. Anchoring on TSH alone misses a low free T4.",
+          "Primary hypothyroidism shows a HIGH TSH. Taking levothyroxine with food also goes against the empty-stomach teaching.",
+          "The free T4 is low and the client has symptoms, so this is not subclinical. Levothyroxine is taken daily, not only when symptoms appear.",
+          "CJMM — Recognize cues: hypothyroid symptoms and bradycardia with a low free T4 but a normal TSH after pituitary surgery. Analyze cues: the guide notes that central (pituitary) disease may show a low or normal TSH with a low free T4, because the pituitary cannot respond. Prioritize hypotheses: central hypothyroidism. Take action: teach routine levothyroxine on an empty stomach with ongoing lab monitoring."
+        ]
+      },
+      {
+        "stem": "A client with long-standing hypothyroidism who stopped taking levothyroxine months ago is admitted lethargic and hard to arouse. T 34.6°C (94.3°F), HR 46/min, BP 84/50 mm Hg, RR 8/min and shallow; ABG pH 7.24, PaCO₂ 66 mm Hg. Which action is the nurse's priority?",
+        "options": [
+          "Prepare to support ventilation and secure the airway",
+          "Give the prescribed IV levothyroxine and glucocorticoid",
+          "Apply warm blankets and recheck the core temperature",
+          "Start an isotonic fluid bolus for the low blood pressure"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: RR 8 and shallow, PaCO₂ 66 with a pH of 7.24, decreased consciousness, hypothermia, bradycardia, and hypotension. Analyze cues: this is myxedema crisis with hypoventilation causing respiratory acidosis. Prioritize hypotheses: respiratory failure is the most immediate threat to life. Take action: the guide says to prioritize ventilation, ECG, and supportive care, then IV thyroid hormone and glucocorticoid per orders.",
+          "IV thyroid hormone and a glucocorticoid are the definitive treatment, but they act over hours. They come after the airway and ventilation are supported.",
+          "Warming is supportive care, but hypothermia is less immediately life-threatening than hypoventilation with a PaCO₂ of 66.",
+          "Hypotension needs attention, but it is circulation. The ABC order puts the failing ventilation first."
+        ]
+      },
+      {
+        "stem": "The nurse is caring for four clients after total thyroidectomy. Which client should the nurse assess first?",
+        "options": [
+          "A client reporting tingling of the fingertips 24 hours after surgery",
+          "A client with incision pain rated 5/10 who is asking for an analgesic",
+          "A client with new noisy, high-pitched breathing and a tight-feeling dressing",
+          "A client whose voice is mildly hoarse and who is breathing comfortably"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Fingertip tingling suggests hypocalcemia and needs prompt follow-up, but it is not yet airway compromise. It is the second priority.",
+          "Moderate incision pain is expected after surgery and can be treated after the airway emergency.",
+          "CJMM — Recognize cues: new noisy, high-pitched breathing (stridor) and a tight-feeling dressing, which suggests neck swelling or bleeding. Analyze cues: a hematoma or edema is compressing the airway. Prioritize hypotheses: airway compromise is urgent; the guide names post-thyroidectomy stridor as an airway emergency. Take action: assess at once, call for emergency help, and prepare for airway support while notifying the surgeon.",
+          "New voice changes should be reported, but a client who is breathing comfortably is more stable than one with stridor."
+        ]
+      },
+      {
+        "stem": "On the evening after a total thyroidectomy, a client reports numbness and tingling around the mouth and in the fingers. Which actions should the nurse take? Select all that apply.",
+        "options": [
+          "Assess for Chvostek and Trousseau signs",
+          "Reassure the client that tingling is expected and recheck in 4 hours",
+          "Notify the provider of the findings",
+          "Give prescribed IV potassium chloride",
+          "Prepare the prescribed IV calcium",
+          "Have the client breathe into a paper bag to ease the tingling"
+        ],
+        "answer": [
+          0,
+          2,
+          4
+        ],
+        "explanations": [
+          "Correct—Chvostek and Trousseau signs confirm the neuromuscular irritability of hypocalcemia.",
+          "Incorrect—this treats an early warning sign as normal. Hypocalcemia can progress to tetany, and a 4-hour delay is unsafe.",
+          "Correct—the guide says to notify the provider when tingling or tetany suggests hypocalcemia.",
+          "Incorrect—the problem is calcium, not potassium. This misreads the cue.",
+          "Correct—IV calcium is the prescribed treatment for symptomatic hypocalcemia, so the nurse has it ready.",
+          "Incorrect—rebreathing treats tingling from hyperventilation. It misreads the cue and delays calcium replacement."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client with hyperthyroidism is starting an antithyroid medication. Which statement by the client indicates the need for further teaching?",
+        "options": [
+          "\"I'm going to cut back on my coffee and energy drinks for now.\"",
+          "\"I'll eat regular, high-calorie meals, since I've been losing weight.\"",
+          "\"I'll keep my lab appointments so my thyroid levels can be checked.\"",
+          "\"If I get pregnant, radioactive iodine will still be my backup option.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Avoiding excess caffeine is part of hyperthyroidism care, because caffeine worsens tachycardia and tremor. This shows understanding.",
+          "Hypermetabolism causes weight loss, and the guide includes adequate nutrition in hyperthyroidism care. This is correct.",
+          "Ongoing lab monitoring shows whether the antithyroid therapy is working and guides dose changes. This is correct.",
+          "CJMM — Evaluate outcomes: the guide states that radioactive iodine is contraindicated in pregnancy, so this client misunderstands a safety limit on a future treatment option. Take action: correct this, and advise the client to tell the provider about pregnancy or plans for pregnancy so that treatment choices can be reviewed."
+        ]
+      },
+      {
+        "stem": "A client who took prednisone 20 mg daily for 6 months stopped it abruptly 4 days ago. The client is vomiting and confused; BP 74/40 mm Hg, HR 126/min, glucose 58 mg/dL, sodium 129 mEq/L. A random cortisol level has been drawn. Which action should the nurse anticipate first?",
+        "options": [
+          "Hold treatment until the cortisol result confirms adrenal insufficiency",
+          "Give IV hydrocortisone and isotonic saline, with dextrose for the low glucose",
+          "Give 15 g of oral glucose and restart the usual prednisone dose by mouth",
+          "Start a vasopressor infusion as the first step to restore blood pressure"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The guide is explicit that hydrocortisone is not delayed for testing. Waiting for the cortisol result in shock is unsafe.",
+          "CJMM — Recognize cues: shock, vomiting, confusion, hypoglycemia, and hyponatremia after abrupt withdrawal of long-term steroids. Analyze cues: the client's own adrenal response is suppressed, which causes adrenal crisis. Prioritize hypotheses: the guide names shock after stopping steroids as a suspected adrenal crisis. Take action: do not delay emergency hydrocortisone for testing; give IV isotonic saline, dextrose for hypoglycemia, and ECG and electrolyte monitoring. Evaluate outcomes: BP, glucose, sodium, and mental status.",
+          "A vomiting, confused client cannot take oral glucose or tablets safely, and oral prednisone would not act fast enough in shock.",
+          "Vasopressors do little while cortisol is missing and volume is depleted. Hydrocortisone and saline treat the cause and come first."
+        ]
+      },
+      {
+        "stem": "A client reports months of fatigue and weight loss. Assessment shows bronze pigmentation of the skin; BP 92/58 mm Hg, sodium 128 mEq/L, potassium 6.0 mEq/L, glucose 64 mg/dL. Which interpretation is most accurate?",
+        "options": [
+          "Secondary adrenal insufficiency, since low ACTH output has caused low cortisol",
+          "Cushing syndrome from an adrenal tumor, since cortisol excess raises potassium",
+          "Primary adrenal insufficiency, since cortisol and aldosterone are both deficient",
+          "SIADH, since dilutional hyponatremia with low glucose fits excess ADH effect"
+        ],
+        "answer": 2,
+        "explanations": [
+          "In secondary insufficiency, aldosterone is usually preserved, so hyperkalemia and bronzing are less typical. The high potassium and pigmentation point away from it.",
+          "Cushing syndrome is cortisol EXCESS, with hypertension and hyperglycemia, and potassium may fall. Every cue here points the opposite way.",
+          "CJMM — Recognize cues: bronzing, hypotension, low sodium, high potassium, and low glucose. Analyze cues: high potassium and low sodium point to aldosterone loss, low glucose and hypotension to cortisol loss, and bronzing to the high ACTH of primary disease. Prioritize hypotheses: primary adrenal insufficiency (Addison disease). Generate solutions: hormone replacement, ECG and electrolyte monitoring, and teaching to prevent crisis.",
+          "SIADH does not cause hyperkalemia, hypoglycemia, or bronzing. This explains only the low sodium."
+        ]
+      },
+      {
+        "stem": "A client with primary adrenal insufficiency is being discharged on daily hydrocortisone and fludrocortisone. Which instructions should the nurse include? Select all that apply.",
+        "options": [
+          "Skip your doses on days when vomiting keeps you from eating",
+          "Follow your stress-dose plan when you have a fever or illness",
+          "Wear a medical alert bracelet or carry an emergency ID card",
+          "Take the medicine only on days when you feel weak or dizzy",
+          "Learn how to give your emergency hydrocortisone injection",
+          "Stop the hydrocortisone once your energy and weight are back to normal"
+        ],
+        "answer": [
+          1,
+          2,
+          4
+        ],
+        "explanations": [
+          "Incorrect—vomiting means oral doses will not be absorbed, which is a crisis risk. The client uses the emergency injection and seeks care rather than skipping doses.",
+          "Correct—illness raises the body's cortisol needs, and a stress-dose plan prevents adrenal crisis.",
+          "Correct—a medical alert ID tells emergency staff that the client needs steroids if they cannot speak for themselves.",
+          "Incorrect—replacement is daily and ongoing. Taking it only when symptoms appear lets cortisol levels fall too low.",
+          "Correct—the guide includes emergency injection teaching for when oral doses fail or a crisis begins.",
+          "Incorrect—feeling well means the replacement is working. Stopping it can cause adrenal crisis."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client has developed Cushing syndrome from long-term prednisone for an autoimmune disorder, and the provider plans a gradual taper. Which statement by the client indicates the need for further teaching?",
+        "options": [
+          "\"I'll check my blood sugar more often, since steroids can raise it.\"",
+          "\"I'll use a night-light and remove loose rugs so I don't fall.\"",
+          "\"Once my face looks less round, I can just stop the prednisone.\"",
+          "\"I'll report a fever or a sore that is slow to heal right away.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Hyperglycemia is a hallmark of cortisol excess, and the guide includes glucose monitoring. This is correct.",
+          "Weakness and fragile bones raise the risk of falls and fractures, so bone safety is part of Cushing care. This is correct.",
+          "CJMM — Evaluate outcomes: the guide says prescribed steroids are tapered and never stopped abruptly. Analyze cues: long-term steroids suppress the client's own adrenal response, so stopping suddenly can cause adrenal crisis. Take action: reteach that the taper follows the provider's schedule, regardless of how the client looks.",
+          "Infection risk and poor healing are expected with cortisol excess, and reporting them early is appropriate."
+        ]
+      },
+      {
+        "stem": "A client with suspected pheochromocytoma has BP 198/112 mm Hg, HR 118/min, a pounding headache, and diaphoresis. Which action by a nursing student requires the nurse to intervene?",
+        "options": [
+          "Performing deep palpation of the abdomen during the assessment",
+          "Dimming the lights and limiting visitors to reduce stimulation",
+          "Checking the BP and cardiac rhythm at frequent intervals",
+          "Asking about chest pain, vision changes, or one-sided weakness"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: severe hypertension, tachycardia, headache, and sweating from a catecholamine-secreting tumor. Analyze cues: pressure on the tumor can release a surge of catecholamines. Prioritize hypotheses: a hypertensive crisis leading to stroke or MI. Take action: the guide says do NOT deeply palpate the abdomen, so the nurse stops the student.",
+          "Reducing stimulation is part of the guide's priority care for pheochromocytoma. This is appropriate.",
+          "BP and ECG monitoring are named priorities, given the risk of dysrhythmia and hypertensive crisis. This is appropriate.",
+          "Screening for chest pain and stroke symptoms targets the guide's named complications (stroke and MI). This is appropriate."
+        ]
+      },
+      {
+        "stem": "A client with pheochromocytoma is scheduled for adrenalectomy. Which prescription should the nurse question?",
+        "options": [
+          "Continuous BP and ECG monitoring throughout the preoperative period",
+          "Frequent capillary glucose checks during the first postoperative day",
+          "Close BP monitoring for hypotension after the tumor is removed",
+          "Start propranolol today; add an alpha-blocker later if BP stays high"
+        ],
+        "answer": 3,
+        "explanations": [
+          "BP and ECG monitoring are named priorities for pheochromocytoma. This is appropriate.",
+          "Postoperative hypoglycemia is a named risk after the catecholamine source is removed, so frequent glucose checks are appropriate.",
+          "Postoperative hypotension is expected once the catecholamine excess stops, and the guide lists it for monitoring. This is appropriate.",
+          "CJMM — Recognize cues: a beta-blocker is ordered before any alpha-blockade. Analyze cues: catecholamines act on both receptor types; blocking beta-mediated vasodilation first leaves alpha vasoconstriction unopposed, which can sharply worsen hypertension. Take action: the guide states alpha-blockade comes BEFORE beta-blockade, so the nurse questions this order. Evaluate outcomes: BP control before surgery."
+        ]
+      },
+      {
+        "stem": "A client is 1 day post transsphenoidal pituitary surgery. Which actions should the nurse include in the plan of care? Select all that apply.",
+        "options": [
+          "Keep the head of the bed elevated as prescribed",
+          "Teach the client to blow the nose gently to clear crusted drainage",
+          "Report persistent clear drainage from the nose",
+          "Teach the client to sneeze with the mouth open",
+          "Wait for a positive halo sign before reporting nasal drainage",
+          "Monitor intake and output and the serum sodium"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—elevating the head of the bed per orders is part of routine post-op care.",
+          "Incorrect—any nose blowing raises pressure at the surgical site and can cause or worsen a CSF leak. It is avoided.",
+          "Correct—clear nasal drainage may be a CSF leak and is reported.",
+          "Correct—sneezing with the mouth open lowers the pressure on the operative site.",
+          "Incorrect—the guide states the halo sign alone is not diagnostic. Waiting for it delays reporting a possible leak.",
+          "Correct—pituitary surgery can cause DI and later SIADH, so I&O and sodium are tracked."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client with type 1 diabetes is reviewing a sick-day plan before discharge. Which statement indicates the need for further teaching?",
+        "options": [
+          "\"If I can't eat, I'll skip my long-acting insulin until I'm better.\"",
+          "\"I'll check my glucose and ketones more often while I'm sick.\"",
+          "\"I'll call for help if I keep vomiting or my ketones stay up.\"",
+          "\"I'll keep sipping fluids and follow my individualized plan.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the guide states do not omit basal insulin in type 1 diabetes. Analyze cues: illness raises insulin needs, and a client with type 1 diabetes without basal insulin is at high risk for DKA even when not eating. Take action: reteach that basal insulin continues and that the individualized plan guides any dose changes.",
+          "More frequent glucose and ketone checks are in the guide's sick-day plan. This is correct.",
+          "Persistent vomiting or ketones means seeking care, as the guide states. This is correct.",
+          "Following the individualized plan is the guide's first sick-day principle, and fluids help prevent dehydration. This is correct."
+        ]
+      },
+      {
+        "stem": "A client with type 2 diabetes and peripheral neuropathy is preparing for discharge. Which statement indicates the need for further teaching?",
+        "options": [
+          "\"I'll look at the tops and bottoms of my feet every day.\"",
+          "\"I'll soak my feet in hot water each night to help circulation.\"",
+          "\"I'll keep up with my yearly eye exam and kidney screening.\"",
+          "\"I'll wear shoes or slippers, even when I'm inside the house.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Daily foot inspection is in the guide's prevention teaching. This is correct.",
+          "CJMM — Evaluate outcomes: the guide says to avoid hot soaking and to test water temperature safely. Analyze cues: with neuropathy, the client may not feel a burn, and soaking damages the skin and raises the risk of infection. Take action: reteach daily inspection, testing water temperature safely, and reporting any wound.",
+          "Eye exams and kidney screening are in the guide's prevention plan. This is correct.",
+          "Avoiding barefoot walking prevents unnoticed injury and is in the guide. This is correct."
+        ]
+      },
+      {
+        "stem": "A client using evening intermediate-acting insulin has had fasting glucose readings of 190–220 mg/dL every morning for a week. The provider is considering a change to the evening dose. Which action should the nurse take first?",
+        "options": [
+          "Review the overnight glucose or CGM data for lows before the dose is changed",
+          "Recommend raising the evening dose, since the fasting values are consistently high",
+          "Explain that this is Somogyi rebound, so the evening dose should be lowered",
+          "Explain that this is dawn phenomenon, so a bedtime snack should be added"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: repeated high fasting values, with no overnight data. Analyze cues: the guide says to review overnight glucose or CGM before changing insulin. Dawn phenomenon occurs without preceding hypoglycemia, and Somogyi rebound is a proposed mechanism, not a diagnosis that can be made from the morning value alone. Prioritize hypotheses: the cause cannot be known without the overnight pattern. Take action: gather the overnight data first.",
+          "Raising the dose without overnight data could worsen any unrecognized nighttime hypoglycemia. This acts before the cues are analyzed.",
+          "The guide says Somogyi rebound cannot be diagnosed from morning glucose alone. Lowering the dose now is a premature conclusion.",
+          "Calling it dawn phenomenon also needs overnight data showing no preceding low, and a bedtime snack would raise the morning glucose further."
+        ]
+      }
+    ],
+    "acutefin-fractures": [
+      {
+        "stem": "A 34-year-old client arrives in the ED after falling onto an outstretched hand. The right wrist is swollen, bruised and visibly angulated, and the client rates pain 8/10. The provider has ordered a splint, X-ray and IV morphine. Which action should the nurse take before the splint is applied?",
+        "options": [
+          "Gently move the wrist through a short arc to confirm crepitus and guide the splint position",
+          "Assess and document neurovascular status in both hands and wrists for comparison",
+          "Apply the splint first, then complete a full neurovascular assessment once the pain is lower",
+          "Send the client for the X-ray so the fracture type is known before any further assessment"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Unsafe given the cue: provoking crepitus or forcing movement can cause further soft-tissue, vessel or nerve injury. The fracture is already evident; confirmation comes from imaging, not manipulation.",
+          "CJMM — Recognize cues: angulation, swelling, bruising and loss of function point to a fracture that is about to be immobilized. Analyze cues: neurovascular status is judged by trend and by comparison with the other limb, so a documented pre-splint baseline is what makes every later check meaningful. Generate solutions/Take action: assess pain, color/temperature, capillary refill, distal pulses, sensation and movement in BOTH wrists and hands and document them before immobilization, then recheck after. Evaluate outcomes: any post-splint change can now be recognized as new rather than pre-existing.",
+          "Right action, wrong order: assessing only after immobilization leaves no baseline, so the nurse cannot tell whether numbness or poor refill was present before or was caused by the splint.",
+          "Imaging is ordered and needed, but it does not replace the bedside neurovascular baseline, and delaying assessment until after transport risks missing a compromised limb."
+        ]
+      },
+      {
+        "stem": "A client struck by a car has a deformed lower leg. The X-ray shows a displaced tibial shaft fracture. Over the fracture site there is a 3-mm puncture wound with a slow ooze of dark blood; the surrounding skin is intact. Vital signs: BP 132/80 mm Hg, HR 96/min. Which conclusion should guide the nurse's plan?",
+        "options": [
+          "This is a closed fracture with a minor abrasion; clean the puncture and apply a dry bandage",
+          "This is a comminuted fracture; the bone fragments caused the puncture, so prepare for ORIF",
+          "This is an open fracture; apply a sterile dressing and anticipate antibiotics and tetanus prophylaxis",
+          "This is an avulsion fracture; the oozing reflects a fragment pulled away by a ligament"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Misreads the cue: the skin is not intact over the fracture. Labeling it closed would omit the prophylactic antibiotics and tetanus coverage that an open fracture needs.",
+          "Comminuted describes multiple fragments seen on imaging, which the X-ray did not report. The puncture tells the nurse the fracture is open, and the immediate infection-prevention steps come before surgical planning.",
+          "CJMM — Recognize cues: a skin break directly over the fracture site, however small. Analyze cues: an open fracture is defined by a wound that communicates with the fracture, not by the size of the wound or by visible bone, and it carries a high risk of deep infection. Prioritize hypotheses: treat this as an open fracture rather than a closed fracture with a minor abrasion. Generate solutions/Take action: cover with a sterile dressing, immobilize, give prescribed antibiotics and tetanus prophylaxis, and prepare for urgent orthopedic management.",
+          "An avulsion fracture is a fragment pulled off at a tendon or ligament attachment, not a shaft fracture with a skin wound. This misclassifies the injury and misses the infection risk."
+        ]
+      },
+      {
+        "stem": "A 66-year-old client with metastatic breast cancer to bone fractures the left femur while stepping off a curb. The client did not fall hard and has no other injuries. Which conclusion should most influence the nurse's care?",
+        "options": [
+          "A stress fracture from repetitive loading; teach the client to limit walking distance",
+          "An impacted fracture from the curb impact; anticipate rapid healing because fragments are wedged",
+          "A greenstick fracture because the force was low; the bone is bent rather than fully broken",
+          "A pathologic fracture in weakened bone; support the limbs and joints carefully during every move"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Stress fractures follow repetitive load on otherwise healthy bone. A single low-force step in a client with metastases does not fit, and walking limits would not address fragile bone elsewhere.",
+          "Impacted describes fragments driven together, an imaging finding not given here. It misses the key cue of disease-weakened bone and wrongly predicts easy healing.",
+          "Greenstick is an incomplete break or bend, which is typical of pliable bone, not metastatic adult bone. Low force here signals weak bone, not an incomplete break.",
+          "CJMM — Recognize cues: a femur fracture from minimal force in a client with bone metastases. Analyze cues: a fracture occurring in bone already weakened by disease is a pathologic fracture. Prioritize hypotheses: other weakened bones may also fracture with routine handling. Generate solutions/Take action: support limbs and joints during turning and transfers, move the client with adequate help, and prevent falls. Evaluate outcomes: the client is repositioned without new pain or deformity."
+        ]
+      },
+      {
+        "stem": "Four hours after a long-arm cast is applied for a forearm fracture, the nurse compares findings with the baseline. Baseline: pain 4/10, capillary refill 2 seconds, radial pulse 2+, no tingling. Now: pain 8/10 despite oxycodone 1 hour ago, capillary refill 4 seconds, radial pulse 2+, new tingling in the fingers. Which conclusion is most accurate?",
+        "options": [
+          "Perfusion is adequate because the radial pulse is unchanged at 2+",
+          "The findings are expected swelling; elevate the arm higher and recheck in 1 hour",
+          "The findings suggest early compartment syndrome and need immediate reporting",
+          "The pain is undertreated, so the client needs a stronger opioid before reassessment"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Anchors on one reassuring cue. Pulses often stay palpable in compartment syndrome until late, so a 2+ pulse cannot override the worsening pain, refill and sensation.",
+          "Treats a worsening trend as routine swelling. Waiting an hour delays care, and high elevation is the wrong position once compartment syndrome is suspected.",
+          "CJMM — Recognize cues: pain doubling despite analgesia, slower capillary refill, and new paresthesia when compared with the baseline. Analyze cues: the trend matters more than any single value, and a palpable pulse does NOT exclude compartment syndrome because pulselessness is a late sign. Prioritize hypotheses: escalating cast pain with tingling points to acute compartment syndrome. Take action: notify the surgeon immediately, keep the limb at heart level and relieve constriction per protocol.",
+          "Pain out of proportion that increases despite analgesia is itself a warning sign. Simply giving more opioid masks the cue and delays fasciotomy."
+        ]
+      },
+      {
+        "stem": "A client is 2 hours post open reduction and internal fixation of a tibial fracture. Which actions are appropriate for the nurse's neurovascular assessment? Select all that apply.",
+        "options": [
+          "Compare color, temperature and capillary refill of both feet",
+          "Use a Doppler if the dorsalis pedis pulse cannot be palpated",
+          "Ask the client to wiggle the toes and identify which toe is touched",
+          "Gently flex the knee and ankle to check the repair for crepitus",
+          "Document perfusion as adequate whenever the distal pulse is palpable",
+          "Ask the client to rate pain and compare it with the previous rating"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explanations": [
+          "Correct—comparing with the unaffected limb shows what is normal for this client and reveals subtle change.",
+          "Correct—a Doppler confirms flow when swelling or dressings make the pulse hard to feel.",
+          "Correct—movement and sensation test nerve function, and new numbness or weakness is an early warning.",
+          "Incorrect—provoking crepitus or forcing movement can damage the repair and soft tissue. Alignment is checked with imaging.",
+          "Incorrect—a palpable pulse does NOT exclude compartment syndrome. Pain trend, refill, sensation and movement must also be weighed.",
+          "Correct—pain that rises out of proportion or despite analgesia is the earliest clue to compartment syndrome."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client arrives after a motorcycle crash with an open femur fracture. Bone protrudes through the thigh wound, which is bleeding steadily. The client is talking in full sentences. BP 86/50 mm Hg, HR 132/min, RR 26/min, skin cool and pale. Which action should the nurse take first?",
+        "options": [
+          "Cover the exposed bone with a sterile dressing to reduce the risk of infection",
+          "Realign the thigh to its normal position so a traction splint can be applied",
+          "Arrange urgent femur and pelvis X-rays to identify the fracture pattern",
+          "Apply direct pressure to control bleeding and prepare for fluid resuscitation"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Correct but not first: a sterile dressing is part of open-fracture care, but uncontrolled bleeding with shock threatens life sooner than infection does.",
+          "Unsafe: the nurse maintains alignment as found and does not attempt reduction. Manipulating an open fracture can worsen bleeding and pull contaminated bone back inside.",
+          "Imaging matters for definitive repair, but sending an unstable client out of the resuscitation area delays treatment of shock.",
+          "CJMM — Recognize cues: the client is talking (airway and breathing are adequate for now), but steady bleeding, hypotension, tachycardia and cool, pale skin show hemorrhagic shock. Analyze/Prioritize hypotheses: after major long-bone trauma, ABCs, bleeding and shock outrank the fracture itself. Take action: control the hemorrhage with direct pressure around the wound and prepare for large-bore IV access and fluid or blood resuscitation. Evaluate outcomes: bleeding slows and BP and HR begin to improve."
+        ]
+      },
+      {
+        "stem": "The nurse receives these prescriptions for a client with an open, angulated tibial fracture. Which prescription should the nurse question?",
+        "options": [
+          "Give the prescribed IV antibiotic as soon as possible",
+          "Give tetanus prophylaxis based on the client's immunization history",
+          "Straighten the angulated leg before applying the splint",
+          "Splint the leg to immobilize the knee and the ankle"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Expected: open fractures communicate with the outside and carry a high infection risk, so early prescribed antibiotics are appropriate.",
+          "Expected: tetanus prophylaxis is indicated for open fractures when immunization status requires it.",
+          "CJMM — Recognize cues: an open, angulated fracture in the ED, before orthopedic management. Analyze cues: initial stabilization means immobilizing the joints above and below while keeping alignment as found, without attempting reduction. Exposed bone is never pushed back. Take action: question the order for bedside realignment by the nurse. Antibiotics, tetanus prophylaxis, analgesia and splinting are all expected.",
+          "Expected: immobilizing the joints above and below the fracture limits movement of the fragments and reduces pain and further injury."
+        ]
+      },
+      {
+        "stem": "A client's displaced distal radius fracture has just been treated with closed reduction under sedation, and a sugar-tong splint is in place. The client is now awake and the sedation recovery criteria are met. What is the nurse's most important next action related to the reduction?",
+        "options": [
+          "Recheck pain and distal neurovascular status and compare with pre-reduction findings",
+          "Teach the client to keep the splint dry and to avoid putting objects inside it",
+          "Apply ice directly over the reduced fracture site to limit swelling",
+          "Schedule follow-up imaging in the orthopedic clinic within 1 week"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the fracture fragments were just manipulated and then immobilized. Analyze cues: reduction can stretch or compress vessels and nerves, and a new splint can constrict a swelling limb. Generate solutions/Take action: closed reduction requires rechecking pain and distal neurovascular status and comparing with the pre-reduction findings. Evaluate outcomes: refill, sensation, movement and pain are unchanged or improved from baseline.",
+          "Splint teaching is needed before discharge, but it does not detect a reduction-related nerve or vascular injury, which is the immediate risk.",
+          "Ice must be protected rather than applied directly, and comfort measures come after confirming that the hand is perfused and innervated.",
+          "Follow-up imaging checks that position is maintained over time, but it is not the immediate priority right after manipulation."
+        ]
+      },
+      {
+        "stem": "A client is being discharged with an external fixator after open reduction of a tibial fracture. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll clean my pin sites exactly the way the surgeon's protocol describes.\"",
+          "\"I'll call if the redness or drainage around a pin keeps getting worse.\"",
+          "\"I'll check the color and movement of my toes each day and compare both feet.\"",
+          "\"If a clamp feels loose, I can tighten it a little to keep the bone lined up.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Correct understanding: pin-site care follows the ordered protocol, which lowers the risk of pin-tract infection.",
+          "Correct understanding: increasing redness, warmth or drainage can signal pin-site or deep infection and should be reported.",
+          "Correct understanding: ongoing neurovascular self-checks against the other foot are part of fixation care.",
+          "CJMM — Evaluate outcomes: the nurse checks each statement against the teaching for open reduction with an external frame. Analyze cues: hardware maintains the surgical alignment, and the client must never adjust it. Changes in alignment or a loose frame are reported to the surgeon. Take action: reteach that clamps and pins are adjusted only by the surgical team."
+        ]
+      },
+      {
+        "stem": "A client with a casted tibial fracture reports pain of 9/10 that has risen steadily over 2 hours despite IV morphine 45 minutes ago. Passive extension of the toes causes severe pain, the calf feels tense, and the dorsalis pedis pulse is palpable. Which action should the nurse take?",
+        "options": [
+          "Give another PRN dose of morphine and reassess the pain in 30 minutes",
+          "Elevate the leg on pillows well above the heart and apply ice packs",
+          "Notify the surgeon at once and keep the leg at the level of the heart",
+          "Continue hourly checks and report if the pedal pulse weakens or is lost"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Simply giving more opioid treats the symptom and masks the key cue, which delays decompression while muscle and nerve damage progresses.",
+          "High elevation is for routine swelling. With suspected compartment syndrome it lowers arterial inflow and worsens ischemia, so the limb is kept at heart level.",
+          "CJMM — Recognize cues: pain out of proportion that increases despite analgesia, pain with passive stretch, and a tense calf. Analyze cues: these are the early clues of acute compartment syndrome; paralysis and pulselessness are late, so a palpable pulse is not reassuring. Prioritize hypotheses: rising compartment pressure threatens the limb within hours. Take action: notify the surgeon immediately, keep the limb at heart level, relieve constriction per protocol or orders and prepare for urgent fasciotomy.",
+          "Waiting for pulse loss means waiting for a late sign, by which point tissue damage may be irreversible."
+        ]
+      },
+      {
+        "stem": "A charge nurse observes a newly licensed nurse caring for a client with suspected compartment syndrome of the forearm. The surgeon has been notified and is on the way. Which action by the new nurse requires the charge nurse to intervene?",
+        "options": [
+          "Positioning the arm on two pillows so the hand sits well above the heart",
+          "Loosening the circumferential elastic wrap per the unit's protocol",
+          "Keeping the client NPO while the surgeon evaluates for possible fasciotomy",
+          "Reassessing pain, sensation and movement of the fingers every 15 to 30 minutes"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the client has suspected compartment syndrome, not routine swelling. Analyze cues: suspected compartment syndrome overrides routine high elevation, because raising the limb above the heart reduces arterial perfusion pressure into an already compressed compartment. Take action: the charge nurse intervenes so the arm is lowered to heart level. Evaluate outcomes: the other actions match the guide's priority response.",
+          "Appropriate: relieving external constriction per protocol or orders is part of the priority response.",
+          "Appropriate: preparing for urgent fasciotomy includes keeping the client ready for the operating room.",
+          "Appropriate: close trending of neurovascular status documents progression while definitive care is arranged."
+        ]
+      },
+      {
+        "stem": "The nurse receives report on four clients with casts. Which client should the nurse assess first?",
+        "options": [
+          "A client with a fiberglass leg cast who asks to shower before discharge",
+          "A client with a forearm cast whose pain keeps rising after oxycodone and whose fingers now tingle",
+          "A client with a new plaster cast that still feels damp and cool 8 hours after application",
+          "A client with a wrist cast reporting itching underneath who asks for a ruler to scratch"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A teaching need about keeping the padding dry; it is not time-sensitive.",
+          "CJMM — Recognize cues: escalating pain unrelieved by analgesia plus new tingling in a casted limb. Analyze cues: escalating cast pain with tingling points to compartment syndrome, a limb-threatening emergency that evolves over hours. Prioritize hypotheses: this client is unstable; the other findings are expected or can wait. Take action: assess this client first and notify the surgeon.",
+          "Plaster can take time to dry fully; this needs protection from dents, not urgent assessment.",
+          "Important teaching to prevent skin injury, but itching is not a limb-threatening finding."
+        ]
+      },
+      {
+        "stem": "A 24-year-old client is 40 hours post fixation of a femoral shaft fracture. The client is newly restless and disoriented. SpO2 87% on room air, RR 30/min, HR 124/min, temperature 38.1°C. Small petechiae are noted across the chest and axillae. The last opioid dose was 5 hours ago. Which action should the nurse take first?",
+        "options": [
+          "Reorient the client and hold the next opioid dose because the confusion is likely medication-related",
+          "Apply oxygen and activate the rapid response team",
+          "Obtain a urine specimen to rule out a urinary tract infection as the cause of delirium",
+          "Give the prescribed PRN acetaminophen for the fever and recheck vital signs in 1 hour"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Dismissing confusion as medication-related is exactly the error the guide warns against. The confusion here comes with hypoxemia and petechiae.",
+          "CJMM — Recognize cues: hypoxemia, acute confusion, petechiae, tachypnea and tachycardia within 24–72 hours after a long-bone fracture. Analyze cues: this is the classic picture of fat embolism syndrome; the opioid was given hours earlier, so medication does not explain the presentation. Prioritize hypotheses: impaired oxygenation is the immediate threat. Take action: support oxygenation and activate urgent evaluation, then monitor neurologic and respiratory status and prepare for critical care.",
+          "Looks for a slower, less likely cause while the client is hypoxemic; it delays support of oxygenation.",
+          "Treats one minor cue and delays the emergency response to hypoxemia and new confusion."
+        ]
+      },
+      {
+        "stem": "On postoperative day 3 after a total knee replacement, a client reports a cramp in the left calf. The nurse notes the left calf is warmer and 3 cm larger in circumference than the right. The client has no dyspnea and SpO2 is 97%. Which action is most appropriate?",
+        "options": [
+          "Massage the calf gently to relieve the cramp and improve venous return",
+          "Walk the client in the hallway to promote circulation and relieve the cramp",
+          "Apply a warm pack to the calf and recheck the circumference in 4 hours",
+          "Report the findings to the provider and avoid massaging the calf"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Massaging a possible DVT can dislodge the thrombus and cause a pulmonary embolism.",
+          "Early safe mobility helps prevent DVT, but once DVT is suspected the findings must be reported before activity continues.",
+          "Treats the finding as a muscle cramp and delays reporting a possible DVT.",
+          "CJMM — Recognize cues: unilateral warmth, swelling and pain in the operative leg after surgery. Analyze cues: these are DVT signs, and dislodging the clot could cause a pulmonary embolism. Generate solutions/Take action: report the findings to the provider promptly, keep the leg at rest pending orders and do not massage the calf. Evaluate outcomes: watch for sudden dyspnea, chest pain or hypoxemia that would signal a PE."
+        ]
+      },
+      {
+        "stem": "A client on postoperative day 2 after hip fracture repair suddenly reports sharp chest pain and says, \"I can't catch my breath.\" HR 128/min, RR 32/min, BP 104/66 mm Hg, SpO2 85% on room air. The client is anxious and diaphoretic. Which action should the nurse take first?",
+        "options": [
+          "Apply oxygen and call the rapid response team",
+          "Obtain a 12-lead ECG to rule out a myocardial infarction",
+          "Give the prescribed PRN morphine to relieve the chest pain",
+          "Draw the ordered D-dimer and notify the provider of the result"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: sudden dyspnea, chest pain, tachycardia and hypoxemia after hip surgery. Analyze cues: immobility and orthopedic surgery raise VTE risk, so pulmonary embolism is the leading hypothesis. Prioritize hypotheses: hypoxemia threatens life now. Take action: start the emergency response and give oxygen and support while the team arrives. Diagnostic tests follow stabilization.",
+          "An ECG may be ordered, but obtaining it before giving oxygen and calling for help delays treatment of severe hypoxemia.",
+          "Analgesia does not correct hypoxemia, and an opioid may depress respirations further in an unstable client.",
+          "A lab test is a diagnostic step that should not delay an emergency response to collapse-level hypoxemia."
+        ]
+      },
+      {
+        "stem": "Six hours after open reduction and internal fixation of a pelvic fracture, a client's findings are BP 94/58 mm Hg (was 128/76), HR 122/min (was 88), skin pale, and the drain has collected 320 mL of bloody output in 2 hours. Hemoglobin is 8.9 g/dL (pre-op 12.6 g/dL). Which conclusion and action are most appropriate?",
+        "options": [
+          "The changes reflect hemodilution from IV fluids; continue to monitor and recheck labs in the morning",
+          "The findings indicate hemorrhage; assess the wound and circulation and escalate immediately",
+          "The findings suggest early infection; obtain wound cultures and give the prescribed antibiotic",
+          "The findings suggest fat embolism; apply oxygen and monitor for petechiae and confusion"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Hemodilution does not explain tachycardia, hypotension and 320 mL of bloody drainage. Waiting until morning delays treatment of active bleeding.",
+          "CJMM — Recognize cues: falling BP, rising HR, pallor, heavy bloody drain output and a 3.7 g/dL drop in hemoglobin. Analyze cues: together these show active hemorrhage, a known risk after pelvic trauma and fixation. Prioritize hypotheses: hypovolemic deterioration is the immediate threat. Take action: assess the wound and circulation and escalate to the surgeon or rapid response now. Evaluate outcomes: watch for stabilizing vital signs and hemoglobin after intervention.",
+          "Infection presents with increasing redness, warmth, drainage and fever over days, not acute blood loss and a falling hemoglobin within hours.",
+          "Fat embolism presents with hypoxemia, confusion and petechiae, usually after 24 hours. It does not explain the bloody drain output or falling hemoglobin."
+        ]
+      },
+      {
+        "stem": "On day 4 after fixation of an open tibial fracture, a client has increasing redness and warmth around the incision, purulent drainage, pain that is worse than yesterday, and a temperature of 38.6°C. WBC is 15,800/mm3. The provider prescribes a wound culture, blood cultures and an IV antibiotic. Which action should the nurse take first?",
+        "options": [
+          "Hang the IV antibiotic, then collect the cultures once the infusion is running",
+          "Apply a warm, moist compress to the incision to promote drainage",
+          "Obtain the ordered cultures, then give the first antibiotic dose",
+          "Remove the surgical dressing and leave the incision open to air to dry it"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The antibiotic is urgent, but starting it first can sterilize the cultures and hide the organism needed to choose definitive therapy.",
+          "This is not ordered and does nothing to identify or treat a deep infection around hardware.",
+          "CJMM — Recognize cues: rising local signs, fever and leukocytosis after fixation of an open fracture. Analyze cues: open fractures and fixation hardware carry a high risk of deep infection. Generate solutions/Take action: obtain the ordered cultures before the first antibiotic dose so the organism can be identified, then give the prescribed antibiotic without delay. Evaluate outcomes: falling temperature and WBC and less drainage show the therapy is working.",
+          "Leaving an infected surgical wound uncovered is not ordered and adds contamination risk without treating the infection."
+        ]
+      },
+      {
+        "stem": "The nurse reviews home care with a client who has a new fiberglass short-arm cast. Which statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll keep moving my fingers often so they don't get stiff or swollen.\"",
+          "\"Because the cast is fiberglass, I can let it get wet in the shower.\"",
+          "\"I'll put ice in a sealed bag, wrap it, and rest it on the cast over the fracture.\"",
+          "\"I'll call if I notice a bad smell or drainage coming through the cast.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Correct understanding: moving exposed fingers promotes circulation and limits swelling.",
+          "CJMM — Evaluate outcomes: the nurse compares each statement with cast-care teaching. Analyze cues: fiberglass is NOT automatically waterproof, and wet padding under the cast can macerate the skin and cause breakdown or infection. Take action: reteach that the padding must stay dry unless the provider confirms a waterproof liner.",
+          "Correct understanding: protected ice is appropriate for routine swelling.",
+          "Correct understanding: odor or drainage can signal skin breakdown or infection under the cast."
+        ]
+      },
+      {
+        "stem": "A plaster long-leg cast was applied 10 minutes ago and is still wet. Staff need to move the client from the procedure stretcher to the bed. Which approach should the nurse use?",
+        "options": [
+          "Grip the cast firmly with the fingertips at each end so the center is not disturbed",
+          "Rest the cast directly on the firm mattress so it keeps its shape while drying",
+          "Cover the cast with a warm blanket so the client stays warm and the plaster sets faster",
+          "Lift the cast with flat palms and rest it on a pillow, leaving it uncovered"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Fingertips concentrate pressure and leave dents in wet plaster that can cause pressure injury under the cast.",
+          "A hard surface can flatten or dent wet plaster; it should be supported on a pillow.",
+          "Covering the cast traps heat and moisture and slows drying; plaster needs to be left open to the air.",
+          "CJMM — Recognize cues: a plaster cast that has not yet dried. Analyze cues: fingertip pressure or a hard surface can dent wet plaster, and a dent becomes a pressure point on the skin underneath. Generate solutions/Take action: lift with the palms supporting the cast, rest it on a pillow and leave it uncovered so it can dry. Evaluate outcomes: the cast dries smooth, with no indentations and no new pressure pain."
+        ]
+      },
+      {
+        "stem": "The nurse is teaching a client who is going home with a short-leg cast and non-weight-bearing orders. Which instructions should the nurse include? Select all that apply.",
+        "options": [
+          "Elevate the leg as ordered and use ice wrapped in a towel over the cast",
+          "Sprinkle a little powder inside the top of the cast if the skin feels damp",
+          "Report numbness, worsening pain or a cast that suddenly feels tight",
+          "Begin putting weight on the cast once the pain has mostly settled",
+          "Report any cracks or soft spots in the cast",
+          "Slide a cotton swab under the edge to relieve itching"
+        ],
+        "answer": [
+          0,
+          2,
+          4
+        ],
+        "explanations": [
+          "Correct—elevation and protected ice manage routine swelling.",
+          "Incorrect—powders and lotions inside the cast can cake, trap moisture and cause skin breakdown.",
+          "Correct—these can signal nerve compression or compartment syndrome and need prompt evaluation.",
+          "Incorrect—weight bearing starts only when the provider clears it, not when the pain eases.",
+          "Correct—a damaged cast may no longer hold the fracture in position.",
+          "Incorrect—objects inside the cast can break the skin and cause infection or be lost in the cast."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client in Buck's skin traction for a hip fracture has slid toward the foot of the bed, and the nurse finds the 5-lb weight resting on the floor. The client reports increased muscle spasm in the thigh. Which action should the nurse take?",
+        "options": [
+          "Lift the weight and set it on the foot of the bed until the client can be repositioned",
+          "Remove the traction boot, reposition the client, then reapply the boot and weight",
+          "With help, move the client up in bed, keeping the line of pull, so the weight hangs freely",
+          "Add a second weight to the rope so the pull is restored despite the client's low position in bed"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A weight resting on the bed is no more effective than one on the floor, because the pull is lost either way.",
+          "Removing traction interrupts alignment and is done only with an order. Repositioning can be done with the traction in place.",
+          "CJMM — Recognize cues: a weight on the floor and returning muscle spasm. Analyze cues: traction works only when weights hang freely and countertraction (the client's body weight) is intact; a grounded weight means the pull is lost. Generate solutions/Take action: with assistance, move the client up in bed while maintaining the prescribed line of pull so the weight hangs freely again. Evaluate outcomes: the spasm eases and the client is centered and aligned.",
+          "Changing the amount of weight requires a prescription and does not fix the lost countertraction from the client's position."
+        ]
+      },
+      {
+        "stem": "A client is in balanced skeletal traction with a tibial pin for a femoral shaft fracture. Which action by a nursing student requires the nurse to intervene?",
+        "options": [
+          "Checking that each rope runs in its pulley groove and that the knots are clear of the pulleys",
+          "Cleaning the pin sites using the method in the unit's pin-care protocol",
+          "Coaching the client to use the incentive spirometer every hour while awake",
+          "Lifting the weights onto the bed briefly so the bottom sheet can be changed"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Correct: ropes in grooves and knots clear of pulleys keep the pull continuous.",
+          "Correct: pin-site care follows the protocol and reduces pin-tract infection.",
+          "Correct: pulmonary hygiene is part of traction care because immobility raises the risk of atelectasis and pneumonia.",
+          "CJMM — Recognize cues: skeletal traction is attached directly to bone through pins. Analyze cues: removing the weights interrupts the pull on bone and can displace the fracture and cause pain and muscle spasm; weights are not removed or skeletal traction interrupted without an order or emergency protocol. Take action: the nurse stops the student and keeps the weights hanging freely while the linens are changed. The other actions are correct traction care."
+        ]
+      },
+      {
+        "stem": "The nurse is planning care for an older adult in Buck's skin traction. Which interventions should the nurse include? Select all that apply.",
+        "options": [
+          "Inspect the heel and the skin under the boot for redness or breakdown",
+          "Smooth the boot and straps so they do not wrinkle or slip",
+          "Turn the client fully onto either side every 2 hours to relieve the sacrum",
+          "Check sensation and movement of the foot and compare both feet",
+          "Monitor bowel pattern and follow the prescribed bowel regimen",
+          "Rest the weights on the bed frame during meals to make the client more comfortable"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "explanations": [
+          "Correct—skin traction applies pressure through the skin, especially over the heel and bony points.",
+          "Correct—wrinkles create pressure points, and slipping loses the line of pull and damages skin.",
+          "Incorrect—unapproved side-to-side turning disrupts alignment; reposition with help within the prescribed line of pull.",
+          "Correct—neurovascular checks detect nerve compression from the boot or straps.",
+          "Correct—immobility and opioids cause constipation, so bowel care is part of traction care.",
+          "Incorrect—weights must hang freely; resting them anywhere stops the traction and lets the fragments move."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "An 81-year-old client is found on the floor at a care facility. In the ED, the client cannot bear weight, reports severe right groin pain, and the right leg is shortened and externally rotated. Which action should the nurse take while awaiting imaging?",
+        "options": [
+          "Gently rotate the leg to neutral and align it with the other leg before transfer",
+          "Support the leg as found and assess neurovascular status in both legs",
+          "Help the client stand with a walker to see whether weight bearing is possible",
+          "Apply a heating pad to the groin to relax the muscle spasm before imaging"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Forcing the leg into normal position can displace the fragments and further disrupt the femoral-head blood supply.",
+          "CJMM — Recognize cues: pain, inability to bear weight and a shortened, externally rotated leg. Analyze cues: the picture strongly suggests a hip fracture. Generate solutions/Take action: do not force the leg into normal position; support it as found, assess and compare neurovascular status, and give prescribed analgesia. Evaluate outcomes: pain is controlled and distal perfusion is maintained before surgery.",
+          "The client already cannot bear weight; testing it risks a fall and further displacement.",
+          "Heat is not indicated for an acute fracture and does not address the priority of protecting alignment and circulation."
+        ]
+      },
+      {
+        "stem": "An 84-year-old client is admitted with a hip fracture and is scheduled for surgery the next morning. Overnight the client becomes intermittently confused, pulls at the IV, rates pain 8/10 and has taken only sips of fluid. Which plan best addresses the client's needs?",
+        "options": [
+          "Treat the pain on schedule, promote fluids, reorient and use fall precautions",
+          "Request a postponement of surgery until the confusion has fully resolved",
+          "Hold all opioids because they are the most likely cause of the new confusion",
+          "Apply soft wrist restraints so the client cannot remove the IV line overnight"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: new fluctuating confusion, severe pain and poor intake in an older adult with a hip fracture. Analyze cues: untreated pain, dehydration and the hospital setting all drive delirium, and confusion raises fall risk. Generate solutions/Take action: give prescribed analgesia on time, encourage and track fluids and nutrition, reorient, use fall precautions and keep surgical preparation on schedule. Evaluate outcomes: pain falls, intake improves and the client is calmer and safer.",
+          "Timely surgical preparation is a priority; delays prolong pain and immobility, which can worsen delirium.",
+          "Undertreated pain itself drives delirium in older adults with hip fracture. Withholding analgesia is likely to worsen agitation and confusion.",
+          "Restraints raise agitation, injury and delirium risk and do not treat the causes. Less restrictive measures come first."
+        ]
+      },
+      {
+        "stem": "A client with a displaced femoral-neck fracture asks, \"Why can't they just let it heal in bed like my wrist did?\" Which explanation by the nurse is most accurate?",
+        "options": [
+          "\"Bed rest is avoided mainly because the hip bone heals more slowly than the wrist.\"",
+          "\"This kind of break can cut off blood flow to the ball of the hip, so the bone could die.\"",
+          "\"Surgery is needed because a hip fracture usually breaks through the skin and gets infected.\"",
+          "\"The hip is surrounded by large arteries, so the fracture is likely to cause major bleeding.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Healing speed is not the key concern; it misses the vascular risk that makes the femoral neck different.",
+          "CJMM — Analyze cues: a femoral-neck fracture can disrupt the blood supply to the femoral head. Prioritize hypotheses: without timely repair, the head can lose its blood supply and die (avascular necrosis). Generate solutions: explain why timely surgery is planned. Evaluate outcomes: the client can state why surgery is needed.",
+          "Most hip fractures are closed; infection is not the reason for timely repair.",
+          "Bleeding is a concern with pelvic and femoral shaft injuries, but the specific risk of a femoral-neck fracture is avascular necrosis."
+        ]
+      },
+      {
+        "stem": "The nurse is completing a preoperative check for a client scheduled for an elective total hip replacement in 2 hours. Which finding should the nurse report to the surgeon before surgery?",
+        "options": [
+          "The client took their apixaban this morning although the plan said to hold it",
+          "The client says they feel nervous about how long the hip recovery will take",
+          "The client completed a prehabilitation exercise program over the past 6 weeks",
+          "The client already has a walker and a raised toilet seat set up in the home"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a medication plan was set for surgery, and the client did not follow it. Analyze cues: preoperative care requires verifying consent, tests, comorbidities and the medication plan; an anticoagulant taken against the plan raises the risk of surgical and neuraxial bleeding. Take action: report it so the surgeon and anesthesia can decide whether to proceed. The other findings are expected or are addressed with routine teaching.",
+          "Anxiety is addressed with teaching and support; it does not change surgical safety.",
+          "Prehabilitation is expected and beneficial before elective joint replacement.",
+          "This shows good preparation of home supports and mobility equipment."
+        ]
+      },
+      {
+        "stem": "The nurse is caring for four clients after joint replacement surgery. Which client should the nurse assess first?",
+        "options": [
+          "A client 1 day after knee replacement rating pain 5/10 during the CPM session",
+          "A client 6 hours after hip replacement with 60 mL of drain output over the last 4 hours",
+          "A client 8 hours after knee replacement on hydromorphone PCA, RR 8/min and hard to rouse",
+          "A client 1 day after hip replacement with a temperature of 37.8°C who is using the spirometer"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Moderate pain with movement is expected; it needs reassessment and analgesia, not emergency care.",
+          "Modest drain output after arthroplasty is expected; it is monitored and trended.",
+          "CJMM — Recognize cues: a slow respiratory rate with difficulty rousing in a client using opioid PCA. Analyze cues: opioid-related sedation leads to respiratory depression, which threatens the airway and breathing. Prioritize hypotheses: this outranks expected postoperative findings. Take action: assess this client first, stimulate and support breathing, and follow the opioid-reversal protocol.",
+          "A low-grade temperature on day 1 is common and is being addressed with pulmonary hygiene; it is not the priority."
+        ]
+      },
+      {
+        "stem": "After a total knee replacement, a client is using morphine PCA. The nurse finds the client asleep and the client's spouse pressing the PCA button, saying, \"I don't want them to wake up in pain.\" After assessing the client's sedation level and respirations, which action should the nurse take?",
+        "options": [
+          "Thank the spouse and document the added doses as the client's own demand doses",
+          "Explain that only the client should press the button because it protects against oversedation",
+          "Increase the basal rate so the spouse no longer needs to press the button",
+          "Remove the PCA and switch the client to oral opioids without consulting the provider"
+        ],
+        "answer": 1,
+        "explanations": [
+          "This endorses PCA by proxy and records doses inaccurately, while the risk of oversedation persists.",
+          "CJMM — Recognize cues: someone other than the client is activating the PCA. Analyze cues: the safety of PCA depends on a sedated client being unable to press the button; when someone else presses it, that safeguard is lost and respiratory depression can follow. Take action: assess respirations and sedation, then explain to the spouse that only the client presses the button, and report concerns per policy. Evaluate outcomes: the client is rousable with an adequate respiratory rate.",
+          "Changing the PCA settings requires a prescription and adds continuous opioid to a sleeping client, which raises the risk of respiratory depression.",
+          "Changing the analgesic regimen requires a prescription; the safety problem is solved by teaching, not by stopping prescribed therapy."
+        ]
+      },
+      {
+        "stem": "A client is going home after a posterior-approach total hip replacement with posterior hip precautions ordered. Which statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll use a raised toilet seat so my hips stay higher than my knees.\"",
+          "\"I'll use the reacher to pick up things that I drop on the floor.\"",
+          "\"When I sit in my recliner, I'll cross my legs at the ankles instead of the knees.\"",
+          "\"I'll take small steps to turn rather than pivoting on my planted foot.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Correct understanding: elevated seating keeps hip flexion within 90°.",
+          "Correct understanding: a reacher avoids bending past 90°.",
+          "CJMM — Evaluate outcomes: the nurse checks each statement against posterior precautions: avoid flexion beyond 90°, adduction or crossing the legs, and internal rotation. Analyze cues: crossing the legs, even at the ankles, adducts the hip and can cause posterior dislocation. Take action: reteach to keep the legs apart, using an abduction pillow as prescribed.",
+          "Correct understanding: twisting on a planted foot internally rotates the hip."
+        ]
+      },
+      {
+        "stem": "A client is admitted after an anterior-approach total hip replacement. The surgeon's orders state weight bearing as tolerated and list no hip precautions. A float nurse places an abduction pillow and tells the client never to bend past 90°. Which response by the charge nurse is best?",
+        "options": [
+          "\"Keep the posterior precautions in place, since they are safest for every hip replacement.\"",
+          "\"Use the posterior precautions only at night, when the client is most likely to cross the legs.\"",
+          "\"Keep the client on bed rest until the surgeon can clarify which precautions are needed.\"",
+          "\"Follow this surgeon's orders for the anterior approach, and clarify with the surgeon if unsure.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Applying posterior rules to every client ignores approach-specific orders and can limit rehabilitation without reason.",
+          "This still applies restrictions that were not ordered; any precautions come from the surgeon's orders.",
+          "Bed rest contradicts the weight-bearing order and raises VTE and deconditioning risk; clarifying does not require stopping mobility.",
+          "CJMM — Recognize cues: anterior approach, no precautions ordered, and a nurse applying posterior rules. Analyze cues: precautions and their duration vary with surgical approach and surgeon, so posterior rules should not be applied to every hip client. Take action: follow this surgeon's orders and clarify with the surgeon if there is any doubt. Evaluate outcomes: the client is mobilized per the actual orders without unnecessary restriction."
+        ]
+      },
+      {
+        "stem": "On postoperative day 1 after a posterior-approach hip replacement, a client twists while reaching for the phone and feels a \"pop.\" The client now has sudden, severe hip pain, cannot move the leg, and the operative leg appears shorter and internally rotated. Before surgery, the leg was shortened and externally rotated from the fracture. Which action should the nurse take?",
+        "options": [
+          "Pull gently on the leg to realign it, then place an abduction pillow between the legs",
+          "Give the prescribed PRN opioid and reassess pain and position in 30 minutes",
+          "Stop the activity, support the leg as it is and notify the surgeon urgently",
+          "Document the shortening as expected, since the leg was shortened before surgery"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The nurse does not attempt reduction; manipulation can injure the sciatic nerve or vessels and damage the prosthesis.",
+          "Analgesia may be given, but delaying notification for 30 minutes leaves a dislocation, and its neurovascular risk, unaddressed.",
+          "CJMM — Recognize cues: sudden severe pain, new shortening, internal rotation and inability to move after a twisting motion. Analyze cues: this is a new postoperative change, different from the original fracture's external rotation, and it points to hip dislocation. Take action: stop the activity, support the limb in position and notify the surgeon urgently; do not attempt reduction. Evaluate outcomes: neurovascular status is checked and documented while awaiting the surgeon.",
+          "This confuses the original fracture findings with a new postoperative change; the internal rotation and sudden pain are new."
+        ]
+      },
+      {
+        "stem": "A client is recovering from a total knee replacement, and continuous passive motion (CPM) has been ordered. Which statement indicates a need for further teaching?",
+        "options": [
+          "\"Since the CPM machine bends my knee for me, I can skip my own exercises.\"",
+          "\"I'll do my quad sets and walk with the walker as the therapist showed me.\"",
+          "\"I'll avoid keeping my knee bent on a pillow for long periods.\"",
+          "\"I'll only put as much weight on the leg as my surgeon has ordered.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the nurse checks each statement against knee rehabilitation teaching. Analyze cues: CPM is used only if ordered and does not replace active rehabilitation; quadriceps exercises and ambulation build the strength and range needed for function. Take action: reteach that ordered exercises continue alongside the CPM.",
+          "Correct understanding: active quadriceps work and ambulation are the core of knee rehab.",
+          "Correct understanding: prolonged flexed-knee positioning risks a flexion contracture.",
+          "Correct understanding: mobilization follows the weight-bearing order."
+        ]
+      },
+      {
+        "stem": "A client is 18 hours post total knee replacement with an epidural catheter in place for analgesia. Enoxaparin for VTE prophylaxis is due now. Which action by the nurse is most appropriate?",
+        "options": [
+          "Give the enoxaparin now, because VTE prophylaxis takes priority over the catheter",
+          "Hold the enoxaparin until the epidural catheter has been removed",
+          "Verify the timing with anesthesia or the epidural protocol before giving the dose",
+          "Give half the dose now and the remainder after the catheter is removed"
+        ],
+        "answer": 2,
+        "explanations": [
+          "VTE prophylaxis matters, but giving it without checking timing ignores the spinal hematoma risk.",
+          "A blanket \"catheter must be out\" rule is not correct; holding without verification can leave the client unprotected from VTE.",
+          "CJMM — Recognize cues: a scheduled anticoagulant and an indwelling epidural catheter. Analyze cues: giving anticoagulants around neuraxial catheters carries a risk of spinal hematoma, and safe timing depends on the drug, the dose and when the catheter is placed or removed. Take action: verify the timing with anesthesia or the institutional protocol before giving the dose. Evaluate outcomes: VTE prophylaxis is given at a safe time without unnecessary delay.",
+          "Changing the dose is outside the nurse's scope and does not match any protocol."
+        ]
+      },
+      {
+        "stem": "Four hours after an above-the-knee amputation, a client's residual-limb dressing is saturated with bright red blood that is spreading quickly. HR 118/min (was 86), BP 98/60 mm Hg (was 132/78). Which action should the nurse take first?",
+        "options": [
+          "Apply direct pressure to the residual limb and call for emergency help",
+          "Remove the dressing to locate the bleeding source and document its size",
+          "Reinforce the dressing and recheck the vital signs and dressing in 1 hour",
+          "Elevate the residual limb on two pillows and give the PRN analgesic"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: rapidly spreading bright red drainage, tachycardia and a falling BP. Analyze cues: this is active hemorrhage from the residual limb. Prioritize hypotheses: bleeding with early shock is the immediate threat. Take action: apply direct pressure over the dressing and escalate to the surgeon or rapid response. Evaluate outcomes: bleeding slows and vital signs stabilize.",
+          "Removing the dressing loses compression and delays control of bleeding; escalation comes first.",
+          "Reinforcing and waiting is acceptable for minor oozing, but not for rapidly spreading bleeding with signs of shock.",
+          "Elevation does not control arterial bleeding, and prolonged pillow positioning risks hip flexion contracture."
+        ]
+      },
+      {
+        "stem": "Two days after a below-the-knee amputation, a client reports burning, cramping pain in the \"missing toes\" and says, \"I must be going crazy.\" The residual-limb dressing is dry and intact, and vital signs are stable. Which response by the nurse is best?",
+        "options": [
+          "\"This is phantom pain; it is your mind remembering the leg, and it should fade on its own.\"",
+          "\"Let's focus on something else; distraction is the best way to handle this kind of pain.\"",
+          "\"I'll remove the dressing so we can check whether the wound is causing this pain.\"",
+          "\"This is phantom limb pain and it is real; let's describe it and treat it as prescribed.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Dismisses real pain as psychological and leaves it untreated, which can slow rehabilitation.",
+          "Distraction may help as an adjunct, but it does not replace assessment and prescribed multimodal treatment.",
+          "The dressing is dry and intact with stable vital signs; the pain is felt in the absent limb, so removing the dressing is not indicated.",
+          "CJMM — Recognize cues: pain felt in the absent part of the limb, with a stable residual-limb assessment. Analyze cues: phantom limb pain is real pain, not imagined. Generate solutions/Take action: validate the experience, assess the pain's characteristics and treat it with the prescribed multimodal therapy. Evaluate outcomes: pain ratings fall and the client engages in rehabilitation."
+        ]
+      },
+      {
+        "stem": "The nurse is planning care for a client on day 3 after a below-the-knee amputation for peripheral arterial disease. Which interventions are appropriate? Select all that apply.",
+        "options": [
+          "Assess pulses, color and skin of the intact leg as well as the residual limb",
+          "Keep a pillow under the residual knee at all times to reduce swelling",
+          "Apply residual-limb compression or a shrinker as prescribed",
+          "Encourage the client to express grief and concerns about body image",
+          "Postpone physical therapy until the client has fully accepted the amputation",
+          "Perform the ordered hip and knee range-of-motion exercises"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—the same arterial disease threatens the remaining limb, so it is assessed every shift.",
+          "Incorrect—continuous knee flexion causes a flexion contracture that interferes with prosthetic fitting.",
+          "Correct—compression and shaping control edema and prepare the limb for a prosthesis.",
+          "Correct—grief and body-image changes are expected, and support improves engagement in rehabilitation.",
+          "Incorrect—rehabilitation begins as prescribed; delaying it raises contracture and deconditioning risk.",
+          "Correct—ordered ROM prevents hip and knee flexion contractures."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client is discharged from the ED with a grade II ankle sprain; X-rays show no fracture. Which statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll keep the ankle still in the splint for a month, until all the pain is gone.\"",
+          "\"I'll put wrapped ice on it and keep it raised on pillows for the first couple of days.\"",
+          "\"I'll use the compression wrap but loosen it if my toes get numb or cold.\"",
+          "\"I'll slowly add more walking as the therapist's plan allows.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the nurse checks each statement against the sprain plan. Analyze cues: a sprain is a ligament injury, managed with protection, relative rest, ice, compression and elevation, followed by progressive loading; prolonged immobilization should be avoided. Take action: reteach that gradual, guided activity is part of recovery.",
+          "Correct understanding: ice and elevation are part of PRICE and limit swelling.",
+          "Correct understanding: compression helps, but neurovascular changes mean it is too tight.",
+          "Correct understanding: progressive loading as the plan allows supports recovery."
+        ]
+      },
+      {
+        "stem": "The nurse is returning calls to four clients who are being treated for acute low back pain with activity and analgesics. Which client requires emergency evaluation?",
+        "options": [
+          "A client whose pain is 6/10 and worse after sitting at a desk for several hours",
+          "A client who has not urinated since morning and has numbness between the legs",
+          "A client whose back pain spreads into the buttock but who walks without weakness",
+          "A client who has been constipated for 2 days while taking an opioid for the pain"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Positional mechanical pain is expected; it is managed with activity, body mechanics and prescribed analgesia.",
+          "CJMM — Recognize cues: new urinary retention with saddle numbness. Analyze cues: these are red flags for cauda equina compression, which can cause permanent bladder, bowel and leg dysfunction if decompression is delayed. Prioritize hypotheses: this is a neurosurgical emergency. Take action: direct the client to emergency evaluation now. The other clients have expected findings or need routine follow-up.",
+          "Pain radiating to the buttock without weakness or bladder change is not a red flag; it is monitored for progression.",
+          "Opioid-related constipation needs a bowel regimen, but it is not an emergency or a sign of nerve compression."
+        ]
+      },
+      {
+        "stem": "A 45-year-old client felt a sudden \"pop\" in the back of the lower calf while playing tennis. There is a palpable gap above the heel, and the client cannot rise onto their toes. Pedal pulses are 2+ and sensation is intact. Which conclusion should guide the nurse's next step?",
+        "options": [
+          "This is a ligament sprain; start PRICE and progressive loading at home",
+          "This is a mild calf strain; ice, compression and gentle stretching are enough",
+          "This suggests a tendon rupture; immobilize and report it for orthopedic evaluation",
+          "This suggests compartment syndrome; notify the surgeon for urgent fasciotomy"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A sprain is a ligament (bone-to-bone) injury, usually at a joint. The gap and loss of push-off point to the tendon, and home loading is unsafe until rupture is excluded.",
+          "Treating this as a simple strain overlooks the red flags (gap, loss of function) that require the nurse to exclude tendon rupture.",
+          "CJMM — Recognize cues: a sudden pop, a palpable gap and loss of push-off strength. Analyze cues: a strain is a muscle or tendon injury, but complete loss of function with a gap suggests a tendon rupture rather than a simple strain; the assessment must exclude fracture or tendon rupture before PRICE alone is used. Take action: immobilize the leg, keep the client non-weight-bearing, and report for imaging and orthopedic evaluation.",
+          "Pain with a pop and a gap fits a structural tendon injury; compartment syndrome presents with escalating pain, pain on passive stretch and tense swelling."
         ]
       }
     ]

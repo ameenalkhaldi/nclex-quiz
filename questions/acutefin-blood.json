@@ -1,0 +1,770 @@
+{
+  "topic": "acutefin-blood",
+  "label": "Acute Final: Blood Transfusions",
+  "questions": [
+    {
+      "stem": "A 62-year-old client in the ED with an upper GI bleed reports dizziness when sitting up. HR 118/min, BP 98/60 mm Hg, Hgb 6.9 g/dL, platelets 210,000/mm3, INR 1.1, fibrinogen 290 mg/dL. The provider asks the nurse to prepare for a transfusion. Which product should the nurse expect to administer?",
+      "options": [
+        "Fresh frozen plasma, to replace clotting factors lost with the bleeding",
+        "Platelets, to help form a clot at the bleeding site in the stomach",
+        "Cryoprecipitate, to supply fibrinogen for stable clot formation",
+        "Packed red blood cells, to restore oxygen-carrying capacity"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: Hgb 6.9 g/dL with tachycardia, soft BP and orthostatic dizziness after blood loss. Analyze cues: the platelet count, INR and fibrinogen are all within normal limits, so clotting is intact and the deficit is oxygen-carrying capacity. Prioritize hypotheses: symptomatic anemia from significant blood loss. Generate solutions/Take action: packed RBCs are the product whose main purpose is restoring oxygen-carrying capacity. Evaluate outcomes: a rise in Hgb with falling HR and resolved dizziness.",
+        "incorrect": [
+          "FFP corrects multiple coagulation factor deficiencies, but the INR of 1.1 shows the factors are not deficient. Giving it misreads the cue and adds volume without fixing the oxygen deficit.",
+          "Platelets treat thrombocytopenia or platelet dysfunction. A count of 210,000/mm3 is normal, so platelets would not raise oxygen delivery.",
+          "Cryoprecipitate mainly replaces fibrinogen. The fibrinogen level is normal, so this product targets a problem the client does not have."
+        ]
+      }
+    },
+    {
+      "stem": "A client with end-stage liver disease has oozing from venipuncture sites and blood in the urine. Labs: INR 2.9, aPTT prolonged, platelets 135,000/mm3, fibrinogen 220 mg/dL, Hgb 10.2 g/dL. The client is scheduled for an urgent invasive procedure. Which blood product best addresses the cause of the bleeding?",
+      "options": [
+        "Fresh frozen plasma",
+        "Cryoprecipitate",
+        "Packed red blood cells",
+        "Platelets"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: oozing from puncture sites, hematuria, INR 2.9 and a prolonged aPTT. Analyze cues: both the extrinsic and intrinsic pathways are prolonged while the platelet count and fibrinogen are adequate, which points to multiple coagulation factor deficiencies from the failing liver. Prioritize hypotheses: factor deficiency, not platelet or fibrinogen loss, is driving the bleeding. Take action: FFP contains all coagulation factors and plasma proteins. Evaluate outcomes: a falling INR and less oozing.",
+        "incorrect": [
+          "Cryoprecipitate primarily replaces fibrinogen (plus factors VIII, XIII and von Willebrand factor). It does not replace the full set of factors, and the fibrinogen here is adequate.",
+          "The Hgb of 10.2 g/dL does not show symptomatic anemia, and RBCs carry oxygen; they do not correct a coagulopathy.",
+          "Platelets treat thrombocytopenia or platelet dysfunction. A count of 135,000/mm3 is not low enough to explain the bleeding, while the INR and aPTT are markedly prolonged."
+        ]
+      }
+    },
+    {
+      "stem": "A client receiving chemotherapy for leukemia has new gum bleeding and scattered petechiae on the legs. Labs: platelets 9,000/mm3, Hgb 9.6 g/dL, INR 1.0, fibrinogen 310 mg/dL. HR 86/min, BP 124/76 mm Hg. Which transfusion should the nurse anticipate?",
+      "options": [
+        "Packed red blood cells, because chemotherapy has suppressed the marrow",
+        "Platelets, to prevent or treat bleeding from the low platelet count",
+        "Fresh frozen plasma, to replace factors consumed by the gum bleeding",
+        "Cryoprecipitate, to strengthen clots with fibrinogen and factor VIII"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: petechiae and mucosal bleeding with a platelet count of 9,000/mm3. Analyze cues: the INR and fibrinogen are normal, so the clotting factors are intact; the defect is thrombocytopenia. Prioritize hypotheses: bleeding risk from severe thrombocytopenia. Take action: platelets are used to prevent or treat bleeding from thrombocytopenia. Evaluate outcomes: a higher post-transfusion platelet count and no new petechiae or bleeding.",
+        "incorrect": [
+          "Marrow suppression affects every cell line, but the Hgb of 9.6 g/dL with a normal HR and BP is not symptomatic anemia. RBCs would not stop platelet-type bleeding.",
+          "The INR of 1.0 shows the coagulation factors are adequate. FFP corrects multiple factor deficiencies, which this client does not have.",
+          "Cryoprecipitate replaces fibrinogen and selected factors. The fibrinogen is normal, so it would not correct bleeding caused by too few platelets."
+        ]
+      }
+    },
+    {
+      "stem": "A trauma client has received 8 units of packed RBCs and 4 units of FFP. Diffuse oozing continues from wounds and line sites. Current labs: Hgb 9.1 g/dL, platelets 112,000/mm3, INR 1.4, fibrinogen 82 mg/dL. Which product should the nurse anticipate next?",
+      "options": [
+        "Additional packed RBCs, to keep pace with the ongoing blood loss",
+        "Platelets, because massive transfusion dilutes the platelet count",
+        "Cryoprecipitate, to replace the depleted fibrinogen",
+        "Additional FFP, to finish correcting the remaining INR elevation"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: diffuse oozing after massive transfusion, with a fibrinogen of 82 mg/dL while the Hgb, platelets and INR are near target. Analyze cues: fibrinogen is the one value that is critically low, and without it a stable clot cannot form. Prioritize hypotheses: hypofibrinogenemia is the main driver of the ongoing oozing. Take action: cryoprecipitate primarily replaces fibrinogen and gives it in a small volume. Evaluate outcomes: a rising fibrinogen level and less oozing.",
+        "incorrect": [
+          "The Hgb of 9.1 g/dL shows oxygen-carrying capacity has been restored. More RBCs would not fix the clotting defect causing the oozing.",
+          "Dilution of platelets is a real risk in massive transfusion, but 112,000/mm3 is not the most deranged value here. This chooses a plausible problem over the one the labs show.",
+          "FFP does contain fibrinogen, but the INR of 1.4 is only mildly raised. The disproportionately low fibrinogen is better targeted by cryoprecipitate."
+        ]
+      }
+    },
+    {
+      "stem": "A client with liver failure and an INR of 2.7 receives 2 units of fresh frozen plasma before a paracentesis. Which finding best indicates the transfusion achieved its intended effect?",
+      "options": [
+        "The platelet count rises from 88,000/mm3 to 104,000/mm3",
+        "The hemoglobin rises from 9.0 g/dL to 9.8 g/dL with a lower HR",
+        "The urine output increases from 30 mL/hr to 55 mL/hr",
+        "The INR falls to 1.5 and the oozing at the IV site stops"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: FFP is given to correct multiple coagulation factor deficiencies, so the outcome to measure is coagulation. A falling INR shows the factors were replaced, and the end of oozing shows the clinical bleeding has responded. Recognize/Analyze cues: each option is a lab or vital-sign change, but only one matches the purpose of the product given.",
+        "incorrect": [
+          "FFP does not contain platelets. A rising platelet count is the expected outcome of a platelet transfusion and does not measure factor replacement.",
+          "A rise in Hgb with a slower HR is the outcome measured after packed RBCs. It does not show whether the coagulopathy was corrected.",
+          "Better urine output may reflect added volume, but it is not the purpose of FFP and does not show that the client is safer for the procedure."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews transfusion prescriptions for four clients. Which prescription should the nurse question before contacting the blood bank?",
+      "options": [
+        "Cryoprecipitate for a client with fibrinogen 74 mg/dL and oozing after cardiac surgery",
+        "Packed RBCs for a client with Hgb 6.6 g/dL, HR 124/min and exertional chest tightness",
+        "Fresh frozen plasma for a client with platelets 11,000/mm3, epistaxis and an INR of 1.0",
+        "Platelets for a client with platelets 7,000/mm3 and new petechiae on the trunk"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: epistaxis with a platelet count of 11,000/mm3 and a normal INR. Analyze cues: the normal INR shows the coagulation factors are intact, so the bleeding comes from thrombocytopenia. Prioritize hypotheses: FFP, which corrects multiple factor deficiencies, does not match this lab picture and would add volume without stopping the bleeding. Take action: question the prescription and clarify whether platelets were intended.",
+        "incorrect": [
+          "Cryoprecipitate primarily replaces fibrinogen, and a fibrinogen of 74 mg/dL with postoperative oozing matches that purpose.",
+          "Packed RBCs restore oxygen-carrying capacity, and an Hgb of 6.6 g/dL with tachycardia and chest tightness is symptomatic anemia.",
+          "Platelets prevent or treat bleeding from thrombocytopenia, and 7,000/mm3 with new petechiae matches that indication."
+        ]
+      }
+    },
+    {
+      "stem": "A client whose blood type is B-negative has an Hgb of 6.5 g/dL with dyspnea on exertion. The blood bank has no B-negative units available. Which unit of packed RBCs can the nurse safely expect the blood bank to issue?",
+      "options": [
+        "B-positive",
+        "O-negative",
+        "AB-negative",
+        "O-positive"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: a type B recipient has anti-A antibodies, so donor RBCs must lack the A antigen, which leaves B or O. The client is Rh-negative and can form anti-D after exposure to Rh-positive RBCs, so Rh-negative RBCs are preferred. Generate solutions/Take action: O-negative RBCs lack A, B and D antigens and are compatible. Evaluate outcomes: confirm the unit against the compatibility record before hanging.",
+        "incorrect": [
+          "B-positive matches the ABO type, but it exposes an Rh-negative client to the D antigen. Rh-negative recipients generally receive Rh-negative RBCs.",
+          "AB-negative cells carry the A antigen, which the client's anti-A antibodies would attack. Matching the Rh factor does not make a unit ABO-compatible.",
+          "O-positive is ABO-compatible, but it carries the D antigen. It is reserved for emergency protocols, not a planned transfusion for a known Rh-negative client."
+        ]
+      }
+    },
+    {
+      "stem": "A client with blood type B-positive is to receive 2 units of packed RBCs. During the two-nurse bedside check, which unit label requires the nurses to stop and contact the blood bank?",
+      "options": [
+        "A unit labeled O-negative",
+        "A unit labeled B-positive",
+        "A unit labeled A-positive",
+        "A unit labeled O-positive"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the donor type on the label must be checked against the recipient's type. Analyze cues: a type B recipient has anti-A antibodies, which would attack A antigen on donor cells and cause acute hemolysis. Compatible donor RBC types for B are B or O, and an Rh-positive client may receive Rh-positive or Rh-negative cells. Take action: do not start the A-positive unit; resolve the discrepancy with the blood bank.",
+        "incorrect": [
+          "O-negative RBCs have no A, B or D antigens, so they are compatible with any ABO/Rh type, including B-positive.",
+          "B-positive is an exact ABO and Rh match for this client.",
+          "O cells lack A and B antigens, and an Rh-positive recipient will not form anti-D from D antigen, so O-positive is compatible."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student caring for a client receiving blood products makes four statements about compatibility. Which statement indicates the student needs further teaching?",
+      "options": [
+        "\"A client with type A blood has anti-B antibodies, so B or AB red cells would be attacked.\"",
+        "\"An Rh-negative client can form anti-D after receiving Rh-positive red cells.\"",
+        "\"Group O is the universal donor, so group O plasma is safe to give to any client.\"",
+        "\"An AB-positive client can receive red cells of any ABO and Rh type, subject to other antibodies.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the universal-donor rule describes red cells only. O-negative RBCs lack A, B and D antigens, but group O plasma contains both anti-A and anti-B antibodies, which can attack the red cells of an A, B or AB recipient. The guide states that the RBC rules do not apply to plasma. Take action: correct the student's assumption before it reaches practice.",
+        "incorrect": [
+          "This is accurate: type A plasma carries anti-B, which would attack B antigens on B or AB donor cells.",
+          "This is accurate: exposure to D antigen can sensitize an Rh-negative client, which is why Rh-negative recipients generally receive Rh-negative RBCs.",
+          "This is accurate: AB-positive red cells carry A, B and D, so the client has no anti-A, anti-B or anti-D, although other clinically significant antibodies still matter."
+        ]
+      }
+    },
+    {
+      "stem": "A client scheduled for surgery has a type and screen that identifies a clinically significant red cell antibody. The surgeon asks the nurse to have 2 units of packed RBCs ready. Which response by the nurse is most appropriate?",
+      "options": [
+        "\"I'll ask for O-negative units, since those are compatible with any antibody.\"",
+        "\"The blood bank must find antigen-negative, crossmatched units, which may take longer.\"",
+        "\"I'll request type-specific units, since an exact ABO and Rh match prevents a reaction.\"",
+        "\"We can give the first unit slowly and premedicate, then watch closely for a reaction.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the antibody screen found an unexpected, clinically significant antibody. Analyze cues: type and screen identifies ABO/Rh and unexpected antibodies; crossmatch confirms donor–recipient compatibility. Clinically significant antibodies require antigen-negative, compatible units. Generate solutions/Take action: communicate that compatible units must be found and crossmatched, and plan the surgical timing around that.",
+        "incorrect": [
+          "O-negative only lacks A, B and D antigens. Donor cells can still carry the other antigen the client has an antibody against, so 'universal donor' does not cover other antibodies.",
+          "ABO/Rh matching alone does not protect against an unexpected antibody. The unit must also be negative for the specific antigen and crossmatch-compatible.",
+          "Slow infusion and observation do not make an incompatible unit safe. Hemolysis can still occur, so the compatibility problem must be solved before the unit is issued."
+        ]
+      }
+    },
+    {
+      "stem": "An unidentified adult arrives in the ED after a motorcycle crash with an unstable pelvic fracture. BP 74/40 mm Hg, HR 138/min. The provider activates emergency release of blood. Which plan should the nurse anticipate?",
+      "options": [
+        "Give uncrossmatched group O RBCs now, then switch to type-specific blood when authorized",
+        "Infuse crystalloid until the crossmatch is complete, since giving uncrossmatched blood risks acute hemolysis",
+        "Draw a type and screen and expect type-specific blood to arrive within about 10 minutes",
+        "Give group O fresh frozen plasma as the first product, since group O is compatible for every recipient"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hemorrhagic shock with an unknown blood type. Prioritize hypotheses: waiting for full testing risks death from blood loss. Generate solutions/Take action: in emergency hemorrhage, uncrossmatched group O RBCs may be released. A specimen to the blood bank allows a transition to type-specific blood when authorized. Evaluate outcomes: monitor perfusion and watch for reactions, since the units were not crossmatched.",
+        "incorrect": [
+          "Delaying blood in hemorrhagic shock is the greater risk. Group O RBCs lack A and B antigens, which is why they may be released uncrossmatched in an emergency.",
+          "There is no guaranteed 10-minute turnaround for type-specific blood. Planning around that assumption delays life-saving RBCs.",
+          "The group O universal rule applies to red cells, not plasma. Group O plasma contains anti-A and anti-B and is not compatible with every recipient."
+        ]
+      }
+    },
+    {
+      "stem": "During a mass-casualty event, the blood bank has a limited supply of O-negative RBCs and will release O-positive units per protocol. Four bleeding clients of unknown Rh type need emergency RBCs. For which client is reserving O-negative units most important?",
+      "options": [
+        "A 70-year-old man with a ruptured spleen and BP 82/50 mm Hg",
+        "A 55-year-old man with a femur fracture who received blood 2 years ago",
+        "A 24-year-old woman with a liver laceration and BP 80/48 mm Hg",
+        "A 63-year-old woman with a scalp laceration and HR 112/min"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: Rh-negative clients can form anti-D after exposure to Rh-positive RBCs, and O-positive use depends on recipient risk and blood-bank protocol. Prioritize hypotheses: anti-D formation carries the greatest long-term consequence for a female of childbearing potential, because anti-D can harm a future Rh-positive fetus. Take action: reserve O-negative units for the young woman.",
+        "incorrect": [
+          "This client is unstable and needs blood, but an older man faces the lowest consequence if anti-D forms. Protocols commonly allow O-positive units for him.",
+          "A previous transfusion raises the chance of other antibodies, but it does not change his low-consequence status for Rh. He can receive O-positive per protocol.",
+          "Tachycardia with a scalp laceration may need blood, but her age places her outside the group protocols protect most from anti-D sensitization."
+        ]
+      }
+    },
+    {
+      "stem": "A client with blood type A-positive needs packed RBCs. Which donor units are compatible? Select all that apply.",
+      "options": [
+        "A-positive",
+        "O-negative",
+        "AB-positive",
+        "O-positive",
+        "A-negative",
+        "B-positive"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: a type A recipient has anti-B antibodies, so donor RBCs must lack the B antigen; A or O cells are compatible. An Rh-positive recipient already carries the D antigen and will not form anti-D, so either Rh-positive or Rh-negative cells may be given. Take action: confirm the unit against the compatibility record at the bedside.",
+        "incorrect": [
+          "Correct—an exact ABO and Rh match.",
+          "Correct—O-negative cells lack A, B and D antigens and are compatible with all recipients.",
+          "Incorrect—AB cells carry the B antigen, which the client's anti-B antibodies would attack.",
+          "Correct—O cells lack A and B antigens, and an Rh-positive client can receive Rh-positive cells.",
+          "Correct—A cells match the ABO type, and an Rh-positive recipient can safely receive Rh-negative cells.",
+          "Incorrect—B cells carry the B antigen, which the recipient's anti-B would destroy."
+        ]
+      }
+    },
+    {
+      "stem": "Two nurses perform the bedside check for a unit of packed RBCs. The client's name, date of birth, medical record number and ABO/Rh match on the wristband, bag and compatibility record. The unit number on the bag ends in 4471, but the compatibility record lists 4417. What should the nurse do?",
+      "options": [
+        "Start the transfusion, since both client identifiers and ABO/Rh match on every document",
+        "Correct the record to match the bag, with the second nurse cosigning the change",
+        "Begin the unit at a slow rate and monitor closely for 15 minutes for any reaction",
+        "Hold the unit and contact the blood bank to resolve the mismatch before starting"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: one element of the bedside check, the unit number, does not match. Analyze cues: the unit number links this bag to the crossmatch; a transposed number may mean the bag was crossmatched for a different client or is a different unit. Take action: every discrepancy must be resolved before starting, so the unit is held and the blood bank contacted.",
+        "incorrect": [
+          "A matching name and ABO/Rh does not prove this is the crossmatched unit. The check requires every element to match, including the unit number.",
+          "Nurses cannot change the compatibility record at the bedside. Editing the paperwork hides the discrepancy rather than resolving it with the blood bank.",
+          "Close observation in the first 15 minutes detects a reaction; it does not prevent one. Starting an unverified unit exposes the client to possible ABO incompatibility."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a GI bleed has prescriptions for 1 unit of packed RBCs. Which of the following prescriptions should the nurse question?",
+      "options": [
+        "Prime filtered blood tubing with 0.9% sodium chloride",
+        "Infuse IV pantoprazole through the Y-site of the blood tubing",
+        "Obtain vital signs and SpO2 before the transfusion begins",
+        "Recheck the hemoglobin after the transfusion is complete"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a medication is ordered to run through the blood tubing. Analyze cues: medications must not be added to blood or infused through the blood line; they can damage the cells, and a reaction could not be attributed to the right cause. Take action: question the prescription and give the pantoprazole through a separate line or at a separate time.",
+        "incorrect": [
+          "Filtered blood tubing primed with compatible 0.9% normal saline is the required setup.",
+          "Baseline vital signs and oxygen saturation are part of the pre-transfusion check, so reactions can be compared with them.",
+          "Reassessing ordered laboratory values after the transfusion is how the nurse evaluates the response."
+        ]
+      }
+    },
+    {
+      "stem": "A unit of packed RBCs is ready for pickup for a stable client with Hgb 7.0 g/dL and fatigue. While preparing, the nurse reviews the record. Which finding must be resolved before the nurse obtains the unit from the blood bank?",
+      "options": [
+        "The only signed consent in the chart is for the client's colonoscopy",
+        "The client's baseline temperature is 37.4°C (99.3°F) and the HR is 98/min",
+        "The client has a patent 20-gauge IV in the forearm with good blood return",
+        "The client reports feeling anxious after a relative had a reaction years ago"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the only consent on file is for a different procedure. Analyze cues: informed consent is a required element of the pre-transfusion check, and this is a non-emergency transfusion. Prioritize hypotheses: without consent, the transfusion cannot legally proceed. Take action: notify the provider to obtain consent before picking up the unit, so the 4-hour clock does not start on blood that cannot yet be hung.",
+        "incorrect": [
+          "A slightly raised temperature and mild tachycardia should be recorded as the baseline, which is what later vital signs are compared against. They are not a barrier to starting.",
+          "A patent IV with good blood return meets the requirement for IV access.",
+          "Anxiety deserves teaching and reassurance, including telling the client to report chills, itching, pain or breathing difficulty immediately, but it does not stop the transfusion."
+        ]
+      }
+    },
+    {
+      "stem": "Before starting a transfusion of packed RBCs, the nurse teaches the client what to report. Which client statement indicates a need for further teaching?",
+      "options": [
+        "\"If I start shaking or feel cold, I'll press the call light right away.\"",
+        "\"You'll be checking on me most closely during the first part of the unit.\"",
+        "\"If I get a little itchy, I'll wait until the bag finishes so it isn't stopped.\"",
+        "\"If my back starts to hurt or I get short of breath, I'll tell you at once.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the teaching goal is that the client reports chills, itching, pain or breathing difficulty immediately. Waiting until the bag is finished could let an allergic reaction progress toward anaphylaxis, or delay recognition of another reaction. Take action: re-teach that any itching is reported right away.",
+        "incorrect": [
+          "Chills and shaking can signal a febrile or hemolytic reaction, and the client correctly plans to report them immediately.",
+          "This is accurate: the nurse observes most closely during the first 15 minutes, when serious reactions often begin.",
+          "Back or flank pain and dyspnea can signal hemolysis, TACO or TRALI, and the client correctly plans to report them immediately."
+        ]
+      }
+    },
+    {
+      "stem": "The charge nurse observes staff during blood administration. Which action requires the charge nurse to intervene?",
+      "options": [
+        "The second nurse verifies the unit number and blood type at the nurses' station",
+        "The nurse inspects the bag for clots, leaks and discoloration before spiking it",
+        "The nurse compares the identifiers on the wristband with those on the compatibility record",
+        "The nurse confirms the product type and expiration date on the bag at the bedside"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: part of the two-person check is happening away from the client. Analyze cues: two qualified staff must independently check at the bedside, comparing identifiers on the wristband with the unit and record. A check done at the station cannot confirm that this bag is going into this client. Take action: stop and repeat the check with both nurses at the bedside.",
+        "incorrect": [
+          "Inspecting the bag is part of the required bedside check.",
+          "Comparing the wristband identifiers with the compatibility record is the core of the bedside identity check.",
+          "Product type and expiration date are required elements of the bedside check."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse has completed the bedside check for a unit of packed RBCs for a hemodynamically stable client with chronic anemia. The prescribed infusion time is 2 hours. How should the nurse begin the transfusion?",
+      "options": [
+        "Start at the full prescribed rate, check vital signs at 30 minutes, and then hourly",
+        "Start slowly, stay to observe closely for the first 15 minutes, then adjust the rate",
+        "Start slowly, then leave and recheck vital signs once the first hour is complete",
+        "Start at the full prescribed rate and stay with the client for the first 5 minutes"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Generate solutions/Take action: when clinically appropriate, start slowly and observe closely during the first 15 minutes, because serious reactions such as acute hemolysis and anaphylaxis often appear early and a smaller volume limits exposure. Vital signs are then taken every 15 minutes during the first hour. Evaluate outcomes: compare each set with the baseline before increasing to the prescribed rate.",
+        "incorrect": [
+          "Infusing at full rate exposes the client to more incompatible blood if a reaction occurs, and a 30-minute first check misses the closest-observation period.",
+          "A slow start is correct, but leaving for the first hour removes the close observation that the first 15 minutes require.",
+          "Five minutes of observation at full rate is too short and exposes the client to a larger volume before an early reaction can be detected."
+        ]
+      }
+    },
+    {
+      "stem": "A unit of packed RBCs was spiked at 0900 for a client with heart failure. At 1300, about 120 mL remain in the bag, and the client's vital signs are at baseline. What is the nurse's best action?",
+      "options": [
+        "Increase the rate so the remaining volume infuses within the next 15 minutes",
+        "Continue at the current rate, since the client is tolerating the transfusion well",
+        "Stop the unit, notify the provider and handle the remainder per blood bank policy",
+        "Hang the remaining blood with new filtered tubing to continue the transfusion"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the unit has been hanging for 4 hours. Analyze cues: each unit must be completed within 4 hours or before its labeled expiration, whichever is sooner; beyond that the risk of bacterial growth rises. Take action: stop the unit, notify the provider and follow policy for the remainder. Evaluate outcomes: document the volume infused, the times and the client's tolerance.",
+        "incorrect": [
+          "Rapidly infusing 120 mL into a client with heart failure risks circulatory overload (TACO), and it still breaks the 4-hour limit.",
+          "Good tolerance does not extend the time limit. The 4-hour limit is a safety rule, not a tolerance-based guideline.",
+          "New tubing does not reset the time the blood has been out of controlled storage. The unit itself has reached its limit."
+        ]
+      }
+    },
+    {
+      "stem": "A client with Hgb 6.7 g/dL is prescribed 2 units of packed RBCs, each to infuse over 2 hours. Which actions should the nurse include in the monitoring plan? Select all that apply.",
+      "options": [
+        "Take vital signs every 15 minutes during the first hour of each unit",
+        "Compare each set of vital signs and symptoms with the pre-transfusion baseline",
+        "Hang both units together on Y-tubing so the second is ready when the first ends",
+        "Complete each unit within 4 hours or before its labeled expiration, whichever is sooner",
+        "Lengthen each unit to 6 hours to lower the risk of circulatory overload",
+        "Reassess the ordered hemoglobin after the transfusion to evaluate the response"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Take action/Evaluate outcomes: monitor every 15 minutes during the first hour, compare findings with baseline, finish each unit within 4 hours or before expiration, and reassess ordered labs. A unit is not spiked until it can be started, and the 4-hour limit cannot be extended to manage overload.",
+        "incorrect": [
+          "Correct—every 15 minutes during the first hour is the course schedule, then follow facility policy.",
+          "Correct—changes from baseline, not single readings, are how a reaction is recognized.",
+          "Incorrect—the second unit would be sitting out of controlled storage, using up its 4-hour window, and two units running at once makes it harder to tell which caused a reaction.",
+          "Correct—this is the time limit for each unit.",
+          "Incorrect—slowing the rate helps prevent TACO, but no unit may run longer than 4 hours, so any slowing must stay within that limit.",
+          "Correct—rechecking the Hgb evaluates whether oxygen-carrying capacity was restored."
+        ]
+      }
+    },
+    {
+      "stem": "A client admitted with Hgb 6.8 g/dL, HR 122/min and dyspnea when walking to the bathroom has received 2 units of packed RBCs. Which finding best shows the transfusion met its goal?",
+      "options": [
+        "Temperature stayed at 37.0°C (98.6°F) throughout both units",
+        "No hives or itching developed during the second unit",
+        "BP increased from 112/70 to 148/92 mm Hg after the second unit",
+        "Hgb 8.6 g/dL, HR 90/min, and the client walks without dyspnea"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: packed RBCs are given to restore oxygen-carrying capacity in symptomatic anemia. The outcome is shown by a higher Hgb together with resolution of the cues that prompted the transfusion: the tachycardia and exertional dyspnea. Recognize cues: the other options describe the absence of a reaction or a new problem, not the intended effect.",
+        "incorrect": [
+          "A stable temperature shows that no febrile or hemolytic reaction was detected. It is a safety finding, not evidence that oxygen delivery improved.",
+          "No allergic findings is a safety outcome. It does not show that the anemia was treated.",
+          "A sharp BP rise after transfusion is a cue for circulatory overload (TACO) and needs assessment of lungs, neck veins and fluid balance. It is not a sign of benefit."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is preparing to transfuse packed RBCs to four clients. Which pre-transfusion finding is most important to report to the provider before starting?",
+      "options": [
+        "A 79-year-old with heart failure, bibasilar crackles and a +1.8 L fluid balance",
+        "A 50-year-old with an Hgb of 6.9 g/dL, HR 104/min and fatigue when walking",
+        "A 41-year-old who had itching during a transfusion 3 years ago that resolved quickly",
+        "A 66-year-old with a baseline SpO2 of 95% on room air and clear lung sounds"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an older adult with heart failure who already has crackles and a positive fluid balance. Analyze cues: older adults and cardiac or renal clients are at increased risk of TACO, and baseline fluid status is part of the pre-transfusion check. Prioritize hypotheses: this client is close to overload before any blood is given. Generate solutions: report so the provider can plan prevention, such as a slower rate and an ordered diuretic.",
+        "incorrect": [
+          "Low Hgb with tachycardia and fatigue is the indication for the transfusion, an expected finding rather than one to report.",
+          "A previous reaction should be reviewed and noted, but a mild, resolved itching episode does not create the same immediate risk as an already overloaded client.",
+          "A normal SpO2 with clear lungs is a reassuring baseline to compare later readings against."
+        ]
+      }
+    },
+    {
+      "stem": "Ten minutes into a unit of packed RBCs, a client reports chills and low back pain. Temperature has risen from 37.0°C to 38.6°C (101.5°F), BP has fallen from 128/76 to 92/58 mm Hg, and the urine in the catheter bag is dark. Which reaction should the nurse suspect?",
+      "options": [
+        "Febrile nonhemolytic reaction",
+        "Transfusion-related acute lung injury",
+        "Anaphylactic reaction",
+        "Acute hemolytic reaction"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: onset within minutes, with fever, chills, back pain, dark urine and hypotension. Analyze cues: new flank or back pain plus dark urine signals hemolysis; ABO incompatibility destroys the donor cells, releasing hemoglobin into the urine. Prioritize hypotheses: acute hemolytic reaction, which can progress to shock, AKI or DIC. Take action: stop the transfusion, support circulation, monitor urine output and obtain ordered hemolysis studies.",
+        "incorrect": [
+          "Febrile nonhemolytic reaction is fever and chills without established hemolysis. Back pain, dark urine and hypotension are signs of hemolysis, so this label would be premature and dangerous.",
+          "TRALI causes hypoxemia and noncardiogenic pulmonary edema. The client has no respiratory findings, and TRALI does not explain dark urine or back pain.",
+          "Anaphylaxis causes hypotension with airway swelling, wheezing or stridor. It does not cause fever, flank pain or dark urine."
+        ]
+      }
+    },
+    {
+      "stem": "A 78-year-old client with heart failure is receiving a second unit of packed RBCs. The client becomes short of breath with crackles to the mid-lung fields. BP 172/94 mm Hg (baseline 136/80), neck veins distended, and intake exceeds output by 2.1 L since admission. SpO2 89%. Which conclusion is best supported?",
+      "options": [
+        "Transfusion-related acute lung injury from donor plasma",
+        "Transfusion-associated circulatory overload",
+        "An anaphylactic reaction affecting the lower airways",
+        "An acute hemolytic reaction from ABO incompatibility"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: dyspnea, crackles, hypertension, raised neck veins and a positive fluid balance in an older client with heart failure. Analyze cues: dyspnea plus hypertension plus fluid excess is the TACO pattern, and older adults and cardiac clients are at increased risk. Prioritize hypotheses: TACO. Take action: stop the transfusion, sit the client upright, give oxygen and the ordered diuretic.",
+        "incorrect": [
+          "TRALI also causes hypoxemia and pulmonary edema, but without fluid overload and often with hypotension. Hypertension, distended neck veins and a positive fluid balance point away from TRALI.",
+          "Anaphylaxis causes wheezing or stridor with airway swelling and hypotension. Crackles with hypertension and fluid excess do not fit.",
+          "Acute hemolysis causes fever, flank pain, dark urine and hypotension, not hypertension with signs of volume overload."
+        ]
+      }
+    },
+    {
+      "stem": "Three hours after receiving fresh frozen plasma, a client develops severe dyspnea. SpO2 84% on 4 L/min nasal cannula, BP 94/58 mm Hg (baseline 122/74), neck veins flat, lungs with diffuse crackles, and fluid balance is even. The chest x-ray shows bilateral infiltrates. Which prescription should the nurse question?",
+      "options": [
+        "Apply a nonrebreather mask and titrate oxygen to the target SpO2",
+        "Prepare for possible intubation and mechanical ventilation",
+        "Obtain an arterial blood gas now",
+        "Give furosemide 40 mg IV push now"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hypoxemia and bilateral pulmonary edema within 6 hours of plasma, with hypotension, flat neck veins and no positive fluid balance. Analyze cues: hypoxemia without overload points to TRALI, a noncardiogenic pulmonary edema. Prioritize hypotheses: TRALI, not TACO. Take action: give oxygen and ventilatory support; diuretics are not routine and could worsen the hypotension.",
+        "incorrect": [
+          "Oxygen is a core treatment for TRALI's hypoxemia.",
+          "Ventilatory support is part of TRALI care, and an SpO2 of 84% on supplemental oxygen may need it.",
+          "An ABG helps quantify the hypoxemia and guide ventilatory support."
+        ]
+      }
+    },
+    {
+      "stem": "Forty minutes into a platelet transfusion, a client reports itching and has a few raised hives on the chest. BP 126/78 mm Hg, HR 84/min, RR 16/min, SpO2 97%, lungs clear, no lip or tongue swelling. The nurse stops the transfusion and keeps the IV open with normal saline. Which plan should the nurse expect next?",
+      "options": [
+        "Give the ordered antihistamine and watch for progression; restart only if authorized",
+        "Give IM epinephrine and call the rapid response team to support the airway",
+        "Give the antihistamine and restart the unit at a slower rate once the itching eases",
+        "Obtain blood and urine for hemolysis studies and discard the remaining platelets"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: isolated itching and hives with stable vital signs, clear lungs and no airway swelling. Analyze cues: this is a mild allergic reaction, with no airway or circulatory compromise. Take action: antihistamine as ordered and observation for progression to anaphylaxis. A mild isolated reaction may allow restarting, but only after clinical review and authorization. Evaluate outcomes: hives fading with stable airway and vital signs.",
+        "incorrect": [
+          "Epinephrine and emergency response are for anaphylaxis, with airway swelling, wheezing or stridor, dyspnea or hypotension. None of these are present, so this overtreats.",
+          "Antihistamine is correct, but the nurse may not restart on their own. Restarting needs clinical review and authorization under policy.",
+          "Hemolysis studies match a suspected hemolytic reaction. Isolated hives without fever, flank pain or dark urine do not suggest hemolysis, and the bag is returned as directed, not discarded."
+        ]
+      }
+    },
+    {
+      "stem": "Five minutes into a platelet transfusion, a client becomes anxious and reports that their throat feels tight. Audible stridor and wheezing, lips swelling, BP 78/42 mm Hg, HR 132/min, SpO2 86%. The nurse has stopped the transfusion. What is the priority action?",
+      "options": [
+        "Give the ordered IV diphenhydramine and recheck vital signs in 15 minutes",
+        "Sit the client upright, apply oxygen and give the ordered IV furosemide",
+        "Send blood and urine specimens and return the bag and tubing to the blood bank",
+        "Activate the emergency response and give epinephrine per protocol with oxygen"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: airway swelling, stridor, wheezing, hypotension and hypoxemia within minutes. Analyze cues: this is anaphylaxis, which threatens airway and circulation. Prioritize hypotheses: airway loss and shock are imminent. Take action: activate the emergency response and give epinephrine, oxygen and airway support per protocol. Evaluate outcomes: falling stridor, rising BP and SpO2.",
+        "incorrect": [
+          "An antihistamine is the treatment for a mild allergic reaction. It is too slow and too weak for airway swelling with hypotension.",
+          "Sitting upright with a diuretic treats TACO. Furosemide would worsen the hypotension in anaphylaxis.",
+          "Specimens and returning the bag are required steps, but they come after the airway and circulation are stabilized."
+        ]
+      }
+    },
+    {
+      "stem": "Ninety minutes into a unit of packed RBCs, a client's temperature rises from 37.1°C to 38.3°C (100.9°F) with chills. BP 124/78 mm Hg (baseline 126/80), no back or flank pain, urine light yellow, lungs clear. The nurse stops the transfusion. Which conclusion is most accurate?",
+      "options": [
+        "This is a benign febrile reaction, so the nurse can give acetaminophen and resume the unit",
+        "It may be febrile nonhemolytic, but hemolysis and contamination must be excluded first",
+        "A stable BP excludes bacterial contamination, so only hemolysis needs to be ruled out",
+        "Hemolysis is ruled out because the fever started after 90 minutes rather than at once"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new fever and chills with otherwise stable findings. Analyze cues: febrile nonhemolytic reaction is defined as fever and chills without established hemolysis, so it is a diagnosis made after excluding other causes. Prioritize hypotheses: fever is not automatically benign; hemolysis and bacterial contamination must be excluded first. Take action: keep the transfusion stopped, notify the provider and blood bank, and give an antipyretic as ordered.",
+        "incorrect": [
+          "Fever is not automatically benign, and the nurse may not restart the unit on their own. Hemolysis and contamination have not yet been excluded.",
+          "Normal vital signs early on do not exclude a contaminated unit. Both hemolysis and contamination must be excluded.",
+          "Acute hemolysis is often immediate but not always. Timing alone cannot rule it out; the ordered hemolysis studies do."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is caring for four clients receiving blood products. Which client should the nurse assess first?",
+      "options": [
+        "A client 15 minutes into packed RBCs with new flank pain and dark urine in the catheter bag",
+        "A client receiving platelets who reports mild itching on one forearm with stable vital signs",
+        "A client 2 hours into packed RBCs with a temperature of 37.6°C (99.7°F), up from 37.2°C",
+        "A client awaiting packed RBCs who has an Hgb of 6.9 g/dL and an HR of 108/min"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new flank pain and dark urine early in an RBC transfusion. Analyze cues: this pattern signals acute hemolysis, which can progress to shock, AKI or DIC. Prioritize hypotheses: the most time-critical, life-threatening problem. Take action: assess and stop this transfusion first.",
+        "incorrect": [
+          "Mild, localized itching with stable vital signs suggests a mild allergic reaction. It needs prompt attention but is not immediately life-threatening.",
+          "A small temperature rise should be compared with baseline and watched, but it does not meet the pattern or urgency of hemolysis.",
+          "Tachycardia with a low Hgb is the expected reason for the pending transfusion. Starting it is important but less urgent than an active hemolytic reaction."
+        ]
+      }
+    },
+    {
+      "stem": "A client develops respiratory distress during a transfusion. Which findings support transfusion-associated circulatory overload (TACO) rather than transfusion-related acute lung injury (TRALI)? Select all that apply.",
+      "options": [
+        "BP 176/98 mm Hg, up from a baseline of 134/78 mm Hg",
+        "SpO2 of 86% on room air",
+        "Jugular venous distention with the head of bed at 45 degrees",
+        "Intake exceeding output by 2 L over the past 24 hours",
+        "BP 86/50 mm Hg, down from a baseline of 120/76 mm Hg",
+        "A history of heart failure and chronic kidney disease"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: both TACO and TRALI cause dyspnea, hypoxemia and pulmonary edema. TACO is distinguished by hypertension, raised neck veins and a positive fluid balance, and it is more likely in older adults and cardiac or renal clients. TRALI has no fluid overload and may have hypotension.",
+        "incorrect": [
+          "Correct—hypertension is a TACO finding.",
+          "Incorrect—hypoxemia occurs in both, so it does not tell them apart.",
+          "Correct—raised neck veins reflect the volume excess of TACO.",
+          "Correct—a positive fluid balance supports TACO; TRALI occurs without fluid overload.",
+          "Incorrect—hypotension fits TRALI, not TACO.",
+          "Correct—cardiac and renal clients are at increased risk for TACO."
+        ]
+      }
+    },
+    {
+      "stem": "Twenty minutes into a unit of packed RBCs, a client reports feeling cold and shaky and says their lower back aches. What should the nurse do first?",
+      "options": [
+        "Recheck the vital signs and compare them with the baseline",
+        "Notify the provider and the blood bank about the symptoms",
+        "Recheck the client's identification against the unit label",
+        "Stop the transfusion"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: chills and back pain early in an RBC transfusion. Analyze cues: these symptoms can signal acute hemolysis, and every additional milliliter of incompatible blood worsens the reaction. Take action: for any suspected reaction, the first step is to stop the transfusion immediately, then assess ABCs, recheck vital signs, keep the IV open, and notify the provider and blood bank.",
+        "incorrect": [
+          "Rechecking vital signs is part of the first step, but the transfusion is stopped before the assessment so no more blood enters.",
+          "Prompt notification is required, but it comes after stopping the transfusion and stabilizing the client.",
+          "Rechecking identification is a later step, done after the infusion is stopped and the client is assessed."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse stops a unit of packed RBCs because the client developed fever and chills. Which action should the nurse take to maintain IV access?",
+      "options": [
+        "Open the normal saline on the blood tubing's Y-set to keep the vein open",
+        "Attach new tubing with normal saline at the IV hub, removing the blood tubing",
+        "Flush the blood tubing with normal saline so the vein stays patent",
+        "Remove the IV catheter and start a new site in the other arm"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Take action: after stopping the transfusion, IV access is maintained with normal saline through new tubing per protocol, so residual blood in the line is not flushed into the client. Keeping access open allows fluids and emergency medications if the reaction worsens.",
+        "incorrect": [
+          "The existing Y-set and line still contain the suspect blood, so running saline through it pushes that blood into the client.",
+          "Flushing the blood tubing delivers the residual blood into the client, which the protocol says not to do.",
+          "Removing a working IV during a possible reaction loses access needed for fluids and emergency medications."
+        ]
+      }
+    },
+    {
+      "stem": "A client's transfusion has been stopped for a suspected acute hemolytic reaction. The client's airway is open and the BP is 96/60 mm Hg. Which actions should the nurse take next? Select all that apply.",
+      "options": [
+        "Recheck the client's identifiers against the unit label and compatibility record",
+        "Return the blood bag and tubing to the blood bank as directed",
+        "Discard the blood bag and tubing in a biohazard container",
+        "Obtain the ordered blood and urine specimens",
+        "Monitor urine output and its color closely",
+        "Restart the unit at a slower rate once the BP returns to baseline"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Take action: after stopping and stabilizing, recheck patient and unit identification, preserve and return the bag and tubing, obtain ordered blood and urine specimens, and monitor urine output because hemolysis can cause AKI. Evaluate outcomes: document symptoms, timing, actions and response. Severe reactions require discontinuation.",
+        "incorrect": [
+          "Correct—a clerical mismatch is a common cause of ABO incompatibility, and rechecking identification is a required step.",
+          "Correct—the blood bank needs the bag and tubing to investigate the reaction.",
+          "Incorrect—discarding the bag destroys the evidence the blood bank needs.",
+          "Correct—ordered blood and urine specimens look for evidence of hemolysis.",
+          "Correct—hemolysis can progress to AKI, so urine output is monitored.",
+          "Incorrect—a severe reaction such as acute hemolysis requires discontinuation, and the nurse does not restart on their own."
+        ]
+      }
+    },
+    {
+      "stem": "A client's transfusion was stopped for isolated itching. After the ordered antihistamine, the hives have faded and vital signs are at baseline. The client says, \"I feel fine now. Can you start the blood back up?\" Which response by the nurse is most appropriate?",
+      "options": [
+        "\"The provider needs to review your reaction and decide before it can be restarted.\"",
+        "\"Since the hives are gone, I'll restart it at a slower rate and check on you often.\"",
+        "\"Once any reaction happens, that unit can't be used, so we'll order a new one.\"",
+        "\"I'll restart it after another nurse checks your vital signs and agrees it's safe.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Generate solutions/Take action: the nurse does not restart a transfusion on their own. A mild, isolated reaction may permit restarting, but only after clinical review and authorization under policy. Evaluate outcomes: if restarted, the client is observed for recurrence or progression.",
+        "incorrect": [
+          "Resolved symptoms do not give the nurse authority to restart. Restarting without clinical review breaks policy, even at a slower rate.",
+          "Severe reactions require discontinuation, but a mild isolated reaction may permit restarting with authorization. Saying the unit can never be used is inaccurate.",
+          "A second nurse's agreement does not replace clinical review and authorization by the provider under policy."
+        ]
+      }
+    },
+    {
+      "stem": "A new graduate nurse describes how they would manage a suspected transfusion reaction. Which statement indicates the need for further teaching?",
+      "options": [
+        "\"I'd stop the transfusion first, then check airway, breathing and circulation.\"",
+        "\"I'd keep the IV open with normal saline through new tubing.\"",
+        "\"I'd notify the blood bank once the provider confirms a reaction occurred.\"",
+        "\"I'd document the symptoms, timing, what I did and how the client responded.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide requires the provider AND the blood bank to be notified promptly. Waiting for the provider to confirm a reaction delays the blood bank's investigation, which may find a clerical error that puts another client at risk of receiving a mismatched unit. Take action: re-teach that both are notified promptly.",
+        "incorrect": [
+          "This is accurate: stop the transfusion immediately, then assess ABCs.",
+          "This is accurate: new tubing keeps access without flushing residual blood into the client.",
+          "This is accurate: documentation of symptoms, timing, actions and response is required."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse stops a unit of packed RBCs when the client develops chills and dyspnea. On reassessment, BP 78/44 mm Hg, HR 136/min, SpO2 85%, and the client is becoming confused. What should the nurse do next?",
+      "options": [
+        "Recheck the client's wristband against the unit and the compatibility record",
+        "Call the blood bank to report the reaction and ask for further direction",
+        "Obtain the ordered blood and urine specimens for the reaction work-up",
+        "Activate the emergency response team and support airway and breathing"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hypotension, tachycardia, hypoxemia and new confusion. Analyze cues: the client is unstable, with failing circulation and oxygenation. Prioritize hypotheses: threats to airway, breathing and circulation come first. Take action: after stopping the transfusion, assess ABCs and activate emergency help for instability. The other reaction steps follow once the client is supported.",
+        "incorrect": [
+          "Rechecking identification is required, but it is a later step and does not treat the shock or hypoxemia.",
+          "The blood bank must be notified promptly, but not before emergency help is activated for an unstable client.",
+          "Specimens are part of the work-up, but they come after the client's airway and circulation are supported."
+        ]
+      }
+    },
+    {
+      "stem": "One hour into a unit of packed RBCs, an 81-year-old client with chronic kidney disease becomes short of breath. BP 168/92 mm Hg (baseline 140/82), new crackles at both bases, and neck veins distended. What is the nurse's first action?",
+      "options": [
+        "Slow the infusion rate and raise the head of the bed",
+        "Give the ordered IV furosemide and apply oxygen",
+        "Stop the transfusion",
+        "Sit the client upright with the legs dependent"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: dyspnea, hypertension, crackles and distended neck veins. Analyze cues: this is the TACO pattern, and older and renal clients are at increased risk. Prioritize hypotheses: circulatory overload while volume is still running in. Take action: for any suspected reaction, the first step is to stop the transfusion. Then sit the client upright and give oxygen and the ordered diuretic.",
+        "incorrect": [
+          "Slowing the infusion is a way to prevent TACO, not the first response once a reaction is present. The transfusion must be stopped.",
+          "Furosemide and oxygen are correct TACO treatments, but they follow stopping the transfusion. Otherwise volume keeps entering while treatment begins.",
+          "Upright positioning helps breathing in TACO, but positioning without stopping the infusion lets the overload continue."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse teaches a client who is being discharged after an outpatient transfusion of 2 units of packed RBCs. Which client statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll call if my skin or the whites of my eyes start to look yellow.\"",
+        "\"A fever in the next few days is probably a cold, so I'll just rest.\"",
+        "\"If my urine turns dark like tea, I'll let my provider know.\"",
+        "\"If I get more tired than I was before the transfusion, I'll call.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: discharge teaching should lead the client to report delayed fever, jaundice, dark urine or worsening fatigue after discharge, because these can signal delayed hemolysis or an infection. Fever is not automatically benign. Take action: re-teach that a fever in the days after a transfusion is reported, not self-managed.",
+        "incorrect": [
+          "This is accurate: jaundice is a delayed sign to report.",
+          "This is accurate: dark urine can signal hemolysis and should be reported.",
+          "This is accurate: worsening fatigue may mean the transfused cells are being destroyed and should be reported."
+        ]
+      }
+    },
+    {
+      "stem": "A client returns to the clinic 6 days after receiving 2 units of packed RBCs. The client reports increasing fatigue and dark urine, and the sclerae are yellow. Hgb has dropped from 9.4 g/dL at discharge to 7.8 g/dL. There is no evidence of bleeding. Which conclusion should guide the nurse's action?",
+      "options": [
+        "Delayed hemolysis of the transfused cells is likely and should be reported promptly",
+        "Transfusion-transmitted hepatitis is most likely, given the jaundice and dark urine",
+        "The client's anemia is following its expected course, so rest should be reinforced",
+        "Transfusion-associated circulatory overload is developing, and a diuretic is needed"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: worsening fatigue, dark urine, jaundice and a falling Hgb without bleeding, days after transfusion. Analyze cues: these are the delayed findings clients are taught to report, and together they point to destruction of the transfused red cells. Prioritize hypotheses: delayed hemolysis. Take action: report promptly and anticipate ordered hemolysis studies and an antibody screen.",
+        "incorrect": [
+          "Transfusion-transmitted hepatitis develops over weeks to months, not 6 days, and it does not explain an Hgb that fell without bleeding.",
+          "A 1.6 g/dL drop with jaundice and dark urine is not an expected course. Reassurance misses a reportable complication.",
+          "TACO occurs during or up to 12 hours after transfusion, with dyspnea, crackles and hypertension. It does not cause jaundice or a falling Hgb."
+        ]
+      }
+    }
+  ]
+}
