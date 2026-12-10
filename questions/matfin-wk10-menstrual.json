@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk10-menstrual",
+  "label": "Maternity Final: Week 10 — Menstrual Issues",
+  "questions": [
+    {
+      "stem": "A 23-year-old client is tracking their periods. Their last period began March 3 and bleeding lasted 6 days (through March 8). The next period began April 1. Which conclusion by the nurse is correct?",
+      "options": [
+        "The cycle is 24 days, at the low end of the expected range",
+        "The cycle is 23 days, shorter than the expected range",
+        "The cycle is 30 days, within the expected range",
+        "The cycle is 29 days, within the expected range"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: first day of bleeding March 3, next first day of bleeding April 1. Analyze cues: cycle length is counted from the FIRST day of one period to the first day of the next, not from the last day of bleeding. March has 31 days, so March 3 to April 1 is 29 days. Take action: compare with the guide's normal cycle length of 24–38 days. Evaluate outcomes: 29 days is normal, so no follow-up is needed for cycle length.",
+        "incorrect": [
+          "24 days comes from counting from the last day of bleeding (March 8) to April 1. That is the exam trap: count from the first day of bleeding.",
+          "23 days comes from counting from the day after bleeding stopped. This misplaces day 1 and wrongly labels a normal cycle as short.",
+          "30 days comes from a counting error (adding a day or treating March as 30 days long). The correct count is 29."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse at a women's health clinic reviews four phone messages. Which client should the nurse call back first?",
+      "options": [
+        "A 30-year-old with a 6-day period, breast tenderness, and mild cramping",
+        "A 19-year-old who has soaked through a pad every 45 minutes for 3 hours",
+        "A 36-year-old whose period lasted 8 days this month instead of the usual 5",
+        "A 25-year-old whose cycles have ranged from 26 to 31 days over the past year"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: soaking a pad every 45 minutes for 3 hours. Analyze cues: menstrual flow is typically under 80 mL per cycle, and soaking more than 1 pad an hour is too much and needs assessment. The guide's red flag pairs this with dizziness, syncope, tachycardia, or hypotension. Prioritize hypotheses: possible significant blood loss outranks pattern variations. Take action: call this client first and assess for dizziness, HR, and other signs of hemodynamic compromise.",
+        "incorrect": [
+          "A 6-day period with breast tenderness and mild cramping is normal: duration is usually 3–7 days, and these symptoms are expected.",
+          "An 8-day period is just outside the usual 3–7 days (or under 8) and deserves follow-up, but it is not as urgent as heavy, ongoing blood loss. Right concern, wrong priority.",
+          "A 5-day variation at age 25 is within the expected regularity (under 9 days for ages 18–25)."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews 12 months of cycle-tracking data for four clients. Which client's pattern falls outside the expected range for regularity?",
+      "options": [
+        "A 22-year-old whose cycles range from 27 to 35 days",
+        "A 44-year-old whose cycles range from 26 to 34 days",
+        "A 33-year-old whose cycles range from 25 to 33 days",
+        "A 30-year-old whose cycles are consistently 36 days"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: each client's age and cycle-to-cycle variation. Analyze cues: the Week 10 slides define regularity as variation under 7 days at ages 26–41, and under 9 days at ages 18–25 and 42–45. Each of the first three clients varies by 8 days. Prioritize hypotheses: 8 days is acceptable at 22 and 44 but not at 33. Take action: flag the 33-year-old's irregular cycles for further menstrual history and evaluation.",
+        "incorrect": [
+          "An 8-day variation at age 22 is within the under-9-day standard for ages 18–25.",
+          "An 8-day variation at age 44 is within the under-9-day standard for ages 42–45. The trap is assuming the stricter standard applies to every adult.",
+          "A consistent 36-day cycle is regular, and 36 days is inside the normal cycle length of 24–38 days."
+        ]
+      }
+    },
+    {
+      "stem": "A client who is trying to conceive has regular 34-day cycles. They plan to have intercourse 'on day 14, when ovulation happens.' Which response by the nurse is most accurate?",
+      "options": [
+        "\"Ovulation is closer to day 20, about 14 days before your next period.\"",
+        "\"Ovulation is closer to day 17, halfway through your 34-day cycle.\"",
+        "\"Ovulation happens on day 14 for everyone, so your plan is correct.\"",
+        "\"Ovulation is closer to day 27, about a week before your next period.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a regular but longer 34-day cycle. Analyze cues: the luteal phase is fairly constant at about 14 days, so ovulation occurs about 14 days BEFORE the next period, not always on day 14. Generate solutions: 34 − 14 = about day 20. The extra length of a longer cycle sits in the follicular phase. Take action: correct the timing so the client can plan intercourse around day 20.",
+        "incorrect": [
+          "Halving the cycle assumes the two phases are equal. The luteal phase is the fixed one (~14 days), so the midpoint misplaces ovulation in a long cycle.",
+          "Day 14 holds only for a 28-day cycle. The exam trap is assuming everyone ovulates on day 14.",
+          "This shortens the luteal phase to about a week. The luteal phase is about 14 days."
+        ]
+      }
+    },
+    {
+      "stem": "A 29-year-old client reports that for about a week before each period they have severe irritability, hopelessness, and fatigue. They have missed work 3 months in a row, and they argue with their partner. The symptoms go away within a few days after bleeding starts, and they feel well the rest of the month. Which conclusion should the nurse make?",
+      "options": [
+        "Premenstrual syndrome, because the symptoms happen in the luteal phase",
+        "Perimenopause, because hormone fluctuations are causing mood changes",
+        "Premenstrual dysphoric disorder, because the symptoms impair function",
+        "Primary dysmenorrhea, because the symptoms are linked to menstruation"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: luteal-phase (premenstrual) mood symptoms that resolve after menses, missed work, and relationship conflict. Analyze cues: PMS and PMDD are both cyclic luteal-phase conditions. PMDD is distinguished by more severe symptoms with significant functional impairment and reduced quality of life. Prioritize hypotheses: missing work 3 months in a row is functional impairment, so this is PMDD. Take action: report the pattern and support further evaluation and treatment (outside the guide: a prospective symptom diary helps confirm the cyclic pattern).",
+        "incorrect": [
+          "The luteal timing fits both PMS and PMDD. Missed work and relationship conflict show significant impairment, which moves this beyond PMS.",
+          "Perimenopause is a transition that usually begins in the 40s, with irregular cycles from fluctuating, falling estrogen. A 29-year-old with a clear cyclic pattern does not fit.",
+          "Primary dysmenorrhea is painful menstruation from prostaglandins. It is pain during menses, not mood symptoms before menses."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse teaches a group of college students about the menstrual cycle. Which statement by a student indicates a need for further teaching?",
+      "options": [
+        "\"After ovulation, the corpus luteum makes progesterone to keep the uterine lining thick.\"",
+        "\"Estrogen is the main hormone in the first half of the cycle as a follicle matures.\"",
+        "\"My period starts when progesterone falls because the corpus luteum breaks down.\"",
+        "\"A surge of FSH from the pituitary is what makes the follicle release the egg.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: in the HPO axis, the hypothalamus releases GnRH pulses, and GnRH stimulates the pituitary to release FSH and LH. FSH stimulates follicle development, and an LH surge triggers ovulation (rupture of the mature follicle). Take action: correct the student's swap of FSH for LH. Evaluate outcomes: the student can match each hormone to its event.",
+        "incorrect": [
+          "This is accurate. In the luteal phase, the corpus luteum produces progesterone (and some estrogen) to thicken and maintain the endometrium.",
+          "This is accurate. In the follicular phase, FSH supports follicle development, and estrogen rises and is dominant.",
+          "This is accurate. Without pregnancy, the corpus luteum regresses, hormones fall, and menses begins."
+        ]
+      }
+    },
+    {
+      "stem": "A 27-year-old competitive runner had regular cycles until 4 months ago and has had no period since. They have lost 6 kg while training for a marathon and say, \"I can't be pregnant. We use condoms, and it's obviously from my training.\" Which action should the nurse anticipate first?",
+      "options": [
+        "Referral to a sports dietitian for an energy-intake assessment",
+        "Serum FSH, LH, and thyroid levels to look for a hormonal cause",
+        "A urine or serum pregnancy test",
+        "A pelvic ultrasound to look for a structural cause"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: previously regular cycles and no menses for 4 months, so this meets the definition of secondary amenorrhea (3 cycles if previously regular). Analyze cues: a functional hypothalamic cause is plausible with intense training and weight loss. Prioritize hypotheses: pregnancy is the most common cause of secondary amenorrhea and must be ruled out first, even when it seems unlikely and the client uses condoms. Take action: anticipate a pregnancy test first, then history, exam, labs, and imaging as indicated.",
+        "incorrect": [
+          "Nutrition support may become part of the plan for a functional hypothalamic cause, but it comes after pregnancy is excluded. Correct, but not yet.",
+          "Hormone testing is part of the workup, but it comes after a pregnancy test. The client's certainty is a cue to resist, not a reason to skip the first test.",
+          "Imaging for structural causes comes later, as indicated. Pregnancy must be ruled out first."
+        ]
+      }
+    },
+    {
+      "stem": "The school nurse reviews health histories for four students who have not yet had a menstrual period. Which student meets the definition of primary amenorrhea and should be referred for evaluation now?",
+      "options": [
+        "A 15-year-old with breast development and pubic hair",
+        "A 14-year-old with no breast development or pubic hair",
+        "A 13-year-old with no breast development or pubic hair",
+        "A 15½-year-old with breast development and pubic hair"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: each student's age and secondary sexual characteristics. Analyze cues: primary amenorrhea is no menses by age 14 with NO secondary sexual characteristics, or by age 16 WITH normal secondary sexual characteristics. Prioritize hypotheses: only the 14-year-old without breast or pubic hair development meets a threshold. Take action: refer for evaluation of structural, genetic, hypothalamic/pituitary, endocrine, or ovarian causes.",
+        "incorrect": [
+          "With normal secondary sexual characteristics, the threshold is age 16. At 15, this student does not yet meet the definition.",
+          "With no secondary sexual characteristics, the threshold is age 14. At 13, this student does not yet meet the definition.",
+          "This is the closest trap. With normal development, the threshold is 16, and 15½ is still under it."
+        ]
+      }
+    },
+    {
+      "stem": "Four clients report missed periods at a gynecology visit. All have negative pregnancy tests. Which client meets the definition of secondary amenorrhea?",
+      "options": [
+        "A 31-year-old whose regular cycles have been absent for the last 3 cycles",
+        "A 26-year-old whose irregular cycles have been absent for the last 4 cycles",
+        "A 35-year-old whose regular cycles have been absent for the last 2 cycles",
+        "A 24-year-old whose irregular cycles have been absent for the last 5 cycles"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: whether each client's cycles were previously regular or irregular, and how many cycles were missed. Analyze cues: secondary amenorrhea is no menses for 3 cycles if previously regular, or 6 cycles if previously irregular. Prioritize hypotheses: only the 31-year-old with previously regular cycles and 3 missed cycles meets the definition. Take action: evaluate for lactation, functional hypothalamic, hormonal, and structural causes (pregnancy already excluded).",
+        "incorrect": [
+          "A client with previously irregular cycles needs 6 missed cycles. 4 does not meet the definition yet.",
+          "A client with previously regular cycles needs 3 missed cycles. 2 does not meet the definition yet.",
+          "This is the closest trap. A client with previously irregular cycles needs 6 missed cycles, and 5 is one short."
+        ]
+      }
+    },
+    {
+      "stem": "A 17-year-old client has crampy lower abdominal pain on the first 2 days of each period. The pain began about a year after menarche, and the pelvic exam is normal. Ibuprofen is recommended. The client asks how ibuprofen helps \"more than just numbing the pain.\" Which explanation by the nurse is most accurate?",
+      "options": [
+        "\"It suppresses ovulation, so your uterine lining stays thinner.\"",
+        "\"It relaxes your pelvic floor muscles so they stop spasming.\"",
+        "\"It lowers estrogen, which is what triggers your cramping.\"",
+        "\"It reduces prostaglandins, which cause your uterus to cramp.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: cramping on the first days of menses, onset after cycles became ovulatory, normal pelvic exam. Analyze cues: this is primary dysmenorrhea, painful menstruation without pelvic pathology, caused by prostaglandins that drive uterine contractions. Generate solutions: NSAIDs are first-line because they target that mechanism. Take action: explain the mechanism (outside the guide: NSAIDs inhibit prostaglandin synthesis and work best started at or just before the onset of menses). Evaluate outcomes: less pain and fewer missed school days.",
+        "incorrect": [
+          "Suppressing ovulation and thinning the lining is how hormonal contraceptives, another listed treatment, help. It is not how NSAIDs work.",
+          "The cramping comes from uterine smooth-muscle contractions driven by prostaglandins, not pelvic floor spasm.",
+          "NSAIDs do not lower estrogen, and estrogen is not the cause of primary dysmenorrhea. Prostaglandins are."
+        ]
+      }
+    },
+    {
+      "stem": "Four clients report painful periods. Which client should the nurse identify as most likely to need evaluation for an underlying cause?",
+      "options": [
+        "A 16-year-old with cramps on days 1–2 that ease with scheduled ibuprofen",
+        "A 33-year-old with new menstrual pain this year, heavier flow, and pain with intercourse",
+        "A 20-year-old with mild cramping and breast tenderness the day before menses",
+        "A 22-year-old whose cramps improved after starting a combined hormonal contraceptive"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new-onset menstrual pain later in life, heavier bleeding, and dyspareunia. Analyze cues: these suggest secondary dysmenorrhea, menstrual pain from underlying pathology such as endometriosis, adhesions, fibroids, or PID. Prioritize hypotheses: the other three fit primary dysmenorrhea or expected symptoms. Take action: anticipate evaluation of the underlying cause (history, pelvic exam, imaging, STI testing as indicated), then treatment of the cause and the pain.",
+        "incorrect": [
+          "Cramping on days 1–2 that responds to NSAIDs in a teen is classic primary dysmenorrhea. It does not need a pathology workup.",
+          "Mild cramping and breast tenderness are expected menstrual symptoms.",
+          "Improvement with hormonal contraception fits primary dysmenorrhea, for which hormonal contraceptives are a listed treatment."
+        ]
+      }
+    },
+    {
+      "stem": "A 29-year-old client is being evaluated for possible endometriosis. Which findings in the client's history support this suspicion? Select all that apply.",
+      "options": [
+        "Severe menstrual pain that has worsened over several years",
+        "Deep pain during intercourse",
+        "Painful bowel movements that occur mainly during menses",
+        "Thick dark hair growth on the chin and lower abdomen",
+        "Frothy yellow-green vaginal discharge with itching",
+        "Unable to conceive after 14 months of trying"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize and analyze cues: endometriosis is endometrial-like tissue outside the uterus. It may cause severe dysmenorrhea, chronic pelvic pain, dyspareunia, heavy bleeding, bowel/bladder symptoms, and infertility. Prioritize hypotheses: hirsutism points toward PMOS, and frothy discharge points toward trichomoniasis. Those are distractors from other conditions. Take action: report the supporting cluster; management may include NSAIDs, hormonal suppression/OCPs, surgery in selected cases, and support.",
+        "incorrect": [
+          "Correct—severe and worsening dysmenorrhea is a hallmark of endometriosis, a secondary cause of menstrual pain.",
+          "Correct—dyspareunia is a listed endometriosis symptom.",
+          "Correct—bowel symptoms that follow the cycle reflect endometrial-like implants near the bowel.",
+          "Incorrect—hirsutism is a sign of androgen excess and suggests PMOS, not endometriosis.",
+          "Incorrect—frothy yellow-green discharge with itching suggests trichomoniasis, a vaginal infection.",
+          "Correct—infertility is a listed consequence of endometriosis."
+        ]
+      }
+    },
+    {
+      "stem": "A 34-year-old client with known fibroids calls back to the clinic on day 2 of their period. They have soaked a pad every 40 minutes for 4 hours and feel dizzy when they stand. On arrival, HR is 124 and BP is 90/56. Which action should the nurse take first?",
+      "options": [
+        "Draw a CBC and wait for the hemoglobin result before calling the provider",
+        "Teach iron-rich foods and give the prescribed oral iron supplement",
+        "Schedule a pelvic ultrasound to measure the size of the fibroids",
+        "Lie the client down, stay with them, and notify the provider at once"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: soaking more than 1 pad an hour, dizziness on standing, tachycardia, and hypotension. Analyze cues: this matches the guide's red flag for significant blood loss from abnormal uterine bleeding. Prioritize hypotheses: hemodynamic instability outranks finding the cause. Take action: protect the client from falls by lying them down, stay with them, and notify the provider at once for prompt assessment (IV access, labs, and treatment will follow). Evaluate outcomes: trend HR, BP, and bleeding.",
+        "incorrect": [
+          "A CBC is part of the AUB assessment, but waiting for results before calling delays care for a client with shock-like vital signs.",
+          "Iron supplementation treats iron-deficiency anemia once the client is stable. It does nothing for active hemodynamic compromise.",
+          "Ultrasound helps evaluate structural causes (the L in PALM), but finding the cause comes after the client is stabilized."
+        ]
+      }
+    },
+    {
+      "stem": "A 25-year-old client with PMOS reports periods that come every 6 to 10 weeks and are sometimes very heavy. The pregnancy test is negative, coagulation studies are normal, and the pelvic ultrasound shows no polyps, fibroids, or endometrial thickening. Using PALM-COEIN, the nurse recognizes this bleeding is best classified as which cause?",
+      "options": [
+        "Endometrial disorder (E, nonstructural)",
+        "Coagulopathy (C, nonstructural)",
+        "Ovulatory dysfunction (O, nonstructural)",
+        "Malignancy/hyperplasia (M, structural)"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: PMOS, infrequent and unpredictable heavy menses, negative pregnancy test, normal coagulation studies, and no structural lesion on ultrasound. Analyze cues: PMOS causes anovulation, so the bleeding comes from ovulatory dysfunction, the O in COEIN. Prioritize hypotheses: the workup has already excluded PALM structural causes and coagulopathy. Take action: anticipate cause-based treatment such as combined oral contraceptives for cycle regulation.",
+        "incorrect": [
+          "Endometrial (E) refers to a primary disorder of the endometrium itself. The cues point to anovulation from PMOS.",
+          "Coagulopathy (C) is a bleeding disorder. Coagulation studies are normal, so this misreads the labs.",
+          "The ultrasound showed no endometrial thickening or other lesion, so a structural (PALM) cause such as hyperplasia is not supported. Anovulation from PMOS explains the pattern."
+        ]
+      }
+    },
+    {
+      "stem": "A 58-year-old client whose last menstrual period was 6 years ago reports 2 weeks of light vaginal spotting. They say, \"It's probably just the last of my menopause hormones settling down.\" They are not taking hormone therapy. Which action should the nurse anticipate?",
+      "options": [
+        "Reassurance, with a recheck if the spotting continues for 6 more months",
+        "Evaluation of the endometrium, such as ultrasound or biopsy",
+        "Starting low-dose hormone therapy to stabilize the uterine lining",
+        "A CBC and oral iron if the hemoglobin is found to be low"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: any bleeding 6 years after the final period, with no hormone therapy. Analyze cues: menopause is 12 consecutive months without menses, so this client is well past it, and bleeding now is abnormal. Prioritize hypotheses: malignancy/hyperplasia (the M in PALM) must be excluded. Postmenopausal bleeding is never dismissed as normal menopause. Take action: anticipate endometrial evaluation (pelvic ultrasound and endometrial biopsy as indicated).",
+        "incorrect": [
+          "Watchful waiting accepts the client's incorrect explanation and could delay diagnosis of endometrial hyperplasia or cancer.",
+          "Starting hormones before evaluation could mask or worsen an endometrial problem. Hormone therapy needs an individualized risk/benefit assessment, not use as a bleeding fix.",
+          "A CBC may be part of the AUB assessment, but light spotting is not a hemoglobin problem. The priority is finding the cause."
+        ]
+      }
+    },
+    {
+      "stem": "A 24-year-old client comes to the clinic about acne. They have periods every 45–90 days, coarse hair on the chin, and a BMI of 34. A provider suspects PMOS. The client says they do not plan pregnancy for several years. Which additional assessment should the nurse prioritize?",
+      "options": [
+        "Fasting glucose or glucose tolerance, a lipid panel, and blood pressure",
+        "Serum FSH to check whether early menopause is causing the irregular cycles",
+        "A hysterosalpingogram to evaluate tubal patency before future attempts",
+        "A thyroid panel alone, because thyroid disease best explains these findings"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: irregular, infrequent menses, hirsutism, acne, and an elevated BMI. Analyze cues: irregular menses + androgen excess + weight gain/insulin resistance suggests PMOS (formerly PCOS), which carries metabolic risks: insulin resistance, impaired glucose tolerance, type 2 diabetes, dyslipidemia, hypertension, and cardiovascular disease. Prioritize hypotheses: the guide's NCLEX connection is to think beyond fertility. Take action: prioritize glucose, lipid, and blood pressure assessment even though the client is not seeking pregnancy.",
+        "incorrect": [
+          "Early ovarian insufficiency would not explain androgen excess and insulin resistance. The cluster points to PMOS.",
+          "Tubal evaluation is a fertility workup. The client is not trying to conceive, and anovulation, not tubal blockage, is the PMOS fertility issue.",
+          "Thyroid testing may be part of a broad workup (outside the guide), but 'alone' ignores the metabolic risk assessment the guide emphasizes for PMOS."
+        ]
+      }
+    },
+    {
+      "stem": "A 28-year-old client with PMOS, insulin resistance, and anovulatory cycles wants to become pregnant now. The nurse reviews the new prescriptions. Which one should the nurse clarify with the provider?",
+      "options": [
+        "Letrozole on cycle days 3–7",
+        "Metformin with the evening meal",
+        "A combined oral contraceptive daily",
+        "Referral for nutrition and exercise counseling"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: PMOS with insulin resistance and anovulation, and a goal of pregnancy NOW. Analyze cues: each PMOS treatment matches a goal. Letrozole is for ovulation/fertility, metformin for metabolic indications, lifestyle measures for everyone, and combined oral contraceptives for cycle regulation and androgen symptoms when pregnancy is NOT desired. Prioritize hypotheses: a COC prevents ovulation and conflicts with the client's goal. Take action: clarify the COC before the client starts it.",
+        "incorrect": [
+          "Letrozole is the guide's agent for ovulation induction in PMOS. It matches the goal of pregnancy (outside the guide: the typical regimen is days 3–7).",
+          "Metformin addresses insulin resistance, a metabolic indication listed for PMOS. It does not conflict with conception.",
+          "Lifestyle intervention is first-line for every client with PMOS and supports both metabolic health and ovulation."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse teaches a 30-year-old client newly diagnosed with PMOS. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"My acne and the extra hair on my face come from higher androgen levels.\"",
+        "\"I should have my blood sugar, cholesterol, and blood pressure checked regularly.\"",
+        "\"If I get pregnant, I'm at higher risk for gestational diabetes.\"",
+        "\"Once I finish having children, PMOS won't really affect my health anymore.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client's understanding of a chronic condition. Analyze cues: PMOS (Polyendocrine Metabolic Ovarian Syndrome) has endocrine, metabolic, reproductive, and mental-health effects, including insulin resistance, type 2 diabetes, dyslipidemia, hypertension, and cardiovascular disease risk. These risks do not end with childbearing. Take action: reinforce lifelong metabolic screening and lifestyle measures. Evaluate outcomes: the client describes PMOS as a long-term metabolic condition, not only a fertility problem.",
+        "incorrect": [
+          "This is accurate. Hirsutism, acne, and alopecia reflect androgen excess in PMOS.",
+          "This is accurate. Ongoing metabolic screening is the guide's NCLEX connection for PMOS.",
+          "This is accurate. Gestational diabetes is a listed PMOS metabolic risk."
+        ]
+      }
+    },
+    {
+      "stem": "A 50-year-old client has had hot flashes and night sweats for a year. Their cycles became irregular about 3 years ago, and their last period was 7 months ago. They say, \"I'm finally in menopause, so we can stop using condoms.\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"Yes. Hot flashes with 7 months of no periods confirm that you are in menopause.\"",
+        "\"Yes. After 6 months without a period, your ovaries no longer release eggs.\"",
+        "\"Not yet. Menopause is 12 months in a row without a period, so keep using contraception.\"",
+        "\"Not yet. Menopause starts at age 55, so you need contraception until then.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: age 50, irregular cycles for 3 years, vasomotor symptoms, and amenorrhea for 7 months. Analyze cues: this is perimenopause, a transition commonly lasting 2–8 years with fluctuating, falling estrogen and irregular cycles. Menopause is diagnosed only after 12 consecutive months without menstruation (average age about 51). Prioritize hypotheses: ovulation can still occur in perimenopause. Take action: advise continuing contraception until the 12-month criterion is met (outside the guide: pregnancy remains possible during perimenopause).",
+        "incorrect": [
+          "Hot flashes are a low-estrogen effect common in perimenopause too. Symptoms do not replace the 12-month definition.",
+          "There is no 6-month rule. Sporadic ovulation can occur until menopause is confirmed at 12 consecutive months.",
+          "Menopause is defined by 12 months without menses, not by a set age. The average age is about 51, not a fixed cutoff of 55."
+        ]
+      }
+    },
+    {
+      "stem": "A 54-year-old client who is 2 years past menopause reports vaginal dryness, pain with intercourse, and poor sleep from night sweats. They smoke and rarely exercise. Which teaching points should the nurse include? Select all that apply.",
+      "options": [
+        "Use a vaginal moisturizer or lubricant to ease dryness and painful intercourse.",
+        "Do weight-bearing exercise, such as brisk walking, to help protect bone.",
+        "Hormone therapy can be considered after reviewing your personal risks and benefits.",
+        "Quit smoking, which also lowers your risk of bone loss.",
+        "Hormone therapy is advised for everyone after menopause to prevent bone loss.",
+        "Avoid exercise on days with night sweats to keep estrogen levels stable."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: genitourinary symptoms (dryness, dyspareunia), vasomotor symptoms, smoking, and inactivity in a postmenopausal client. Analyze cues: falling ovarian estrogen causes hot flashes/night sweats, sleep disruption, vaginal dryness, dyspareunia, and increased bone loss. Generate solutions / take action: lifestyle measures, weight-bearing exercise, smoking cessation, vaginal moisturizers/lubricants, and hormone therapy only after an individualized risk/benefit assessment.",
+        "incorrect": [
+          "Correct—vaginal moisturizers and lubricants are the guide's management for low-estrogen vaginal dryness and dyspareunia.",
+          "Correct—weight-bearing activity counters the increased bone loss after menopause.",
+          "Correct—the guide says hormone therapy may be considered after an individualized risk/benefit assessment.",
+          "Correct—smoking cessation is listed in menopause management (outside the guide: smoking accelerates bone loss).",
+          "Incorrect—hormone therapy is individualized after a risk/benefit assessment, not advised for everyone.",
+          "Incorrect—exercise does not lower estrogen. Exercise is recommended, and skipping it gives up its bone and sleep benefits."
+        ]
+      }
+    }
+  ]
+}

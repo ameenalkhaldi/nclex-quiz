@@ -1,0 +1,387 @@
+{
+  "topic": "matfin-wk11-sexual-health",
+  "label": "Maternity Final: Week 11 — Sexual Health, STIs & IPV",
+  "questions": [
+    {
+      "stem": "A 24-year-old client is seen in a college health clinic for a sore throat. While the nurse is getting the health history, the client crosses their arms when the nurse says the next questions are about sexual health. The client says, \"Why does that matter for a sore throat?\" Which response by the nurse is best?",
+      "options": [
+        "\"These are routine questions we ask every client, so you can just answer yes or no and we'll move on quickly.\"",
+        "\"May I ask about your sexual health? Your answers help me pick the right tests for your symptoms, and they stay private.\"",
+        "\"You can skip this part today if you are uncomfortable, and we can cover it later at your annual physical.\"",
+        "\"Most people your age are sexually active, so I'll assume you are and ask about your partners first.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: closed body language and a direct question about why sexual history matters. Analyze cues: the client does not yet see why the questions are relevant, so trust is the barrier to an accurate history. Generate solutions: the guide's therapeutic-communication rules are to ask permission, explain why the questions matter, and ensure privacy. Take action: this response does all three, and it ties the questions to the symptom (oral exposure can be a source of a pharyngeal STI). Evaluate outcomes: the client relaxes and gives a fuller history across the 5 Ps.",
+        "incorrect": [
+          "Calling the questions routine and pushing for yes/no answers skips asking permission and explaining relevance. Closed answers also miss the detail the 5 Ps need, such as which body sites were exposed.",
+          "Offering to skip sounds respectful, but it gives up a clinically relevant history. Oral exposure can matter for a sore throat, and the nurse has not yet tried explaining why the questions matter.",
+          "This assumes sexual activity based on the client's age group. The guide warns against assuming sexual practices or partners, and assumptions shut down disclosure."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student is getting a sexual history from a 41-year-old client who mentions being married for 15 years. The client is being seen for new vaginal discharge. Which question by the student requires the nurse to intervene?",
+      "options": [
+        "\"What types of sexual contact do you have, such as oral, vaginal, or anal?\"",
+        "\"Have you or a partner had a sexually transmitted infection in the past?\"",
+        "\"Since you're married, I'll mark down one partner. Is that right?\"",
+        "\"Are you hoping to become pregnant, avoid pregnancy, or are you unsure?\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the student shapes the Partners question around the client's marital status. Analyze cues: the guide says not to assume sexual practices or partners based on identity or relationship status. A leading question invites a socially expected answer and can hide new or multiple partners, or a partner's own risk. Take action: the nurse steps in and models a neutral, open question, such as \"How many partners have you had in the past year, and what are their genders?\" Evaluate outcomes: an accurate Partners history guides which tests are needed for the new discharge.",
+        "incorrect": [
+          "This is a neutral, behavior-based Practices question. It identifies which body sites were exposed, which tells the provider which sites to test.",
+          "This neutral question covers Past history of STIs, including partner history. It is clinically relevant to new discharge.",
+          "This covers Pregnancy intention with open, nonjudgmental choices, including uncertainty. It is an appropriate part of the 5 Ps."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is documenting a 5 Ps sexual history and is filling in the \"Protection from STIs\" section. Which client statements belong in this section? Select all that apply.",
+      "options": [
+        "\"I take a pill every day to lower my chance of getting HIV.\"",
+        "\"I had chlamydia two years ago and finished the antibiotics.\"",
+        "\"We use condoms for vaginal sex but not for oral sex.\"",
+        "\"I finished the hepatitis B shots and two doses of the HPV vaccine.\"",
+        "\"I've had three new partners since January.\"",
+        "\"My last partner was treated at the same time I was.\""
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: sort each statement into the CDC 5 P it answers. Protection covers condom/barrier use, vaccination, PrEP/PEP, and testing. PrEP, inconsistent condom use, and vaccination belong here. Prior infection and partner treatment are Past history, and new partners are Partners. Generate solutions: sorting the history correctly shows the gaps. Here, no condoms during oral sex points to which sites to test and what to teach.",
+        "incorrect": [
+          "Correct—daily PrEP is HIV pre-exposure prophylaxis, which is part of Protection.",
+          "Incorrect—a prior chlamydia infection and its treatment belong in Past history of STIs.",
+          "Correct—barrier use, including where it is not used, is Protection. The gap during oral sex is a teaching target.",
+          "Correct—vaccination against hepatitis B and HPV is part of Protection.",
+          "Incorrect—the number of new partners belongs in Partners, even though it raises risk.",
+          "Incorrect—whether a partner was treated belongs in Past history (treatment and partner treatment), not Protection."
+        ]
+      }
+    },
+    {
+      "stem": "A client who speaks Portuguese comes to the clinic with a partner, who offers to interpret. The nurse notes bruises in different stages of healing on the client's upper arms. The client looks at the partner before answering every question. Which action should the nurse take first?",
+      "options": [
+        "Ask the partner to interpret the IPV screening questions, watching the client's face for signs of distress",
+        "Explain that clinic policy includes time alone with every client, and bring in a professional interpreter",
+        "Ask the client in English, using simple words, whether they feel safe at home",
+        "Document the bruises and plan to screen at the next visit, when the client might come alone"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: bruises at different stages of healing, a partner who controls communication, and a client who looks to the partner before answering. Analyze cues: this pattern is consistent with possible IPV, and honest screening is impossible with the partner present. Prioritize hypotheses: the client's safety and a private, accurate screen come first. Take action: the guide says to screen privately, never with the partner present, and to use a professional interpreter, not the partner. Presenting private time as routine policy avoids alarming the partner. Evaluate outcomes: the client can disclose safely in their own language.",
+        "incorrect": [
+          "Using the partner as interpreter breaks both IPV screening rules. A possible abuser can change the questions and answers, and asking in front of them may put the client in danger.",
+          "Simple English still risks misunderstanding, and the partner is still in the room. This fails both the language rule and the privacy rule.",
+          "Documenting objective findings is part of the nurse's role, but delaying the screen misses what may be the only chance to assess safety. A controlling partner may never let the client come alone."
+        ]
+      }
+    },
+    {
+      "stem": "During a private screening, a client discloses that their partner has pushed them and \"checks my phone and takes my paycheck.\" They say, \"I'm not ready to leave. Please don't call the police.\" The client has no urgent injuries, and no mandatory-reporting law applies. Which response by the nurse is best?",
+      "options": [
+        "\"I believe you. It's your decision. Can we talk about a safety plan and some resources you can use whenever you're ready?\"",
+        "\"I hear you, but this will likely get worse over time. I strongly encourage you to go to a shelter tonight.\"",
+        "\"I understand. Would it help if I talked with your partner about how this behavior is affecting your health?\"",
+        "\"Thank you for telling me. I'll need to report this, but I'll make sure your partner doesn't find out it came from you.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: disclosure of physical, financial, and controlling abuse, no urgent injury, a clear statement of readiness, and no reporting law that applies. Analyze cues: the client is the expert on their own safety, and pressure to leave can backfire. Generate solutions: the guide's nurse role is to listen, validate, believe, assess immediate safety, offer resources and safety planning, and respect autonomy, without pushing the client to leave or report unless the law requires it. Take action: validate, affirm choice, and offer safety planning. Evaluate outcomes: the client accepts resources and knows they can come back.",
+        "incorrect": [
+          "Pushing the client to leave tonight overrides their autonomy. The guide says not to pressure clients to leave, and pressure can damage trust and keep the client from coming back.",
+          "Talking to the partner confronts the suspected abuser and discloses what the client said. The guide warns against this because it can increase danger to the client.",
+          "No mandatory-reporting law applies here, so reporting against the client's wishes breaks confidentiality. Confidentiality and its limits should also have been explained before screening, not after."
+        ]
+      }
+    },
+    {
+      "stem": "In an urgent care exam room, a client discloses that their partner \"said he'd kill me if I talked to anyone\" and has a gun at home. The partner is in the waiting room and has just asked the front desk how much longer the visit will take. Which action is the nurse's priority?",
+      "options": [
+        "Complete a detailed body map of the client's injuries and quote the client's words in the record",
+        "Call security and follow the facility's emergency protocol to keep the client in a safe, private area",
+        "Go to the waiting room and tell the partner the visit will take longer because tests are needed",
+        "Give the client hotline numbers on a small card that can be hidden, and plan the next visit"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a death threat, access to a firearm, and the partner on site and growing impatient. Analyze cues: these cues point to immediate danger, not routine follow-up. Prioritize hypotheses: imminent harm outranks documentation and resource planning. Take action: the guide's SAFETY FIRST rule is to prioritize a safe environment and emergency support, without confronting the suspected abuser. Activating security and the emergency protocol does this. Evaluate outcomes: the client stays safe while advocates or law enforcement get involved.",
+        "incorrect": [
+          "Documenting objective findings and the client's own words matters, but it is the wrong priority while the client is in immediate danger.",
+          "Approaching the partner risks confronting the suspected abuser and tipping them off. The guide says not to confront the abuser. Any stalling should be handled by security under protocol.",
+          "A hideable resource card is a good safety-planning tool, but sending the client out toward an armed partner who has threatened their life ignores the immediate danger."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is precepting a nursing student before the student does IPV screening in a prenatal clinic. Which statement by the student indicates a need for further teaching?",
+      "options": [
+        "\"I'll start by saying that we ask everyone these questions, because relationships can affect health.\"",
+        "\"I'll ask direct questions, such as whether anyone has hit, threatened, or controlled you.\"",
+        "\"I'll tell the client that everything they share is completely confidential, no matter what.\"",
+        "\"If the client discloses abuse, I'll write down what I see and the client's own words.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the guide says to explain confidentiality and its limits before screening. Promising complete confidentiality is not true when a mandatory-reporting duty applies, such as suspected child abuse or certain injuries, depending on the law. Prioritize hypotheses: a false promise that is later broken destroys trust and may put the client at risk. Take action: teach the student to explain the limits of confidentiality up front, so the client can decide what to share. Evaluate outcomes: the student's revised script includes the limits.",
+        "incorrect": [
+          "A normalizing, nonjudgmental framing statement is exactly what the guide recommends. It reduces shame and does not single out the client.",
+          "Direct, behavior-based questions about threats, fear, control, and physical or sexual harm are recommended. They get more accurate answers than vague questions such as \"Is everything OK at home?\"",
+          "Documenting objective findings and the client's own words is part of the nurse's role. It creates an accurate record that can support the client later."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is preparing to screen a postpartum client for intimate partner violence. The client's adult sister usually interprets because the client's preferred language is Arabic. Which actions are appropriate? Select all that apply.",
+      "options": [
+        "Screen when the client is alone, after visitors step out for a routine part of the assessment",
+        "Ask the sister to interpret, because a family member may help the client feel more at ease",
+        "Use a normalizing framing statement before asking specific behavior-based questions",
+        "Explain confidentiality and its limits before asking the screening questions",
+        "Encourage the client to report the partner to police if they disclose abuse",
+        "Connect a professional medical interpreter by phone or video for the screening"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: the guide's IPV screening rules are to screen privately, never with a partner or family member present, to use a professional interpreter, to use a normalizing framing statement with direct behavior-based questions, and to explain confidentiality limits first. Take action: put these in place before asking the questions. Pressing the client to report and using a relative to interpret both break the guide's rules.",
+        "incorrect": [
+          "Correct—private screening is required. Making private time a routine part of care protects the client.",
+          "Incorrect—family members cannot interpret IPV screening. They may be involved, may protect the abuser, or may cause the client to hold back.",
+          "Correct—a normalizing statement, followed by direct questions about threats, fear, control, and harm, is the recommended approach.",
+          "Correct—confidentiality and its limits are explained before screening, so the client can decide what to disclose.",
+          "Incorrect—respect autonomy. The nurse does not pressure the client to report unless the law requires it.",
+          "Correct—a professional interpreter keeps the screen private and accurate."
+        ]
+      }
+    },
+    {
+      "stem": "A 22-year-old client calls the clinic at 0900. They say a condom broke during anal sex with a new partner at about 2300 last night, and the partner's HIV status is unknown. The client has no symptoms and asks to book a routine STI screening \"in a couple of weeks.\" Which response by the nurse is best?",
+      "options": [
+        "\"Testing works best a few weeks after exposure, so a visit in 2 weeks is a good plan.\"",
+        "\"Starting daily PrEP now will protect you from this exposure and future ones. I'll book you for a PrEP visit.\"",
+        "\"You need to be seen today about HIV PEP. It is time-sensitive and works best the sooner it is started.\"",
+        "\"Since you have no symptoms, watch for fever or a rash over the next month and call if either develops.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a recent, high-risk exposure (a broken condom during anal sex with a partner of unknown HIV status) about 10 hours ago. Analyze cues: this is a possible HIV exposure that has already happened, so post-exposure prophylaxis is what applies. Prioritize hypotheses: the guide calls PEP an urgent, time-sensitive evaluation after possible exposure, so the timing outranks routine screening. Take action: arrange same-day evaluation for PEP, and add baseline STI testing and risk-reduction teaching. Evaluate outcomes: PEP is started as soon as possible after exposure.",
+        "incorrect": [
+          "Follow-up testing does have a window, but waiting 2 weeks closes the window for PEP. This misses the time-sensitive action.",
+          "PrEP is taken BEFORE potential exposure. It does not treat an exposure that already happened. PEP covers this event, and PrEP can be discussed later for ongoing protection.",
+          "Watching for symptoms is passive and ignores the time window for PEP. Many STIs are asymptomatic, so feeling well is not reassuring."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse reviews STI-prevention teaching with a 21-year-old client who just finished the HPV vaccine series. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll still use condoms, because the vaccine doesn't protect against chlamydia or gonorrhea.\"",
+        "\"I should ask whether I also need the hepatitis A and hepatitis B vaccines.\"",
+        "\"Having fewer partners will lower my chance of getting an STI.\"",
+        "\"Now that I'm vaccinated against HPV, I can skip my cervical screening tests.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks the client's understanding of layered prevention. The guide notes that HPV vaccination prevents MANY cancer-causing and wart-causing types, not all, and says to continue recommended cervical screening. Analyze cues: stopping screening would miss precancerous changes from types the vaccine does not cover, or from infection that happened before vaccination. Take action: reteach that the vaccine and screening work together.",
+        "incorrect": [
+          "This is correct. The HPV vaccine does not protect against bacterial STIs, so condoms are still needed.",
+          "This is correct. The guide lists hepatitis A and B vaccination, when indicated, as STI prevention.",
+          "This is correct. Reducing the number of partners is one of the guide's prevention strategies."
+        ]
+      }
+    },
+    {
+      "stem": "A 19-year-old client's routine urine NAAT is positive for chlamydia. The client says, \"I feel completely fine. No burning, no discharge. Maybe the test is wrong, and I don't want to take antibiotics for nothing.\" Which response by the nurse best addresses the client's concern?",
+      "options": [
+        "\"Chlamydia often has no symptoms. Untreated, it can cause PID, which can lead to infertility or ectopic pregnancy.\"",
+        "\"We can repeat the test in a month. If it's still positive and you have symptoms by then, we'll treat it.\"",
+        "\"The test is very accurate, so the result is right. Your partner is probably the one who needs treatment.\"",
+        "\"If symptoms appear later, you can start treatment then. Antibiotics work the same at any stage.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a positive NAAT in a client with no symptoms who is doubting the result. Analyze cues: the guide's IMPORTANT box says many STIs are asymptomatic, and people can be infected and transmit infection while feeling well. Prioritize hypotheses: untreated chlamydia can ascend and cause PID, infertility, and ectopic pregnancy. Take action: correct the misconception and link treatment to preventing these complications, so the client agrees to treatment and partner management. Evaluate outcomes: the client completes treatment, and partners are notified and treated.",
+        "incorrect": [
+          "Waiting for symptoms delays treatment while the infection can ascend and spread to partners. Many clients never develop symptoms.",
+          "Partner treatment matters, but it does not replace treating the client. This also skips the client's actual concern.",
+          "Treatment cannot undo complications. Tubal scarring from PID is permanent, so waiting for symptoms is unsafe."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 14 weeks' gestation has a positive chlamydia NAAT at the first prenatal visit. The nurse reviews the prescriptions. Which prescription should the nurse question?",
+      "options": [
+        "Notify the client's partner for evaluation and treatment",
+        "Doxycycline 100 mg orally twice daily for 7 days",
+        "Repeat NAAT testing after treatment as directed",
+        "Avoid sex until treatment is complete and the partner is treated"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: chlamydia in a client who is pregnant. Analyze cues: the guide says doxycycline is commonly first-line in NONPREGNANT adults, and azithromycin is the alternative in pregnancy. Doxycycline is a tetracycline that is avoided in pregnancy because of effects on fetal bones and teeth. Take action: hold the dose and clarify with the provider, expecting azithromycin. Evaluate outcomes: the client is treated with a drug safe in pregnancy, and the infection is confirmed cleared.",
+        "incorrect": [
+          "Partner notification and treatment are standard STI care and prevent reinfection. This prescription is appropriate.",
+          "Retesting after treatment is appropriate, especially in pregnancy, to confirm the infection has cleared.",
+          "The guide says to avoid sex until treatment is complete and partners are treated. This prescription is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client is seen after a partner tested positive for gonorrhea. During the 5 Ps history, the client reports receptive oral and vaginal sex with that partner. The client has no symptoms. Which plan should the nurse anticipate?",
+      "options": [
+        "A vaginal NAAT only; if it is positive, ceftriaxone IM alone and a test-of-cure visit",
+        "No testing because the client has no symptoms; treat only if discharge or dysuria develops",
+        "A urine NAAT only, then oral azithromycin alone if the result comes back positive",
+        "NAAT of vaginal and throat sites; ceftriaxone IM plus chlamydia treatment unless excluded"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a known gonorrhea exposure, oral and vaginal contact, and no symptoms. Analyze cues: the Practices history identifies which body sites were exposed. The guide says to do NAAT at exposed sites, and gonorrhea is often asymptomatic. Generate solutions: the guide's standard treatment is ceftriaxone IM, with chlamydia treatment added if chlamydia is not excluded. Take action: test the vaginal and throat sites and expect dual coverage. Evaluate outcomes: all exposed sites are treated, which matters given antimicrobial resistance.",
+        "incorrect": [
+          "Testing only the vaginal site can miss a throat infection after oral exposure. This plan also leaves out chlamydia coverage when chlamydia has not been excluded.",
+          "Gonorrhea is often asymptomatic, and the client has a known exposure. Waiting for symptoms allows ascending infection (PID) and further spread.",
+          "Urine testing misses throat infection, and azithromycin alone is not standard gonorrhea treatment. The guide names ceftriaxone IM, and resistance is a major concern."
+        ]
+      }
+    },
+    {
+      "stem": "A client reports tingling and burning on the labia for 2 days, followed by a cluster of painful small blisters that broke open this morning. The client asks, \"Can you just draw blood to see if it's herpes?\" Which action should the nurse anticipate?",
+      "options": [
+        "Swab the open lesions now for HSV PCR testing",
+        "Draw blood for HSV antibodies and recheck in 2 weeks",
+        "Wait until the lesions heal, then do HSV testing",
+        "Diagnose on appearance alone and skip testing"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: prodromal tingling and burning, then painful grouped vesicles that have opened into ulcers. Analyze cues: this is the classic HSV presentation. The guide says lesion PCR is preferred when lesions are present. Take action: swab the base of the fresh lesions now, while viral material can be detected. Evaluate outcomes: a confirmed diagnosis guides antiviral therapy and teaching.",
+        "incorrect": [
+          "Blood antibody testing does not confirm that these lesions are caused by HSV. Lesion PCR is preferred when lesions are present.",
+          "Waiting until the lesions heal removes the best sample. Lesion PCR has to be done while lesions are present.",
+          "Diagnosing on appearance alone skips confirmation. Other causes of genital ulcers exist, and the guide prefers lesion PCR."
+        ]
+      }
+    },
+    {
+      "stem": "A client with recurrent genital HSV-2 had six outbreaks last year and started daily suppressive valacyclovir 6 months ago. Which finding best shows that the therapy is working?",
+      "options": [
+        "A repeat HSV test is now negative, so the virus has been cleared",
+        "The client has had one mild, short outbreak in 6 months",
+        "The client's partner no longer needs to use condoms",
+        "The client stopped having outbreaks after the first week"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide says HSV has no cure, and antivirals (acyclovir, valacyclovir, famciclovir) reduce symptoms and shedding. Recurrences can still happen. Analyze cues: fewer, milder, shorter outbreaks are the realistic measure of success. Going from six outbreaks a year to one mild one in 6 months shows the drug is working. Take action: reinforce daily adherence, and teach that transmission can still occur without visible lesions.",
+        "incorrect": [
+          "Antivirals do not remove HSV. The infection is lifelong, so a negative test is not a goal of therapy, and expecting one misunderstands the drug.",
+          "Antivirals reduce shedding but do not stop it, and the guide notes that transmission can occur without visible lesions. Stopping barrier protection is unsafe teaching.",
+          "This is too early and absolute to show treatment effect. A recurrence would not mean failure, so judging success after one week is not a valid evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A client has visible genital warts removed with cryotherapy. The client says, \"Good, so the HPV is gone now.\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"Yes. Cryotherapy kills the virus along with the wart, so the HPV infection is cleared.\"",
+        "\"The cryotherapy cleared the warts. Starting the HPV vaccine now will treat the virus that's left.\"",
+        "\"The treatment removed the warts, but no medicine clears HPV itself. Keep up with your cervical screening.\"",
+        "\"Yes, the warts are gone. The types of HPV that cause warts are also the types that cause cancer.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client believes that removing the lesion cured the virus. Analyze cues: the guide says no medication eradicates HPV itself. Treatment targets visible lesions or precancerous changes, and recommended cervical screening continues. Take action: clarify what treatment does and does not do, and reinforce screening. Evaluate outcomes: the client can explain that lesions may come back and keeps up with screening.",
+        "incorrect": [
+          "Removing the lesion is not the same as clearing the virus. The guide is explicit that no medication eradicates HPV.",
+          "The vaccine PREVENTS infection with covered types. It does not treat an existing infection, so this is a misleading reason to give it.",
+          "Wart-causing types and high-risk (cancer-causing) types are generally different groups. The guide separates them, and confusing them could cause either false alarm or false reassurance."
+        ]
+      }
+    },
+    {
+      "stem": "A sexually active 20-year-old client has lower abdominal pain, temperature 38.2 °C (100.8 °F), and cervical motion tenderness on exam. The urine hCG is negative. The NAAT result will take 48 hours. Which plan should the nurse anticipate?",
+      "options": [
+        "Hold antibiotics until the NAAT confirms chlamydia or gonorrhea, so the right drug is chosen",
+        "Give acetaminophen for the fever and reassess the pain at a follow-up visit in 48 hours",
+        "Schedule an outpatient pelvic ultrasound next week before deciding on any treatment",
+        "Start empiric broad-spectrum antibiotics today and arrange partner evaluation and treatment"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pelvic pain, fever, and cervical motion tenderness in a sexually active client, with pregnancy ruled out. Analyze cues: this fits PID, an ascending infection often linked to chlamydia or gonorrhea. Prioritize hypotheses: the guide's NCLEX PRIORITY says suspected PID needs prompt evaluation and empiric treatment, because delay increases tubal damage and infertility. Take action: start broad-spectrum antibiotics now, and make sure partners are evaluated and treated. Evaluate outcomes: fever and tenderness improve, and the client completes the full regimen.",
+        "incorrect": [
+          "Waiting 48 hours for results allows more tubal damage. Empiric treatment exists for exactly this situation.",
+          "Treating only the symptoms leaves the infection untreated and lets tubal scarring progress.",
+          "Imaging may be part of the workup depending on how the client presents, but it should not delay treatment. A week of delay greatly increases the risk of sequelae."
+        ]
+      }
+    },
+    {
+      "stem": "A client is going home on a 14-day oral antibiotic regimen for PID. On day 3, the client calls the clinic and the nurse reviews the plan. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"My partner has an appointment tomorrow to be checked and treated.\"",
+        "\"The pain is almost gone, so I'll save the rest of the pills in case it comes back.\"",
+        "\"We won't have sex until I finish the pills and my partner is treated too.\"",
+        "\"If I get a fever or the pain gets worse, I'll call right away.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: feeling better on day 3 shows the treatment is working, but it does not mean the infection has cleared. Analyze cues: the guide says to complete the full PID regimen. Stopping early risks persistent or recurrent PID, tubo-ovarian abscess, and tubal scarring, which leads to infertility, ectopic pregnancy, and chronic pelvic pain. Take action: reteach finishing every dose, even when symptoms improve.",
+        "incorrect": [
+          "This is correct. The guide says to make sure partners are evaluated and treated, which prevents reinfection.",
+          "This is correct. Avoiding sex until treatment is complete and partners are treated is the guide's prevention teaching.",
+          "This is correct. Worsening pain or fever may mean treatment failure or an abscess, which needs prompt evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 7 weeks' gestation, confirmed by positive hCG, calls the clinic about light spotting and dull left-sided pelvic pain. They were treated for PID 3 years ago, and no intrauterine pregnancy has been seen on ultrasound yet. Vital signs are stable. Which conclusion should guide the nurse's next action?",
+      "options": [
+        "The PID history raises the risk of ectopic pregnancy, so the client needs same-day evaluation",
+        "Spotting and mild cramping are common in early pregnancy, so the next routine visit is enough",
+        "The pain suggests the PID has come back, so the client should restart the previous antibiotics",
+        "Pelvic pain after PID is usually chronic pain from scarring, so heat and NSAIDs should help"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: early pregnancy, one-sided pelvic pain, spotting, no intrauterine pregnancy seen yet, and a history of PID. Analyze cues: the guide lists tubal scarring after PID as a cause of ectopic pregnancy. Prioritize hypotheses: a tubal ectopic is the life-threatening possibility and has to be ruled out before more benign explanations, even with stable vital signs now. Take action: arrange same-day evaluation (ultrasound and hCG workup), and teach the client to go to the emergency department for severe pain, shoulder pain, or dizziness. Evaluate outcomes: pregnancy location is confirmed.",
+        "incorrect": [
+          "Spotting can be benign, but this dismisses one-sided pain in a client whose PID history raises ectopic risk. That is the cue that turns this into an urgent evaluation.",
+          "Recurrent PID is possible, but the positive pregnancy changes what comes first. Restarting old antibiotics without an evaluation ignores the ectopic risk.",
+          "Chronic pelvic pain is a known sequela of PID, but labeling this as chronic pain in a newly pregnant client with one-sided pain and spotting would miss an ectopic."
+        ]
+      }
+    },
+    {
+      "stem": "A 27-year-old client treated today for gonorrhea says they use condoms \"sometimes\" and have stopped their birth control pills. The nurse has finished the Partners, Practices, Protection, and Past history parts of the 5 Ps. Which question should the nurse ask next to complete the history and guide the plan?",
+      "options": [
+        "\"Would you like to restart the same birth control pill you were using before?\"",
+        "\"Have you had any symptoms of a yeast infection since you stopped the pill?\"",
+        "\"Are you hoping to become pregnant, trying to avoid pregnancy, or not sure right now?\"",
+        "\"Have you ever had an abnormal Pap test or a positive HPV result?\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: inconsistent condom use, a stopped contraceptive, and an STI being treated. Analyze cues: the remaining P is Pregnancy intention, which the guide defines as the desire to become pregnant, avoid pregnancy, or uncertainty, plus contraception needs. Generate solutions: the answer decides whether the nurse moves to contraceptive counseling or preconception care, which includes testing and treating the STI and partner before conception. Take action: ask an open, nonjudgmental intention question that includes uncertainty as an option. Evaluate outcomes: the plan matches the client's stated goals.",
+        "incorrect": [
+          "This assumes the client wants to avoid pregnancy and steers them toward a method before learning their goals. It skips the Pregnancy intention step.",
+          "Symptom review is not one of the 5 Ps, and this question does not assess the pregnancy risk raised by stopping contraception.",
+          "Pap and HPV history fit under Past history, which is already done. This question does not cover the missing P."
+        ]
+      }
+    }
+  ]
+}

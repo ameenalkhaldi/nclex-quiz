@@ -1,0 +1,387 @@
+{
+  "topic": "matfin-wk03-labor-fhr",
+  "label": "Maternity Final: Week 3 — Labor, Birth & Fetal Monitoring",
+  "questions": [
+    {
+      "stem": "A client at 38 weeks 3 days comes to triage with 3 hours of contractions. On arrival, contractions occur every 4–11 minutes and last 30–45 seconds. The cervix is 1 cm, 50% effaced, at −2 station, and membranes are intact. After 2 hours of walking and 500 mL of oral fluids, contractions are every 10–15 minutes and the cervix is unchanged. FHR baseline is 135 bpm with moderate variability and accelerations. Which conclusion should guide the nurse's plan?",
+      "options": [
+        "Latent first-stage labor, because the cervix is already effaced; admit the client for observation",
+        "Early labor that is progressing slowly; anticipate a prescription for oxytocin augmentation",
+        "False labor, because there is no cervical change; anticipate discharge with return precautions",
+        "Labor status is uncertain while membranes are intact; keep the client for 4 more hours"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: irregular contractions that spaced out with walking and fluids, and an identical cervical exam 2 hours apart. Analyze cues: true labor is defined by progressive cervical dilation and effacement, with contractions that become stronger, longer, and closer together. False labor contractions are irregular, ease with rest, hydration, or activity change, and cause no cervical change. Prioritize hypotheses: false labor with a reassuring Category I tracing. Generate solutions/Take action: discharge with teaching on when to return. Evaluate outcomes: the client can state the true-labor signs that should bring them back.",
+        "incorrect": [
+          "Effacement can occur before labor. Labor is diagnosed by PROGRESSIVE change, and this cervix did not change in 2 hours, so admitting misreads the cue.",
+          "Augmentation is for a client already in labor. Contractions that space out with hydration and walking, with no cervical change, point to false labor, not slow labor.",
+          "Membrane status does not decide true versus false labor; cervical change does. The serial exam has already answered the question, so a longer stay adds nothing."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 37 weeks is being discharged from triage after an evaluation for false labor. The nurse reviews when to return. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"If the contractions keep getting stronger, longer, and closer together even when I rest, I'll come back.\"",
+        "\"If my contractions come regularly every 10 minutes for an hour, that proves my cervix is changing.\"",
+        "\"I can try lying down, drinking water, or a warm shower to see whether the contractions fade.\"",
+        "\"If I notice fluid leaking or my water breaks, I'll come in even if I'm not having contractions.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the client equates regular timing with cervical change. Regularity alone does not prove true labor; true labor is confirmed by progressive dilation and effacement, and its contractions become stronger, longer, and closer together over time. Prioritize hypotheses: this misconception could lead the client to misjudge labor at home. Take action: reteach that intensifying contractions that persist despite rest and fluids are the signal, and that the cervical exam confirms labor. Evaluate outcomes: the client restates the progressive pattern.",
+        "incorrect": [
+          "Correct understanding: contractions that intensify and continue despite rest are the hallmark of true labor.",
+          "Correct understanding: false-labor contractions often ease with rest, hydration, or a change in activity, so this is a reasonable self-check.",
+          "Correct understanding: rupture of membranes needs evaluation regardless of contractions, because membrane status is part of the labor assessment."
+        ]
+      }
+    },
+    {
+      "stem": "A nulliparous client at 39 weeks has been 6 cm, 100% effaced, and at 0 station for 3 hours. Contractions are every 5–7 minutes, last 30–40 seconds, and the fundus is easily indented at the peak. The fetus is LOA and well flexed, with an estimated weight of 3,300 g, and the prenatal pelvic exam was adequate. The client changes position every 30 minutes, is coping well with a support person, and rates anxiety 2/10. Which of the Five Ps is most likely slowing progress?",
+      "options": [
+        "Passenger, because the fetal position needs help rotating, so the nurse suggests hands-and-knees",
+        "Passageway, because the pelvis is too narrow for descent, so the nurse anticipates a cesarean birth",
+        "Psychosocial, because hidden anxiety is inhibiting labor, so the nurse increases continuous support",
+        "Powers, because the contractions are infrequent, short, and mild, so the nurse reports the pattern"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: contractions every 5–7 minutes lasting 30–40 seconds that are easily indented (mild) during active labor. Analyze cues: sort the data by the Five Ps. Passenger (LOA, flexed, average size), Passageway (adequate pelvis), Position (moving regularly), and Psychosocial (coping, low anxiety) are all favorable. Powers, the uterine contractions, are weak. Prioritize hypotheses: inadequate powers explain the arrest at 6 cm. Take action: report the contraction pattern so the provider can evaluate and treat it. Evaluate outcomes: watch for stronger, longer, closer contractions and cervical change.",
+        "incorrect": [
+          "LOA with a well-flexed head is the optimal passenger position. Hands-and-knees helps an occiput posterior fetus, which is not present here.",
+          "The prenatal pelvic exam was adequate and the fetus is average size. Nothing points to cephalopelvic disproportion, so jumping to cesarean misreads the cues.",
+          "Fear can slow labor, but this client reports anxiety 2/10 and is coping well. Support is always appropriate but does not fix the weak contractions."
+        ]
+      }
+    },
+    {
+      "stem": "A client gives birth vaginally at 1402. The placenta delivers intact at 1409. At 1425, the nurse prepares to assess the client. Which statement correctly identifies the client's stage of labor and the nurse's focus?",
+      "options": [
+        "Third stage, because it lasts through the first hour after the placenta; check the fundus once at 1509",
+        "Fourth stage; assess uterine tone, bleeding, and vital signs often while supporting newborn transition",
+        "Fourth stage; defer fundal checks until the first breastfeed is finished to protect skin-to-skin bonding",
+        "Third stage, because the uterus is still contracting down; watch for signs that the placenta has separated"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the baby was born at 1402 and the placenta delivered at 1409. Analyze cues: the third stage runs from the birth of the baby through separation and delivery of the placenta, so it ended at 1409. The fourth stage is the immediate recovery after placental delivery. Prioritize hypotheses: the main risk now is hemorrhage from uterine atony. Take action: assess uterine tone, bleeding, and vital signs frequently, and support parent–newborn transition. Evaluate outcomes: a firm, midline fundus with expected bleeding and stable vital signs.",
+        "incorrect": [
+          "The third stage ends when the placenta delivers. A single fundal check an hour later would miss early hemorrhage during recovery.",
+          "The stage is correct, but delaying fundal and bleeding checks is unsafe. Assessment can be done while skin-to-skin contact continues.",
+          "The placenta has already delivered, so the third stage is over. Watching for separation no longer applies."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is precepting a new graduate on the labor unit. Which statement by the new graduate indicates a need for further teaching about the stages of labor?",
+      "options": [
+        "\"My client at 6 cm with regular, strong contractions has moved into the active phase of the first stage.\"",
+        "\"My client at 9 cm who is shaking, nauseated, and irritable is in transition, which is still the first stage.\"",
+        "\"My client with an epidural is 10 cm but has no urge to push yet, so the second stage hasn't begun.\"",
+        "\"After the baby is born, the third stage lasts until the placenta separates and is delivered.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the new graduate defines the start of the second stage by the urge to push. The second stage begins at complete dilation (10 cm) and ends with the birth of the baby, whether or not the client feels an urge to push. An epidural often blunts that urge. Prioritize hypotheses: misidentifying the stage can delay second-stage assessments and documentation. Take action: reteach that 10 cm marks the second stage. Evaluate outcomes: the new graduate correctly stages the client at 10 cm.",
+        "incorrect": [
+          "Correct: in the lecture framework, latent labor is 0–6 cm and the active phase is 6–10 cm.",
+          "Correct: transition occurs within 8–10 cm and is part of the active first stage.",
+          "Correct: the third stage runs from birth of the baby through separation and delivery of the placenta."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse admits four clients at 39 weeks in labor. Which admission finding should the nurse report to the provider first?",
+      "options": [
+        "Membranes ruptured 20 hours ago; cloudy fluid; maternal temperature 38.3 °C (100.9 °F)",
+        "Cervix 5 cm, 90% effaced, 0 station; contractions every 3 minutes lasting 60 seconds",
+        "Pain rated 8/10 with patterned breathing; the client is asking for an epidural right now",
+        "GBS negative at 36 weeks; prenatal hemoglobin 11.2 g/dL; intact membranes with no leaking"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: prolonged rupture of membranes, cloudy fluid, and maternal fever. Analyze cues: membrane status and fluid are part of the admission assessment, and these findings suggest intrauterine infection. Maternal fever and infection are causes of fetal tachycardia. Prioritize hypotheses: infection threatens both the client and the fetus, so this is the time-sensitive finding. Take action: report it promptly, assess the FHR baseline, and anticipate cultures and antibiotics per protocol. Evaluate outcomes: trend maternal temperature and the FHR baseline.",
+        "incorrect": [
+          "This is an expected active-labor pattern for a client at 5 cm. It is routine data, not an urgent report.",
+          "Pain relief is important and the request should be honored soon, but the client is coping with breathing. It is not as urgent as a possible infection.",
+          "A negative GBS screen, a hemoglobin just above the pregnancy anemia threshold, and intact membranes are reassuring and do not need an urgent report."
+        ]
+      }
+    },
+    {
+      "stem": "A multiparous client at 7 cm received fentanyl 50 mcg IV 15 minutes ago. The client's last labor lasted 4 hours. The client is now 10 cm, at +2 station, with a strong urge to push. The FHR baseline is 140 bpm with moderate variability. Which action is the nurse's priority as birth approaches?",
+      "options": [
+        "Coach the client to breathe through contractions for an hour so the opioid can wear off first",
+        "Give naloxone to the client now so the opioid is reversed before the newborn is born",
+        "Reassure the client that fentanyl is short-acting, so it will not affect the newborn at all",
+        "Alert the newborn care team and prepare equipment to support the newborn's breathing at birth"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an IV opioid given 15 minutes ago, with rapid progress to complete dilation. Analyze cues: systemic opioids cross the placenta and can cause neonatal respiratory depression, especially when given close to birth. Prioritize hypotheses: the newborn is at risk for depressed breathing at delivery. Generate solutions/Take action: alert the newborn team and have resuscitation equipment ready. Evaluate outcomes: the newborn's respiratory effort, tone, and heart rate at birth.",
+        "incorrect": [
+          "Holding back a strong urge to push at +2 station for an hour is neither safe nor realistic, and it delays a birth that is already happening.",
+          "Giving naloxone to the client would reverse their pain relief and is not standard preparation. The newborn is assessed and supported at birth instead.",
+          "Fentanyl is short-acting, but a dose 15 minutes before birth can still depress newborn breathing. False reassurance leaves the team unprepared."
+        ]
+      }
+    },
+    {
+      "stem": "Before an epidural, a client's BP was 128/80 mm Hg and the FHR baseline was 140 bpm with moderate variability and no decelerations. Fifteen minutes after placement, the client is lying supine and has no symptoms. BP is 90/50 mm Hg. The FHR now falls gradually after the peak of each of the last 3 contractions and recovers after each contraction ends. Which conclusion should guide the nurse's response?",
+      "options": [
+        "The decelerations are from fetal head compression as the epidural relaxes the pelvic floor, so continue to observe",
+        "The decelerations are from cord compression caused by immobility, so perform a vaginal exam for a prolapsed cord",
+        "The decelerations are an expected fetal reaction to the epidural medication, so document them and keep monitoring",
+        "The decelerations reflect reduced placental perfusion from hypotension, so reposition the client and give fluids"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a new BP drop after the epidural, a supine position, and new decelerations that begin after the contraction peak and recover after it ends. Analyze cues: a gradual decrease that lags the contraction is a late deceleration (VEAL CHOP: Late = Placental insufficiency). An epidural can cause maternal hypotension with associated FHR changes. Prioritize hypotheses: reduced uterine blood flow from hypotension is causing uteroplacental insufficiency. Take action: turn to a lateral position, increase IV fluids, and notify the anesthesia provider and obstetric provider. Evaluate outcomes: BP returns toward baseline and the late decelerations resolve.",
+        "incorrect": [
+          "Early decelerations mirror the contraction (nadir at the peak) and come from head compression. These drops lag the peak, so they are late decelerations.",
+          "Cord compression produces abrupt, variable decelerations. A gradual, contraction-linked lagging drop points to placental perfusion, not the cord.",
+          "Late decelerations are not a benign epidural effect to simply document. This misses the treatable cause, which is maternal hypotension."
+        ]
+      }
+    },
+    {
+      "stem": "During a cervical exam, the FHR falls from a baseline of 145 bpm to 100 bpm. It stays at 100 bpm for 4 minutes and then returns to 145 bpm with moderate variability. How should the nurse interpret and respond to this finding?",
+      "options": [
+        "Fetal bradycardia, a Category III tracing; prepare the client for an emergency cesarean birth",
+        "Prolonged deceleration, a Category II finding; begin intrauterine resuscitation and notify the provider",
+        "Early deceleration caused by head compression during the exam; document it as a reassuring finding",
+        "Late deceleration from placental insufficiency; apply oxygen as the main treatment and keep watching"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a 45-bpm drop that lasted 4 minutes and then returned to baseline with moderate variability. Analyze cues: bradycardia is a BASELINE below 110 bpm for MORE than 10 minutes. A drop of a few minutes that returns to baseline is a prolonged deceleration, which the guide places in Category II. Prioritize hypotheses: an indeterminate tracing that needs evaluation, with cord compression or reduced perfusion as possible causes. Take action: reposition, check maternal BP and the contraction pattern, increase IV fluids as appropriate, and notify the provider. Evaluate outcomes: a stable baseline with moderate variability and no recurrence.",
+        "incorrect": [
+          "This misapplies the time criterion. The drop lasted 4 minutes, not more than 10, so it is not bradycardia, and moderate variability returned.",
+          "Early decelerations are shallow, mirror a contraction, and last only as long as the contraction. A 4-minute drop to 100 bpm is not an early deceleration.",
+          "A late deceleration is a gradual drop tied to each contraction. Oxygen is used when clinically indicated and is not a substitute for correcting the cause."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 4 cm has a 30-minute strip with a baseline of 135 bpm, variability of 10–15 bpm, and two accelerations of 15 bpm lasting 15 seconds. There are also two abrupt, V-shaped drops to 105 bpm that last 30 seconds each and occur with only 2 of 12 contractions. The client asks whether the tracing is normal. How should the nurse classify this tracing?",
+      "options": [
+        "Category II, because variable decelerations are present even though variability is moderate",
+        "Category I, because moderate variability and accelerations show normal fetal acid–base status",
+        "Category I, because the decelerations are occasional rather than recurrent with most contractions",
+        "Category III, because variable decelerations mean the umbilical cord is being compressed"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: normal baseline, moderate variability, and accelerations, but two abrupt V-shaped decelerations. Analyze cues: abrupt V-shaped drops are variable decelerations (VEAL CHOP: Variable = Cord compression). Category I requires a baseline of 110–160, moderate variability, and NO late or variable decelerations. Prioritize hypotheses: any variable deceleration moves the tracing out of Category I; it is indeterminate, Category II. Take action: continue surveillance, try position changes, and document. Evaluate outcomes: watch whether the decelerations become recurrent or variability changes.",
+        "incorrect": [
+          "Moderate variability and accelerations are reassuring, but Category I excludes ANY variable decelerations. This is the classic exam trap.",
+          "Being occasional rather than recurrent does not make variable decelerations acceptable in Category I. The definition says no late or variable decelerations.",
+          "Category III requires ABSENT variability with recurrent decelerations, bradycardia, or a sinusoidal pattern. This strip has moderate variability."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 37 weeks with preeclampsia is 5 cm dilated and lying semi-reclined on their back. No oxytocin is infusing. The strip shows a baseline of 150 bpm and variability of 4–5 bpm. With 3 of the last 4 contractions, the FHR falls gradually by 15 bpm, reaches its lowest point about 30 seconds after the contraction peak, and returns to baseline after the contraction ends. BP is 152/98 mm Hg and SpO2 is 98%. Which action should the nurse take first?",
+      "options": [
+        "Turn the client to a lateral position to improve blood flow to the uterus and placenta",
+        "Apply oxygen at 10 L/min by nonrebreather mask to correct the fetal decelerations",
+        "Notify the provider of the late decelerations and wait at the bedside for prescriptions",
+        "Perform a sterile vaginal exam to check for a prolapsed umbilical cord behind the head"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: gradual decelerations whose nadir lags the contraction peak, recurring with most contractions, minimal variability, preeclampsia, and a supine position. Analyze cues: these are recurrent late decelerations (uteroplacental insufficiency), and preeclampsia plus supine compression of the great vessels both reduce placental blood flow. Prioritize hypotheses: decreased uteroplacental perfusion with a Category II tracing. Take action: the initial response begins with repositioning, often lateral, then assessing maternal status, increasing IV fluids as appropriate, and notifying the provider. Evaluate outcomes: the decelerations resolve and variability returns to moderate.",
+        "incorrect": [
+          "Oxygen is used when clinically indicated per protocol, not as a substitute for correcting the cause. SpO2 is 98%, and the cause is positional and placental perfusion.",
+          "The provider must be notified, but repositioning takes seconds and treats the cause. Waiting for prescriptions delays a nursing action within scope.",
+          "A vaginal exam for cord prolapse fits sudden bradycardia or variable decelerations after rupture of membranes. These gradual, lagging drops are late decelerations."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 7 cm is lying on their back. With each contraction, the FHR drops abruptly from 145 bpm to 85 bpm within 15 seconds and recovers quickly. The nurse turns the client to their side. The client asks, \"Why are you moving me? Is something wrong with my baby?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"The baby's head is being pressed as it moves down, and turning you will help the baby descend.\"",
+        "\"The placenta isn't getting enough blood flow during contractions, and turning you will increase it.\"",
+        "\"The baby seems to be in a sleep cycle, and changing your position should help wake the baby up.\"",
+        "\"The baby's cord may be getting squeezed during contractions, and turning you can ease that pressure.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: abrupt drops of 60 bpm within 15 seconds with quick recovery. Analyze cues: an abrupt, V-shaped fall is a variable deceleration (VEAL CHOP: Variable = Cord compression). Generate solutions/Take action: repositioning shifts the fetus off the cord, which is why it is the first nursing response. Explain this in plain language without false reassurance. Evaluate outcomes: the decelerations lessen or resolve after the position change, and the client understands the reason for the care.",
+        "incorrect": [
+          "Head compression causes early decelerations, which are gradual and mirror the contraction. Abrupt drops to 85 bpm are not early decelerations.",
+          "Reduced placental blood flow causes late decelerations, which are gradual and lag the contraction. This explanation names the wrong cause.",
+          "A fetal sleep cycle causes temporarily decreased variability, not abrupt decelerations. This misreads the pattern and could falsely reassure."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 38 weeks is admitted for induction. The client has chronic hypertension, long-standing type 1 diabetes with vascular complications, and smokes half a pack of cigarettes a day. An ultrasound today shows a normal amniotic fluid index of 12 cm. Which FHR pattern should the nurse be most alert for as contractions become stronger?",
+      "options": [
+        "Recurrent variable decelerations",
+        "Recurrent late decelerations",
+        "Early decelerations",
+        "A sinusoidal pattern"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: chronic hypertension, diabetic vascular disease, and smoking, with normal fluid volume. Analyze cues: each condition narrows maternal blood vessels and reduces placental blood flow. Prioritize hypotheses: during contractions, uterine blood flow drops further, so a compromised placenta shows uteroplacental insufficiency, which appears as late decelerations (VEAL CHOP). Generate solutions: plan close continuous monitoring and know the initial response (reposition, IV fluids, stop or reduce oxytocin, notify the provider). Evaluate outcomes: watch for gradual drops that lag the contraction peak.",
+        "incorrect": [
+          "Variable decelerations reflect cord compression, which is more likely with low fluid or a cord problem. The fluid index here is normal.",
+          "Early decelerations come from head compression, are benign, and are not predicted by vascular disease.",
+          "A sinusoidal pattern is a Category III finding associated with severe fetal anemia, not with the client's vascular risk factors."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 7 cm developed recurrent late decelerations 20 minutes ago. The nurse turned the client to the left side, gave a 500 mL lactated Ringer's bolus, stopped the oxytocin, and notified the provider, who is on the way. The current strip shows a baseline of 150 bpm, absent variability, and a late deceleration with every contraction. Maternal BP is 118/72 mm Hg. Which action should the nurse take next?",
+      "options": [
+        "Restart the oxytocin at half the previous rate now that the client's BP is stable",
+        "Keep the current measures in place and reassess the tracing in another 30 minutes",
+        "Prepare for an expedited birth and update the provider on the Category III tracing",
+        "Apply oxygen by face mask as the main treatment and continue to observe the decelerations"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: absent variability with recurrent late decelerations that continue despite repositioning, fluids, and stopping oxytocin. Analyze cues: absent variability plus recurrent late decelerations is Category III, an abnormal tracing that predicts abnormal fetal acid–base status. Prioritize hypotheses: worsening fetal hypoxia that has not responded to intrauterine resuscitation. Take action: the initial response includes preparing for escalation if unresolved, so the nurse prepares for expedited birth and gives the provider an urgent update. Evaluate outcomes: time from the decision to birth and newborn status.",
+        "incorrect": [
+          "Oxytocin increases uterine activity and reduces placental perfusion further. Restarting it during a Category III tracing is unsafe.",
+          "Category III requires prompt intervention. Another 30 minutes of observation after resuscitation has failed delays birth.",
+          "Oxygen may be used when clinically indicated, but it is not a substitute for correcting the cause. Continued observation is unsafe with a Category III tracing."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is observing a new graduate set up external fetal monitoring for a client in labor. Which action by the new graduate requires correction?",
+      "options": [
+        "Placing the tocotransducer over the uterine fundus, where contractions are felt most firmly",
+        "Palpating the fundus during contractions to judge their strength, rather than reading the toco",
+        "Finding the fetal back with Leopold maneuvers before placing the ultrasound transducer there",
+        "Placing the tocotransducer just above the symphysis pubis, where the client says pain is worst"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the toco was placed low on the abdomen. Analyze cues: the external tocotransducer must be placed over the uterine fundus, where the contracting muscle is thickest. Placed above the symphysis it will miss or under-record contractions. Take action: move the toco to the fundus and confirm that contractions match palpation. Evaluate outcomes: the tracing records contraction timing and duration accurately.",
+        "incorrect": [
+          "Correct: the toco belongs over the fundus.",
+          "Correct: the external toco measures contraction timing and duration, not true intensity. Strength is judged by palpation or measured with an IUPC.",
+          "Correct: the FHR is heard best through the fetal back, which Leopold maneuvers locate."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 6 cm with ruptured membranes is having an IUPC and a fetal scalp electrode (FSE) placed. The nurse explains both devices. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"The small wire on the baby's scalp will give you a steadier reading of the heart rate than the belt.\"",
+        "\"The catheter inside my uterus will let you watch the baby's heart rate more closely than the belt.\"",
+        "\"The catheter inside my uterus can measure how strong my contractions are and how relaxed it is between them.\"",
+        "\"You can place these internal monitors now because my water has broken and my cervix is open enough.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the client has mixed up the two devices. The FSE monitors the fetal heart rate. The IUPC measures contraction strength and resting tone; it does not monitor the FHR. Prioritize hypotheses: confusion about what each device does is common and is the exam trap here. Take action: clarify the job of each device. Evaluate outcomes: the client can say which device tracks the baby and which tracks contractions.",
+        "incorrect": [
+          "Correct: the FSE monitors the fetal heart rate directly and is useful when the external signal is unreliable.",
+          "Correct: the IUPC measures contraction strength and resting tone.",
+          "Correct: internal monitoring requires ruptured membranes and enough cervical dilation to reach the presenting part."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 6 cm is receiving oxytocin at 12 milliunits/min. The IUPC shows 6 contractions in 10 minutes, each lasting 80–90 seconds, with peaks of 70–80 mm Hg and a resting tone of 30 mm Hg between contractions. The FHR baseline is 150 bpm with minimal variability and late decelerations with the last 3 contractions. Maternal BP is 124/78 mm Hg. Which interpretation and action address the cause of the FHR changes?",
+      "options": [
+        "Excess uterine activity from oxytocin is limiting placental blood flow; stop the oxytocin",
+        "The umbilical cord is being compressed during contractions; perform a vaginal exam for prolapse",
+        "Maternal hypotension is reducing uterine perfusion; give a rapid IV fluid bolus as the main fix",
+        "The fetal head is being compressed during descent; continue to monitor and document the pattern"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: contractions too frequent and too long, an elevated resting tone on the IUPC, oxytocin infusing, and new late decelerations with minimal variability. Analyze cues: the IUPC measures contraction strength and resting tone. A uterus that does not relax between frequent contractions cuts off placental blood flow, which produces late decelerations (uteroplacental insufficiency). Prioritize hypotheses: oxytocin-driven excessive uterine activity. Take action: stop or reduce the oxytocin, reposition laterally, increase IV fluids, and notify the provider. Evaluate outcomes: contractions space out, resting tone falls, and the late decelerations resolve.",
+        "incorrect": [
+          "Cord compression produces abrupt variable decelerations. These are late decelerations, and the cause is visible on the IUPC.",
+          "IV fluids are part of the response, but maternal BP is 124/78. Hypotension is not the cause, so fluids alone will not correct the problem while oxytocin continues.",
+          "Head compression produces benign early decelerations. Late decelerations with minimal variability need action, not routine documentation."
+        ]
+      }
+    },
+    {
+      "stem": "A client had recurrent late decelerations with minimal variability. The nurse repositioned the client, increased IV fluids, stopped the oxytocin, and notified the provider. Which strip 20 minutes later best shows that the interventions were effective?",
+      "options": [
+        "Baseline 165 bpm, variability 8–12 bpm, and no decelerations over 20 minutes",
+        "Baseline 140 bpm, variability 3–5 bpm, and no decelerations over 20 minutes",
+        "Baseline 140 bpm, variability 10–15 bpm, accelerations, and no decelerations",
+        "Baseline 140 bpm, variability 8–12 bpm, and late decelerations of only 10 bpm"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the goal of intrauterine resuscitation is a Category I tracing. That means a baseline of 110–160 bpm, moderate variability (6–25 bpm), and no late or variable decelerations; accelerations may be present. A baseline of 140 with variability of 10–15 bpm, accelerations, and no decelerations meets every criterion and suggests normal fetal acid–base status.",
+        "incorrect": [
+          "Variability is moderate, but a baseline above 160 bpm is tachycardia, a Category II finding that still needs evaluation for causes such as fever or dehydration.",
+          "Loss of the decelerations is good, but variability of 3–5 bpm is still minimal. That is Category II and does not show restored fetal autonomic function.",
+          "Shallower decelerations are still late decelerations, which signal ongoing uteroplacental insufficiency. Depth does not change what they mean."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 39 weeks is in active labor. For the past 25 minutes, the strip has shown a baseline of 172 bpm with moderate variability and no decelerations. Which findings in the client's record could explain this pattern? Select all that apply.",
+      "options": [
+        "Maternal temperature of 38.4 °C (101.1 °F)",
+        "Vomiting with nothing by mouth for 14 hours; urine specific gravity 1.030",
+        "Urine drug screen positive for cocaine on admission",
+        "Fingerstick blood glucose of 54 mg/dL after skipping meals",
+        "Rh-negative with rising anti-D titers; fetal anemia suspected on ultrasound",
+        "BP of 84/48 mm Hg after lying supine for a cervical exam"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a baseline above 160 bpm for more than 10 minutes is fetal tachycardia. Analyze cues: causes from lecture include infection, fever, dehydration, cocaine use, and fetal anemia. Maternal hypotension and hypoglycemia are listed as causes of BRADYCARDIA, not tachycardia. Take action: report the tachycardia with the likely cause so it can be treated (antipyretic and infection work-up, fluids). Evaluate outcomes: the baseline returns to 110–160 bpm as the cause is corrected.",
+        "incorrect": [
+          "Correct—maternal fever raises the fetal heart rate and may signal intrauterine infection.",
+          "Correct—vomiting with no intake and concentrated urine show dehydration, a listed cause of fetal tachycardia.",
+          "Correct—cocaine is a stimulant and a listed cause of fetal tachycardia.",
+          "Incorrect—maternal hypoglycemia is listed as a cause of fetal bradycardia, not tachycardia.",
+          "Correct—fetal anemia from Rh alloimmunization raises the FHR as the fetus compensates to deliver oxygen.",
+          "Incorrect—maternal hypotension reduces uteroplacental flow and is listed with fetal bradycardia, not tachycardia."
+        ]
+      }
+    },
+    {
+      "stem": "The charge nurse reviews six FHR tracings on the unit. Which tracings should the nurse classify as Category III, requiring prompt intervention? Select all that apply.",
+      "options": [
+        "Baseline 145 bpm, absent variability, recurrent late decelerations",
+        "Baseline 150 bpm, variability 3–5 bpm, recurrent late decelerations",
+        "Baseline 95 bpm for 15 minutes, absent variability",
+        "Smooth, regular sine-wave pattern of 3–5 cycles per minute, no variability",
+        "Baseline 135 bpm, variability 10–15 bpm, recurrent variable decelerations",
+        "Baseline 170 bpm, variability 8–12 bpm, no decelerations"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize and analyze cues: Category III is ABSENT variability plus recurrent late decelerations, recurrent variable decelerations, or bradycardia, OR a sinusoidal pattern. Prioritize hypotheses: these tracings predict abnormal fetal acid–base status. Take action: prompt intervention, meaning intrauterine resuscitation, notifying the provider, and preparing for expedited birth if the tracing does not resolve. Tracings with minimal or moderate variability, isolated tachycardia, or recurrent decelerations with some variability are Category II.",
+        "incorrect": [
+          "Correct—absent variability plus recurrent late decelerations is Category III.",
+          "Incorrect—minimal variability (3–5 bpm) is not absent. Recurrent decelerations with some variability are Category II, the exam trap.",
+          "Correct—a baseline below 110 bpm for more than 10 minutes (bradycardia) with absent variability is Category III.",
+          "Correct—a sinusoidal pattern is Category III.",
+          "Incorrect—recurrent variable decelerations with moderate variability are Category II and need evaluation and surveillance.",
+          "Incorrect—tachycardia with moderate variability and no decelerations is Category II."
+        ]
+      }
+    }
+  ]
+}

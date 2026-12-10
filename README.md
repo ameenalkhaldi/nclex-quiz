@@ -12,8 +12,8 @@ way to drill practice questions with clear rationales for every answer choice.
 
 ## What's inside
 
-The app currently has **2,052 practice questions** across 51 topic banks,
-organized into eleven courses you can switch between with tabs on the start
+The app currently has **2,292 practice questions** across 63 topic banks,
+organized into twelve courses you can switch between with tabs on the start
 screen. Each course can be studied topic by topic, or "mixed" — every question
 in that course, shuffled.
 
@@ -122,6 +122,23 @@ in that course, shuffled.
 | Urinary & Renal | 40 |
 | Acute Endocrine | 40 |
 | Fractures & Repairs | 40 |
+
+**Maternity Final**
+
+| Topic | Questions |
+| --- | --- |
+| Week 1 — Fetal Development, Genetics & Framework | 20 |
+| Week 2 — Normal Pregnancy & Prenatal Care | 20 |
+| Week 3 — Labor, Birth & Fetal Monitoring | 20 |
+| Week 5 — Newborn Feeding & Lactation | 20 |
+| Week 6 — Normal Postpartum | 20 |
+| Week 7 — Antepartum Complications & Emergencies | 20 |
+| Week 8 — Newborn Care & Assessment | 20 |
+| Week 9 — Benign Gynecologic Issues | 20 |
+| Week 10 — Menstrual Issues | 20 |
+| Week 11 — Sexual Health, STIs & IPV | 20 |
+| Week 12 — Breast & Gynecologic Complications | 20 |
+| Week 13 — Family Planning & Infertility | 20 |
 
 The banks are kept separate by course — for example, the Med-Surg Lower GI bank
 is distinct from the Pathopharm Lower GI bank, and the Pathofarm Final Endocrine

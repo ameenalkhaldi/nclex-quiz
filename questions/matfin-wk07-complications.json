@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk07-complications",
+  "label": "Maternity Final: Week 7 — Antepartum Complications & Emergencies",
+  "questions": [
+    {
+      "stem": "A client at 30 weeks' gestation arrives in triage with a sudden gush of painless, bright red vaginal bleeding. The uterus is soft and nontender, and the monitor shows mild, irregular contractions. No ultrasound has been done this pregnancy. FHR 145 with moderate variability. Which prescription should the nurse question?",
+      "options": [
+        "Perform a sterile digital cervical exam to check for dilation",
+        "Apply continuous external fetal and contraction monitoring",
+        "Insert a large-bore IV and send a CBC and type and screen",
+        "Obtain an ultrasound to locate the placenta"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: painless, bright red bleeding with a soft, nontender uterus and no ultrasound on record to show where the placenta lies. Analyze cues: this is the classic placenta previa picture; the mild contractions tempt the nurse to check for preterm labor. Prioritize hypotheses: until the placenta is located, previa must be assumed, and a digital exam can push into a low-lying placenta and trigger severe hemorrhage. Take action: hold the cervical exam and clarify with the provider; ultrasound first. Evaluate outcomes: bleeding stays stable and placental location is confirmed before anyone examines the cervix.",
+        "incorrect": [
+          "Continuous monitoring of bleeding and FHR is a key action for suspected previa, and the contractions need to be tracked. This order is appropriate.",
+          "Large-bore access and labs prepare for further bleeding or a possible cesarean. This order is appropriate for any antepartum bleed.",
+          "Ultrasound is the key diagnostic step for suspected previa and should happen before any cervical assessment. This order is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 33 weeks with preeclampsia is being monitored on the antepartum unit. Over 1 hour, the uterus becomes firm and tender between contractions, contractions are now small and every 1–2 minutes, and the client reports constant abdominal pain. There is no vaginal bleeding. HR 116 (was 88), BP 104/66 (was 148/94). Which conclusion by the nurse is most accurate?",
+      "options": [
+        "A concealed placental abruption is likely, and blood loss is greater than what is visible",
+        "Preterm labor is progressing, and the drop in BP shows the preeclampsia is improving",
+        "A placenta previa is likely, because the absence of bleeding rules out an abruption",
+        "Uterine irritability is likely, and hydration and rest should settle the contractions"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: rigid, tender uterus, constant pain, frequent small contractions, rising HR, and a BP that fell from hypertensive to low-normal. Analyze cues: abruption bleeding is often dark and may be concealed behind the placenta, so the absence of visible blood is falsely reassuring; preeclampsia is a risk factor. Prioritize hypotheses: maternal hypovolemia and fetal compromise from placental separation outrank labor or irritability. Generate solutions/Take action: notify the provider, continuous maternal-fetal monitoring, labs, IV access, and prepare for prompt delivery. Evaluate outcomes: trend HR, BP, uterine tone, and FHR.",
+        "incorrect": [
+          "Contractions are present, but constant pain and a tender uterus between contractions are not labor. A hypertensive client who suddenly becomes normotensive with tachycardia is losing volume, not improving.",
+          "Previa is painless with a soft uterus. Abruption can occur with no visible bleeding, so this misreads the cues.",
+          "Irritability does not cause constant pain, a rigid uterus, or tachycardia with falling BP. Hydration and rest would delay an emergency response."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse on a labor and delivery unit receives four antepartum clients at the same time. Which client should the nurse assess first?",
+      "options": [
+        "A client at 34 weeks with known previa who has a small amount of bright red spotting, a soft uterus, and an FHR of 140",
+        "A client at 36 weeks who reports a bloody mucus discharge after a cervical check, with irregular mild contractions",
+        "A client at 29 weeks after a fall with dark red bleeding, a rigid tender uterus, and an FHR of 100",
+        "A client at 31 weeks who reports a dull low backache and pelvic pressure that began 2 hours ago"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: dark red bleeding, a rigid tender uterus after trauma, and fetal bradycardia. Analyze cues: this is placental abruption with fetal compromise; separation of a normally implanted placenta can worsen within minutes. Prioritize hypotheses: an unstable maternal-fetal emergency comes before stable bleeding or possible early labor. Take action: assess first, start continuous monitoring, IV access and labs, and prepare for prompt delivery.",
+        "incorrect": [
+          "Previa bleeding can recur and must be watched, but small spotting with a soft uterus and a reassuring FHR is stable for the moment. This client is second.",
+          "Blood-tinged mucus after a cervical exam at term is an expected finding, not an emergency.",
+          "Low backache and pelvic pressure at 31 weeks are preterm labor warning signs that need evaluation soon, but the fetus is not showing compromise yet."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 35 weeks with preeclampsia without severe features is on home BP monitoring. Which phone report should the nurse treat as the most urgent?",
+      "options": [
+        "\"My ankles and feet are more swollen tonight after standing all day.\"",
+        "\"I've had heartburn under my ribs since morning; antacids don't help.\"",
+        "\"My BP this morning was 142/90, about the same as at my last visit.\"",
+        "\"I'm going to the bathroom more often, and the baby feels much lower.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new, persistent epigastric/upper abdominal pain that the client is calling heartburn and that does not respond to antacids. Analyze cues: RUQ/epigastric pain is a preeclampsia red flag for liver involvement and can herald HELLP or eclampsia. Prioritize hypotheses: end-organ involvement outranks stable BP or expected pregnancy discomforts. Take action: have the client come in now for evaluation (BP, labs, fetal assessment). Evaluate outcomes: labs and symptoms guide escalation of care.",
+        "incorrect": [
+          "Dependent edema after standing is common in late pregnancy and is not one of the guide's red flags. It is worth noting but is not the priority.",
+          "A BP unchanged from the last visit and below the severe range is stable. Worsening BP is the red flag, and this is not worsening.",
+          "Urinary frequency and the baby dropping are expected late-pregnancy changes and are not signs of worsening preeclampsia."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 36 weeks with preeclampsia has a generalized tonic-clonic seizure in triage before any medication is started. The seizure has stopped. The client is postictal, positioned on their side with oxygen applied, and has IV access. BP 158/104, RR 18, FHR 110 and recovering. Which prescription should the nurse implement first?",
+      "options": [
+        "IV labetalol to lower the blood pressure",
+        "IV lorazepam to prevent another seizure",
+        "Preparation for an immediate cesarean birth",
+        "An IV magnesium sulfate loading dose"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a seizure in a client with preeclampsia, now postictal with airway and safety secured. Analyze cues: this is eclampsia, and recurrent seizures are the immediate threat to both client and fetus. Prioritize hypotheses: seizure prevention comes first once the airway is protected. Take action: give magnesium sulfate as ordered, the drug that prevents and treats eclamptic seizures, then monitor RR, DTRs, urine output, and serum magnesium. Evaluate outcomes: no further seizures and no signs of toxicity.",
+        "incorrect": [
+          "Lowering BP is part of care, but antihypertensives do not prevent another seizure. This is the right action at the wrong priority.",
+          "Magnesium sulfate, not a benzodiazepine, is the drug of choice for eclampsia, and lorazepam adds sedation to a postictal client's airway risk.",
+          "Fetal bradycardia during and right after a seizure often recovers as the client is stabilized. Birth is planned after the client is stabilized, not before magnesium is given."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 34 weeks has preeclampsia. Today's labs: platelets 68,000/mm³ (was 190,000 last week), AST and ALT three times normal, and LDH elevated with hemolysis on the smear. The client reports a headache. Which prescription should the nurse question?",
+      "options": [
+        "Continue magnesium sulfate at the current rate",
+        "Repeat CBC and liver enzymes in 6 hours",
+        "Ibuprofen 600 mg PO every 6 hours for headache",
+        "Hourly intake and output with an indwelling catheter"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: hemolysis, elevated liver enzymes, and a platelet count that dropped sharply, plus a new headache. Analyze cues: these labs spell HELLP syndrome. Prioritize hypotheses: bleeding risk from thrombocytopenia and worsening disease. Generate solutions: an NSAID impairs platelet function in a client already low on platelets, and a headache in preeclampsia is a red flag that should be reported, not masked. Take action: hold the ibuprofen and notify the provider. Evaluate outcomes: trend platelets, liver enzymes, and neuro symptoms.",
+        "incorrect": [
+          "Magnesium sulfate prevents seizures, and HELLP is a severe form of preeclampsia, so continuing it is expected.",
+          "Serial labs track whether HELLP is worsening and guide timing of delivery. This order is appropriate.",
+          "Hourly urine output is needed during magnesium therapy and severe disease. This order is appropriate."
+        ]
+      }
+    },
+    {
+      "stem": "A client with preeclampsia has received magnesium sulfate for 8 hours. Hourly urine output has been 40, 28, and now 18 mL. Patellar reflexes are 1+ (were 2+), RR 14, and the client is drowsy but answers questions. Which action should the nurse take?",
+      "options": [
+        "Notify the provider and anticipate a serum magnesium level and a rate change",
+        "Continue the infusion and recheck reflexes and urine output in 1 hour",
+        "Give calcium gluconate IV now and stop the infusion",
+        "Increase the maintenance IV rate to improve the client's urine output"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: falling urine output, reflexes dropping from 2+ to 1+, and drowsiness, with RR still adequate. Analyze cues: low urine output lets magnesium build up, and decreased reflexes are an early toxicity sign. Prioritize hypotheses: developing toxicity, not yet life-threatening. Take action: notify the provider, anticipate a serum magnesium level and a reduced or stopped infusion, and keep calcium gluconate ready. Evaluate outcomes: reflexes, RR, and urine output return to safe ranges.",
+        "incorrect": [
+          "Waiting another hour while urine output and reflexes are both trending down lets the level keep climbing. This trend needs action now.",
+          "Calcium gluconate is the antidote for respiratory depression or arrest. With RR 14 and the client responsive, giving it now is premature.",
+          "Raising fluids does not treat magnesium accumulation, and extra fluid in preeclampsia risks pulmonary edema, a guide red flag. Notifying the provider comes first."
+        ]
+      }
+    },
+    {
+      "stem": "The charge nurse is reviewing magnesium sulfate safety with a nurse new to the unit. Which statement by the new nurse indicates a need for further teaching?",
+      "options": [
+        "\"I'll keep calcium gluconate at the bedside in case of respiratory depression.\"",
+        "\"I'll assess respiratory rate and deep tendon reflexes on a regular schedule.\"",
+        "\"Brisk, hyperactive reflexes would tell me the magnesium level is too high.\"",
+        "\"A urine output that keeps dropping could mean the magnesium is building up.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the new nurse has reversed the toxicity cue. Magnesium toxicity DECREASES reflexes, with respiratory depression and low urine output. Hyperactive reflexes in preeclampsia point the other way, toward neuromuscular irritability and seizure risk, not an excess of magnesium. Misreading this cue could lead the nurse to stop a needed infusion or to miss true toxicity.",
+        "incorrect": [
+          "Calcium gluconate is the antidote and is kept at the bedside. This statement is correct.",
+          "RR and DTRs are core monitoring parameters during magnesium therapy. This statement is correct.",
+          "Low urine output suggests toxicity because magnesium accumulates. This statement is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 36 weeks with gestational diabetes managed with insulin is learning what to expect after birth. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"My baby is at risk for a low blood sugar, so the nurses will check it after birth.\"",
+        "\"Because my baby may be large, there is a higher chance of a difficult birth.\"",
+        "\"My baby could have breathing problems or jaundice and will be watched closely.\"",
+        "\"My baby's blood sugar may run high after birth like mine, so it will be watched.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the client has the direction of the newborn's glucose risk backwards. The fetus makes extra insulin in response to maternal hyperglycemia; after the cord is cut, that insulin keeps working without the maternal glucose supply, so the newborn is at risk for HYPOglycemia. Newborn glucose monitoring after birth is important. The nurse should clarify this so the family recognizes jitteriness or poor feeding as warning signs.",
+        "incorrect": [
+          "Neonatal hypoglycemia is a key newborn risk, and glucose monitoring after birth is expected. This shows understanding.",
+          "Macrosomia raises the risk of a difficult labor and birth trauma. This shows understanding.",
+          "Respiratory distress and hyperbilirubinemia are listed newborn risks of gestational diabetes. This shows understanding."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 30 weeks calls the obstetric triage line. Which reports should prompt the nurse to have the client come in for preterm labor evaluation? Select all that apply.",
+      "options": [
+        "Tightening of the abdomen about every 10 minutes for the past hour",
+        "A dull low backache that comes and goes in waves",
+        "A new, steady leak of watery fluid from the vagina",
+        "Cramping that feels like a menstrual period",
+        "Needing to urinate more often, without burning",
+        "An occasional single tightening when walking that stops with rest"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "Regular tightening, low backache, fluid leakage, menstrual-like cramps, pelvic pressure, and changes in discharge or bleeding between 20 and 37 weeks are preterm labor warning signs that need evaluation. Urinary frequency alone and an isolated irregular tightening that stops with rest are common in pregnancy and are not regular contractions.",
+        "incorrect": [
+          "Correct—regular contractions are the defining warning sign of preterm labor.",
+          "Correct—low backache, especially rhythmic, is a classic preterm labor warning sign.",
+          "Correct—fluid leakage suggests rupture of membranes, which needs evaluation now.",
+          "Correct—menstrual-like cramps are a listed warning sign.",
+          "Incorrect—frequency without dysuria is an expected pregnancy change and is not a warning sign by itself.",
+          "Incorrect—a single, irregular tightening that resolves with rest is not the regular pattern of preterm labor."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 31 weeks in preterm labor is receiving IM betamethasone along with a tocolytic. The client asks, \"Is this shot what will stop my contractions?\" Which response by the nurse is accurate?",
+      "options": [
+        "\"No, it helps the baby's lungs mature in case the baby is born early.\"",
+        "\"Yes, it relaxes the uterine muscle so the contractions slow down.\"",
+        "\"No, it protects the baby's brain from injury if birth happens soon.\"",
+        "\"No, it prevents the baby from getting an infection during the birth.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Generate solutions: each preterm labor drug has a distinct purpose. Corticosteroids (betamethasone or dexamethasone) promote fetal lung maturity; they do not stop contractions. Take action: correct the misconception so the client understands that the tocolytic is what may delay birth, buying time for the steroid to work. Evaluate outcomes: the client can state the purpose of each medication.",
+        "incorrect": [
+          "Relaxing the uterus to delay birth is the role of a tocolytic such as nifedipine, terbutaline, or indomethacin, not a corticosteroid.",
+          "Fetal neuroprotection is the purpose of magnesium sulfate in preterm labor, not betamethasone.",
+          "Infection prevention, such as GBS prophylaxis, is the purpose of antibiotics when indicated, not a corticosteroid."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 29 weeks was admitted 12 hours ago in preterm labor with the cervix 2 cm dilated and contractions every 3–4 minutes. Nifedipine was started. Which finding best shows that the nifedipine is having its intended effect?",
+      "options": [
+        "Deep tendon reflexes remain 2+, and respirations are 16/min and even",
+        "Contractions are irregular, every 15–20 minutes, with no cervical change",
+        "A fetal ultrasound estimates the fetal weight at the 50th percentile",
+        "Maternal BP is 116/70 and HR is 84, both near the admission baseline"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: a tocolytic is given to delay birth by slowing contractions. Contractions that have spaced out and become irregular, with no further cervical change, show the intended effect. Delaying birth gives time for corticosteroids to mature the fetal lungs and for transfer or other interventions if needed.",
+        "incorrect": [
+          "Stable DTRs and RR are safety checks for magnesium sulfate, not evidence that a tocolytic is working.",
+          "Fetal size reflects growth, not whether contractions have been suppressed. It does not evaluate the drug's effect.",
+          "Stable vital signs show the client is tolerating the drug, which is a safety check rather than evidence of the intended effect on contractions."
+        ]
+      }
+    },
+    {
+      "stem": "The fetal head delivers and then retracts against the perineum. The nurse calls for help, and the team responds. Which action by a team member requires the nurse to intervene immediately?",
+      "options": [
+        "Flexing the client's thighs sharply back toward the abdomen",
+        "Pressing downward just above the client's pubic bone",
+        "Noting the time the fetal head was delivered",
+        "Pushing down firmly on the top of the client's uterus"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the turtle sign means the anterior shoulder is impacted behind the symphysis pubis. Analyze cues: fundal pressure drives the shoulder harder against the pubic bone, worsening the impaction and raising the risk of brachial plexus injury, fracture, and uterine injury. Take action: stop the fundal pressure at once and redirect to McRoberts and suprapubic pressure. Evaluate outcomes: the shoulder releases and the body delivers.",
+        "incorrect": [
+          "McRoberts maneuver straightens the sacrum and rotates the pubic bone upward. This is a correct action.",
+          "Suprapubic pressure pushes the anterior shoulder down and under the pubic bone. This is a correct action.",
+          "Documenting the head-to-body interval is appropriate during a shoulder dystocia and does not delay care."
+        ]
+      }
+    },
+    {
+      "stem": "Following a shoulder dystocia, a client births a 4,450 g newborn. Twenty minutes later, the fundus is firm, midline, and at the umbilicus, the bladder was just emptied, and a steady trickle of bright red blood continues from the vagina. HR 104. Which action should the nurse take next?",
+      "options": [
+        "Massage the fundus vigorously until bleeding slows",
+        "Notify the provider to inspect the birth canal for a laceration",
+        "Increase the oxytocin infusion rate as ordered",
+        "Reassess fundal tone and bleeding again in 15 minutes"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: bright red, steady bleeding with a FIRM fundus and an empty bladder after a traumatic birth of a large baby. Analyze cues: of the 4 Ts, tone is not the problem, so trauma (a cervical, vaginal, or perineal laceration) is the leading hypothesis; maternal hemorrhage is a known complication of shoulder dystocia. Take action: notify the provider for inspection and repair, and quantify blood loss. Evaluate outcomes: bleeding stops after repair, and HR returns toward baseline.",
+        "incorrect": [
+          "Massage treats a boggy uterus. This fundus is already firm, so massage misreads the cause and adds pain.",
+          "Oxytocin treats atony. Increasing it will not stop bleeding from a laceration.",
+          "A steady bleed with a rising HR is not something to watch for 15 minutes. Delaying lets blood loss grow."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 38 weeks with a fundal placenta has spontaneous rupture of membranes while the fetal head is at −3 station. Within a minute, the FHR falls from 140 to 80 and stays there. No cord is visible at the introitus. Which action should the nurse take first?",
+      "options": [
+        "Turn the client to the left side and start oxygen by mask",
+        "Increase the IV fluid rate and recheck the FHR in 5 minutes",
+        "Page the provider and wait at the bedside for further orders",
+        "Perform a sterile vaginal exam to feel for a prolapsed cord"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sudden, sustained fetal bradycardia right after membranes rupture with a high, unengaged presenting part. Analyze cues: this is the classic setup for umbilical cord prolapse; the cord may be palpable even if not visible. Prioritize hypotheses: cord compression causing fetal hypoxia. Take action: a sterile vaginal exam confirms the cord, and if it is felt, the nurse keeps the gloved hand in place to lift the presenting part off the cord while calling for help. With a fundal placenta, a vaginal exam is safe. Evaluate outcomes: FHR recovery while the team prepares for emergency birth.",
+        "incorrect": [
+          "Position change and oxygen are general intrauterine resuscitation, but they do not relieve a cord trapped under the presenting part. This is the right idea at the wrong priority.",
+          "Fluids do not relieve mechanical compression, and waiting 5 minutes with bradycardia risks fetal hypoxic injury.",
+          "Help is needed, but waiting for orders wastes the minutes in which the nurse can relieve the compression directly."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 37 weeks has a loop of umbilical cord visible at the vaginal opening after membranes rupture. The nurse has called for help. Which action is most appropriate while the team prepares for birth?",
+      "options": [
+        "Gently push the cord back into the vagina to restore blood flow",
+        "Keep a gloved hand lifting the presenting part with the client in knee-chest",
+        "Hold the cord between two fingers to count its pulse every few minutes",
+        "Remove the hand once the client is in Trendelenburg for transport"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Generate solutions: the goal is to take pressure off the cord until the baby is born. Take action: elevate the presenting part with a gloved hand and keep it there, position the client knee-chest or Trendelenburg as directed, avoid handling the cord, and prepare for emergency birth. Evaluate outcomes: FHR improves while pressure is relieved, and the hand stays in place until the baby is delivered.",
+        "incorrect": [
+          "Replacing the cord is contraindicated. Handling it can cause vasospasm and further reduce blood flow to the fetus.",
+          "Repeated handling of the cord should be avoided because it can cause vasospasm. Continuous FHR monitoring tells the nurse whether the fetus is perfused.",
+          "Positioning helps, but it does not replace manual elevation. Removing the hand lets the presenting part settle back onto the cord."
+        ]
+      }
+    },
+    {
+      "stem": "One hour after a vaginal birth, a client's quantified blood loss is 1,100 mL. HR 126, BP 86/50, capillary refill 4 seconds, and the client says, \"I feel like something is wrong.\" A stat hemoglobin is 11.6 g/dL (prenatal value 12.0 g/dL). Which conclusion is most accurate?",
+      "options": [
+        "The stable hemoglobin shows the loss is tolerated; tachycardia likely reflects anxiety",
+        "Blood loss is within expected limits for a vaginal birth and needs routine monitoring",
+        "The client meets the criteria for hemorrhage, and the hemoglobin has not yet caught up",
+        "The vital signs suggest dehydration, and oral fluids should be encouraged first"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: cumulative loss of 1,100 mL, tachycardia, hypotension, delayed capillary refill, and a sense of doom. Analyze cues: the lecture defines PPH as cumulative loss of 1,000 mL or more OR any loss causing hemodynamic compromise; this client meets both. Hemoglobin and hematocrit changes are delayed because the blood lost is whole blood, so a near-normal value is falsely reassuring. Take action: activate the hemorrhage response without waiting for labs to change. Evaluate outcomes: HR, BP, perfusion, and mental status.",
+        "incorrect": [
+          "A hemoglobin drawn during active bleeding lags behind the loss. Labeling shock vital signs as anxiety misses hemorrhage.",
+          "A loss of 1,000 mL or more meets the lecture definition of PPH, and the vital signs show compromise, so routine monitoring is unsafe.",
+          "The findings follow measured blood loss, not dehydration. Oral fluids do not treat hemorrhagic shock and delay IV access and blood products."
+        ]
+      }
+    },
+    {
+      "stem": "Fifteen minutes after birth, a client's fundus is boggy and 2 cm above the umbilicus, and blood is flowing steadily onto the pad. HR 112, BP 100/62. Which actions should the nurse take? Select all that apply.",
+      "options": [
+        "Massage the fundus until it becomes firm",
+        "Call for help and activate the hemorrhage response",
+        "Hold uterotonic medications until the CBC results are back",
+        "Help the client empty the bladder or catheterize as ordered",
+        "Ensure large-bore IV access and increase oxytocin as ordered",
+        "Remove warm blankets to monitor skin color more closely"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "A boggy uterus with heavy bleeding means uterine atony, the most common cause of PPH. The exam priority is to massage the fundus and activate the hemorrhage response without waiting for lab results. Immediate actions also include emptying the bladder, large-bore IV access, increased oxytocin and other uterotonics as ordered, quantifying blood loss, keeping the client warm, and reassessing often.",
+        "incorrect": [
+          "Correct—fundal massage stimulates the atonic uterus to contract and compress bleeding vessels.",
+          "Correct—PPH needs more hands; calling for help is an immediate action.",
+          "Incorrect—waiting for labs delays treatment; H/H changes lag behind the loss.",
+          "Correct—a full bladder displaces the uterus and keeps it from contracting.",
+          "Correct—large-bore access allows fluids and blood, and more oxytocin treats atony.",
+          "Incorrect—the client should be kept warm; hypothermia worsens bleeding and shock."
+        ]
+      }
+    },
+    {
+      "stem": "A client with chronic hypertension (BP 154/98) and no history of asthma has persistent uterine atony after vaginal birth despite fundal massage and an oxytocin infusion. Which prescription should the nurse question?",
+      "options": [
+        "Carboprost tromethamine 250 mcg IM",
+        "Methylergonovine 0.2 mg IM",
+        "Increase oxytocin infusion as ordered",
+        "Transfuse 1 unit of packed red blood cells"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: ongoing atony in a client with hypertension and no asthma. Analyze cues: each second-line uterotonic has a lecture caution: methylergonovine is avoided with hypertension, and carboprost is avoided with asthma. Prioritize hypotheses: methylergonovine could push an already elevated BP to a dangerous level. Take action: hold it and clarify with the provider; another uterotonic can be used. Evaluate outcomes: firm fundus and decreasing bleeding without a hypertensive crisis.",
+        "incorrect": [
+          "Carboprost is avoided with asthma, which this client does not have, so it is an appropriate choice here.",
+          "Increasing oxytocin is a standard immediate action for atony and is appropriate.",
+          "Blood products are part of hemorrhage management as ordered and are appropriate when bleeding continues."
+        ]
+      }
+    },
+    {
+      "stem": "A client had an emergency cesarean birth for a severe placental abruption 2 hours ago. The fundus is firm and midline, but the client is now oozing blood from the IV site and incision, and lochia remains heavy and does not clot. Which of the 4 Ts should the nurse suspect, and what is the priority?",
+      "options": [
+        "Tone; massage the fundus and increase the oxytocin infusion as ordered",
+        "Tissue; prepare the client for removal of retained placental fragments",
+        "Trauma; prepare the client for return to surgery to repair an injury",
+        "Thrombin; notify the provider and anticipate clotting labs and blood products"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: bleeding from several sites (IV site, incision) and lochia that does not clot, while the uterus stays firm. Analyze cues: bleeding everywhere with a firm uterus points to a clotting problem; severe abruption is a known trigger for coagulopathy. Prioritize hypotheses: Thrombin (coagulopathy) is the leading T. Take action: notify the provider, anticipate coagulation labs and blood products, and keep quantifying blood loss. Evaluate outcomes: oozing stops and coagulation values improve.",
+        "incorrect": [
+          "A firm, midline fundus means tone is adequate. Massage and oxytocin will not stop bleeding from multiple sites.",
+          "Retained tissue keeps the uterus from contracting well and does not cause oozing from the IV site and incision.",
+          "A laceration bleeds from one source. Oozing from several sites, including the IV site, points to a systemic clotting problem."
+        ]
+      }
+    }
+  ]
+}

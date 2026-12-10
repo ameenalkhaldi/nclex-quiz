@@ -51,7 +51,19 @@ window.NCLEX_DATA = {
     "acutefin-blood": "Acute Final: Blood Transfusions",
     "acutefin-renal": "Acute Final: Urinary & Renal",
     "acutefin-endocrine": "Acute Final: Acute Endocrine",
-    "acutefin-fractures": "Acute Final: Fractures & Repairs"
+    "acutefin-fractures": "Acute Final: Fractures & Repairs",
+    "matfin-wk01-fetal-genetics": "Maternity Final: Week 1 — Fetal Development, Genetics & Framework",
+    "matfin-wk02-prenatal": "Maternity Final: Week 2 — Normal Pregnancy & Prenatal Care",
+    "matfin-wk03-labor-fhr": "Maternity Final: Week 3 — Labor, Birth & Fetal Monitoring",
+    "matfin-wk05-feeding": "Maternity Final: Week 5 — Newborn Feeding & Lactation",
+    "matfin-wk06-postpartum": "Maternity Final: Week 6 — Normal Postpartum",
+    "matfin-wk07-complications": "Maternity Final: Week 7 — Antepartum Complications & Emergencies",
+    "matfin-wk08-newborn": "Maternity Final: Week 8 — Newborn Care & Assessment",
+    "matfin-wk09-benign-gyn": "Maternity Final: Week 9 — Benign Gynecologic Issues",
+    "matfin-wk10-menstrual": "Maternity Final: Week 10 — Menstrual Issues",
+    "matfin-wk11-sexual-health": "Maternity Final: Week 11 — Sexual Health, STIs & IPV",
+    "matfin-wk12-breast-gyn": "Maternity Final: Week 12 — Breast & Gynecologic Complications",
+    "matfin-wk13-family-planning": "Maternity Final: Week 13 — Family Planning & Infertility"
   },
   "banks": {
     "upper-gi": [
@@ -34693,6 +34705,4100 @@ window.NCLEX_DATA = {
           "Treating this as a simple strain overlooks the red flags (gap, loss of function) that require the nurse to exclude tendon rupture.",
           "CJMM — Recognize cues: a sudden pop, a palpable gap and loss of push-off strength. Analyze cues: a strain is a muscle or tendon injury, but complete loss of function with a gap suggests a tendon rupture rather than a simple strain; the assessment must exclude fracture or tendon rupture before PRICE alone is used. Take action: immobilize the leg, keep the client non-weight-bearing, and report for imaging and orthopedic evaluation.",
           "Pain with a pop and a gap fits a structural tendon injury; compartment syndrome presents with escalating pain, pain on passive stretch and tense swelling."
+        ]
+      }
+    ],
+    "matfin-wk01-fetal-genetics": [
+      {
+        "stem": "A client who is trying to conceive drinks 3 to 4 glasses of wine on weekends. The nurse advises stopping alcohol now, before a pregnancy test is positive. Which client statement shows they understand the reason for this timing?",
+        "options": [
+          "\"The baby is most at risk late in pregnancy, so stopping now just makes it an easier habit to keep.\"",
+          "\"Alcohol can't reach the embryo until the placenta takes over, so the real risk starts after 12 weeks.\"",
+          "\"The organs start forming in the first 2 to 8 weeks after conception, often before I'd know I'm pregnant.\"",
+          "\"Alcohol mostly slows growth, and growth happens after week 8, so that's the period I'm protecting.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This reverses the risk. Later exposure still harms growth and brain maturation, but the period of greatest risk for major structural defects is the embryonic period, early in pregnancy.",
+          "This misreads placental function. Substances reach the embryo from implantation onward, and the embryonic period (through week 8) is the critical window. Waiting until 12 weeks leaves the organ-forming period unprotected.",
+          "CJMM — Recognize cues: regular alcohol use while actively trying to conceive. Analyze cues: the embryonic period (end of week 2 through week 8 after fertilization) is when the basic structures of the major organs form, so it is the critical period for teratogens. Prioritize hypotheses: this window often opens before a missed period or a positive test, so waiting for confirmation leaves the embryo exposed during organ formation. Evaluate outcomes: a client who can link the timing of organ formation to the advice has understood the teaching.",
+          "This is half true. Growth and maturation do continue in the fetal period after week 8, but the embryonic period is when organ structures form, so it is the critical window for teratogens. Protecting only the later period misses it."
+        ]
+      },
+      {
+        "stem": "A 20-week anatomy ultrasound shows that one fetal kidney did not develop. The provider orders a fetal echocardiogram. The client asks, \"Why are they checking the heart when the problem is the kidney?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"The kidneys and heart both develop from the mesoderm, so a problem in one can mean the other was affected.\"",
+          "\"The kidneys and the heart both come from the endoderm, the inner tissue layer, so they develop side by side in early pregnancy.\"",
+          "\"A missing kidney puts extra strain on the fetal heart, so the echo checks whether heart failure has started.\"",
+          "\"The ductus venosus carries blood from the kidneys to the heart, so a kidney problem often changes heart blood flow.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a urinary-system anomaly found on ultrasound and a prescribed fetal echo. Analyze cues: the mesoderm gives rise to the skeletal, urinary, circulatory, and reproductive systems. Prioritize hypotheses: an insult to the mesoderm during the embryonic period can affect several mesodermal systems at once, so the heart is checked for an associated anomaly. Take action: give an accurate, plain-language explanation so the client can make informed decisions about follow-up.",
+          "This uses the wrong germ layer. The endoderm forms the respiratory system, liver, pancreas, and digestive system. The kidneys and heart are mesodermal.",
+          "This sounds plausible but gives the wrong reason. The echo screens for a structural defect that arose in the same germ layer at the same time, not for heart failure from a missing kidney.",
+          "This misstates fetal circulation. The ductus venosus shunts blood from the umbilical vein to the inferior vena cava, bypassing most of the liver. It has nothing to do with the kidneys."
+        ]
+      },
+      {
+        "stem": "Records show a client took a medication that damaged ectodermal tissue during the fourth week after fertilization. When planning the newborn's assessment, which findings should the nurse watch for most closely? Select all that apply.",
+        "options": [
+          "An open lesion or sac along the spine",
+          "A failed newborn hearing screen",
+          "Abnormal skin, hair, or nail formation",
+          "A low urine output in the first 24 hours",
+          "A heart murmur with poor feeding",
+          "Jaundice from impaired liver function"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explanations": [
+          "Correct—the neural tube (CNS) is ectodermal, so look for a neural tube defect.",
+          "Correct—the special senses (hearing, vision) arise from the ectoderm.",
+          "Correct—skin and its glands and appendages are ectodermal.",
+          "Incorrect—the urinary system comes from the mesoderm. This is a real newborn assessment, but it is not the ectoderm-specific focus.",
+          "Incorrect—the circulatory system comes from the mesoderm, not the ectoderm.",
+          "Incorrect—the liver is an endodermal organ, so an ectodermal insult would not explain it."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client at 26 weeks' gestation had a normal random blood glucose at the first prenatal visit at 10 weeks. They ask why they now need a glucose challenge test. Which explanation by the nurse is most accurate?",
+        "options": [
+          "\"hCG from the placenta peaks around now, and high hCG levels raise blood sugar.\"",
+          "\"As the placenta grows, it makes more hPL, a hormone that increases insulin resistance later in pregnancy.\"",
+          "\"Relaxin from the placenta slows digestion, so sugar stays in the bloodstream longer.\"",
+          "\"The placenta stops making progesterone in the second trimester, and that lets blood sugar rise.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This uses the wrong hormone and the wrong timing. hCG peaks in the first trimester and then falls, and it is not the hormone that drives insulin resistance.",
+          "CJMM — Recognize cues: a normal early glucose and a new screen ordered in the late second trimester. Analyze cues: the placenta produces hPL (hCS), which antagonizes insulin to keep glucose available to the fetus. Its output rises as the placenta grows. Prioritize hypotheses: insulin resistance is greatest in the second half of pregnancy, which is why a normal early value does not rule out gestational diabetes. Take action: explain the reason so the client keeps the appointment. (Outside fact: the routine screen is done at 24–28 weeks.)",
+          "This misassigns the hormone's role. Relaxin softens ligaments and connective tissue. It does not explain rising insulin resistance.",
+          "This reverses the physiology. The placenta keeps making progesterone throughout pregnancy to maintain it, and hPL is the main insulin antagonist."
+        ]
+      },
+      {
+        "stem": "A nurse teaches a client at 12 weeks' gestation about what the placenta does. Which client statement indicates a need for further teaching?",
+        "options": [
+          "\"The placenta makes hormones, like progesterone, that help keep the pregnancy going.\"",
+          "\"My baby gets oxygen and nutrients through the placenta, and it sends wastes back to me.\"",
+          "\"The placenta filters out most medicines and alcohol, so very little of them reaches the baby.\"",
+          "\"Some of my antibodies cross the placenta and give the baby protection after birth.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Accurate. Placental hormone production includes hCG, hPL/hCS, estrogen, progesterone, and relaxin. Progesterone maintains the pregnancy.",
+          "Accurate. Gas, nutrient, and waste exchange is a core placental function.",
+          "CJMM — Evaluate outcomes: the statement that the placenta filters out medicines and alcohol is false and unsafe. Many drugs, alcohol, and nicotine cross the placenta. Believing it is a barrier could lead the client to take non-prescribed drugs or drink. Take action: correct this belief and reinforce avoiding alcohol, tobacco and nicotine, and non-prescribed drugs, as the guide teaches.",
+          "Accurate. The placenta is an immune interface, and maternal IgG crosses to give the newborn passive immunity (outside detail: IgG). No re-teaching is needed."
+        ]
+      },
+      {
+        "stem": "A nurse reviews a nursing student's newborn admission note: \"Umbilical cord: 2 veins, 1 artery, Wharton's jelly intact, no bleeding.\" What should the nurse do next?",
+        "options": [
+          "Cosign the note, because a cord with three vessels and intact Wharton's jelly is normal",
+          "Notify the provider right away that the newborn has an abnormal umbilical cord",
+          "Ask the student to change the note to read \"3-vessel cord\" without listing the vessels",
+          "Inspect the cord with the student, since a normal cord has 2 arteries and 1 vein"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Counting three vessels is not enough. The note as written describes an abnormal vessel pattern, so cosigning it would put inaccurate data in the record.",
+          "This escalates before verifying. The most likely explanation is a labeling error, so inspect the cord first and notify the provider only if a true anomaly is confirmed.",
+          "This hides the discrepancy instead of resolving it. The vessels have not been verified, and vague charting could mask a real anomaly.",
+          "CJMM — Recognize cues: the note lists 2 veins and 1 artery. Analyze cues: a normal cord has two arteries and one vein, cushioned by Wharton's jelly. The entry is either a documentation error or a true anomaly. Prioritize hypotheses: a reversed label is most likely, but the nurse cannot know without looking. Take action: verify by direct inspection before charting or escalating, and use it to teach. The larger, thin-walled vessel is the vein, and the vein carries oxygenated blood to the fetus. Evaluate outcomes: the record matches what is actually seen."
+        ]
+      },
+      {
+        "stem": "A client at 39 weeks' gestation has had ruptured membranes for 18 hours and is leaking only a scant amount of fluid. The fetal monitor now shows abrupt, V-shaped drops in the FHR during contractions, with a quick return to baseline. Which action should the nurse take first?",
+        "options": [
+          "Turn the client to a side-lying position",
+          "Give oxygen and an IV fluid bolus for uteroplacental insufficiency",
+          "Document a reassuring pattern and continue routine monitoring",
+          "Place a gloved hand in the vagina to lift the presenting part"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: prolonged rupture with little fluid left, and abrupt V-shaped decelerations. Analyze cues: amniotic fluid cushions and protects the cord. With the fluid gone, the cord is easily compressed, and V-shaped drops are variable decelerations (cord compression). Prioritize hypotheses: cord compression from oligohydramnios, not uteroplacental insufficiency. Take action: reposition the client to take pressure off the cord. Evaluate outcomes: the decelerations lessen or resolve. If they persist, notify the provider.",
+          "This treats the wrong pattern. Oxygen and fluids are the response to late decelerations (uteroplacental insufficiency), which fall after the contraction peak. These decelerations are abrupt and V-shaped.",
+          "This misreads the cues. Recurrent variable decelerations after the protective fluid is lost need intervention, not routine monitoring.",
+          "This is the action for a prolapsed cord: a palpable cord with sudden bradycardia. No cord has been seen or felt, so this is not the first step here."
+        ]
+      },
+      {
+        "stem": "A client at 32 weeks' gestation sprained an ankle and plans to take ibuprofen 600 mg every 6 hours for a week. Which concern should the nurse explain when advising the client to check with the provider first?",
+        "options": [
+          "Ibuprofen can close the foramen ovale early, which keeps blood from passing between the fetal atria.",
+          "Ibuprofen can narrow the ductus venosus, which forces placental blood through the fetal liver.",
+          "Ibuprofen can constrict the umbilical vein, which reduces the oxygen that reaches the fetus.",
+          "Ibuprofen can narrow the ductus arteriosus, which shunts blood away from the fetal lungs."
+        ],
+        "answer": 3,
+        "explanations": [
+          "This uses the wrong shunt. The foramen ovale is a flap between the right and left atria that closes from pressure changes after birth. NSAID constriction affects the ductus arteriosus.",
+          "This uses the wrong shunt. The ductus venosus carries umbilical venous blood to the inferior vena cava, bypassing most of the liver, and it is not the NSAID-sensitive vessel.",
+          "This misstates the risk. The umbilical vein carries oxygenated blood toward the fetus, but NSAID ductal constriction, not umbilical vein constriction, is the documented third-trimester concern.",
+          "CJMM — Recognize cues: a third-trimester client planning regular NSAID doses. Analyze cues: the ductus arteriosus shunts blood from the pulmonary artery to the aorta, bypassing the fluid-filled fetal lungs. Prostaglandins keep it open. Prioritize hypotheses: NSAIDs block prostaglandins and can constrict the ductus early, overloading the fetal right heart and pulmonary circulation. Take action: advise against unprescribed NSAIDs and have the client ask the provider for safer options. (Outside fact: NSAID-induced ductal constriction in the third trimester, and acetaminophen as the usual alternative.)"
+        ]
+      },
+      {
+        "stem": "A term newborn is 8 hours old. The nurse hears a soft heart murmur. The newborn is pink with good tone and is breastfeeding well. HR 138, RR 44, SpO2 98% on room air. The parent asks, \"Is something wrong with the heart?\" Which response by the nurse is best?",
+        "options": [
+          "\"A murmur means the foramen ovale will stay open, so your baby will need a procedure to close it later.\"",
+          "\"The vessels that bypassed the lungs before birth can take days to close, so a soft murmur is common. I'll keep checking.\"",
+          "\"The murmur means the ductus venosus didn't close, which can affect how the liver handles blood.\"",
+          "\"I'm calling the provider for an emergency heart ultrasound, because any murmur needs to be checked right away.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This is inaccurate and alarming. A murmur at 8 hours does not mean the foramen ovale will stay open, and most close on their own.",
+          "CJMM — Recognize cues: a soft murmur in a pink, well-perfused, feeding newborn with normal vital signs and SpO2. Analyze cues: after the first breaths, the fetal shunts (ductus arteriosus, foramen ovale) close functionally over hours to days. Flow through a ductus that is still closing can cause a transient murmur. Prioritize hypotheses: transitional circulation is more likely than a critical defect when there are no cues of compromise. Generate solutions and take action: reassure the parent accurately, keep assessing, and report cyanosis, tachypnea, or poor feeding. Evaluate outcomes: the murmur resolves, or the provider evaluates it if it persists. (Outside fact: transient murmurs are common in the first days.)",
+          "This names the wrong shunt. The ductus venosus is a hepatic bypass and does not cause a heart murmur.",
+          "This overreacts given the stable cues. A newborn with a murmur is reported per protocol, but this one is pink with normal SpO2 and vital signs, so an emergency echo is not the priority. Continued assessment is."
+        ]
+      },
+      {
+        "stem": "A nursing student traces a red blood cell that leaves the placenta carrying oxygen. Which path should the nurse confirm as the main route that cell takes to reach the fetal aorta?",
+        "options": [
+          "Umbilical vein → ductus venosus → inferior vena cava → right atrium → foramen ovale → left atrium → left ventricle → aorta",
+          "Umbilical artery → ductus venosus → inferior vena cava → right atrium → foramen ovale → left atrium → left ventricle → aorta",
+          "Umbilical vein → ductus venosus → inferior vena cava → right atrium → right ventricle → lungs → left atrium → aorta",
+          "Umbilical vein → liver → ductus arteriosus → left atrium → foramen ovale → right ventricle → aorta"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Analyze cues: oxygenated blood leaves the placenta in the single umbilical vein. The ductus venosus carries it to the inferior vena cava, bypassing most of the liver. In the right atrium, much of it crosses the foramen ovale into the left atrium, then the left ventricle, then the aorta. The ductus arteriosus moves the blood that does reach the pulmonary artery into the aorta, so the fetal lungs are largely bypassed.",
+          "This starts in the wrong vessel. The umbilical arteries carry blood from the fetus toward the placenta, not oxygenated blood from it.",
+          "This sends the blood through the lungs. Fetal lungs are fluid-filled and largely bypassed, which is the purpose of the foramen ovale and ductus arteriosus.",
+          "This mislabels the shunts. The ductus arteriosus connects the pulmonary artery to the aorta, not the liver to the left atrium. The foramen ovale passes blood from the right atrium to the left, not back to the right side."
+        ]
+      },
+      {
+        "stem": "A client at 10 weeks' gestation has Marfan syndrome, an autosomal dominant disorder. The other parent is unaffected. Their first child is affected. The client says, \"Since our first child got it, this baby will probably be fine.\" Which response by the nurse is accurate?",
+        "options": [
+          "\"Each pregnancy has a 25% chance, so the odds do favor this baby.\"",
+          "\"The chance is lower this time, because the gene was already passed on once.\"",
+          "\"Each pregnancy has its own 50% chance, whatever happened with your first child.\"",
+          "\"Every child of an affected parent inherits a dominant condition, so this baby will be affected.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "25% is the risk when both parents carry an autosomal recessive allele, not the risk for a dominant disorder with one affected parent.",
+          "This is the gambler's fallacy. Chance has no memory, and the risk is 50% in every pregnancy.",
+          "CJMM — Recognize cues: one affected parent, an autosomal dominant disorder, and a gambler's-fallacy belief. Analyze cues: an affected heterozygous parent passes the dominant allele with each conception at a 50% chance. Each pregnancy is independent. Take action: correct the misconception without judgment, give accurate risk information, and offer referral to genetic counseling to support an informed choice.",
+          "This overstates the risk. A heterozygous affected parent has one normal allele to pass on, so the risk is 50%, not 100%."
+        ]
+      },
+      {
+        "stem": "Both partners have sickle cell trait. After counseling, which statement shows the couple understands the risk for each pregnancy?",
+        "options": [
+          "\"There's a 50% chance the baby will have sickle cell disease and a 50% chance the baby will be a carrier.\"",
+          "\"Each baby has a 25% chance of the disease, a 50% chance of being a carrier, and a 25% chance of neither.\"",
+          "\"Since neither of us has the disease, our children can be carriers but can't have the disease.\"",
+          "\"If our first child has the disease, the next three children will be unaffected or carriers.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This doubles the disease risk. A child is affected only by inheriting the recessive allele from both carrier parents, which is a 25% chance.",
+          "CJMM — Analyze cues: sickle cell disease is autosomal recessive, and both partners are heterozygous carriers. A Punnett square gives 1/4 affected, 2/4 carriers, and 1/4 neither, and these odds apply to each pregnancy. Evaluate outcomes: a statement with the correct distribution, applied per pregnancy, shows the couple understands. The nurse supports their informed, voluntary decisions about testing.",
+          "This misunderstands recessive inheritance. Two unaffected carriers can each pass the allele, so each child has a 25% chance of the disease.",
+          "This assumes the 1-in-4 ratio happens in order. Each pregnancy independently carries a 25% risk."
+        ]
+      },
+      {
+        "stem": "A pregnant client is a known carrier of hemophilia A, an X-linked recessive disorder. Their partner does not have hemophilia. After teaching, which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"If we have a son, he has a 50% chance of having hemophilia.\"",
+          "\"If we have a daughter, she has a 50% chance of being a carrier like me.\"",
+          "\"If we have a daughter, she has a 50% chance of having hemophilia.\"",
+          "\"A son who has hemophilia would have gotten the gene from me, not his father.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Accurate. A son has a 50% chance of inheriting the mother's affected X, and with no second X to compensate, he would be affected.",
+          "Accurate. A daughter has a 50% chance of inheriting the affected X, which makes her a carrier, because the father's normal X protects her.",
+          "CJMM — Analyze cues: the mother is X^H X^h and the father is X^H Y. Each son gets the mother's X and the father's Y, so 50% are affected. Each daughter gets an X from each parent. She always receives the father's normal X^H, so she has a 50% chance of being a carrier and is not expected to be affected. Evaluate outcomes: the statement that a daughter has a 50% chance of hemophilia confuses carrier status with disease and needs correction.",
+          "Accurate. Sons get their X chromosome from the mother and their Y chromosome from the father, so an X-linked allele in a son came from the mother."
+        ]
+      },
+      {
+        "stem": "Amniocentesis results for a client at 17 weeks show a fetal karyotype of 45,X. The client asks, \"What does that number mean?\" Which response by the nurse explains the result accurately?",
+        "options": [
+          "\"The baby has an extra chromosome, which is called a trisomy.\"",
+          "\"The baby has 45 chromosomes because one sex chromosome is missing. This is called a monosomy.\"",
+          "\"A piece of the X chromosome is missing, but the total number of chromosomes is normal.\"",
+          "\"The result is a screening estimate, and a diagnostic test is needed to confirm it.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This reverses the abnormality. A trisomy gives 47 chromosomes, not 45.",
+          "CJMM — Recognize cues: a karyotype of 45 instead of the normal 46. Analyze cues: a missing chromosome is a monosomy, here monosomy X (Turner syndrome, outside detail). An extra chromosome, such as 47 in trisomy 21, is a trisomy. Both are chromosomal number abnormalities. Take action: explain the result in plain language, support the client's emotional response, and make sure the provider and genetic counselor discuss what it means. Amniocentesis is diagnostic, so this result confirms the finding.",
+          "This describes a structural deletion, where the number stays at 46. A count of 45 means a whole chromosome is missing.",
+          "This confuses screening with diagnosis. A karyotype from amniocentesis is a diagnostic test that confirms the condition. It is not a risk estimate."
+        ]
+      },
+      {
+        "stem": "A client's amniocentesis results are in the chart. The client's mother calls the prenatal unit and says, \"I'm the grandmother, and my daughter said it was okay to tell me the results. Is the baby healthy?\" Which response by the nurse is best?",
+        "options": [
+          "\"I can share the results once you give me your daughter's date of birth to confirm who you are.\"",
+          "\"Since this is family history that affects you too, I can tell you whether the results were normal.\"",
+          "\"I'm not able to share any information. Your daughter can tell you herself, or I can let her know you called.\"",
+          "\"The results look reassuring, but you'll need to talk with your daughter about the details.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "A date of birth confirms nothing about consent and is easy for a relative to know. Results go to the client unless there is documented authorization.",
+          "This misuses the idea of family history. The client's results belong to the client, and relatives have no right to them, even when the findings might affect them.",
+          "CJMM — Recognize cues: a third party asking for genetic test results over the phone, claiming verbal permission. Analyze cues: genetic counseling must protect privacy, confidentiality, and client autonomy. The nurse cannot verify consent from a phone claim. Take action: disclose nothing, not even whether results are normal, and offer to pass along the message. Evaluate outcomes: the client controls who learns their results.",
+          "Even \"reassuring\" is a disclosure. Hinting at the result breaches confidentiality as much as reading it out."
+        ]
+      },
+      {
+        "stem": "A client at 11 weeks' gestation hesitates when offered cell-free DNA screening. Their partner says, \"We're doing it. I need to know.\" The client looks down and says nothing. Which action should the nurse take?",
+        "options": [
+          "Talk with the client alone about the test's purpose and limits, and confirm the choice is theirs",
+          "Have the client sign the consent, since the partner's concern shows the couple wants the information",
+          "Recommend the test, because screening early gives the couple the most options later",
+          "Reschedule the discussion for the next visit so the couple can come to an agreement at home"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a hesitant, silent client and a partner speaking for them. Analyze cues: genetic counseling must support informed, voluntary decisions and protect autonomy. The client's nonverbal cues suggest they are not choosing freely. Generate solutions: a private conversation lets the client ask questions and decline without pressure. It is also a chance to screen for coercion. Take action: explain what screening can and cannot tell them, and affirm that the client decides. Evaluate outcomes: the client states their own choice.",
+          "This substitutes the partner's wishes for the client's consent. The pregnant client must make a voluntary, informed decision.",
+          "Recommending the test makes the decision for the client. The guide says to support informed choice, not to steer it.",
+          "This delays without addressing the problem. Sending the couple home to \"agree\" keeps the pressure on, and screening options depend on gestational age."
+        ]
+      },
+      {
+        "stem": "A low-risk client at 13 weeks' gestation is told that a first-trimester screen was \"screen-negative\" for trisomy 21. The client says, \"Great, so we know for sure the baby doesn't have Down syndrome.\" Which response by the nurse is best?",
+        "options": [
+          "\"That's right. A negative result rules it out, so no other testing is needed.\"",
+          "\"It means a low chance, not no chance. Only a diagnostic test like amniocentesis can rule it out.\"",
+          "\"The screen isn't accurate this early, so you should repeat it in the second trimester to be sure.\"",
+          "\"You should have amniocentesis now to confirm the negative result before you share the news.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This confirms the error. A screening test never rules out a condition.",
+          "CJMM — Recognize cues: the client is treating a screening result as a diagnosis. Analyze cues: screening estimates risk, and diagnostic testing confirms or rules out a condition. A negative screen lowers the probability but can miss affected pregnancies. Take action: correct the misunderstanding and explain the test's limits, without pushing the client toward further testing. Evaluate outcomes: the client can explain the difference between a lower chance and a certain result.",
+          "This invents a problem with the test. First-trimester screening is valid at this gestation. The issue is that screening only estimates risk, not that it was done too early.",
+          "This steers a low-risk client toward an invasive procedure. Explaining the options is appropriate, but recommending amniocentesis takes the decision away from the client."
+        ]
+      },
+      {
+        "stem": "A client at 12 weeks' gestation receives a cell-free DNA result reported as high chance for trisomy 18. They say, \"I need to know for sure before I make any decisions.\" Which tests could give the client a definitive answer? Select all that apply.",
+        "options": [
+          "Chorionic villus sampling with karyotype",
+          "Repeat cell-free DNA screening in 2 weeks",
+          "Amniocentesis with karyotype after 15 weeks",
+          "Second-trimester maternal serum (quad) screen",
+          "Nuchal translucency ultrasound measurement"
+        ],
+        "answer": [
+          0,
+          2
+        ],
+        "explanations": [
+          "Correct—CVS gives a karyotype from placental tissue. It is diagnostic.",
+          "Incorrect—repeating a screening test still gives only a risk estimate.",
+          "Correct—amniocentesis gives a fetal karyotype. It is diagnostic.",
+          "Incorrect—the quad screen is a serum screening test. It estimates risk.",
+          "Incorrect—NT is an ultrasound screening marker, not a diagnosis."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "At a first prenatal visit, a client mentions that a cousin \"has some kind of muscle disease that runs in the family\" and asks whether the baby could get it. Which action should the nurse take first?",
+        "options": [
+          "Reassure the client that a cousin is too distant a relative to affect the baby's risk",
+          "Refer the client straight to a genetic counselor so they can answer the question",
+          "Obtain a detailed family history: who is affected, how they are related, and the diagnosis",
+          "Ask the provider to order carrier testing for muscular dystrophy"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is false reassurance. An X-linked or recessive disorder in a cousin can still matter, so dismissing it skips the assessment.",
+          "This is the right action at the wrong time. A referral is likely, but the family history comes first so the counselor has data to work with.",
+          "CJMM — Recognize cues: a possible heritable disorder in the extended family, with no name or pattern yet. Analyze cues: risk depends on the diagnosis and the inheritance pattern (autosomal dominant, autosomal recessive, or X-linked), so it cannot be judged without details. Take action: the nurse's role starts with a thorough family history, then explaining test purposes and making the referral. The history guides which referral and tests are appropriate. (Outside detail: a three-generation pedigree.)",
+          "This jumps ahead. The disorder has not been identified, and the nurse does not choose a specific genetic test for the client."
+        ]
+      },
+      {
+        "stem": "A client at 18 weeks' gestation has just learned that amniocentesis confirmed trisomy 18. The provider has left the room. The client is crying and says, \"I don't even know what to ask.\" Which action should the nurse take first?",
+        "options": [
+          "Hand the client printed information on trisomy 18 to read at home",
+          "Explain the options for continuing or ending the pregnancy so the client can start planning",
+          "Schedule a genetic counseling appointment before the client leaves",
+          "Sit with the client, acknowledge the news, and invite them to share feelings and questions"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Written material has a place, but handing it over now replaces support with paper while the client is too distressed to read it.",
+          "This pushes decisions too early. Options counseling is appropriate once the client is ready, and launching into it now ignores the emotional cues.",
+          "Referral is appropriate, but it is not first. The immediate need is presence and support in the room.",
+          "CJMM — Recognize cues: acute distress right after a diagnostic result. Analyze cues: a client this upset cannot take in information well. Supporting emotional responses is a named nursing role in genetic counseling. Prioritize hypotheses: emotional support and presence come first. Take action: stay with the client, use therapeutic communication, and let them lead. Information and referral follow when they are ready. Evaluate outcomes: the client is able to voice questions."
+        ]
+      }
+    ],
+    "matfin-wk02-prenatal": [
+      {
+        "stem": "A client at 16 weeks' gestation reports this obstetric history: a tubal ectopic pregnancy treated with methotrexate at 7 weeks, a son born at 39 weeks who is living, and a stillborn daughter born at 30 weeks. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL should the nurse document?",
+        "options": [
+          "G4 T1 P1 A1 L1",
+          "G3 T1 P1 A1 L1",
+          "G4 T1 P0 A2 L1",
+          "G4 T1 P1 A1 L2"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Analyze cues: G counts every pregnancy, including the current one: ectopic + son + stillbirth + current = G4. T: the son at 39 weeks = 1. P: the stillbirth at 30 weeks was a birth after 20 weeks but before term = 1. A: the ectopic ended before 20 weeks = 1. L: one living child. Result: G4 T1 P1 A1 L1. The current pregnancy counts in G only until it ends.",
+          "G3 leaves out the current pregnancy, which counts in G.",
+          "This counts the 30-week stillbirth as an abortion. A loss at 20 weeks or later is a birth (preterm here), even when the baby is not living.",
+          "L counts living children only. The stillborn daughter counts in P but not in L."
+        ]
+      },
+      {
+        "stem": "A client gave birth to a living newborn at 38 weeks today. Earlier history: triplets born at 33 weeks, all living; an elective termination at 9 weeks; and a spontaneous loss at 21 weeks. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL is correct after today's birth?",
+        "options": [
+          "G4 T1 P1 A2 L4",
+          "G6 T1 P4 A1 L4",
+          "G4 T1 P2 A1 L2",
+          "G4 T1 P2 A1 L4"
+        ],
+        "answer": 3,
+        "explanations": [
+          "This counts the 21-week loss as an abortion. It happened at 20 weeks or later, so it is a preterm birth.",
+          "This counts babies instead of pregnancies. Triplets are one pregnancy in G and one birth event in P.",
+          "L counts each living child, so the triplets add 3, for a total of 4.",
+          "CJMM — Analyze cues: four pregnancies (today's, triplets, termination, 21-week loss) = G4. T: today's 38-week birth = 1. P: the triplet pregnancy at 33 weeks is one birth event, plus the loss at 21 weeks, which is past 20 weeks = 2. A: the termination at 9 weeks = 1. L: today's newborn plus three triplets = 4. Result: G4 T1 P2 A1 L4. G and T/P count pregnancies, while L counts children."
+        ]
+      },
+      {
+        "stem": "A client at 12 weeks' gestation has twins, born at 38 weeks, who are both living, and a spontaneous loss at 19 weeks 6 days. A colleague asks the nurse to check the GTPAL before it is entered in the chart. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL is accurate?",
+        "options": [
+          "G4 T2 P0 A1 L2",
+          "G3 T1 P0 A1 L2",
+          "G3 T1 P1 A0 L2",
+          "G3 T1 P0 A1 L1"
+        ],
+        "answer": 1,
+        "explanations": [
+          "This counts babies instead of pregnancies. Twins add one to G and one to T, not two.",
+          "CJMM — Analyze cues: three pregnancies (twins, the 19-week loss, current) = G3. The twin pregnancy at 38 weeks is one term birth event = T1. P = 0. The loss at 19 weeks 6 days is before the 20-week cutoff = A1. Two living twins = L2. Result: G3 T1 P0 A1 L2. Evaluate outcomes: checking against the exact gestational cutoff catches the 19 6/7-week trap.",
+          "This rounds 19 6/7 weeks up to 20. The loss was before the cutoff, so it is an abortion, not a preterm birth.",
+          "L counts children, not pregnancies. Both twins are living, so L = 2."
+        ]
+      },
+      {
+        "stem": "A nursing student reviews the chart of a client at 24 weeks' gestation whose history is documented as G3 T1 P0 A1 L1. Which statement by the student indicates a need for further teaching?",
+        "options": [
+          "\"The current pregnancy counts in the G, but it won't count in T, P, A, or L until it ends.\"",
+          "\"This client has one living child.\"",
+          "\"Because the client is gravida 3, they have given birth three times.\"",
+          "\"One of the client's earlier pregnancies ended before 20 weeks.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Accurate. The current pregnancy is included in G and is not counted in T/P/A/L until its outcome.",
+          "Accurate. L1 means one living child.",
+          "CJMM — Evaluate outcomes: gravida counts pregnancies, not births. This client has had three pregnancies: one term birth (T1), one abortion (A1), and the current pregnancy. Only one has ended in a birth. Confusing gravida with para (birth outcomes) is the guide's named exam trap, so this statement needs correction.",
+          "Accurate. A1 means one pregnancy ended before the 20-week cutoff."
+        ]
+      },
+      {
+        "stem": "At a first prenatal visit, a client with regular 28-day cycles reports that the first day of their last menstrual period was October 30, 2026. Using Naegele's rule, which estimated date of birth should the nurse document?",
+        "options": [
+          "July 30, 2027",
+          "August 6, 2026",
+          "August 6, 2027",
+          "July 23, 2027"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This skips the +7 days step (October 30 − 3 months = July 30, then + 1 year).",
+          "This forgets to add 1 year. A birth date before the LMP is impossible.",
+          "CJMM — Take action: apply Naegele's rule to the first day of the LMP. October 30, 2026 + 7 days = November 6, 2026. Subtract 3 months = August 6, 2026. Add 1 year = August 6, 2027. Check: this is 280 days (40 weeks) after the LMP. The regular 28-day cycle makes the rule valid for this client.",
+          "This subtracts 7 days instead of adding them (October 23 → July 23 → 2027)."
+        ]
+      },
+      {
+        "stem": "A client with regular 28-day cycles reports that their last menstrual period began on November 12, 2026. A student calculates the EDB and asks the nurse to verify it. Which date is correct by Naegele's rule?",
+        "options": [
+          "August 19, 2027",
+          "August 19, 2026",
+          "August 12, 2027",
+          "August 5, 2027"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Take action: November 12, 2026 − 3 months = August 12, 2026. Add 7 days = August 19, 2026. Add 1 year = August 19, 2027 (adding the 7 days first gives the same date: November 19 − 3 months = August 19). Evaluate outcomes: the EDB falls in the next calendar year, about 40 weeks after the LMP, which confirms the answer is reasonable.",
+          "This leaves out the +1 year step, which puts the EDB before the LMP.",
+          "This leaves out the +7 days step (November 12 − 3 months = August 12, then + 1 year).",
+          "This subtracts 7 days instead of adding them (August 12 − 7 = August 5, then + 1 year)."
+        ]
+      },
+      {
+        "stem": "A client with a positive pregnancy test reports cycles that range from 35 to 60 days. They are unsure when their last period started: \"sometime in August, I think.\" Which action should the nurse take to establish the due date?",
+        "options": [
+          "Apply Naegele's rule to August 1 as the best estimate and document that EDB",
+          "Apply Naegele's rule, then add 7 to 32 days to adjust for the longer cycles",
+          "Wait until fundal height can be measured at 20 weeks and date the pregnancy from it",
+          "Anticipate an early ultrasound to date the pregnancy, since the LMP is not reliable"
+        ],
+        "answer": 3,
+        "explanations": [
+          "This guesses a date and treats it as exact. A rough LMP plus irregular cycles makes any EDB from Naegele's rule unreliable.",
+          "This adjustment assumes a steady, predictable long cycle. Cycles of 35 to 60 days vary too much, and the LMP itself is unknown.",
+          "Fundal height is a growth check, not a dating method. Waiting until 20 weeks also loses the most accurate early dating window.",
+          "CJMM — Recognize cues: very irregular cycles and an uncertain LMP. Analyze cues: Naegele's rule assumes a reliable LMP and a regular 28-day cycle, and neither applies here. Prioritize hypotheses: an EDB based on the LMP could be off by weeks, which affects test timing and decisions about preterm or post-term care. Take action: expect ultrasound dating, which the guide names for uncertain dates (outside detail: a first-trimester ultrasound is most accurate)."
+        ]
+      },
+      {
+        "stem": "A client at 6 weeks' gestation has a positive serum hCG and is scheduled for a transvaginal ultrasound. The client says, \"The blood test already proves I'm pregnant, so I'd rather skip the ultrasound.\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"You're right. A positive blood test is a positive sign, so the ultrasound is optional.\"",
+          "\"hCG is a probable sign. The ultrasound, which shows the embryo itself, is what confirms the pregnancy.\"",
+          "\"A blood test is a presumptive sign, because it depends on what your body reports.\"",
+          "\"The blood test only becomes a positive sign after the level is rechecked and doubles in 48 hours.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This is the exact trap the guide flags. hCG is probable, not positive.",
+          "CJMM — Recognize cues: the client is treating hCG as proof. Analyze cues: a positive urine or serum hCG is a probable (objective) sign. It suggests pregnancy but is not conclusive, because it is not attributable to the fetus. Ultrasound visualization of the embryo or fetus is a positive (diagnostic) sign. Take action: correct the misconception and explain the purpose of the ultrasound. (Outside detail: it also confirms an intrauterine location and helps date the pregnancy.)",
+          "This misclassifies the test. Presumptive signs are subjective symptoms the client reports, such as amenorrhea or nausea. A lab test is objective, so it is a probable sign.",
+          "Serial hCG trends help assess viability, but no hCG value is ever a positive sign. Only findings attributable to the fetus are."
+        ]
+      },
+      {
+        "stem": "A nurse reviews a student's documentation of findings in a client at 20 weeks' gestation. Which entry is classified correctly?",
+        "options": [
+          "Client reports feeling the baby move since 18 weeks: positive sign",
+          "Ballottement felt during the bimanual exam: positive sign",
+          "Fetal movement palpated by the examiner through the abdomen: positive sign",
+          "Bluish-purple discoloration of the cervix: presumptive sign"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Movement the client feels (quickening) is subjective, so it is a presumptive sign. Only clinician-palpated movement is positive.",
+          "Ballottement is a probable sign. Other things can rebound like a fetus, so it is not conclusive.",
+          "CJMM — Analyze cues: sort each finding by who perceives it and what it comes from. Presumptive signs are subjective and reported by the pregnant person. Probable signs are objective but not conclusive. Positive signs are attributable to the fetus. Fetal movement palpated by a clinician is a positive sign.",
+          "Chadwick sign is an objective exam finding, so it is a probable sign, not a presumptive one."
+        ]
+      },
+      {
+        "stem": "Four clients are certain they are pregnant. Each set of findings is documented in their chart. Which client's findings have NOT yet confirmed the pregnancy?",
+        "options": [
+          "Amenorrhea, fatigue, fetal heart tones of 158/min by Doppler, and urinary frequency",
+          "Nausea, breast tenderness, a fetal pole with cardiac activity on ultrasound, and Hegar sign",
+          "Quickening, abdominal enlargement, and fetal movement palpated by the midwife",
+          "Positive serum hCG, Goodell sign, Chadwick sign, Hegar sign, and ballottement"
+        ],
+        "answer": 3,
+        "explanations": [
+          "This set is confirmed. Fetal heart tones by Doppler are a positive sign, even alongside presumptive symptoms.",
+          "This set is confirmed. Ultrasound visualization of the embryo is a positive sign.",
+          "This set is confirmed. Fetal movement palpated by a clinician is a positive sign. Quickening alone would not be.",
+          "CJMM — Recognize cues: look in each set for at least one finding attributable to the fetus. Analyze cues: Doppler fetal heart tones, ultrasound visualization, and clinician-palpated fetal movement are positive signs. The last set has five objective findings, but every one is probable: hCG, Goodell, Chadwick, Hegar, ballottement. Prioritize hypotheses: a long list of probable signs still does not confirm pregnancy. Each of the other sets contains a positive sign."
+        ]
+      },
+      {
+        "stem": "At a routine 24-week visit, a client's BP is 114/70, fundal height is 24 cm, and FHR is 146. The client mentions losing their job last month and says, \"I skip lunch most days so we can make rent.\" Which action should the nurse take next?",
+        "options": [
+          "Review the recommended weight gain for the second trimester with the client",
+          "Ask more about food access and refer the client to nutrition assistance and social services",
+          "Reassure the client that the fundal height shows the baby is growing well",
+          "Schedule a growth ultrasound to check that skipped meals aren't affecting the fetus"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Weight-gain teaching doesn't help a client who cannot afford food. The barrier is access, not knowledge.",
+          "CJMM — Recognize cues: normal vital signs and fetal growth, but food insecurity and a new job loss. Analyze cues: prenatal care assesses nutrition, emotional health, and social needs, not just vital signs and fundal height. Prioritize hypotheses: ongoing missed meals threaten maternal and fetal nutrition even when growth is currently on track. Take action: assess further and connect the client with resources. (Outside detail: WIC and social work.) Evaluate outcomes: the client has a plan for reliable food access.",
+          "This uses normal findings to dismiss a social-needs cue, which is the kind of normalizing the guide warns against.",
+          "There is no growth concern to evaluate. Fundal height matches gestational age. The problem to address is the cause, food insecurity."
+        ]
+      },
+      {
+        "stem": "A client at 28 weeks' gestation says, \"For the past 3 weeks I can't sleep, I've stopped enjoying anything, and I feel like a failure.\" Their partner says they are \"just hormonal.\" Which action should the nurse take?",
+        "options": [
+          "Screen the client with a validated depression tool and ask directly about thoughts of self-harm",
+          "Explain that mood swings are common in pregnancy and usually improve after the birth",
+          "Teach sleep hygiene, such as a regular bedtime and avoiding screens before bed",
+          "Document the concern and plan to reassess the client's mood at the next visit"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: anhedonia, insomnia, and worthlessness lasting 3 weeks. Analyze cues: these are depressive symptoms, not ordinary mood swings. Prenatal care includes emotional health, and the guide says to assess rather than normalize. Prioritize hypotheses: perinatal depression, with a possible safety risk. Take action: use a structured screen and ask about self-harm, then refer based on the findings. (Outside detail: EPDS or PHQ-9.)",
+          "This normalizes a red flag and repeats the partner's dismissal. Persistent anhedonia is not an expected mood swing.",
+          "This treats one symptom and misses the larger problem. Sleep hygiene doesn't address possible depression or assess safety.",
+          "This is correct documentation but the wrong timing. Waiting weeks without screening or a safety assessment could miss suicidal thoughts."
+        ]
+      },
+      {
+        "stem": "A nurse provides self-care teaching to a client at 10 weeks' gestation. Which client statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll stop vaping, since the nicotine reaches the baby just like with cigarettes.\"",
+          "\"I'll check with my provider before I take any herbal supplement or over-the-counter medicine.\"",
+          "\"Once I'm past the first trimester, a glass of wine on the weekend should be fine.\"",
+          "\"I'll keep a water bottle with me and drink fluids throughout the day.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Accurate. The guide says to avoid tobacco and nicotine, and vaping delivers nicotine.",
+          "Accurate. Avoiding non-prescribed drugs includes checking OTC and herbal products with the provider.",
+          "CJMM — Evaluate outcomes: the guide teaches avoiding alcohol throughout pregnancy. Alcohol crosses the placenta, and no trimester or amount has been shown to be safe (outside detail: there is no known safe amount). The belief that alcohol becomes safe after the first trimester is a common misconception that needs correction.",
+          "Accurate. Hydration is part of the guide's self-care teaching."
+        ]
+      },
+      {
+        "stem": "A client at 9 weeks' gestation says, \"Nothing works for my nausea, so a friend gave me cannabis gummies. They really help, and it's natural.\" The client has no weight loss, ketonuria, or signs of dehydration. Which response by the nurse is best?",
+        "options": [
+          "\"Since it's legal and natural, it's a reasonable choice if it lets you keep food down.\"",
+          "\"Cutting back to half a gummy at bedtime would lower the amount that reaches the baby.\"",
+          "\"Cannabis is safest after the first trimester, so you could switch to it in a few weeks.\"",
+          "\"It does reach the baby, so I'd advise stopping. Let's ask your provider about safer nausea options.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Legal status does not make a substance safe in pregnancy. This endorses a non-prescribed drug.",
+          "A smaller dose still exposes the fetus and leaves the nausea untreated. The advice is to stop and replace, not to reduce.",
+          "No trimester has been established as safe for cannabis. This invents a safety window.",
+          "CJMM — Recognize cues: a non-prescribed substance used to manage a common discomfort, and no signs of hyperemesis. Analyze cues: the guide teaches avoiding non-prescribed drugs. THC crosses the placenta, and \"natural\" does not mean safe (outside detail: guidance recommends against cannabis use in pregnancy). Generate solutions: the client's real need is nausea control, so offer a safe alternative. Take action: advise stopping without judgment and involve the provider. Evaluate outcomes: the nausea is controlled without cannabis."
+        ]
+      },
+      {
+        "stem": "A client at 31 weeks' gestation calls about \"bad heartburn.\" On questioning, they also report a headache that acetaminophen has not relieved, seeing \"sparkles,\" and swollen hands and face. They gained 3 lb (1.4 kg) since their visit last week. Which instruction should the nurse give?",
+        "options": [
+          "\"Come in now so we can check your blood pressure and evaluate these symptoms.\"",
+          "\"Take an antacid, eat smaller meals, and call back if the heartburn doesn't improve.\"",
+          "\"Lie on your left side for an hour, drink extra water, and recheck the swelling.\"",
+          "\"Rest tonight, and keep your appointment next week so we can recheck your weight.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a severe, persistent headache, visual changes, facial and hand swelling, rapid weight gain, and upper-abdominal \"heartburn.\" Analyze cues: the guide says to assess common discomforts for red flags, and severe headache and visual changes must be reported. Together these suggest a hypertensive disorder such as preeclampsia (outside detail: epigastric pain can mean liver involvement). Prioritize hypotheses: preeclampsia, not reflux. Take action: arrange evaluation the same day. Evaluate outcomes: BP and lab results guide the next steps.",
+          "This treats the symptom the client called about and misses the red-flag cluster. Epigastric pain with headache and visual changes is not routine heartburn.",
+          "These comfort measures suit dependent ankle edema. Facial swelling with headache and visual changes needs evaluation now.",
+          "Waiting a week ignores warning signs the guide says to report right away."
+        ]
+      },
+      {
+        "stem": "A client at 34 weeks' gestation says, \"I keep wetting myself. There's been a small trickle since last night, and it's worse when I stand up. I've had to pee a lot this whole pregnancy.\" Which action should the nurse take?",
+        "options": [
+          "Teach Kegel exercises to strengthen the pelvic floor and reduce leaking",
+          "Advise the client to limit fluids in the evening to cut down on leaking",
+          "Have the client come in now to be checked for ruptured membranes",
+          "Suggest wearing a pad and calling back if the amount increases"
+        ],
+        "answer": 2,
+        "explanations": [
+          "This assumes stress incontinence. Kegels are useful teaching, but only after ROM has been ruled out.",
+          "Limiting fluids would not stop leaking amniotic fluid and could dehydrate the client. The guide teaches hydration.",
+          "CJMM — Recognize cues: a continuous trickle that is worse with standing, which is different from the urinary frequency they have had all along. Analyze cues: urinary frequency is a common, presumptive symptom. A steady, uncontrolled leak can be amniotic fluid. The guide lists fluid leakage as a red flag to report. Prioritize hypotheses: preterm rupture of membranes, with risk of infection and cord compression, until ruled out. Take action: arrange evaluation now. (Outside detail: ask about the time it started, the color, and the odor.)",
+          "This delays evaluation of a possible preterm ROM. Any fluid leakage needs to be assessed, not just watched."
+        ]
+      },
+      {
+        "stem": "A client at 36 weeks' gestation calls and says, \"The baby has been moving a lot less today than usual.\" They have no pain, bleeding, or fluid leakage. Which response by the nurse is best?",
+        "options": [
+          "\"Babies move less near term because there's less room, so that's expected now.\"",
+          "\"Drink a cold, sugary drink tonight and call back tomorrow if you're still worried.\"",
+          "\"Do your usual kick count before bed and report the results at your next visit.\"",
+          "\"Come to labor and delivery now so we can monitor the baby's heart rate.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is the classic normalizing myth. The character of movement may change near term, but the amount should not drop. Normalizing it is what the guide warns against.",
+          "This delays evaluation until tomorrow. A drink does not rule out compromise, and waiting overnight is unsafe.",
+          "Kick counts monitor movement routinely. Once the client reports a decrease, deferring to the next visit is too late.",
+          "CJMM — Recognize cues: the client reports a clear decrease from the baby's usual movement pattern. Analyze cues: decreased fetal movement is one of the guide's red flags to report, and it can be an early sign of fetal compromise. Prioritize hypotheses: fetal well-being must be checked. Take action: arrange prompt evaluation. (Outside detail: a nonstress test.) Evaluate outcomes: a reactive fetal assessment is reassuring."
+        ]
+      },
+      {
+        "stem": "A nurse returns calls from pregnant clients. Which reports require same-day evaluation? Select all that apply.",
+        "options": [
+          "A client at 26 weeks with bright-red vaginal bleeding that soaked a panty liner",
+          "A client at 20 weeks with a temperature of 38.6°C (101.5°F) and chills",
+          "A client at 32 weeks with ankle swelling at the end of the day that is gone by morning",
+          "A client at 30 weeks with blurred vision and a persistent headache",
+          "A client at 18 weeks with a stuffy nose and an occasional mild nosebleed",
+          "A client at 24 weeks with increased thin, white, odorless vaginal discharge"
+        ],
+        "answer": [
+          0,
+          1,
+          3
+        ],
+        "explanations": [
+          "Correct—vaginal bleeding is a red flag and needs same-day evaluation.",
+          "Correct—fever is a red flag that can mean infection, which is risky for both the client and the fetus.",
+          "Incorrect—dependent ankle edema that resolves overnight is a common discomfort. Facial or hand swelling with headache would change this.",
+          "Correct—visual changes with a persistent headache are red flags for a hypertensive disorder.",
+          "Incorrect—nasal congestion and mild nosebleeds are common from increased vascularity. Teach comfort measures.",
+          "Incorrect—increased white, odorless discharge (leukorrhea) is expected. Itching, odor, or color change would need evaluation."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client at 10 weeks' gestation is scheduled for a transabdominal ultrasound to confirm dating tomorrow morning. Which preparation instruction should the nurse give?",
+        "options": [
+          "\"Don't eat or drink anything after midnight so your stomach is empty.\"",
+          "\"Empty your bladder right before the scan so the uterus is easier to see.\"",
+          "\"Drink several glasses of water beforehand and don't urinate until after the scan.\"",
+          "\"Eat a high-carbohydrate meal 1 hour before so the baby is active.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This confuses fasting lab tests with ultrasound. An empty stomach does not help imaging, and an empty bladder would make the scan worse.",
+          "This is the preparation for a transvaginal ultrasound, not a transabdominal one.",
+          "CJMM — Generate solutions: the guide says to explain the purpose, preparation, and follow-up for each prenatal test. Take action: in early pregnancy the uterus is still low in the pelvis, so a full bladder lifts it and gives an acoustic window for a transabdominal scan (outside detail). Evaluate outcomes: the scan gives a clear view for accurate dating.",
+          "Fetal activity isn't needed to measure dating. Carbohydrate loading has no role in this test."
+        ]
+      },
+      {
+        "stem": "A client at 12 weeks' gestation smokes half a pack of cigarettes a day, drinks 2 or 3 beers on weekends, takes OTC ibuprofen for headaches, and works outdoors in summer heat. Which teaching points should the nurse include? Select all that apply.",
+        "options": [
+          "Stop drinking alcohol completely for the rest of the pregnancy",
+          "Quit smoking, with referral to cessation support",
+          "Cutting down to 5 cigarettes a day makes smoking safe to continue",
+          "Check with the provider before taking any over-the-counter pain reliever",
+          "Switch to e-cigarettes as a safe substitute for smoking",
+          "Carry water and drink fluids regularly while working in the heat"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—the guide teaches avoiding alcohol, and no amount is known to be safe.",
+          "Correct—tobacco avoidance is core teaching, and support improves quit rates.",
+          "Incorrect—fewer cigarettes still expose the fetus to nicotine and carbon monoxide. The goal is to quit.",
+          "Correct—avoiding non-prescribed drugs includes reviewing OTC analgesics with the provider.",
+          "Incorrect—e-cigarettes deliver nicotine, which the guide says to avoid.",
+          "Correct—hydration is part of the guide's self-care teaching, especially with heat exposure."
+        ],
+        "type": "sata"
+      }
+    ],
+    "matfin-wk03-labor-fhr": [
+      {
+        "stem": "A client at 38 weeks 3 days comes to triage with 3 hours of contractions. On arrival, contractions occur every 4–11 minutes and last 30–45 seconds. The cervix is 1 cm, 50% effaced, at −2 station, and membranes are intact. After 2 hours of walking and 500 mL of oral fluids, contractions are every 10–15 minutes and the cervix is unchanged. FHR baseline is 135 bpm with moderate variability and accelerations. Which conclusion should guide the nurse's plan?",
+        "options": [
+          "Latent first-stage labor, because the cervix is already effaced; admit the client for observation",
+          "Early labor that is progressing slowly; anticipate a prescription for oxytocin augmentation",
+          "False labor, because there is no cervical change; anticipate discharge with return precautions",
+          "Labor status is uncertain while membranes are intact; keep the client for 4 more hours"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Effacement can occur before labor. Labor is diagnosed by PROGRESSIVE change, and this cervix did not change in 2 hours, so admitting misreads the cue.",
+          "Augmentation is for a client already in labor. Contractions that space out with hydration and walking, with no cervical change, point to false labor, not slow labor.",
+          "CJMM — Recognize cues: irregular contractions that spaced out with walking and fluids, and an identical cervical exam 2 hours apart. Analyze cues: true labor is defined by progressive cervical dilation and effacement, with contractions that become stronger, longer, and closer together. False labor contractions are irregular, ease with rest, hydration, or activity change, and cause no cervical change. Prioritize hypotheses: false labor with a reassuring Category I tracing. Generate solutions/Take action: discharge with teaching on when to return. Evaluate outcomes: the client can state the true-labor signs that should bring them back.",
+          "Membrane status does not decide true versus false labor; cervical change does. The serial exam has already answered the question, so a longer stay adds nothing."
+        ]
+      },
+      {
+        "stem": "A client at 37 weeks is being discharged from triage after an evaluation for false labor. The nurse reviews when to return. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"If the contractions keep getting stronger, longer, and closer together even when I rest, I'll come back.\"",
+          "\"If my contractions come regularly every 10 minutes for an hour, that proves my cervix is changing.\"",
+          "\"I can try lying down, drinking water, or a warm shower to see whether the contractions fade.\"",
+          "\"If I notice fluid leaking or my water breaks, I'll come in even if I'm not having contractions.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Correct understanding: contractions that intensify and continue despite rest are the hallmark of true labor.",
+          "CJMM — Analyze cues: the client equates regular timing with cervical change. Regularity alone does not prove true labor; true labor is confirmed by progressive dilation and effacement, and its contractions become stronger, longer, and closer together over time. Prioritize hypotheses: this misconception could lead the client to misjudge labor at home. Take action: reteach that intensifying contractions that persist despite rest and fluids are the signal, and that the cervical exam confirms labor. Evaluate outcomes: the client restates the progressive pattern.",
+          "Correct understanding: false-labor contractions often ease with rest, hydration, or a change in activity, so this is a reasonable self-check.",
+          "Correct understanding: rupture of membranes needs evaluation regardless of contractions, because membrane status is part of the labor assessment."
+        ]
+      },
+      {
+        "stem": "A nulliparous client at 39 weeks has been 6 cm, 100% effaced, and at 0 station for 3 hours. Contractions are every 5–7 minutes, last 30–40 seconds, and the fundus is easily indented at the peak. The fetus is LOA and well flexed, with an estimated weight of 3,300 g, and the prenatal pelvic exam was adequate. The client changes position every 30 minutes, is coping well with a support person, and rates anxiety 2/10. Which of the Five Ps is most likely slowing progress?",
+        "options": [
+          "Passenger, because the fetal position needs help rotating, so the nurse suggests hands-and-knees",
+          "Passageway, because the pelvis is too narrow for descent, so the nurse anticipates a cesarean birth",
+          "Psychosocial, because hidden anxiety is inhibiting labor, so the nurse increases continuous support",
+          "Powers, because the contractions are infrequent, short, and mild, so the nurse reports the pattern"
+        ],
+        "answer": 3,
+        "explanations": [
+          "LOA with a well-flexed head is the optimal passenger position. Hands-and-knees helps an occiput posterior fetus, which is not present here.",
+          "The prenatal pelvic exam was adequate and the fetus is average size. Nothing points to cephalopelvic disproportion, so jumping to cesarean misreads the cues.",
+          "Fear can slow labor, but this client reports anxiety 2/10 and is coping well. Support is always appropriate but does not fix the weak contractions.",
+          "CJMM — Recognize cues: contractions every 5–7 minutes lasting 30–40 seconds that are easily indented (mild) during active labor. Analyze cues: sort the data by the Five Ps. Passenger (LOA, flexed, average size), Passageway (adequate pelvis), Position (moving regularly), and Psychosocial (coping, low anxiety) are all favorable. Powers, the uterine contractions, are weak. Prioritize hypotheses: inadequate powers explain the arrest at 6 cm. Take action: report the contraction pattern so the provider can evaluate and treat it. Evaluate outcomes: watch for stronger, longer, closer contractions and cervical change."
+        ]
+      },
+      {
+        "stem": "A client gives birth vaginally at 1402. The placenta delivers intact at 1409. At 1425, the nurse prepares to assess the client. Which statement correctly identifies the client's stage of labor and the nurse's focus?",
+        "options": [
+          "Third stage, because it lasts through the first hour after the placenta; check the fundus once at 1509",
+          "Fourth stage; assess uterine tone, bleeding, and vital signs often while supporting newborn transition",
+          "Fourth stage; defer fundal checks until the first breastfeed is finished to protect skin-to-skin bonding",
+          "Third stage, because the uterus is still contracting down; watch for signs that the placenta has separated"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The third stage ends when the placenta delivers. A single fundal check an hour later would miss early hemorrhage during recovery.",
+          "CJMM — Recognize cues: the baby was born at 1402 and the placenta delivered at 1409. Analyze cues: the third stage runs from the birth of the baby through separation and delivery of the placenta, so it ended at 1409. The fourth stage is the immediate recovery after placental delivery. Prioritize hypotheses: the main risk now is hemorrhage from uterine atony. Take action: assess uterine tone, bleeding, and vital signs frequently, and support parent–newborn transition. Evaluate outcomes: a firm, midline fundus with expected bleeding and stable vital signs.",
+          "The stage is correct, but delaying fundal and bleeding checks is unsafe. Assessment can be done while skin-to-skin contact continues.",
+          "The placenta has already delivered, so the third stage is over. Watching for separation no longer applies."
+        ]
+      },
+      {
+        "stem": "A nurse is precepting a new graduate on the labor unit. Which statement by the new graduate indicates a need for further teaching about the stages of labor?",
+        "options": [
+          "\"My client at 6 cm with regular, strong contractions has moved into the active phase of the first stage.\"",
+          "\"My client at 9 cm who is shaking, nauseated, and irritable is in transition, which is still the first stage.\"",
+          "\"My client with an epidural is 10 cm but has no urge to push yet, so the second stage hasn't begun.\"",
+          "\"After the baby is born, the third stage lasts until the placenta separates and is delivered.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Correct: in the lecture framework, latent labor is 0–6 cm and the active phase is 6–10 cm.",
+          "Correct: transition occurs within 8–10 cm and is part of the active first stage.",
+          "CJMM — Analyze cues: the new graduate defines the start of the second stage by the urge to push. The second stage begins at complete dilation (10 cm) and ends with the birth of the baby, whether or not the client feels an urge to push. An epidural often blunts that urge. Prioritize hypotheses: misidentifying the stage can delay second-stage assessments and documentation. Take action: reteach that 10 cm marks the second stage. Evaluate outcomes: the new graduate correctly stages the client at 10 cm.",
+          "Correct: the third stage runs from birth of the baby through separation and delivery of the placenta."
+        ]
+      },
+      {
+        "stem": "The nurse admits four clients at 39 weeks in labor. Which admission finding should the nurse report to the provider first?",
+        "options": [
+          "Membranes ruptured 20 hours ago; cloudy fluid; maternal temperature 38.3 °C (100.9 °F)",
+          "Cervix 5 cm, 90% effaced, 0 station; contractions every 3 minutes lasting 60 seconds",
+          "Pain rated 8/10 with patterned breathing; the client is asking for an epidural right now",
+          "GBS negative at 36 weeks; prenatal hemoglobin 11.2 g/dL; intact membranes with no leaking"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: prolonged rupture of membranes, cloudy fluid, and maternal fever. Analyze cues: membrane status and fluid are part of the admission assessment, and these findings suggest intrauterine infection. Maternal fever and infection are causes of fetal tachycardia. Prioritize hypotheses: infection threatens both the client and the fetus, so this is the time-sensitive finding. Take action: report it promptly, assess the FHR baseline, and anticipate cultures and antibiotics per protocol. Evaluate outcomes: trend maternal temperature and the FHR baseline.",
+          "This is an expected active-labor pattern for a client at 5 cm. It is routine data, not an urgent report.",
+          "Pain relief is important and the request should be honored soon, but the client is coping with breathing. It is not as urgent as a possible infection.",
+          "A negative GBS screen, a hemoglobin just above the pregnancy anemia threshold, and intact membranes are reassuring and do not need an urgent report."
+        ]
+      },
+      {
+        "stem": "A multiparous client at 7 cm received fentanyl 50 mcg IV 15 minutes ago. The client's last labor lasted 4 hours. The client is now 10 cm, at +2 station, with a strong urge to push. The FHR baseline is 140 bpm with moderate variability. Which action is the nurse's priority as birth approaches?",
+        "options": [
+          "Coach the client to breathe through contractions for an hour so the opioid can wear off first",
+          "Give naloxone to the client now so the opioid is reversed before the newborn is born",
+          "Reassure the client that fentanyl is short-acting, so it will not affect the newborn at all",
+          "Alert the newborn care team and prepare equipment to support the newborn's breathing at birth"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Holding back a strong urge to push at +2 station for an hour is neither safe nor realistic, and it delays a birth that is already happening.",
+          "Giving naloxone to the client would reverse their pain relief and is not standard preparation. The newborn is assessed and supported at birth instead.",
+          "Fentanyl is short-acting, but a dose 15 minutes before birth can still depress newborn breathing. False reassurance leaves the team unprepared.",
+          "CJMM — Recognize cues: an IV opioid given 15 minutes ago, with rapid progress to complete dilation. Analyze cues: systemic opioids cross the placenta and can cause neonatal respiratory depression, especially when given close to birth. Prioritize hypotheses: the newborn is at risk for depressed breathing at delivery. Generate solutions/Take action: alert the newborn team and have resuscitation equipment ready. Evaluate outcomes: the newborn's respiratory effort, tone, and heart rate at birth."
+        ]
+      },
+      {
+        "stem": "Before an epidural, a client's BP was 128/80 mm Hg and the FHR baseline was 140 bpm with moderate variability and no decelerations. Fifteen minutes after placement, the client is lying supine and has no symptoms. BP is 90/50 mm Hg. The FHR now falls gradually after the peak of each of the last 3 contractions and recovers after each contraction ends. Which conclusion should guide the nurse's response?",
+        "options": [
+          "The decelerations are from fetal head compression as the epidural relaxes the pelvic floor, so continue to observe",
+          "The decelerations are from cord compression caused by immobility, so perform a vaginal exam for a prolapsed cord",
+          "The decelerations are an expected fetal reaction to the epidural medication, so document them and keep monitoring",
+          "The decelerations reflect reduced placental perfusion from hypotension, so reposition the client and give fluids"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Early decelerations mirror the contraction (nadir at the peak) and come from head compression. These drops lag the peak, so they are late decelerations.",
+          "Cord compression produces abrupt, variable decelerations. A gradual, contraction-linked lagging drop points to placental perfusion, not the cord.",
+          "Late decelerations are not a benign epidural effect to simply document. This misses the treatable cause, which is maternal hypotension.",
+          "CJMM — Recognize cues: a new BP drop after the epidural, a supine position, and new decelerations that begin after the contraction peak and recover after it ends. Analyze cues: a gradual decrease that lags the contraction is a late deceleration (VEAL CHOP: Late = Placental insufficiency). An epidural can cause maternal hypotension with associated FHR changes. Prioritize hypotheses: reduced uterine blood flow from hypotension is causing uteroplacental insufficiency. Take action: turn to a lateral position, increase IV fluids, and notify the anesthesia provider and obstetric provider. Evaluate outcomes: BP returns toward baseline and the late decelerations resolve."
+        ]
+      },
+      {
+        "stem": "During a cervical exam, the FHR falls from a baseline of 145 bpm to 100 bpm. It stays at 100 bpm for 4 minutes and then returns to 145 bpm with moderate variability. How should the nurse interpret and respond to this finding?",
+        "options": [
+          "Fetal bradycardia, a Category III tracing; prepare the client for an emergency cesarean birth",
+          "Prolonged deceleration, a Category II finding; begin intrauterine resuscitation and notify the provider",
+          "Early deceleration caused by head compression during the exam; document it as a reassuring finding",
+          "Late deceleration from placental insufficiency; apply oxygen as the main treatment and keep watching"
+        ],
+        "answer": 1,
+        "explanations": [
+          "This misapplies the time criterion. The drop lasted 4 minutes, not more than 10, so it is not bradycardia, and moderate variability returned.",
+          "CJMM — Recognize cues: a 45-bpm drop that lasted 4 minutes and then returned to baseline with moderate variability. Analyze cues: bradycardia is a BASELINE below 110 bpm for MORE than 10 minutes. A drop of a few minutes that returns to baseline is a prolonged deceleration, which the guide places in Category II. Prioritize hypotheses: an indeterminate tracing that needs evaluation, with cord compression or reduced perfusion as possible causes. Take action: reposition, check maternal BP and the contraction pattern, increase IV fluids as appropriate, and notify the provider. Evaluate outcomes: a stable baseline with moderate variability and no recurrence.",
+          "Early decelerations are shallow, mirror a contraction, and last only as long as the contraction. A 4-minute drop to 100 bpm is not an early deceleration.",
+          "A late deceleration is a gradual drop tied to each contraction. Oxygen is used when clinically indicated and is not a substitute for correcting the cause."
+        ]
+      },
+      {
+        "stem": "A client at 4 cm has a 30-minute strip with a baseline of 135 bpm, variability of 10–15 bpm, and two accelerations of 15 bpm lasting 15 seconds. There are also two abrupt, V-shaped drops to 105 bpm that last 30 seconds each and occur with only 2 of 12 contractions. The client asks whether the tracing is normal. How should the nurse classify this tracing?",
+        "options": [
+          "Category II, because variable decelerations are present even though variability is moderate",
+          "Category I, because moderate variability and accelerations show normal fetal acid–base status",
+          "Category I, because the decelerations are occasional rather than recurrent with most contractions",
+          "Category III, because variable decelerations mean the umbilical cord is being compressed"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: normal baseline, moderate variability, and accelerations, but two abrupt V-shaped decelerations. Analyze cues: abrupt V-shaped drops are variable decelerations (VEAL CHOP: Variable = Cord compression). Category I requires a baseline of 110–160, moderate variability, and NO late or variable decelerations. Prioritize hypotheses: any variable deceleration moves the tracing out of Category I; it is indeterminate, Category II. Take action: continue surveillance, try position changes, and document. Evaluate outcomes: watch whether the decelerations become recurrent or variability changes.",
+          "Moderate variability and accelerations are reassuring, but Category I excludes ANY variable decelerations. This is the classic exam trap.",
+          "Being occasional rather than recurrent does not make variable decelerations acceptable in Category I. The definition says no late or variable decelerations.",
+          "Category III requires ABSENT variability with recurrent decelerations, bradycardia, or a sinusoidal pattern. This strip has moderate variability."
+        ]
+      },
+      {
+        "stem": "A client at 37 weeks with preeclampsia is 5 cm dilated and lying semi-reclined on their back. No oxytocin is infusing. The strip shows a baseline of 150 bpm and variability of 4–5 bpm. With 3 of the last 4 contractions, the FHR falls gradually by 15 bpm, reaches its lowest point about 30 seconds after the contraction peak, and returns to baseline after the contraction ends. BP is 152/98 mm Hg and SpO2 is 98%. Which action should the nurse take first?",
+        "options": [
+          "Turn the client to a lateral position to improve blood flow to the uterus and placenta",
+          "Apply oxygen at 10 L/min by nonrebreather mask to correct the fetal decelerations",
+          "Notify the provider of the late decelerations and wait at the bedside for prescriptions",
+          "Perform a sterile vaginal exam to check for a prolapsed umbilical cord behind the head"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: gradual decelerations whose nadir lags the contraction peak, recurring with most contractions, minimal variability, preeclampsia, and a supine position. Analyze cues: these are recurrent late decelerations (uteroplacental insufficiency), and preeclampsia plus supine compression of the great vessels both reduce placental blood flow. Prioritize hypotheses: decreased uteroplacental perfusion with a Category II tracing. Take action: the initial response begins with repositioning, often lateral, then assessing maternal status, increasing IV fluids as appropriate, and notifying the provider. Evaluate outcomes: the decelerations resolve and variability returns to moderate.",
+          "Oxygen is used when clinically indicated per protocol, not as a substitute for correcting the cause. SpO2 is 98%, and the cause is positional and placental perfusion.",
+          "The provider must be notified, but repositioning takes seconds and treats the cause. Waiting for prescriptions delays a nursing action within scope.",
+          "A vaginal exam for cord prolapse fits sudden bradycardia or variable decelerations after rupture of membranes. These gradual, lagging drops are late decelerations."
+        ]
+      },
+      {
+        "stem": "A client at 7 cm is lying on their back. With each contraction, the FHR drops abruptly from 145 bpm to 85 bpm within 15 seconds and recovers quickly. The nurse turns the client to their side. The client asks, \"Why are you moving me? Is something wrong with my baby?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"The baby's head is being pressed as it moves down, and turning you will help the baby descend.\"",
+          "\"The placenta isn't getting enough blood flow during contractions, and turning you will increase it.\"",
+          "\"The baby seems to be in a sleep cycle, and changing your position should help wake the baby up.\"",
+          "\"The baby's cord may be getting squeezed during contractions, and turning you can ease that pressure.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Head compression causes early decelerations, which are gradual and mirror the contraction. Abrupt drops to 85 bpm are not early decelerations.",
+          "Reduced placental blood flow causes late decelerations, which are gradual and lag the contraction. This explanation names the wrong cause.",
+          "A fetal sleep cycle causes temporarily decreased variability, not abrupt decelerations. This misreads the pattern and could falsely reassure.",
+          "CJMM — Recognize cues: abrupt drops of 60 bpm within 15 seconds with quick recovery. Analyze cues: an abrupt, V-shaped fall is a variable deceleration (VEAL CHOP: Variable = Cord compression). Generate solutions/Take action: repositioning shifts the fetus off the cord, which is why it is the first nursing response. Explain this in plain language without false reassurance. Evaluate outcomes: the decelerations lessen or resolve after the position change, and the client understands the reason for the care."
+        ]
+      },
+      {
+        "stem": "A client at 38 weeks is admitted for induction. The client has chronic hypertension, long-standing type 1 diabetes with vascular complications, and smokes half a pack of cigarettes a day. An ultrasound today shows a normal amniotic fluid index of 12 cm. Which FHR pattern should the nurse be most alert for as contractions become stronger?",
+        "options": [
+          "Recurrent variable decelerations",
+          "Recurrent late decelerations",
+          "Early decelerations",
+          "A sinusoidal pattern"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Variable decelerations reflect cord compression, which is more likely with low fluid or a cord problem. The fluid index here is normal.",
+          "CJMM — Recognize cues: chronic hypertension, diabetic vascular disease, and smoking, with normal fluid volume. Analyze cues: each condition narrows maternal blood vessels and reduces placental blood flow. Prioritize hypotheses: during contractions, uterine blood flow drops further, so a compromised placenta shows uteroplacental insufficiency, which appears as late decelerations (VEAL CHOP). Generate solutions: plan close continuous monitoring and know the initial response (reposition, IV fluids, stop or reduce oxytocin, notify the provider). Evaluate outcomes: watch for gradual drops that lag the contraction peak.",
+          "Early decelerations come from head compression, are benign, and are not predicted by vascular disease.",
+          "A sinusoidal pattern is a Category III finding associated with severe fetal anemia, not with the client's vascular risk factors."
+        ]
+      },
+      {
+        "stem": "A client at 7 cm developed recurrent late decelerations 20 minutes ago. The nurse turned the client to the left side, gave a 500 mL lactated Ringer's bolus, stopped the oxytocin, and notified the provider, who is on the way. The current strip shows a baseline of 150 bpm, absent variability, and a late deceleration with every contraction. Maternal BP is 118/72 mm Hg. Which action should the nurse take next?",
+        "options": [
+          "Restart the oxytocin at half the previous rate now that the client's BP is stable",
+          "Keep the current measures in place and reassess the tracing in another 30 minutes",
+          "Prepare for an expedited birth and update the provider on the Category III tracing",
+          "Apply oxygen by face mask as the main treatment and continue to observe the decelerations"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Oxytocin increases uterine activity and reduces placental perfusion further. Restarting it during a Category III tracing is unsafe.",
+          "Category III requires prompt intervention. Another 30 minutes of observation after resuscitation has failed delays birth.",
+          "CJMM — Recognize cues: absent variability with recurrent late decelerations that continue despite repositioning, fluids, and stopping oxytocin. Analyze cues: absent variability plus recurrent late decelerations is Category III, an abnormal tracing that predicts abnormal fetal acid–base status. Prioritize hypotheses: worsening fetal hypoxia that has not responded to intrauterine resuscitation. Take action: the initial response includes preparing for escalation if unresolved, so the nurse prepares for expedited birth and gives the provider an urgent update. Evaluate outcomes: time from the decision to birth and newborn status.",
+          "Oxygen may be used when clinically indicated, but it is not a substitute for correcting the cause. Continued observation is unsafe with a Category III tracing."
+        ]
+      },
+      {
+        "stem": "A nurse is observing a new graduate set up external fetal monitoring for a client in labor. Which action by the new graduate requires correction?",
+        "options": [
+          "Placing the tocotransducer over the uterine fundus, where contractions are felt most firmly",
+          "Palpating the fundus during contractions to judge their strength, rather than reading the toco",
+          "Finding the fetal back with Leopold maneuvers before placing the ultrasound transducer there",
+          "Placing the tocotransducer just above the symphysis pubis, where the client says pain is worst"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Correct: the toco belongs over the fundus.",
+          "Correct: the external toco measures contraction timing and duration, not true intensity. Strength is judged by palpation or measured with an IUPC.",
+          "Correct: the FHR is heard best through the fetal back, which Leopold maneuvers locate.",
+          "CJMM — Recognize cues: the toco was placed low on the abdomen. Analyze cues: the external tocotransducer must be placed over the uterine fundus, where the contracting muscle is thickest. Placed above the symphysis it will miss or under-record contractions. Take action: move the toco to the fundus and confirm that contractions match palpation. Evaluate outcomes: the tracing records contraction timing and duration accurately."
+        ]
+      },
+      {
+        "stem": "A client at 6 cm with ruptured membranes is having an IUPC and a fetal scalp electrode (FSE) placed. The nurse explains both devices. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"The small wire on the baby's scalp will give you a steadier reading of the heart rate than the belt.\"",
+          "\"The catheter inside my uterus will let you watch the baby's heart rate more closely than the belt.\"",
+          "\"The catheter inside my uterus can measure how strong my contractions are and how relaxed it is between them.\"",
+          "\"You can place these internal monitors now because my water has broken and my cervix is open enough.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Correct: the FSE monitors the fetal heart rate directly and is useful when the external signal is unreliable.",
+          "CJMM — Analyze cues: the client has mixed up the two devices. The FSE monitors the fetal heart rate. The IUPC measures contraction strength and resting tone; it does not monitor the FHR. Prioritize hypotheses: confusion about what each device does is common and is the exam trap here. Take action: clarify the job of each device. Evaluate outcomes: the client can say which device tracks the baby and which tracks contractions.",
+          "Correct: the IUPC measures contraction strength and resting tone.",
+          "Correct: internal monitoring requires ruptured membranes and enough cervical dilation to reach the presenting part."
+        ]
+      },
+      {
+        "stem": "A client at 6 cm is receiving oxytocin at 12 milliunits/min. The IUPC shows 6 contractions in 10 minutes, each lasting 80–90 seconds, with peaks of 70–80 mm Hg and a resting tone of 30 mm Hg between contractions. The FHR baseline is 150 bpm with minimal variability and late decelerations with the last 3 contractions. Maternal BP is 124/78 mm Hg. Which interpretation and action address the cause of the FHR changes?",
+        "options": [
+          "Excess uterine activity from oxytocin is limiting placental blood flow; stop the oxytocin",
+          "The umbilical cord is being compressed during contractions; perform a vaginal exam for prolapse",
+          "Maternal hypotension is reducing uterine perfusion; give a rapid IV fluid bolus as the main fix",
+          "The fetal head is being compressed during descent; continue to monitor and document the pattern"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: contractions too frequent and too long, an elevated resting tone on the IUPC, oxytocin infusing, and new late decelerations with minimal variability. Analyze cues: the IUPC measures contraction strength and resting tone. A uterus that does not relax between frequent contractions cuts off placental blood flow, which produces late decelerations (uteroplacental insufficiency). Prioritize hypotheses: oxytocin-driven excessive uterine activity. Take action: stop or reduce the oxytocin, reposition laterally, increase IV fluids, and notify the provider. Evaluate outcomes: contractions space out, resting tone falls, and the late decelerations resolve.",
+          "Cord compression produces abrupt variable decelerations. These are late decelerations, and the cause is visible on the IUPC.",
+          "IV fluids are part of the response, but maternal BP is 124/78. Hypotension is not the cause, so fluids alone will not correct the problem while oxytocin continues.",
+          "Head compression produces benign early decelerations. Late decelerations with minimal variability need action, not routine documentation."
+        ]
+      },
+      {
+        "stem": "A client had recurrent late decelerations with minimal variability. The nurse repositioned the client, increased IV fluids, stopped the oxytocin, and notified the provider. Which strip 20 minutes later best shows that the interventions were effective?",
+        "options": [
+          "Baseline 165 bpm, variability 8–12 bpm, and no decelerations over 20 minutes",
+          "Baseline 140 bpm, variability 3–5 bpm, and no decelerations over 20 minutes",
+          "Baseline 140 bpm, variability 10–15 bpm, accelerations, and no decelerations",
+          "Baseline 140 bpm, variability 8–12 bpm, and late decelerations of only 10 bpm"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Variability is moderate, but a baseline above 160 bpm is tachycardia, a Category II finding that still needs evaluation for causes such as fever or dehydration.",
+          "Loss of the decelerations is good, but variability of 3–5 bpm is still minimal. That is Category II and does not show restored fetal autonomic function.",
+          "CJMM — Evaluate outcomes: the goal of intrauterine resuscitation is a Category I tracing. That means a baseline of 110–160 bpm, moderate variability (6–25 bpm), and no late or variable decelerations; accelerations may be present. A baseline of 140 with variability of 10–15 bpm, accelerations, and no decelerations meets every criterion and suggests normal fetal acid–base status.",
+          "Shallower decelerations are still late decelerations, which signal ongoing uteroplacental insufficiency. Depth does not change what they mean."
+        ]
+      },
+      {
+        "stem": "A client at 39 weeks is in active labor. For the past 25 minutes, the strip has shown a baseline of 172 bpm with moderate variability and no decelerations. Which findings in the client's record could explain this pattern? Select all that apply.",
+        "options": [
+          "Maternal temperature of 38.4 °C (101.1 °F)",
+          "Vomiting with nothing by mouth for 14 hours; urine specific gravity 1.030",
+          "Urine drug screen positive for cocaine on admission",
+          "Fingerstick blood glucose of 54 mg/dL after skipping meals",
+          "Rh-negative with rising anti-D titers; fetal anemia suspected on ultrasound",
+          "BP of 84/48 mm Hg after lying supine for a cervical exam"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "explanations": [
+          "Correct—maternal fever raises the fetal heart rate and may signal intrauterine infection.",
+          "Correct—vomiting with no intake and concentrated urine show dehydration, a listed cause of fetal tachycardia.",
+          "Correct—cocaine is a stimulant and a listed cause of fetal tachycardia.",
+          "Incorrect—maternal hypoglycemia is listed as a cause of fetal bradycardia, not tachycardia.",
+          "Correct—fetal anemia from Rh alloimmunization raises the FHR as the fetus compensates to deliver oxygen.",
+          "Incorrect—maternal hypotension reduces uteroplacental flow and is listed with fetal bradycardia, not tachycardia."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "The charge nurse reviews six FHR tracings on the unit. Which tracings should the nurse classify as Category III, requiring prompt intervention? Select all that apply.",
+        "options": [
+          "Baseline 145 bpm, absent variability, recurrent late decelerations",
+          "Baseline 150 bpm, variability 3–5 bpm, recurrent late decelerations",
+          "Baseline 95 bpm for 15 minutes, absent variability",
+          "Smooth, regular sine-wave pattern of 3–5 cycles per minute, no variability",
+          "Baseline 135 bpm, variability 10–15 bpm, recurrent variable decelerations",
+          "Baseline 170 bpm, variability 8–12 bpm, no decelerations"
+        ],
+        "answer": [
+          0,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—absent variability plus recurrent late decelerations is Category III.",
+          "Incorrect—minimal variability (3–5 bpm) is not absent. Recurrent decelerations with some variability are Category II, the exam trap.",
+          "Correct—a baseline below 110 bpm for more than 10 minutes (bradycardia) with absent variability is Category III.",
+          "Correct—a sinusoidal pattern is Category III.",
+          "Incorrect—recurrent variable decelerations with moderate variability are Category II and need evaluation and surveillance.",
+          "Incorrect—tachycardia with moderate variability and no decelerations is Category II."
+        ],
+        "type": "sata"
+      }
+    ],
+    "matfin-wk05-feeding": [
+      {
+        "stem": "A breastfed newborn weighed 3,480 g at birth and weighs 3,120 g at 60 hours of age. The parent says, \"He nurses for 30 minutes every time.\" During a feed the nurse sees rapid, shallow sucking and hears no swallowing. The newborn has had 2 wet diapers in the past 24 hours. Which action should the nurse take?",
+        "options": [
+          "Document a 10.3% loss, which is expected until the milk comes in, and recheck the weight tomorrow",
+          "Document an 11.5% loss, and begin formula after every feed per the unit's supplementation protocol",
+          "Document a 10.3% loss, observe and correct the latch, and notify the provider about a feeding plan",
+          "Document a 10.3% loss, and advise the parent to lengthen each feed to 45 minutes per breast"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The math is right, but the conclusion is wrong. A loss above 10% with no swallowing and low output is not an expected pre-milk loss, and waiting a day lets dehydration and jaundice progress.",
+          "This divides by today's weight (360 ÷ 3,120 = 11.5%). Percent loss always uses birth weight as the base. Starting formula by protocol also skips assessing and fixing the latch, which is the cause.",
+          "CJMM — Recognize cues: a 360 g loss at 60 hours, shallow sucking with no audible swallowing, and only 2 wet diapers. Analyze cues: % loss = (birth − current) ÷ birth × 100 = (3,480 − 3,120) ÷ 3,480 × 100 = 360 ÷ 3,480 = 10.3%. A loss of more than 10% is beyond the usual 5–10% first-week range. Prioritize hypotheses: the guide links poor milk transfer to inadequate intake, poor urine output, and hyperbilirubinemia, and the cues here (no swallows, low output) point to ineffective transfer, not just a normal early loss. Generate solutions: fix the feeding PROCESS and get a plan for added calories. Take action: observe a full feed, correct to a deep latch, refer for lactation support, and notify the provider about supplementation (ideally expressed milk) with pumping to protect supply. Evaluate outcomes: audible swallows, rising output, and a stable or rising weight.",
+          "The guide warns against judging intake by feeding duration. Longer feeds with a shallow latch only add nipple trauma and newborn fatigue; they do not increase milk transfer."
+        ]
+      },
+      {
+        "stem": "The nurse reviews four breastfed term newborns before discharge rounds. Which newborn should the nurse assess first?",
+        "options": [
+          "72 hours old: birth weight 4,000 g, now 3,640 g; 5 wet diapers and yellow seedy stools today",
+          "40 hours old: birth weight 2,900 g, now 2,640 g; 1 wet diaper since birth and sleepy at the breast",
+          "48 hours old: birth weight 3,500 g, now 3,290 g; 3 wet diapers and green-brown stools today",
+          "96 hours old: birth weight 3,750 g, now 3,450 g; 5 wet diapers and audible swallowing at feeds"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The 9% loss matches the 40-hour-old, but at 72 hours with 5 wet diapers and yellow seedy stools, this newborn shows effective transfer. Output and stool change outweigh the number alone.",
+          "CJMM — Recognize cues: compute each loss against birth weight. 4,000 → 3,640 = 360 ÷ 4,000 = 9.0%; 2,900 → 2,640 = 260 ÷ 2,900 = 9.0%; 3,500 → 3,290 = 210 ÷ 3,500 = 6.0%; 3,750 → 3,450 = 300 ÷ 3,750 = 8.0%. Analyze cues: the two 9% losses are NOT equal in meaning. The 40-hour-old reached 9% a full day earlier, so the curve is steeper, and has had only 1 wet diaper since birth and is sleepy at the breast, which are signs of poor milk transfer. Prioritize hypotheses: inadequate intake heading toward dehydration and hyperbilirubinemia. Take action: assess this newborn first, observe a full feed, and escalate per the feeding plan. Evaluate outcomes: output and weight trend at the next check.",
+          "A 6% loss at 48 hours with 3 wet diapers and transitional stools is an expected pattern. This newborn is stable.",
+          "An 8% loss at 96 hours with 5 wet diapers and audible swallowing is within the expected first-week range, with clear signs that milk is transferring."
+        ]
+      },
+      {
+        "stem": "The parent of a 3-week-old formula-fed infant who weighs 3.6 kg reports giving 4 oz (120 mL) every 3 hours around the clock. \"He finishes every bottle, then spits up a lot.\" The formula provides 20 kcal/oz. Using an estimated need of 110–120 kcal/kg/day, which conclusion is correct?",
+        "options": [
+          "Needs about 33–36 oz/day; current intake is slightly low and the volume should be increased",
+          "Needs about 20–22 oz/day; the extra intake supports catch-up growth, so it should continue",
+          "Needs about 26–29 oz/day; current intake is close enough, so continue and burp more often",
+          "Needs about 20–22 oz/day; 32 oz/day exceeds need, so teach the parent to follow satiety cues"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The arithmetic is inflated. 3.6 × 110–120 = 396–432 kcal, which at 20 kcal/oz is about 20–22 oz, not 33–36. Increasing the volume would worsen the overfeeding.",
+          "The range is right, but healthy term infants do not need extra 'catch-up' calories. Intake about 50% above need, with large spit-ups, is overfeeding to correct.",
+          "26–29 oz/day overestimates the need. Burping is reasonable, but it does not address the real problem: volume well above need, driven by finishing every bottle instead of following cues.",
+          "CJMM — Recognize cues: large volumes, every bottle finished, and frequent large spit-ups. Analyze cues: need = 3.6 kg × 110–120 kcal/kg/day = 396–432 kcal/day. At 20 kcal/oz, 396 ÷ 20 = 19.8 oz and 432 ÷ 20 = 21.6 oz, so about 20–22 oz/day. Actual intake = 8 feeds × 4 oz = 32 oz = 640 kcal/day (about 178 kcal/kg/day). Prioritize hypotheses: overfeeding causing spit-up, because 'finishing the bottle' is being used as the stopping point. Generate solutions: the guide's formula teaching includes responsive feeding. Take action: teach hunger and satiety cues (turning away, slowing, relaxed hands), paced feeding, and smaller volumes offered on cue. Evaluate outcomes: less spit-up with steady weight gain."
+        ]
+      },
+      {
+        "stem": "A nursing student reports, \"This newborn weighed 3,200 g at birth and 2,900 g this morning at 72 hours. I calculated a 10.3% loss, so I think the baby needs formula.\" The newborn breastfeeds 10 times a day with audible swallowing and had 5 wet diapers yesterday. Which response by the nurse is correct?",
+        "options": [
+          "\"Use birth weight as the base: 300 ÷ 3,200 = 9.4%, an expected loss, so keep feeding on cue.\"",
+          "\"Your math is right, but with this much output a 10.3% loss needs no further follow-up.\"",
+          "\"Use birth weight as the base: 300 ÷ 3,200 = 9.4%, near the limit, so start formula today.\"",
+          "\"Today's weight is the correct base, so 10.3% is right and the provider should be notified.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the student divided by today's weight (300 ÷ 2,900 = 10.3%). Analyze cues: % loss = (birth − current) ÷ birth × 100 = 300 ÷ 3,200 × 100 = 9.4%, within the usual 5–10% first-week loss. Prioritize hypotheses: the guide says to judge feeding by the whole picture (swallowing, output, weight trend), and here 10 feeds with audible swallowing and 5 wet diapers show effective transfer. Take action: correct the calculation and continue on-cue breastfeeding without supplementation. Evaluate outcomes: follow the weight trend and output, expecting gain after the milk is in.",
+          "The student's math is not right; the denominator is wrong. Saying a loss over 10% 'needs no follow-up' also teaches the wrong threshold.",
+          "The calculation is corrected, but formula is not indicated. A 9.4% loss with strong signs of milk transfer is expected, and unneeded formula can reduce demand and milk supply.",
+          "This keeps the wrong denominator. Percent loss is always calculated against birth weight, and escalating on a miscalculated number is not justified by these cues."
+        ]
+      },
+      {
+        "stem": "A breastfed newborn weighed 3,400 g at birth and 3,110 g on day 3, when a lactation consultant corrected a shallow latch. On day 5 the newborn weighs 3,190 g. Which conclusion about the intervention is best supported?",
+        "options": [
+          "Not effective, because the newborn is still 6.2% below birth weight on day 5",
+          "Not yet measurable, because weight cannot be judged until the 2-week visit",
+          "Effective so far, because the newborn gained 80 g and is now 6.2% below birth weight",
+          "Effective, because the newborn is back within 2% of birth weight by day 5"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Still being below birth weight on day 5 is expected. The direction of the trend (now gaining) is what shows the intervention worked.",
+          "Weight is checked serially during the first week precisely so that feeding problems are caught early. Waiting 2 weeks would miss a failing plan.",
+          "CJMM — Evaluate outcomes: weight trend is one of the guide's markers of feeding effectiveness. Day 3: (3,400 − 3,110) ÷ 3,400 = 290 ÷ 3,400 = 8.5% below birth weight. Day 5: (3,400 − 3,190) ÷ 3,400 = 210 ÷ 3,400 = 6.2% below. The newborn has turned the corner and gained 80 g in 2 days after the latch was corrected. Analyze cues: newborns are not expected to be back at birth weight on day 5; regaining it by about 10–14 days is typical. Take action: continue the plan and keep tracking output and weight.",
+          "The number is wrong. 210 ÷ 3,400 = 6.2% below birth weight, not within 2%. The conclusion is correct, but the evidence is miscalculated."
+        ]
+      },
+      {
+        "stem": "On day 3, a parent says, \"She nurses 40 minutes on each side, so I know she's getting enough.\" During a feed the nurse sees the newborn's lips tucked in and cheeks dimpling with each suck, and hears no swallowing. The newborn has had 2 wet diapers today and is jaundiced to the chest. Which response by the nurse is best?",
+        "options": [
+          "\"Long feeds show she's getting plenty, so keep feeding on demand and we'll watch the jaundice.\"",
+          "\"Time at the breast can't show intake; let's deepen her latch and listen for swallows together.\"",
+          "\"Since feeds are so long, let's limit each side to 15 minutes so she doesn't tire herself out.\"",
+          "\"Long feeds with jaundice mean your milk supply is low, so let's plan to start formula tonight.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This falls for the duration trap. With no swallows, low output, and jaundice, long feeds signal ineffective transfer, not plenty of milk.",
+          "CJMM — Recognize cues: long feeds, tucked lips, dimpled cheeks, no audible swallowing, low output, and jaundice. Analyze cues: the guide's exam trap is relying on feeding duration. Effectiveness is judged by latch, suck/swallow pattern, audible swallowing, satisfaction, output, and weight. Prioritize hypotheses: a shallow latch means poor milk transfer, which explains both the low output and the rising jaundice. Generate solutions and Take action: correct to a deep latch (flanged lips, wide gape) and teach the parent to listen for swallowing, with a lactation referral. Evaluate outcomes: audible swallows, more wet diapers, and fading jaundice.",
+          "Shortening feeds does nothing to fix a shallow latch and further reduces the little milk the newborn is getting.",
+          "This jumps to a supply diagnosis. The cues point to a latch/transfer problem. Formula without correcting the latch skips the cause and can lower supply."
+        ]
+      },
+      {
+        "stem": "A 3-day-old breastfed newborn has jaundice that now extends to the abdomen, is still passing dark meconium, and has breastfed 5 times in the past 24 hours. The provider is following the bilirubin level. Which plan best addresses the contributing cause?",
+        "options": [
+          "Shorten each feed to 10 minutes per side so the newborn does not burn extra calories",
+          "Place the bassinet near a sunny window between feeds to help break down the bilirubin",
+          "Supplement with formula after every feed until the jaundice has faded completely",
+          "Wake the newborn to feed at least 8 times a day and have a lactation consultant observe"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Shorter feeds reduce intake even further, which slows stooling and worsens jaundice.",
+          "Window sunlight is not a safe or reliable treatment. It risks temperature instability and sunburn, and it does nothing about the feeding problem behind the jaundice.",
+          "Supplementation is a provider decision when specific indications are met. Routine formula after every feed does not correct the feeding process and can undermine the milk supply.",
+          "CJMM — Recognize cues: progressing jaundice, meconium still present on day 3, and only 5 feeds in 24 hours. Analyze cues: the guide links poor milk transfer to hyperbilirubinemia. Bilirubin leaves mostly in stool, and low intake slows stooling, so more bilirubin is reabsorbed. Prioritize hypotheses: infrequent or ineffective feeding is driving the jaundice. Generate solutions: increase effective feeds. Take action: wake the newborn for at least 8–12 feeds in 24 hours and get the feed observed for latch and transfer. Evaluate outcomes: stools transition to yellow, output rises, and bilirubin trends down."
+        ]
+      },
+      {
+        "stem": "During a day-4 home visit, the nurse finds a breastfed newborn lethargic and hard to wake for feeds. The anterior fontanel is sunken, the mucous membranes are dry, and the axillary temperature is 37.9°C (100.2°F). The parent reports 1 wet diaper with dark urine in 24 hours. Which action should the nurse take first?",
+        "options": [
+          "Notify the provider now and arrange for immediate evaluation of the newborn",
+          "Teach the parent to offer the breast every 2 hours and recheck output tomorrow",
+          "Remove a layer of clothing and recheck the axillary temperature in 30 minutes",
+          "Weigh the newborn and calculate the percentage of weight lost since birth"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: lethargy, a sunken fontanel, dry mucous membranes, near-absent dark urine output, and a borderline-high temperature. Analyze cues: the guide warns that poor milk transfer can progress to dehydration with poor urine output. Lethargy plus a sunken fontanel shows it is significant, and in a newborn an elevated temperature also raises concern for infection. Prioritize hypotheses: moderate-to-severe dehydration (possibly hypernatremic) or sepsis, both time-sensitive. Take action: escalate now for immediate evaluation. Evaluate outcomes: the newborn is assessed and rehydrated, and the feeding plan is rebuilt afterward.",
+          "More frequent feeds is the right long-term step, but a lethargic newborn cannot feed effectively. Waiting until tomorrow delays care for a deteriorating newborn.",
+          "Overbundling can raise temperature, but this ignores the dehydration cues. Rechecking in 30 minutes is a delay.",
+          "The weight is useful data, but the cues already show an urgent problem. Assessment that does not change the immediate need for escalation should not come first."
+        ]
+      },
+      {
+        "stem": "A term newborn breastfed well in the first hour after birth but has slept swaddled in the bassinet for the past 5 hours. Blood glucose has been within normal limits. The parent says, \"He's not interested in eating, so I'm letting him sleep.\" Which action is most appropriate?",
+        "options": [
+          "Offer 15 mL of formula by bottle, because a sleepy newborn takes a bottle more easily",
+          "Let the newborn sleep until he cries, because crying shows that he is ready to feed",
+          "Unswaddle the newborn, place him skin-to-skin, and help the parent watch for feeding cues",
+          "Gently flick the newborn's feet and try to latch him while he stays snugly swaddled"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Supplementation is not indicated in a stable newborn with normal glucose. A bottle bypasses breastfeeding at the very time supply is being established.",
+          "Crying is a LATE hunger cue. Waiting for it often produces a disorganized newborn who latches poorly, and it lets the interval stretch even longer.",
+          "CJMM — Recognize cues: a stable newborn who has not fed in 5 hours and is staying swaddled. Analyze cues: swaddling and separation suppress feeding cues. The guide's support measures are skin-to-skin, early feeding cues, positioning, and frequent feeding. Prioritize hypotheses: the issue is sleepiness and a lack of cues, not a lack of milk. Generate solutions and Take action: unwrap, place skin-to-skin, and coach the parent to latch at early cues (rooting, hand-to-mouth); hand expression of colostrum onto the lips can also help. Evaluate outcomes: the newborn wakes, roots, and latches with swallowing.",
+          "Stimulation can help, but a newborn kept swaddled stays drowsy and cannot get close to the breast for a deep latch. Skin-to-skin works better."
+        ]
+      },
+      {
+        "stem": "The nurse reviews breastfeeding dyads on postpartum day 3. Which findings should prompt a referral for lactation support? Select all that apply.",
+        "options": [
+          "Nipple pain of 7/10 that continues through the whole feed",
+          "Hourly cluster feeding for several hours in the evening",
+          "A nipple that comes out creased like a new lipstick after feeds",
+          "Rhythmic sucking with no audible swallowing across several feeds",
+          "Three wet diapers and transitional stools on day 3",
+          "Weight loss of 11% since birth"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—pain that lasts the whole feed (not just brief latch-on tenderness) is a guide referral trigger and usually means a shallow latch.",
+          "Incorrect—evening cluster feeding is a normal newborn pattern that helps build supply. It is not a sign of failure.",
+          "Correct—a nipple that is wedged or creased after a feed shows it was compressed in a shallow latch (poor latch).",
+          "Correct—sucking without audible swallowing points to ineffective milk transfer, even if feeds look long.",
+          "Incorrect—about 3 wet diapers with stools changing from meconium on day 3 is expected output. It does not suggest inadequate intake.",
+          "Correct—a loss above 10% exceeds the expected 5–10% and reflects inadequate intake. It needs a full feeding assessment and referral."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client on day 2 has a sore right nipple. After the nurse teaches latch technique, which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll wait until her mouth opens wide, like a yawn, before bringing her on.\"",
+          "\"I'll bring her up to my breast instead of leaning forward over her.\"",
+          "\"Her chin should touch first, with more areola covered below than above.\"",
+          "\"If it pinches the whole feed, I'll keep going so she doesn't lose the latch.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Waiting for a wide gape is correct. It lets the newborn take in breast tissue, not just the nipple.",
+          "Bringing the newborn to the breast keeps the client's posture aligned and supports a deep latch. Leaning over the newborn is the error.",
+          "Chin-first, asymmetric latch with more areola covered below is correct deep-latch technique.",
+          "CJMM — Recognize cues: the client plans to tolerate pinching pain through the whole feed. Analyze cues: ongoing pain means a shallow latch, which damages the nipple and transfers milk poorly. The guide lists pain and poor latch as reasons to intervene and refer. Generate solutions and Take action: reteach the client to break suction with a clean finger in the corner of the newborn's mouth and relatch deeply, and to ask for lactation help if pain persists. Evaluate outcomes: the client relatches, and comfort and swallowing improve."
+        ]
+      },
+      {
+        "stem": "A parent who will feed powdered formula reviews preparation and storage before discharge. Which statement by the parent indicates a need for further teaching?",
+        "options": [
+          "\"I'll put the water in first, then add the exact number of level scoops on the label.\"",
+          "\"If she stops partway through a bottle, I'll refrigerate it and finish it at the next feed.\"",
+          "\"I can mix a day's bottles ahead, refrigerate them, and use them within 24 hours.\"",
+          "\"I'll warm a bottle in a bowl of warm water and test a few drops on my wrist.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Measuring water first, then adding level scoops exactly as labeled, keeps the concentration safe. This is correct.",
+          "CJMM — Recognize cues: the parent plans to save a partly finished bottle. Analyze cues: once a feed starts, the infant's saliva introduces bacteria that multiply in formula, so leftover formula is discarded (generally within about an hour of starting the feed) and never saved for later. Generate solutions: the guide's formula teaching covers safe preparation, storage, and handling. Take action: reteach that leftovers are thrown away and suggest preparing smaller amounts. Evaluate outcomes: the parent states the discard rule correctly.",
+          "Bottles prepared ahead and refrigerated right away are generally used within 24 hours. This is correct.",
+          "Warming in a bowl of water (not a microwave) and testing on the wrist avoids hot spots and burns. This is correct."
+        ]
+      },
+      {
+        "stem": "The nurse observes a parent bottle-feeding a 2-day-old with formula. Which action by the parent requires the nurse to intervene?",
+        "options": [
+          "Holds the newborn semi-upright with the head higher than the stomach",
+          "Pauses midway through the feed to burp the newborn over the shoulder",
+          "Jiggles the nipple to restart sucking after the newborn turns away",
+          "Tilts the bottle so that formula fills the nipple and keeps air out"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Semi-upright positioning reduces aspiration and ear problems. This is correct.",
+          "Burping partway through and at the end releases swallowed air. This is correct.",
+          "CJMM — Recognize cues: the newborn turned away and relaxed, which are satiety cues, and the parent tried to restart sucking. Analyze cues: the guide calls for responsive feeding. Pushing past fullness overrides the newborn's self-regulation and leads to overfeeding and spit-up. Take action: teach the parent to stop when the newborn shows fullness (turning away, releasing the nipple, relaxed hands, falling asleep) rather than aiming to empty the bottle. Evaluate outcomes: the parent ends feeds on cue.",
+          "Keeping formula in the nipple limits swallowed air. This is correct."
+        ]
+      },
+      {
+        "stem": "The parent of a 6-week-old says money is tight, so they have been \"adding extra water to make the formula last.\" Today the infant is unusually sleepy and puffy, and the parent saw the infant's arm \"twitch\" for a few seconds. Which action should the nurse take first?",
+        "options": [
+          "Arrange immediate emergency evaluation for a possible electrolyte imbalance",
+          "Refer the family to WIC so that they can afford full-strength formula from now on",
+          "Teach the parent to mix the formula exactly as the label directs from now on",
+          "Advise the parent to switch to whole cow's milk, which costs less than formula"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: diluted formula, lethargy, edema, and possible seizure activity. Analyze cues: overdiluted formula gives too much free water and too little sodium, which can cause water intoxication and hyponatremia with seizures. Prioritize hypotheses: a hyponatremic seizure is life-threatening and outranks teaching. Take action: arrange emergency evaluation now. Generate solutions: once the infant is safe, address the cause with correct preparation (part of the guide's safe-preparation teaching) and resources. Evaluate outcomes: sodium corrects, seizures stop, and the family mixes formula correctly.",
+          "A WIC referral addresses the cost that led to diluting, but it is a follow-up action. It comes after the infant is evaluated.",
+          "Correct mixing teaching is essential, but it is not first when the infant may already be seizing.",
+          "Whole cow's milk is not appropriate before 12 months (it is low in iron and too high in solute load). It adds a new risk and ignores the emergency."
+        ]
+      },
+      {
+        "stem": "A newborn born at 36 weeks 2 days and weighing 2,650 g is breastfeeding. The newborn falls asleep after 3 to 4 minutes at the breast, and few swallows are heard. Which plan should the nurse anticipate?",
+        "options": [
+          "Feed only when the newborn wakes and cries, to avoid tiring the newborn out",
+          "Feed at least every 3 hours, check for swallows, and express milk after feeds",
+          "Switch to bottles of formula until the newborn reaches 40 weeks' corrected age",
+          "Limit feeds to 10 minutes and give glucose water after each feed for extra calories"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Late-preterm newborns often do not wake or cry reliably for feeds. Waiting for crying leads to long gaps and inadequate intake.",
+          "CJMM — Recognize cues: a late-preterm newborn who tires within minutes and has few swallows. Analyze cues: late-preterm newborns are sleepier, have weaker suck stamina, and often fail to give hunger cues, so they are at high risk for poor milk transfer, dehydration, and hyperbilirubinemia (guide). Generate solutions: structured, frequent feeding with assessment of transfer. Take action: feed at least every 3 hours (waking if needed), watch for audible swallowing, have the parent express milk to give as needed and protect supply, and arrange lactation support. Evaluate outcomes: adequate output and weight trend.",
+          "This abandons breastfeeding unnecessarily. The plan is supported breastfeeding with expressed milk, not formula only.",
+          "Limiting time cuts intake, and glucose water gives few calories while filling the stomach. Neither supports transfer or supply."
+        ]
+      },
+      {
+        "stem": "On day 4, a breastfeeding client reports nipple pain through every feed despite repositioning by staff. The nurse hears clicking. The newborn cannot extend the tongue past the lower gum, and the tongue tip looks heart-shaped when the newborn cries. Weight is 9% below birth weight. Which action is best?",
+        "options": [
+          "Apply a nipple shield and continue the current feeding plan until the pain resolves",
+          "Reassure the client that nipple pain peaks on day 4 and then resolves by day 7",
+          "Have the client pump exclusively and bottle-feed until the nipples have healed",
+          "Refer the dyad for lactation support and report the tongue findings to the provider"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A nipple shield started without a full evaluation can mask the problem and may reduce transfer further. Continuing the 'current plan' ignores that it has already failed.",
+          "Pain through every feed with these oral findings is not expected soreness. Reassurance delays care while the loss climbs.",
+          "Exclusive pumping may become part of a plan, but making that change without evaluating the cause gives up on fixing the latch.",
+          "CJMM — Recognize cues: pain that persists despite repositioning, clicking, restricted tongue extension, and a heart-shaped tongue tip. Analyze cues: these suggest a tight lingual frenulum (tongue-tie) that prevents a deep latch, which causes both nipple pain and poor transfer (9% loss, close to the limit). Prioritize hypotheses: an anatomic latch problem, not a technique problem. Take action: the guide says to refer for lactation support when pain, poor latch, or ineffective transfer occurs, and the tongue findings need provider evaluation. Evaluate outcomes: pain decreases, swallowing is audible, and weight improves."
+        ]
+      },
+      {
+        "stem": "At discharge, the parent of an exclusively breastfed newborn asks, \"Why does she need vitamin D drops if breast milk is the perfect food?\" Which response by the nurse is best?",
+        "options": [
+          "\"The drops replace the iron that breast milk lacks, which prevents anemia early on.\"",
+          "\"The drops are needed only while supply is low, so you can stop once milk is plentiful.\"",
+          "\"Breast milk is low in vitamin D, so 400 IU daily protects her bones as she grows.\"",
+          "\"The drops help clear jaundice, so you can stop them when her skin color is normal.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This confuses vitamin D with iron. Iron is a separate topic (stores usually last several months in term infants), and the drops are not an iron supplement.",
+          "The need does not depend on milk volume. Even an abundant supply is low in vitamin D, so the drops continue.",
+          "CJMM — Generate solutions and Take action (medication reasoning, 'why give it'): human milk is the ideal food but contains little vitamin D, so exclusively or partially breastfed infants get 400 IU of vitamin D daily, starting in the first days, to prevent rickets and support bone mineralization. Evaluate outcomes: the parent states the purpose and gives the drops daily while continuing to breastfeed.",
+          "Vitamin D does not treat jaundice. Jaundice is managed with effective feeding and phototherapy when indicated, and stopping the drops based on skin color is incorrect."
+        ]
+      },
+      {
+        "stem": "A client who will return to work at 8 weeks is pumping and storing breast milk. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll thaw frozen milk in the microwave on low so it warms up quickly and evenly.\"",
+          "\"Freshly pumped milk can stay in the back of the refrigerator for up to 4 days.\"",
+          "\"Once I thaw frozen milk, I'll use it within 24 hours and won't refreeze it.\"",
+          "\"I'll label each container with the date and always use the oldest milk first.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the client plans to microwave breast milk. Analyze cues: microwaves heat unevenly, creating hot spots that can burn the infant's mouth, and high heat damages protective components of the milk. Take action: teach thawing in the refrigerator overnight or under warm running water, or in a bowl of warm water, and swirling (not shaking hard) to mix. Evaluate outcomes: the client describes a safe thawing method.",
+          "Refrigerating fresh milk for up to 4 days, at the back where the temperature is steadiest, is within standard guidance. This is correct.",
+          "Thawed milk is used within 24 hours and not refrozen. This is correct.",
+          "Dating containers and rotating oldest-first prevents milk from expiring. This is correct."
+        ]
+      },
+      {
+        "stem": "A parent asks how to know when to offer the breast. The 1-day-old newborn is in light sleep in the bassinet. Which behaviors should the nurse teach the parent are EARLY feeding cues? Select all that apply.",
+        "options": [
+          "Rooting and turning the head toward a touch on the cheek",
+          "Bringing the hands to the mouth and sucking on a fist",
+          "Crying loudly with a red face and stiff, flailing arms",
+          "Turning the head away and releasing the nipple",
+          "Lip smacking and sucking movements during light sleep",
+          "Relaxed, open hands while drifting off to sleep"
+        ],
+        "answer": [
+          0,
+          1,
+          4
+        ],
+        "explanations": [
+          "Correct—rooting is a classic early cue that the newborn is ready to feed.",
+          "Correct—hand-to-mouth activity and fist sucking are early hunger cues.",
+          "Incorrect—crying is a LATE cue. By then the newborn is disorganized and often needs calming before a deep latch is possible.",
+          "Incorrect—turning away and releasing the nipple are satiety cues, the signal to end, not start, a feed.",
+          "Correct—lip smacking and sucking motions, even in light sleep, are early cues to begin a feed.",
+          "Incorrect—relaxed, open hands and falling asleep signal fullness, not hunger."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 60-hour-old breastfed newborn has jaundice that the provider is monitoring with bilirubin levels, 3 wet diapers today, and an 8% weight loss. The nurse reviews new prescriptions. Which prescription should the nurse question?",
+        "options": [
+          "Breastfeed at least 8 to 12 times in 24 hours, waking the newborn as needed",
+          "Give 30 mL of glucose water by bottle after each breastfeed to lower bilirubin",
+          "Lactation consultation today to observe a full feed and assess milk transfer",
+          "Weigh daily and record every wet and stooled diaper on the feeding log"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Frequent feeding (8–12 times in 24 hours) increases intake and stooling, which clears bilirubin. This is appropriate.",
+          "CJMM — Recognize cues: a jaundiced breastfed newborn with acceptable output and an 8% loss. Analyze cues: bilirubin is cleared mainly through stool, which depends on adequate milk intake. Water or glucose water does not lower bilirubin; it fills the stomach, displaces milk calories, and reduces breastfeeding demand. Prioritize hypotheses: this order would worsen intake and the jaundice. Take action: question it with the provider. Evaluate outcomes: the plan focuses on frequent effective feeding, as the guide recommends for poor-transfer jaundice.",
+          "Observing a full feed matches the guide: assess the feeding process, not duration. This is appropriate.",
+          "Daily weight and output tracking are the guide's measures of intake. This is appropriate."
+        ]
+      }
+    ],
+    "matfin-wk06-postpartum": [
+      {
+        "stem": "On postpartum day 4 after a vaginal birth, a client's fundus is 1 fingerbreadth below the umbilicus, slightly soft, and midline after voiding. Lochia is still rubra, moderate, with occasional small clots and no odor. Temperature is 37.2°C (99°F). The birth record notes \"placenta delivered with a ragged maternal surface.\" Which conclusion should the nurse report?",
+        "options": [
+          "Expected involution, because the fundus is midline and the client has just voided",
+          "Uterine infection, because the lochia has not progressed to serosa on schedule",
+          "Subinvolution, most likely from retained placental fragments",
+          "Bladder distention, because a full bladder keeps the fundus high and soft"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Midline position and an empty bladder are reassuring, but the HEIGHT for day 4 and the softness are not. Involution is judged on location, firmness, AND height (guide).",
+          "Infection is a cause of subinvolution, but there is no fever, foul odor, or uterine tenderness here. Persistent rubra alone does not prove infection, and the ragged placenta is the stronger cue.",
+          "CJMM — Recognize cues: on day 4 the fundus is only 1 fingerbreadth below the umbilicus and slightly soft, lochia is still rubra, and the placenta was ragged. Analyze cues: the fundus normally reaches the umbilicus by about 12 hours and then descends about 1 fingerbreadth (1 cm) a day, so on day 4 it should be about 4 fingerbreadths below. A high, soft uterus means involution is delayed (subinvolution). Prioritize hypotheses: the guide lists retained placental fragments, infection, and a distended bladder as causes. The bladder is empty, and there is no fever or foul odor, but the ragged placenta points to retained tissue. Take action: report to the provider (expect ultrasound and possible uterotonic or removal). Evaluate outcomes: the fundus descends and lochia progresses.",
+          "A full bladder can displace and soften the uterus, but the client has just voided and the fundus is midline, not deviated. This misreads the cues."
+        ]
+      },
+      {
+        "stem": "The nurse returns phone calls from four clients who gave birth vaginally. Which client needs to be seen first?",
+        "options": [
+          "Day 2: dark red lochia with a small gush and a few grape-sized clots on standing after a nap",
+          "Day 9: pinkish-brown discharge that increases slightly after a long walk, then slows with rest",
+          "Day 18: yellowish-white discharge with a mild, earthy odor and no pelvic pain or fever",
+          "Day 10: discharge that had turned pinkish-brown is now bright red with golf ball–sized clots"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Day 2 rubra with a gush and small clots on standing is lochia that pooled while lying down. It is expected if the flow then settles.",
+          "Day 9 serosa that briefly increases with activity and slows with rest is within expected limits. Pacing activity is appropriate teaching.",
+          "Day 18 lochia alba (yellowish-white) with a mild earthy, not foul, odor is expected and can continue up to about 6 weeks.",
+          "CJMM — Recognize cues: on day 10 the lochia went from serosa back to bright red, with large clots. Analyze cues: the guide says a return to bright red after lochia had lightened, an increasing amount, foul odor, or large clots require evaluation. Prioritize hypotheses: late (secondary) bleeding from subinvolution or retained fragments, which can become heavy quickly. Take action: have this client evaluated first, ask about pad saturation and dizziness, and give instructions to seek emergency care if bleeding is heavy. Evaluate outcomes: the source is identified and bleeding is controlled."
+        ]
+      },
+      {
+        "stem": "A client who is Rh-negative with a negative antibody screen gave birth on Tuesday at 2240. Cord blood results posted Wednesday at 0900 show that the newborn is Rh-positive. The client plans to leave Thursday afternoon. What is the latest time by which Rh immune globulin should be given?",
+        "options": [
+          "Thursday at 2240",
+          "Friday at 2240",
+          "Saturday at 0900",
+          "Friday at 0900"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Thursday 2240 is only 48 hours after birth. Giving it by then is fine, but it is not the deadline.",
+          "CJMM — Recognize cues: Rh-negative, unsensitized client with an Rh-positive newborn. Analyze cues: the guide says to give Rh immune globulin within 72 hours of birth to prevent sensitization. The clock starts at the BIRTH (when fetal Rh-positive cells enter maternal circulation), not when the results post: Tuesday 2240 + 72 hours = Friday 2240. Take action: because the client leaves Thursday, give it before discharge, well inside the window. Evaluate outcomes: no anti-D antibodies form, which protects future Rh-positive pregnancies.",
+          "This counts 72 hours from the lab result instead of from the birth. It would put the dose after the window has closed.",
+          "Friday 0900 is not 72 hours from birth or from the result. It is a miscount that is about 14 hours early."
+        ]
+      },
+      {
+        "stem": "The nurse reviews the records of four Rh-negative postpartum clients whose newborns are Rh-positive. For which client should the nurse clarify a prescription for Rh immune globulin before giving it?",
+        "options": [
+          "Antibody screen positive for anti-D antibodies formed in a prior pregnancy",
+          "Received Rh immune globulin at 28 weeks; antibody screen negative at admission",
+          "Gave birth 70 hours ago; antibody screen negative, and dose not yet given",
+          "Newborn's direct Coombs test negative; client's antibody screen negative"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: this client already has anti-D antibodies from a previous pregnancy. Analyze cues: Rh immune globulin works by PREVENTING sensitization (guide). Once the client has made their own anti-D antibodies, it cannot reverse that and offers no benefit. Prioritize hypotheses: this client is already sensitized, so future pregnancies need high-risk monitoring instead. Take action: clarify the prescription with the provider. Evaluate outcomes: the client is referred for appropriate follow-up in future pregnancies.",
+          "An antepartum dose at 28 weeks does not replace the postpartum dose. The newborn is Rh-positive, so the postpartum dose is still given within 72 hours.",
+          "At 70 hours the client is still inside the 72-hour window. Give it now; the order should not be delayed by questioning it.",
+          "A negative newborn direct Coombs and a negative maternal screen describe an unsensitized client, which is exactly the person who should receive it."
+        ]
+      },
+      {
+        "stem": "On postpartum day 2, a client who slept well overnight asks the nurse to watch them change a diaper and says, \"I want to get this right before we go home. Am I holding her okay?\" Which nursing action best fits the client's current phase?",
+        "options": [
+          "Postpone teaching and focus on meeting the client's own needs for rest and food",
+          "Encourage the client to talk through the birth experience before any teaching",
+          "Give a short demonstration, have the client return it, and praise what they do well",
+          "Refer the client to a parenting class that starts after the 6-week checkup"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Meeting rest and food needs fits the taking-in phase, in the first day or so. This client is past that and ready to learn, so postponing wastes the teachable moment.",
+          "Reviewing the birth story is a taking-in behavior. The client is asking for skill feedback now.",
+          "CJMM — Recognize cues: a rested client who is initiating infant care, seeking feedback, and worried about competence. Analyze cues: this is the taking-hold phase (guide: taking-in, taking-hold, letting-go), when clients focus on mastering infant care and are most ready to learn, but feel anxious about doing it well. Generate solutions and Take action: brief demonstration, return demonstration, and specific praise to build confidence. Evaluate outcomes: the client performs care correctly and voices more confidence.",
+          "Delaying until after 6 weeks misses the taking-hold readiness and leaves the client without skills at discharge. A later class can supplement but not replace teaching now."
+        ]
+      },
+      {
+        "stem": "The nurse reviews follow-up calls from four postpartum clients. Which client needs urgent mental health evaluation?",
+        "options": [
+          "Day 4: cries at commercials and feels irritable, but enjoys holding the baby and naps well",
+          "Day 19: cries daily, can't sleep even when the baby sleeps, and says \"I'm failing as a parent\"",
+          "Day 6: feels overwhelmed by the steady stream of visitors and asks for help limiting them",
+          "Day 3: retells the birth story often and wants the partner to handle the diaper changes"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Day-4 tearfulness and irritability with intact enjoyment of the baby and normal sleep is classic baby blues: mild and expected to resolve by about day 10.",
+          "CJMM — Recognize cues: daily crying on day 19, insomnia even when given the chance to sleep, and feelings of worthlessness. Analyze cues: the guide says baby blues are mild and generally resolve by about day 10. Symptoms persisting well past that, with insomnia and guilt, fit postpartum depression. Prioritize hypotheses: persistent or severe depression requires urgent assessment and treatment (guide). Take action: arrange prompt evaluation, screen for safety (including thoughts of self-harm or harming the baby), and involve support persons. Evaluate outcomes: the client is connected to treatment and support.",
+          "Feeling overwhelmed by visitors is a common, situational stressor. Helping the client set limits is appropriate and not urgent.",
+          "Retelling the birth and relying on others for care on day 3 fits the taking-in phase, which is expected."
+        ]
+      },
+      {
+        "stem": "Five hours after a vaginal birth with epidural anesthesia, a client has voided three times, 60–90 mL each time, and says they still feel \"full down there.\" The fundus is firm, 2 fingerbreadths above the umbilicus, and displaced to the right. Lochia is moderate rubra. Which action should the nurse take?",
+        "options": [
+          "Document adequate output, because the client has voided three times since the birth",
+          "Massage the fundus vigorously and ask the provider to increase the oxytocin infusion",
+          "Encourage the client to drink more oral fluids to increase the volume of each void",
+          "Perform a bladder scan, and catheterize per protocol if the residual volume is high"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Counting voids misses the cue. Small voids with persistent fullness and a displaced fundus mean the bladder is not emptying.",
+          "The fundus is firm, so the problem is displacement, not atony. Massage and more oxytocin do not empty a full bladder, which is the cause.",
+          "More fluid adds to a bladder that is not emptying and delays the needed intervention.",
+          "CJMM — Recognize cues: frequent small voids, a feeling of fullness, and a fundus that is high and displaced to the right. Analyze cues: small, frequent voids after an epidural suggest urinary retention with overflow. The guide notes that bladder distention displaces the uterus and impairs contraction, which raises the risk of bleeding. Prioritize hypotheses: bladder retention, not atony (the fundus is still firm). Take action: confirm with a bladder scan and catheterize per protocol if the residual is high. Evaluate outcomes: after emptying, the fundus returns to midline at the expected height and stays firm."
+        ]
+      },
+      {
+        "stem": "A nursing student is assessing the fundus of a client 2 hours after a vaginal birth. Which action by the student requires the nurse to intervene?",
+        "options": [
+          "Cupping the fundus with one hand while the other hand rests at the client's side",
+          "Asking the client to empty the bladder before beginning the assessment",
+          "Positioning the client supine with the head flat and the knees slightly flexed",
+          "Measuring fundal height in fingerbreadths above or below the umbilicus"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the student palpates with one hand while the other hand is not supporting the uterus. Analyze cues: during fundal assessment the nonpalpating hand is placed just above the symphysis pubis to anchor the lower uterine segment. Without that support, downward pressure can overstretch the ligaments and, rarely, contribute to uterine inversion, and it is more painful. Take action: intervene and coach two-handed technique. Evaluate outcomes: the student supports the lower segment and accurately documents location, firmness, and height (guide).",
+          "Emptying the bladder first is correct. A full bladder displaces the uterus and gives a false height and position (guide).",
+          "Supine with knees slightly flexed relaxes the abdomen for accurate palpation. This is correct.",
+          "Documenting height relative to the umbilicus in fingerbreadths (or cm) is standard. This is correct."
+        ]
+      },
+      {
+        "stem": "On postpartum day 2 after a cesarean birth, a client suddenly reports sharp chest pain that worsens with breathing and says, \"I can't catch my breath.\" HR is 122/min, RR 30/min, and SpO2 88% on room air. The fundus is firm and lochia is light. What is the nurse's first action?",
+        "options": [
+          "Obtain a 12-lead ECG and a troponin level to rule out a cardiac cause of the pain",
+          "Raise the head of the bed, apply oxygen, and call the rapid response team",
+          "Give the prescribed oral analgesic for incisional pain and reassess in 30 minutes",
+          "Coach the client to use the incentive spirometer and then walk in the hallway"
+        ],
+        "answer": 1,
+        "explanations": [
+          "An ECG and troponin may be ordered, but diagnostics come after supporting oxygenation and calling for help. This is the right test at the wrong priority.",
+          "CJMM — Recognize cues: sudden pleuritic chest pain, dyspnea, tachycardia, tachypnea, and hypoxemia after a cesarean. Analyze cues: chest pain and shortness of breath are postpartum danger signs needing urgent evaluation (guide). The postpartum hypercoagulable state plus surgery makes pulmonary embolism the leading hypothesis, and the firm fundus and light lochia rule out hemorrhage. Prioritize hypotheses: impaired gas exchange is the immediate threat (airway and breathing first). Take action: position upright, give oxygen, and summon rapid response. Evaluate outcomes: SpO2 and work of breathing improve while diagnostic testing and treatment begin.",
+          "Treating this as incisional pain misreads sudden dyspnea and hypoxemia, and waiting 30 minutes is unsafe.",
+          "Spirometry and walking prevent complications. They are not treatment for an acute embolism, and exertion could worsen hypoxemia."
+        ]
+      },
+      {
+        "stem": "On postpartum day 3, a client reports a \"pulled muscle\" in the left calf. The left calf is 3 cm larger than the right, warm, and tender. Vital signs are stable, and the client denies chest pain and shortness of breath. Which action should the nurse take?",
+        "options": [
+          "Massage the calf gently and apply a warm pack to relieve the muscle spasm",
+          "Encourage walking in the hallway to improve circulation in the affected leg",
+          "Have the client rest, avoid rubbing the leg, and notify the provider promptly",
+          "Apply a sequential compression device to the left leg and reassess in 1 hour"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Massaging a possible clot can dislodge it. Accepting the client's 'pulled muscle' explanation misreads the cues.",
+          "Walking is prevention, not management of a suspected DVT that has not yet been diagnosed or treated. It is unsafe before evaluation.",
+          "CJMM — Recognize cues: one calf swollen, warm, and tender. Analyze cues: the guide lists unilateral leg swelling or pain as a postpartum danger sign that needs urgent evaluation. Pregnancy and the postpartum period are hypercoagulable, so deep vein thrombosis is the priority hypothesis over muscle strain. Prioritize hypotheses: the main risk is dislodging the clot and causing pulmonary embolism. Take action: limit activity of the leg, do not massage it, and notify the provider for diagnostic testing (e.g., Doppler ultrasound) and anticoagulation. Evaluate outcomes: watch for chest pain or dyspnea that would signal PE.",
+          "Compression devices are used to prevent clots. Applying one to a leg with a suspected DVT can dislodge the clot, and waiting an hour delays evaluation."
+        ]
+      },
+      {
+        "stem": "Before discharge, the nurse evaluates a client's understanding of postpartum warning signs. Which client statements show correct understanding? Select all that apply.",
+        "options": [
+          "\"If I soak through a pad in an hour or less, I'll get help right away.\"",
+          "\"A bad headache this week is just from lack of sleep, so I'll rest it off.\"",
+          "\"If my discharge starts to smell foul or I get a fever, I'll call.\"",
+          "\"Pain and swelling in only one leg needs to be checked that day.\"",
+          "\"Chest pain after birth is usually muscle strain from all the pushing.\"",
+          "\"If I have thoughts of hurting myself or the baby, I'll get help immediately.\""
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—soaking a pad in an hour or less is heavy bleeding, a danger sign that needs immediate help.",
+          "Incorrect—a severe headache (especially with visual changes) can signal postpartum preeclampsia. It is a danger sign, not something to sleep off.",
+          "Correct—fever and foul lochia suggest uterine infection and are listed danger signs.",
+          "Correct—unilateral leg pain or swelling suggests DVT and needs same-day evaluation.",
+          "Incorrect—chest pain is a danger sign (possible PE or cardiac cause) that needs emergency evaluation. Blaming it on pushing delays care.",
+          "Correct—thoughts of harming oneself or the baby require immediate help (call 911 or the crisis line)."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client is 12 hours after an uncomplicated vaginal birth. Which nursing actions support uterine involution and hemostasis? Select all that apply.",
+        "options": [
+          "Remind the client to void every 2 to 3 hours, even without an urge",
+          "Encourage frequent breastfeeding and skin-to-skin contact",
+          "Limit oral fluids so that the bladder fills more slowly",
+          "Assess fundal firmness and height after the client voids",
+          "Keep the client on bed rest for 24 hours to reduce bleeding",
+          "Massage the fundus firmly and continuously, even when it is firm"
+        ],
+        "answer": [
+          0,
+          1,
+          3
+        ],
+        "explanations": [
+          "Correct—sensation may be reduced after birth, so timed voiding prevents distention that displaces the uterus and leads to bleeding.",
+          "Correct—breastfeeding and skin-to-skin release oxytocin, which contracts the uterus and promotes involution.",
+          "Incorrect—restricting fluids risks dehydration and does not prevent retention. The goal is regular emptying, not less urine.",
+          "Correct—assessing after voiding gives an accurate height and position, so displacement is not mistaken for subinvolution.",
+          "Incorrect—early ambulation is encouraged to prevent DVT and promote voiding. Bed rest does not reduce normal lochia.",
+          "Incorrect—massage is for a boggy fundus. Massaging a firm uterus is painful and can tire the muscle, which promotes relaxation."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client who is Rh-negative received Rh immune globulin 36 hours after giving birth to an Rh-positive newborn. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"This keeps my body from making antibodies that could harm a future Rh-positive baby.\"",
+          "\"This shot treats the Rh antibodies my baby already has, so she won't get jaundice.\"",
+          "\"I need to tell my provider early in any future pregnancy that I'm Rh-negative.\"",
+          "\"I may need another dose after a future miscarriage or bleeding during pregnancy.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This is correct. Preventing maternal anti-D formation protects future Rh-positive fetuses.",
+          "CJMM — Recognize cues: the client thinks the injection treats the newborn. Analyze cues: Rh immune globulin is given to the Rh-negative PARENT to prevent sensitization (guide). It protects FUTURE Rh-positive pregnancies and has no effect on the newborn who was just born. Take action: reteach the purpose. Evaluate outcomes: the client explains that the shot prevents their own antibody formation.",
+          "This is correct. Rh status guides care in every pregnancy, including antepartum prophylaxis.",
+          "This is correct. Any event that can mix fetal and maternal blood (miscarriage, bleeding, trauma, invasive procedures) is an indication for another dose."
+        ]
+      },
+      {
+        "stem": "A client going home on postpartum day 2 reviews expected changes in vaginal discharge. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"It should change from red to pinkish-brown and later to a creamy yellowish-white.\"",
+          "\"Some whitish-yellow discharge can keep going for up to about 6 weeks.\"",
+          "\"It's normal for the flow to get heavier each day as I get more active at home.\"",
+          "\"A foul smell or clots bigger than a small plum mean that I should call.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is the correct rubra → serosa → alba progression from the guide.",
+          "This is correct. Lochia alba can continue up to about 6 weeks (guide).",
+          "CJMM — Recognize cues: the client expects the amount of lochia to increase day by day. Analyze cues: lochia should steadily DECREASE in amount and lighten in color (rubra → serosa → alba). The guide lists an increasing amount as a finding that needs evaluation. A brief increase with exertion that settles with rest is different from flow that keeps getting heavier. Take action: reteach that increasing flow should be reported. Evaluate outcomes: the client names an increasing amount, a return to bright red, foul odor, and large clots as reasons to call.",
+          "This is correct. Foul odor and large clots are listed warning signs that require evaluation."
+        ]
+      },
+      {
+        "stem": "A client on postpartum day 5 has subinvolution, and the provider prescribes methylergonovine 0.2 mg orally every 6 hours. Before the first dose, BP is 152/98 (baseline 118/74), and the client reports a mild headache. Which action should the nurse take?",
+        "options": [
+          "Give the dose, because methylergonovine will firm the uterus and lower blood loss",
+          "Give the dose with acetaminophen for the headache and recheck BP in 1 hour",
+          "Give half the dose now and recheck the BP before the next scheduled dose",
+          "Hold the dose, and report the BP and headache to the provider"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The indication (why give it) is right, but this ignores the hold criterion (when to hold it). Elevated BP contraindicates this drug.",
+          "Treating the headache masks a possible danger sign, and giving the drug still exposes the client to dangerous vasoconstriction.",
+          "Nurses do not change a prescribed dose on their own, and any dose is unsafe while the client is hypertensive.",
+          "CJMM — Recognize cues: new hypertension (152/98 from 118/74) and a headache before a vasoconstricting drug. Analyze cues: the guide notes that methylergonovine is avoided with hypertension, because it causes vasoconstriction that can raise BP further. A new headache with elevated BP is also a postpartum danger sign (possible postpartum preeclampsia). Prioritize hypotheses: giving the drug could worsen a hypertensive emergency. Take action: hold the dose and notify the provider of both the BP and the headache. Evaluate outcomes: the provider selects an alternative and evaluates the hypertension."
+        ]
+      },
+      {
+        "stem": "Seven hours after a vaginal birth, a client stands up for the first time since sleeping and reports a \"gush\" of dark red blood with a few small clots. The nurse finds the fundus firm, midline, and at the umbilicus, and the flow then slows to a moderate amount on a fresh pad. Vital signs are unchanged from baseline. Which conclusion is most accurate?",
+        "options": [
+          "Lochia pooled in the vagina while the client was lying down; continue routine monitoring",
+          "The uterus is relaxing intermittently, so the fundus should be massaged every 15 minutes",
+          "A laceration is likely bleeding, because the fundus is firm despite the large gush",
+          "Retained placental fragments are likely, because clots are present this soon after birth"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a single gush of DARK red blood with small clots on first standing, then a moderate flow, a firm midline fundus at the umbilicus, and stable vital signs. Analyze cues: lochia collects in the vagina when the client lies down and drains on standing. A firm uterus at the expected height for 7 hours and a flow that settles are reassuring. Prioritize hypotheses: pooling, not active bleeding. Take action: reassure, change the pad, and continue routine fundus and lochia checks. Evaluate outcomes: the flow stays moderate or less and the fundus stays firm.",
+          "Massage is for a boggy fundus. This fundus is firm, and repeated massage of a firm uterus is painful and unnecessary.",
+          "Laceration bleeding is a continuous trickle of BRIGHT red blood with a firm fundus. A single dark gush that then slows fits pooling.",
+          "Small clots in early rubra, especially after lying down, are expected. Retained fragments show up as a high, soft uterus and persistent or late heavy bleeding."
+        ]
+      },
+      {
+        "stem": "At a 3-week visit, a client says, \"My partner and I are working out who does night feeds, and I miss work more than I expected. I also feel a little sad about not being pregnant anymore.\" The client sleeps between feeds, is eating well, and enjoys the baby. Which response by the nurse is best?",
+        "options": [
+          "\"These feelings suggest postpartum depression, so I'd like you to see a mental health provider today.\"",
+          "\"Shifting roles and missing parts of your old life are normal at this stage; let's talk about support.\"",
+          "\"It sounds like you are still in the taking-in phase, so rest should be your main focus right now.\"",
+          "\"Missing work this early can signal weak attachment, so let's plan more time holding the baby.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Normal sleep, appetite, and enjoyment of the baby argue against depression. An urgent referral would pathologize normal adjustment.",
+          "CJMM — Recognize cues: renegotiating partner roles, missing the old self and work, and mild sadness about the end of pregnancy, with normal sleep, appetite, and enjoyment of the baby. Analyze cues: this is the letting-go phase (guide), when the client accepts the new role, gives up the former self-image, and adjusts relationships. Prioritize hypotheses: expected adaptation, not depression (functioning and enjoyment are intact). Take action: validate the feelings and discuss support, shared roles, and plans for returning to work. Evaluate outcomes: the client voices a workable plan, and the nurse reviews when to call about mood changes.",
+          "Taking-in is the dependent, rest-focused phase of the first day or so. This client is weeks past it.",
+          "Missing work is not a sign of poor attachment. The client enjoys the baby, and this response adds guilt."
+        ]
+      },
+      {
+        "stem": "On postpartum day 3 after a cesarean birth that followed prolonged rupture of membranes, a client's temperature is 38.6°C (101.5°F) and HR is 108/min. The uterus is tender to palpation, and the lochia has a foul odor. Which action should the nurse take?",
+        "options": [
+          "Push oral fluids, because a fever in the first days after birth is usually from dehydration",
+          "Apply ice packs to the abdomen and recheck the temperature again in 4 hours",
+          "Report findings of possible uterine infection and anticipate cultures and IV antibiotics",
+          "Explain that foul-smelling lochia is common after cesarean birth and will clear soon"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A low-grade temperature in the first 24 hours can reflect dehydration, but 38.6°C on day 3 with foul lochia and a tender uterus is infection until proven otherwise.",
+          "Ice packs and waiting 4 hours delay treatment and do not address the source of the fever.",
+          "CJMM — Recognize cues: a fever above 38°C after the first 24 hours, tachycardia, uterine tenderness, and foul lochia, with risk factors (cesarean, prolonged ROM). Analyze cues: fever and foul lochia are guide-listed postpartum danger signs, and infection is a guide-listed cause of subinvolution. Prioritize hypotheses: endometritis, which can progress to sepsis. Take action: report promptly and prepare for cultures, labs, and antibiotics per order. Evaluate outcomes: the temperature falls, tenderness resolves, and lochia loses its odor.",
+          "Foul lochia is never an expected finding. Normal lochia has a fleshy, not foul, odor, and reassurance would delay care."
+        ]
+      },
+      {
+        "stem": "The postpartum nurse receives report on four clients. Which client should the nurse assess first?",
+        "options": [
+          "Day 1: afterpains rated 5/10 during breastfeeding, with a firm fundus at the umbilicus",
+          "Day 2: tearful after a visitor left, saying, \"I don't even know why I'm crying\"",
+          "Day 2: soaked the bedsheets with sweat overnight and is voiding large amounts",
+          "Day 2: headache rated 8/10 not relieved by acetaminophen, and seeing \"sparkles\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Afterpains with breastfeeding and a firm fundus at the umbilicus on day 1 are expected (oxytocin release). They need comfort measures, not first assessment.",
+          "Brief, unexplained tearfulness on day 2 fits baby blues. Support is needed, but it is not the most urgent finding.",
+          "Night sweats and large urine output are normal postpartum diuresis, as the body sheds pregnancy fluid.",
+          "CJMM — Recognize cues: a severe headache unrelieved by analgesia, with visual disturbance. Analyze cues: severe headache or visual changes are guide-listed postpartum danger signs. Preeclampsia can appear or worsen after birth, and eclamptic seizures can follow these symptoms. Prioritize hypotheses: postpartum preeclampsia with severe features is the most dangerous possibility. Take action: assess first: BP, neuro status, reflexes, and notify the provider. Evaluate outcomes: BP is controlled and the client remains seizure-free."
+        ]
+      },
+      {
+        "stem": "Six hours after birth, a client's fundus was 2 fingerbreadths above the umbilicus, deviated to the right, and soft, with heavy lochia. The nurse performed a straight catheterization per protocol and drained 650 mL of urine. Which finding 15 minutes later best indicates that the intervention was effective?",
+        "options": [
+          "Fundus firm, midline, at the umbilicus, with a moderate flow of lochia",
+          "Fundus firm, 2 fingerbreadths above the umbilicus, still deviated right",
+          "Client reports relief of the pelvic pressure and says they want to sleep",
+          "Urine in the collection container is clear yellow with no visible sediment"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the goal of emptying the bladder was to let the uterus return to position and contract (guide: a full bladder displaces the uterus and impairs contraction, leading to bleeding). A fundus that is firm, midline, at the expected height for 6 hours, with lochia down to moderate, shows the cause was corrected and hemostasis restored. Take action: continue scheduled voiding and fundal checks.",
+          "Firmness improved, but the fundus is still high and deviated, which suggests a remaining distention or another cause. The outcome is not yet met.",
+          "Comfort is a good sign but subjective. It does not confirm uterine position, tone, or a reduction in bleeding.",
+          "Normal-looking urine says nothing about whether the uterus has returned to midline and contracted."
+        ]
+      }
+    ],
+    "matfin-wk07-complications": [
+      {
+        "stem": "A client at 30 weeks' gestation arrives in triage with a sudden gush of painless, bright red vaginal bleeding. The uterus is soft and nontender, and the monitor shows mild, irregular contractions. No ultrasound has been done this pregnancy. FHR 145 with moderate variability. Which prescription should the nurse question?",
+        "options": [
+          "Perform a sterile digital cervical exam to check for dilation",
+          "Apply continuous external fetal and contraction monitoring",
+          "Insert a large-bore IV and send a CBC and type and screen",
+          "Obtain an ultrasound to locate the placenta"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: painless, bright red bleeding with a soft, nontender uterus and no ultrasound on record to show where the placenta lies. Analyze cues: this is the classic placenta previa picture; the mild contractions tempt the nurse to check for preterm labor. Prioritize hypotheses: until the placenta is located, previa must be assumed, and a digital exam can push into a low-lying placenta and trigger severe hemorrhage. Take action: hold the cervical exam and clarify with the provider; ultrasound first. Evaluate outcomes: bleeding stays stable and placental location is confirmed before anyone examines the cervix.",
+          "Continuous monitoring of bleeding and FHR is a key action for suspected previa, and the contractions need to be tracked. This order is appropriate.",
+          "Large-bore access and labs prepare for further bleeding or a possible cesarean. This order is appropriate for any antepartum bleed.",
+          "Ultrasound is the key diagnostic step for suspected previa and should happen before any cervical assessment. This order is appropriate."
+        ]
+      },
+      {
+        "stem": "A client at 33 weeks with preeclampsia is being monitored on the antepartum unit. Over 1 hour, the uterus becomes firm and tender between contractions, contractions are now small and every 1–2 minutes, and the client reports constant abdominal pain. There is no vaginal bleeding. HR 116 (was 88), BP 104/66 (was 148/94). Which conclusion by the nurse is most accurate?",
+        "options": [
+          "A concealed placental abruption is likely, and blood loss is greater than what is visible",
+          "Preterm labor is progressing, and the drop in BP shows the preeclampsia is improving",
+          "A placenta previa is likely, because the absence of bleeding rules out an abruption",
+          "Uterine irritability is likely, and hydration and rest should settle the contractions"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: rigid, tender uterus, constant pain, frequent small contractions, rising HR, and a BP that fell from hypertensive to low-normal. Analyze cues: abruption bleeding is often dark and may be concealed behind the placenta, so the absence of visible blood is falsely reassuring; preeclampsia is a risk factor. Prioritize hypotheses: maternal hypovolemia and fetal compromise from placental separation outrank labor or irritability. Generate solutions/Take action: notify the provider, continuous maternal-fetal monitoring, labs, IV access, and prepare for prompt delivery. Evaluate outcomes: trend HR, BP, uterine tone, and FHR.",
+          "Contractions are present, but constant pain and a tender uterus between contractions are not labor. A hypertensive client who suddenly becomes normotensive with tachycardia is losing volume, not improving.",
+          "Previa is painless with a soft uterus. Abruption can occur with no visible bleeding, so this misreads the cues.",
+          "Irritability does not cause constant pain, a rigid uterus, or tachycardia with falling BP. Hydration and rest would delay an emergency response."
+        ]
+      },
+      {
+        "stem": "The nurse on a labor and delivery unit receives four antepartum clients at the same time. Which client should the nurse assess first?",
+        "options": [
+          "A client at 34 weeks with known previa who has a small amount of bright red spotting, a soft uterus, and an FHR of 140",
+          "A client at 36 weeks who reports a bloody mucus discharge after a cervical check, with irregular mild contractions",
+          "A client at 29 weeks after a fall with dark red bleeding, a rigid tender uterus, and an FHR of 100",
+          "A client at 31 weeks who reports a dull low backache and pelvic pressure that began 2 hours ago"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Previa bleeding can recur and must be watched, but small spotting with a soft uterus and a reassuring FHR is stable for the moment. This client is second.",
+          "Blood-tinged mucus after a cervical exam at term is an expected finding, not an emergency.",
+          "CJMM — Recognize cues: dark red bleeding, a rigid tender uterus after trauma, and fetal bradycardia. Analyze cues: this is placental abruption with fetal compromise; separation of a normally implanted placenta can worsen within minutes. Prioritize hypotheses: an unstable maternal-fetal emergency comes before stable bleeding or possible early labor. Take action: assess first, start continuous monitoring, IV access and labs, and prepare for prompt delivery.",
+          "Low backache and pelvic pressure at 31 weeks are preterm labor warning signs that need evaluation soon, but the fetus is not showing compromise yet."
+        ]
+      },
+      {
+        "stem": "A client at 35 weeks with preeclampsia without severe features is on home BP monitoring. Which phone report should the nurse treat as the most urgent?",
+        "options": [
+          "\"My ankles and feet are more swollen tonight after standing all day.\"",
+          "\"I've had heartburn under my ribs since morning; antacids don't help.\"",
+          "\"My BP this morning was 142/90, about the same as at my last visit.\"",
+          "\"I'm going to the bathroom more often, and the baby feels much lower.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Dependent edema after standing is common in late pregnancy and is not one of the guide's red flags. It is worth noting but is not the priority.",
+          "CJMM — Recognize cues: new, persistent epigastric/upper abdominal pain that the client is calling heartburn and that does not respond to antacids. Analyze cues: RUQ/epigastric pain is a preeclampsia red flag for liver involvement and can herald HELLP or eclampsia. Prioritize hypotheses: end-organ involvement outranks stable BP or expected pregnancy discomforts. Take action: have the client come in now for evaluation (BP, labs, fetal assessment). Evaluate outcomes: labs and symptoms guide escalation of care.",
+          "A BP unchanged from the last visit and below the severe range is stable. Worsening BP is the red flag, and this is not worsening.",
+          "Urinary frequency and the baby dropping are expected late-pregnancy changes and are not signs of worsening preeclampsia."
+        ]
+      },
+      {
+        "stem": "A client at 36 weeks with preeclampsia has a generalized tonic-clonic seizure in triage before any medication is started. The seizure has stopped. The client is postictal, positioned on their side with oxygen applied, and has IV access. BP 158/104, RR 18, FHR 110 and recovering. Which prescription should the nurse implement first?",
+        "options": [
+          "IV labetalol to lower the blood pressure",
+          "IV lorazepam to prevent another seizure",
+          "Preparation for an immediate cesarean birth",
+          "An IV magnesium sulfate loading dose"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Lowering BP is part of care, but antihypertensives do not prevent another seizure. This is the right action at the wrong priority.",
+          "Magnesium sulfate, not a benzodiazepine, is the drug of choice for eclampsia, and lorazepam adds sedation to a postictal client's airway risk.",
+          "Fetal bradycardia during and right after a seizure often recovers as the client is stabilized. Birth is planned after the client is stabilized, not before magnesium is given.",
+          "CJMM — Recognize cues: a seizure in a client with preeclampsia, now postictal with airway and safety secured. Analyze cues: this is eclampsia, and recurrent seizures are the immediate threat to both client and fetus. Prioritize hypotheses: seizure prevention comes first once the airway is protected. Take action: give magnesium sulfate as ordered, the drug that prevents and treats eclamptic seizures, then monitor RR, DTRs, urine output, and serum magnesium. Evaluate outcomes: no further seizures and no signs of toxicity."
+        ]
+      },
+      {
+        "stem": "A client at 34 weeks has preeclampsia. Today's labs: platelets 68,000/mm³ (was 190,000 last week), AST and ALT three times normal, and LDH elevated with hemolysis on the smear. The client reports a headache. Which prescription should the nurse question?",
+        "options": [
+          "Continue magnesium sulfate at the current rate",
+          "Repeat CBC and liver enzymes in 6 hours",
+          "Ibuprofen 600 mg PO every 6 hours for headache",
+          "Hourly intake and output with an indwelling catheter"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Magnesium sulfate prevents seizures, and HELLP is a severe form of preeclampsia, so continuing it is expected.",
+          "Serial labs track whether HELLP is worsening and guide timing of delivery. This order is appropriate.",
+          "CJMM — Recognize cues: hemolysis, elevated liver enzymes, and a platelet count that dropped sharply, plus a new headache. Analyze cues: these labs spell HELLP syndrome. Prioritize hypotheses: bleeding risk from thrombocytopenia and worsening disease. Generate solutions: an NSAID impairs platelet function in a client already low on platelets, and a headache in preeclampsia is a red flag that should be reported, not masked. Take action: hold the ibuprofen and notify the provider. Evaluate outcomes: trend platelets, liver enzymes, and neuro symptoms.",
+          "Hourly urine output is needed during magnesium therapy and severe disease. This order is appropriate."
+        ]
+      },
+      {
+        "stem": "A client with preeclampsia has received magnesium sulfate for 8 hours. Hourly urine output has been 40, 28, and now 18 mL. Patellar reflexes are 1+ (were 2+), RR 14, and the client is drowsy but answers questions. Which action should the nurse take?",
+        "options": [
+          "Notify the provider and anticipate a serum magnesium level and a rate change",
+          "Continue the infusion and recheck reflexes and urine output in 1 hour",
+          "Give calcium gluconate IV now and stop the infusion",
+          "Increase the maintenance IV rate to improve the client's urine output"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: falling urine output, reflexes dropping from 2+ to 1+, and drowsiness, with RR still adequate. Analyze cues: low urine output lets magnesium build up, and decreased reflexes are an early toxicity sign. Prioritize hypotheses: developing toxicity, not yet life-threatening. Take action: notify the provider, anticipate a serum magnesium level and a reduced or stopped infusion, and keep calcium gluconate ready. Evaluate outcomes: reflexes, RR, and urine output return to safe ranges.",
+          "Waiting another hour while urine output and reflexes are both trending down lets the level keep climbing. This trend needs action now.",
+          "Calcium gluconate is the antidote for respiratory depression or arrest. With RR 14 and the client responsive, giving it now is premature.",
+          "Raising fluids does not treat magnesium accumulation, and extra fluid in preeclampsia risks pulmonary edema, a guide red flag. Notifying the provider comes first."
+        ]
+      },
+      {
+        "stem": "The charge nurse is reviewing magnesium sulfate safety with a nurse new to the unit. Which statement by the new nurse indicates a need for further teaching?",
+        "options": [
+          "\"I'll keep calcium gluconate at the bedside in case of respiratory depression.\"",
+          "\"I'll assess respiratory rate and deep tendon reflexes on a regular schedule.\"",
+          "\"Brisk, hyperactive reflexes would tell me the magnesium level is too high.\"",
+          "\"A urine output that keeps dropping could mean the magnesium is building up.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Calcium gluconate is the antidote and is kept at the bedside. This statement is correct.",
+          "RR and DTRs are core monitoring parameters during magnesium therapy. This statement is correct.",
+          "CJMM — Evaluate outcomes: the new nurse has reversed the toxicity cue. Magnesium toxicity DECREASES reflexes, with respiratory depression and low urine output. Hyperactive reflexes in preeclampsia point the other way, toward neuromuscular irritability and seizure risk, not an excess of magnesium. Misreading this cue could lead the nurse to stop a needed infusion or to miss true toxicity.",
+          "Low urine output suggests toxicity because magnesium accumulates. This statement is correct."
+        ]
+      },
+      {
+        "stem": "A client at 36 weeks with gestational diabetes managed with insulin is learning what to expect after birth. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"My baby is at risk for a low blood sugar, so the nurses will check it after birth.\"",
+          "\"Because my baby may be large, there is a higher chance of a difficult birth.\"",
+          "\"My baby could have breathing problems or jaundice and will be watched closely.\"",
+          "\"My baby's blood sugar may run high after birth like mine, so it will be watched.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Neonatal hypoglycemia is a key newborn risk, and glucose monitoring after birth is expected. This shows understanding.",
+          "Macrosomia raises the risk of a difficult labor and birth trauma. This shows understanding.",
+          "Respiratory distress and hyperbilirubinemia are listed newborn risks of gestational diabetes. This shows understanding.",
+          "CJMM — Evaluate outcomes: the client has the direction of the newborn's glucose risk backwards. The fetus makes extra insulin in response to maternal hyperglycemia; after the cord is cut, that insulin keeps working without the maternal glucose supply, so the newborn is at risk for HYPOglycemia. Newborn glucose monitoring after birth is important. The nurse should clarify this so the family recognizes jitteriness or poor feeding as warning signs."
+        ]
+      },
+      {
+        "stem": "A client at 30 weeks calls the obstetric triage line. Which reports should prompt the nurse to have the client come in for preterm labor evaluation? Select all that apply.",
+        "options": [
+          "Tightening of the abdomen about every 10 minutes for the past hour",
+          "A dull low backache that comes and goes in waves",
+          "A new, steady leak of watery fluid from the vagina",
+          "Cramping that feels like a menstrual period",
+          "Needing to urinate more often, without burning",
+          "An occasional single tightening when walking that stops with rest"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—regular contractions are the defining warning sign of preterm labor.",
+          "Correct—low backache, especially rhythmic, is a classic preterm labor warning sign.",
+          "Correct—fluid leakage suggests rupture of membranes, which needs evaluation now.",
+          "Correct—menstrual-like cramps are a listed warning sign.",
+          "Incorrect—frequency without dysuria is an expected pregnancy change and is not a warning sign by itself.",
+          "Incorrect—a single, irregular tightening that resolves with rest is not the regular pattern of preterm labor."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client at 31 weeks in preterm labor is receiving IM betamethasone along with a tocolytic. The client asks, \"Is this shot what will stop my contractions?\" Which response by the nurse is accurate?",
+        "options": [
+          "\"No, it helps the baby's lungs mature in case the baby is born early.\"",
+          "\"Yes, it relaxes the uterine muscle so the contractions slow down.\"",
+          "\"No, it protects the baby's brain from injury if birth happens soon.\"",
+          "\"No, it prevents the baby from getting an infection during the birth.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Generate solutions: each preterm labor drug has a distinct purpose. Corticosteroids (betamethasone or dexamethasone) promote fetal lung maturity; they do not stop contractions. Take action: correct the misconception so the client understands that the tocolytic is what may delay birth, buying time for the steroid to work. Evaluate outcomes: the client can state the purpose of each medication.",
+          "Relaxing the uterus to delay birth is the role of a tocolytic such as nifedipine, terbutaline, or indomethacin, not a corticosteroid.",
+          "Fetal neuroprotection is the purpose of magnesium sulfate in preterm labor, not betamethasone.",
+          "Infection prevention, such as GBS prophylaxis, is the purpose of antibiotics when indicated, not a corticosteroid."
+        ]
+      },
+      {
+        "stem": "A client at 29 weeks was admitted 12 hours ago in preterm labor with the cervix 2 cm dilated and contractions every 3–4 minutes. Nifedipine was started. Which finding best shows that the nifedipine is having its intended effect?",
+        "options": [
+          "Deep tendon reflexes remain 2+, and respirations are 16/min and even",
+          "Contractions are irregular, every 15–20 minutes, with no cervical change",
+          "A fetal ultrasound estimates the fetal weight at the 50th percentile",
+          "Maternal BP is 116/70 and HR is 84, both near the admission baseline"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Stable DTRs and RR are safety checks for magnesium sulfate, not evidence that a tocolytic is working.",
+          "CJMM — Evaluate outcomes: a tocolytic is given to delay birth by slowing contractions. Contractions that have spaced out and become irregular, with no further cervical change, show the intended effect. Delaying birth gives time for corticosteroids to mature the fetal lungs and for transfer or other interventions if needed.",
+          "Fetal size reflects growth, not whether contractions have been suppressed. It does not evaluate the drug's effect.",
+          "Stable vital signs show the client is tolerating the drug, which is a safety check rather than evidence of the intended effect on contractions."
+        ]
+      },
+      {
+        "stem": "The fetal head delivers and then retracts against the perineum. The nurse calls for help, and the team responds. Which action by a team member requires the nurse to intervene immediately?",
+        "options": [
+          "Flexing the client's thighs sharply back toward the abdomen",
+          "Pressing downward just above the client's pubic bone",
+          "Noting the time the fetal head was delivered",
+          "Pushing down firmly on the top of the client's uterus"
+        ],
+        "answer": 3,
+        "explanations": [
+          "McRoberts maneuver straightens the sacrum and rotates the pubic bone upward. This is a correct action.",
+          "Suprapubic pressure pushes the anterior shoulder down and under the pubic bone. This is a correct action.",
+          "Documenting the head-to-body interval is appropriate during a shoulder dystocia and does not delay care.",
+          "CJMM — Recognize cues: the turtle sign means the anterior shoulder is impacted behind the symphysis pubis. Analyze cues: fundal pressure drives the shoulder harder against the pubic bone, worsening the impaction and raising the risk of brachial plexus injury, fracture, and uterine injury. Take action: stop the fundal pressure at once and redirect to McRoberts and suprapubic pressure. Evaluate outcomes: the shoulder releases and the body delivers."
+        ]
+      },
+      {
+        "stem": "Following a shoulder dystocia, a client births a 4,450 g newborn. Twenty minutes later, the fundus is firm, midline, and at the umbilicus, the bladder was just emptied, and a steady trickle of bright red blood continues from the vagina. HR 104. Which action should the nurse take next?",
+        "options": [
+          "Massage the fundus vigorously until bleeding slows",
+          "Notify the provider to inspect the birth canal for a laceration",
+          "Increase the oxytocin infusion rate as ordered",
+          "Reassess fundal tone and bleeding again in 15 minutes"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Massage treats a boggy uterus. This fundus is already firm, so massage misreads the cause and adds pain.",
+          "CJMM — Recognize cues: bright red, steady bleeding with a FIRM fundus and an empty bladder after a traumatic birth of a large baby. Analyze cues: of the 4 Ts, tone is not the problem, so trauma (a cervical, vaginal, or perineal laceration) is the leading hypothesis; maternal hemorrhage is a known complication of shoulder dystocia. Take action: notify the provider for inspection and repair, and quantify blood loss. Evaluate outcomes: bleeding stops after repair, and HR returns toward baseline.",
+          "Oxytocin treats atony. Increasing it will not stop bleeding from a laceration.",
+          "A steady bleed with a rising HR is not something to watch for 15 minutes. Delaying lets blood loss grow."
+        ]
+      },
+      {
+        "stem": "A client at 38 weeks with a fundal placenta has spontaneous rupture of membranes while the fetal head is at −3 station. Within a minute, the FHR falls from 140 to 80 and stays there. No cord is visible at the introitus. Which action should the nurse take first?",
+        "options": [
+          "Turn the client to the left side and start oxygen by mask",
+          "Increase the IV fluid rate and recheck the FHR in 5 minutes",
+          "Page the provider and wait at the bedside for further orders",
+          "Perform a sterile vaginal exam to feel for a prolapsed cord"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Position change and oxygen are general intrauterine resuscitation, but they do not relieve a cord trapped under the presenting part. This is the right idea at the wrong priority.",
+          "Fluids do not relieve mechanical compression, and waiting 5 minutes with bradycardia risks fetal hypoxic injury.",
+          "Help is needed, but waiting for orders wastes the minutes in which the nurse can relieve the compression directly.",
+          "CJMM — Recognize cues: sudden, sustained fetal bradycardia right after membranes rupture with a high, unengaged presenting part. Analyze cues: this is the classic setup for umbilical cord prolapse; the cord may be palpable even if not visible. Prioritize hypotheses: cord compression causing fetal hypoxia. Take action: a sterile vaginal exam confirms the cord, and if it is felt, the nurse keeps the gloved hand in place to lift the presenting part off the cord while calling for help. With a fundal placenta, a vaginal exam is safe. Evaluate outcomes: FHR recovery while the team prepares for emergency birth."
+        ]
+      },
+      {
+        "stem": "A client at 37 weeks has a loop of umbilical cord visible at the vaginal opening after membranes rupture. The nurse has called for help. Which action is most appropriate while the team prepares for birth?",
+        "options": [
+          "Gently push the cord back into the vagina to restore blood flow",
+          "Keep a gloved hand lifting the presenting part with the client in knee-chest",
+          "Hold the cord between two fingers to count its pulse every few minutes",
+          "Remove the hand once the client is in Trendelenburg for transport"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Replacing the cord is contraindicated. Handling it can cause vasospasm and further reduce blood flow to the fetus.",
+          "CJMM — Generate solutions: the goal is to take pressure off the cord until the baby is born. Take action: elevate the presenting part with a gloved hand and keep it there, position the client knee-chest or Trendelenburg as directed, avoid handling the cord, and prepare for emergency birth. Evaluate outcomes: FHR improves while pressure is relieved, and the hand stays in place until the baby is delivered.",
+          "Repeated handling of the cord should be avoided because it can cause vasospasm. Continuous FHR monitoring tells the nurse whether the fetus is perfused.",
+          "Positioning helps, but it does not replace manual elevation. Removing the hand lets the presenting part settle back onto the cord."
+        ]
+      },
+      {
+        "stem": "One hour after a vaginal birth, a client's quantified blood loss is 1,100 mL. HR 126, BP 86/50, capillary refill 4 seconds, and the client says, \"I feel like something is wrong.\" A stat hemoglobin is 11.6 g/dL (prenatal value 12.0 g/dL). Which conclusion is most accurate?",
+        "options": [
+          "The stable hemoglobin shows the loss is tolerated; tachycardia likely reflects anxiety",
+          "Blood loss is within expected limits for a vaginal birth and needs routine monitoring",
+          "The client meets the criteria for hemorrhage, and the hemoglobin has not yet caught up",
+          "The vital signs suggest dehydration, and oral fluids should be encouraged first"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A hemoglobin drawn during active bleeding lags behind the loss. Labeling shock vital signs as anxiety misses hemorrhage.",
+          "A loss of 1,000 mL or more meets the lecture definition of PPH, and the vital signs show compromise, so routine monitoring is unsafe.",
+          "CJMM — Recognize cues: cumulative loss of 1,100 mL, tachycardia, hypotension, delayed capillary refill, and a sense of doom. Analyze cues: the lecture defines PPH as cumulative loss of 1,000 mL or more OR any loss causing hemodynamic compromise; this client meets both. Hemoglobin and hematocrit changes are delayed because the blood lost is whole blood, so a near-normal value is falsely reassuring. Take action: activate the hemorrhage response without waiting for labs to change. Evaluate outcomes: HR, BP, perfusion, and mental status.",
+          "The findings follow measured blood loss, not dehydration. Oral fluids do not treat hemorrhagic shock and delay IV access and blood products."
+        ]
+      },
+      {
+        "stem": "Fifteen minutes after birth, a client's fundus is boggy and 2 cm above the umbilicus, and blood is flowing steadily onto the pad. HR 112, BP 100/62. Which actions should the nurse take? Select all that apply.",
+        "options": [
+          "Massage the fundus until it becomes firm",
+          "Call for help and activate the hemorrhage response",
+          "Hold uterotonic medications until the CBC results are back",
+          "Help the client empty the bladder or catheterize as ordered",
+          "Ensure large-bore IV access and increase oxytocin as ordered",
+          "Remove warm blankets to monitor skin color more closely"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "explanations": [
+          "Correct—fundal massage stimulates the atonic uterus to contract and compress bleeding vessels.",
+          "Correct—PPH needs more hands; calling for help is an immediate action.",
+          "Incorrect—waiting for labs delays treatment; H/H changes lag behind the loss.",
+          "Correct—a full bladder displaces the uterus and keeps it from contracting.",
+          "Correct—large-bore access allows fluids and blood, and more oxytocin treats atony.",
+          "Incorrect—the client should be kept warm; hypothermia worsens bleeding and shock."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client with chronic hypertension (BP 154/98) and no history of asthma has persistent uterine atony after vaginal birth despite fundal massage and an oxytocin infusion. Which prescription should the nurse question?",
+        "options": [
+          "Carboprost tromethamine 250 mcg IM",
+          "Methylergonovine 0.2 mg IM",
+          "Increase oxytocin infusion as ordered",
+          "Transfuse 1 unit of packed red blood cells"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Carboprost is avoided with asthma, which this client does not have, so it is an appropriate choice here.",
+          "CJMM — Recognize cues: ongoing atony in a client with hypertension and no asthma. Analyze cues: each second-line uterotonic has a lecture caution: methylergonovine is avoided with hypertension, and carboprost is avoided with asthma. Prioritize hypotheses: methylergonovine could push an already elevated BP to a dangerous level. Take action: hold it and clarify with the provider; another uterotonic can be used. Evaluate outcomes: firm fundus and decreasing bleeding without a hypertensive crisis.",
+          "Increasing oxytocin is a standard immediate action for atony and is appropriate.",
+          "Blood products are part of hemorrhage management as ordered and are appropriate when bleeding continues."
+        ]
+      },
+      {
+        "stem": "A client had an emergency cesarean birth for a severe placental abruption 2 hours ago. The fundus is firm and midline, but the client is now oozing blood from the IV site and incision, and lochia remains heavy and does not clot. Which of the 4 Ts should the nurse suspect, and what is the priority?",
+        "options": [
+          "Tone; massage the fundus and increase the oxytocin infusion as ordered",
+          "Tissue; prepare the client for removal of retained placental fragments",
+          "Trauma; prepare the client for return to surgery to repair an injury",
+          "Thrombin; notify the provider and anticipate clotting labs and blood products"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A firm, midline fundus means tone is adequate. Massage and oxytocin will not stop bleeding from multiple sites.",
+          "Retained tissue keeps the uterus from contracting well and does not cause oozing from the IV site and incision.",
+          "A laceration bleeds from one source. Oozing from several sites, including the IV site, points to a systemic clotting problem.",
+          "CJMM — Recognize cues: bleeding from several sites (IV site, incision) and lochia that does not clot, while the uterus stays firm. Analyze cues: bleeding everywhere with a firm uterus points to a clotting problem; severe abruption is a known trigger for coagulopathy. Prioritize hypotheses: Thrombin (coagulopathy) is the leading T. Take action: notify the provider, anticipate coagulation labs and blood products, and keep quantifying blood loss. Evaluate outcomes: oozing stops and coagulation values improve."
+        ]
+      }
+    ],
+    "matfin-wk08-newborn": [
+      {
+        "stem": "A term newborn is born vaginally to a client whose gestational diabetes was managed with insulin. At 2 minutes the newborn is crying, pink centrally, HR 152/min, RR 50/min, with good tone. The newborn has a glucose check due per protocol at 1 hour. Which plan for the first hour is best?",
+        "options": [
+          "Place the newborn under the radiant warmer for the bath and glucose check, then return them to the parent to feed",
+          "Swaddle the newborn in the bassinet beside the parent and hold the first feeding until the 1-hour glucose result",
+          "Dry the newborn on the parent's chest, add a hat and warm blanket, and support an early breastfeed",
+          "Give a small bottle of formula in the warmer first so the glucose is stable before skin-to-skin begins"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Separating a stable newborn for a bath removes the skin-to-skin that protects temperature and glucose, and a bath adds evaporative heat loss. The glucose check can be done skin-to-skin.",
+          "The bassinet loses the warming and glucose-protective benefits of skin-to-skin, and delaying the first feed for a lab is backwards: early feeding is how hypoglycemia is prevented in a stable IDM.",
+          "CJMM — Recognize cues: a vigorous, stable term newborn (normal HR, RR, central color, tone) who is an infant of a diabetic mother. Analyze cues: stability means no resuscitation need; being an IDM means hypoglycemia risk. Prioritize hypotheses: the main threats in the first hour are heat loss and falling glucose. Generate solutions: immediate skin-to-skin stabilizes temperature, heart rate, and breathing, supports breastfeeding, and may help prevent hypoglycemia; early, frequent feeding when stable is the guide's first-line glucose measure. Take action: dry on the chest, hat and warm blanket, help an early latch, and check glucose per protocol. Evaluate outcomes: temperature, breathing, and the protocol glucose result.",
+          "Feeding early is right, but taking a stable newborn away from the parent for a bottle trades a protective intervention (skin-to-skin with an early breastfeed) for a separation the newborn's condition does not call for."
+        ]
+      },
+      {
+        "stem": "After an uncomplicated term birth, the provider waited 45 seconds before clamping the cord. The nurse explains the reason to the parents. Which parent statement indicates a need for further teaching?",
+        "options": [
+          "\"Waiting let more of the placenta's blood flow into the baby, so she has more blood volume.\"",
+          "\"The extra blood helps build her iron stores, so she's less likely to become anemic.\"",
+          "\"Since she got that extra blood, she won't need the vitamin K shot after all.\"",
+          "\"The provider waited under a minute, which is about how long the delay usually lasts.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Correct understanding: the delay lets placental blood transfuse into the newborn and raises blood volume.",
+          "Correct understanding: more blood volume means more iron stores, which lowers the risk of anemia in early infancy.",
+          "CJMM — Evaluate outcomes: the parent has mixed up two different interventions. Delayed cord clamping (lecture: 30–60 seconds) increases newborn blood volume and improves iron stores, reducing anemia. It does nothing for clotting. Vitamin K is given for clotting factors the newborn cannot yet make, so it is still needed. Take action: clarify that the delay is about blood volume and iron, and that the vitamin K injection is still recommended.",
+          "Correct understanding: 45 seconds falls within the 30–60 seconds the lecture teaches."
+        ]
+      },
+      {
+        "stem": "During a cesarean birth in a cool operating room, a term newborn has been dried and placed on the parent's chest, but the newborn's hair is still damp and the drying towel is wrapped around the newborn. The axillary temperature is 36.3 °C (97.3 °F). The newborn is pink and breathing easily. Which action should the nurse take first?",
+        "options": [
+          "Obtain a heel-stick glucose, since cold stress uses up the newborn's glucose stores",
+          "Remove the damp towel, dry the head, add a hat, and cover both with dry warm blankets",
+          "Ask the staff to raise the operating room temperature and recheck the newborn in 30 minutes",
+          "Move the newborn to the nursery radiant warmer until the temperature reaches the normal range"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Cold stress can lead to hypoglycemia, so a glucose check may follow, but checking glucose while the newborn keeps losing heat through wet linen treats a downstream effect before the cause.",
+          "CJMM — Recognize cues: a temperature just below the normal range, damp hair, and a wet towel against the skin in a cool room. Analyze cues: newborns lose heat easily (large surface area for their weight, limited insulation, immature thermoregulation), and the wet towel and damp head mean evaporative loss is still going on. Prioritize hypotheses: ongoing heat loss is the cause to stop first. Generate solutions and take action: dry promptly, remove wet linens, add a hat and warm blankets, and keep skin-to-skin. Evaluate outcomes: recheck the temperature and watch for signs of hypoglycemia.",
+          "A warm environment helps, but raising the room temperature and waiting 30 minutes leaves the wet towel in place. Removing wet linen and drying the head stops the loss now.",
+          "Separating the newborn from the parent loses skin-to-skin, which is itself an effective warming method, and transport exposes them to more heat loss. Removing wet linen comes first."
+        ]
+      },
+      {
+        "stem": "The nurse teaches the parents of a 1-day-old about keeping the newborn warm at home. Which parent statement indicates a need for further teaching?",
+        "options": [
+          "\"Babies lose heat fast because they have a lot of skin surface for their small size.\"",
+          "\"I'll change a wet diaper or outfit right away instead of waiting for the next change.\"",
+          "\"After a bath I'll dry her quickly, especially her head, and put a hat on her.\"",
+          "\"She's got plenty of baby fat, so she holds her heat about as well as I do.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Correct understanding: a large surface area relative to weight is one of the main reasons newborns lose heat.",
+          "Correct understanding: wet clothing causes evaporative heat loss, so prompt removal is the right measure.",
+          "Correct understanding: prompt drying and a hat limit evaporative loss after a bath, and the head is a large surface for heat loss.",
+          "CJMM — Evaluate outcomes: the parent's statement contradicts why newborns are at risk. Newborns have limited insulation and immature thermoregulation in addition to a large surface area relative to weight, so they cannot hold heat the way an adult can. Take action: re-teach the three reasons and the measures (dry promptly, remove wet clothing, hat, skin-to-skin or warm blankets, warm room)."
+        ]
+      },
+      {
+        "stem": "The nurse is about to weigh and measure a 35-minute-old newborn and give the admission medications. The nurse notes RR 76/min, expiratory grunting, nasal flaring, subcostal retractions, and a dusky color around the lips. Which action should the nurse take?",
+        "options": [
+          "Stop the admission tasks, position the airway, assess SpO2, and call the neonatal team now",
+          "Finish the weight and measurements quickly, since they take only a few minutes, and then reassess the breathing",
+          "Place the newborn skin-to-skin and offer the breast, since skin-to-skin helps stabilize heart rate and breathing",
+          "Recheck the respiratory rate in 30 minutes, since a fast rate is common during the first period of transition"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: persistent tachypnea, grunting, flaring, retractions, and duskiness around the lips. Analyze cues: these are concerning signs of respiratory distress, and central cyanosis is never an expected transition finding. Prioritize hypotheses: impaired oxygenation outranks every routine task. Take action: per the NCLEX priority, assess airway and breathing and get immediate help. Keep airway and thermal support, assess oxygenation and work of breathing, and notify the neonatal team promptly. Do not put routine measurements ahead of stabilization.",
+          "The guide says not to put routine measurements ahead of stabilization. Even a few minutes of handling and exposure delays help and adds cold stress, which raises oxygen use.",
+          "Skin-to-skin supports a stable newborn's transition, but a newborn in distress needs airway positioning, oxygen assessment, and the neonatal team. Breastfeeding also raises the risk of aspiration in a tachypneic newborn.",
+          "Some transient tachypnea can occur, but tachypnea with grunting, flaring, retractions, and duskiness is distress. Waiting 30 minutes delays escalation."
+        ]
+      },
+      {
+        "stem": "The nurse reviews four term newborns in the mother-baby unit. Which newborn requires immediate escalation?",
+        "options": [
+          "A 1-hour-old with bluish hands and feet, pink lips and trunk, and RR 52/min",
+          "A 40-minute-old who just finished crying, with HR 156/min and RR 58/min",
+          "A 2-hour-old in quiet sleep with HR 118/min, pink color, and good flexed tone",
+          "A 90-minute-old with rosy cheeks, a bluish tongue and gums, and RR 60/min"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Acrocyanosis (blue hands and feet) with a pink central color is a common, expected finding in the first hours. Normal transition includes improving central color.",
+          "A heart rate and respiratory rate at the upper end of normal right after crying are expected and settle with rest.",
+          "A heart rate in the low normal range during quiet sleep, with pink color and good tone, is a reassuring finding.",
+          "CJMM — Recognize cues: a bluish tongue and gums. Analyze cues: the tongue and mucous membranes show central oxygenation, and here they are blue even though the cheeks look rosy. That is central cyanosis, which is not an expected transition finding. Prioritize hypotheses: hypoxemia, possibly respiratory or cardiac, is the most dangerous problem on this list. Take action: assess airway, breathing, and SpO2 and notify the neonatal team promptly."
+        ]
+      },
+      {
+        "stem": "The nurse assesses a 4-hour-old term newborn. Which findings should the nurse report to the neonatal team promptly? Select all that apply.",
+        "options": [
+          "Audible grunting on each exhalation",
+          "Nasal flaring with each breath",
+          "Blue hands and feet with a pink tongue and trunk",
+          "A 25-second pause in breathing with color change",
+          "RR 48/min with an irregular rhythm and no retractions",
+          "Limp, floppy tone when the newborn is lifted"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—grunting is the newborn's attempt to keep the alveoli open (auto-PEEP). It is a sign of distress, not an expected transition finding.",
+          "Correct—nasal flaring shows increased work of breathing and is on the guide's list of concerning signs.",
+          "Incorrect—acrocyanosis with a pink tongue and trunk is peripheral, not central, cyanosis. It is expected in the first hours.",
+          "Correct—a pause of 20 seconds or more, or a shorter pause with a color change, is apnea, not periodic breathing. Apnea needs immediate airway assessment and escalation.",
+          "Incorrect—newborn respirations are normally irregular, and 48/min with no retractions is within the normal range of 30–60/min.",
+          "Correct—poor tone in a newborn who should be flexed can signal hypoxia, sepsis, or hypoglycemia and is listed as a concerning sign."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 1-hour-old with grunting, retractions, and SpO2 89% was placed under a radiant warmer, and the neonatal team started oxygen. Which reassessment finding best indicates the interventions are effective?",
+        "options": [
+          "The newborn has stopped crying, is sleeping deeply, and is difficult to rouse for assessment",
+          "The hands and feet have turned pink, while RR remains 78/min with intermittent grunting",
+          "RR is 56/min, grunting and retractions have resolved, and the tongue and lips are pink",
+          "RR has fallen from 80/min to 28/min, and the newborn has become quiet and less active"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Being hard to rouse is not calm. It may mean worsening hypoxia, fatigue, or hypoglycemia and needs escalation, not reassurance.",
+          "Peripheral color is the least reliable sign. Persistent tachypnea with grunting means the distress continues.",
+          "CJMM — Evaluate outcomes: the goal of airway, oxygen, and thermal support is effective, unlabored breathing with central pinkness. A normal rate, no grunting or retractions, and a pink tongue and lips show that work of breathing and oxygenation have both improved, which matches normal transition (effective respirations and improving color).",
+          "A sudden drop to below 30/min with decreased activity suggests the newborn is tiring or slowing toward apnea, which is deterioration, not improvement."
+        ]
+      },
+      {
+        "stem": "A nurse on a mother-baby unit receives four calls at the same time. Which situation should the nurse respond to first?",
+        "options": [
+          "An 18-hour-old breastfed newborn whose parent noticed that the newborn's face and eyes look yellow",
+          "A 3-hour-old newborn whose parent reports a grunting noise with each breath and a chest that \"sinks in\"",
+          "A postpartum client 6 hours after birth with a firm fundus at the umbilicus and moderate lochia rubra",
+          "A parent of a 30-hour-old who reports cracked nipples and asks for a lactation consultant"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Jaundice in the first 24 hours is pathologic until evaluated and needs prompt bilirubin evaluation, so it is second. A breathing problem comes before it.",
+          "CJMM — Recognize cues: grunting and retractions in a 3-hour-old. Analyze cues: these are classic signs of newborn respiratory distress. Prioritize hypotheses: using airway and breathing first, this newborn's oxygenation is the most immediate threat. Jaundice in the first 24 hours is also concerning but is not an airway problem. Take action: assess airway and breathing and get immediate help, then address the early jaundice promptly.",
+          "A firm fundus at the umbilicus with moderate lochia rubra at 6 hours is an expected postpartum finding.",
+          "Cracked nipples need lactation support to protect milk transfer, but the problem is not time-critical compared with respiratory distress."
+        ]
+      },
+      {
+        "stem": "The nurse reviews admissions to the newborn nursery. Which newborns require blood glucose surveillance per protocol? Select all that apply.",
+        "options": [
+          "A 39-week, 4,450-g newborn whose parent had gestational diabetes treated with insulin",
+          "A 36-week, 2,600-g newborn born vaginally after spontaneous labor",
+          "A 39-week, 2,300-g newborn whose parent smoked throughout pregnancy",
+          "A 40-week, 3,500-g newborn whose parent's gestational diabetes was diet-controlled",
+          "A 39-week, 3,400-g newborn born after a long labor with molding of the head",
+          "A 40-week, 3,300-g newborn with a loose nuchal cord and Apgar scores of 8 and 9"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—this newborn is both an infant of a diabetic mother and large for gestational age, two risk factors at once.",
+          "Correct—36 weeks is preterm (before 37 weeks). Preterm newborns have limited glycogen stores, even when their weight looks reassuring.",
+          "Correct—2,300 g at 39 weeks is small for gestational age (smoking is a cause of growth restriction). SGA newborns have low glycogen reserves.",
+          "Correct—an infant of a diabetic mother is at risk even with diet-controlled diabetes and a normal birth weight, because fetal insulin production may still be high. Do not skip screening because the weight is normal.",
+          "Incorrect—molding after a long labor is a benign, self-limiting head-shape change. This newborn is term and AGA with no glucose risk factor listed.",
+          "Incorrect—a loose nuchal cord with Apgars of 8 and 9 shows a good transition, and this newborn is term and AGA with no listed risk factor."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 5-hour-old, 39-week newborn who weighs 2,250 g has slept through two feeding attempts. The axillary temperature is 36.4 °C (97.5 °F). The parent says, \"He's such an easy baby—he just wants to sleep.\" Which conclusion and action by the nurse are best?",
+        "options": [
+          "Lethargy, poor feeding, and low temperature in an SGA newborn suggest hypoglycemia; check glucose now",
+          "Sleepiness is expected in the first day after birth; document the feeding attempts and try again at the next 3-hour feed",
+          "The low temperature is the main problem; add a second blanket and recheck the temperature in 1 hour before feeding",
+          "The newborn may be developing jaundice; ask for a transcutaneous bilirubin before the next feeding attempt"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a term newborn weighing 2,250 g (small for gestational age), two missed feeds, lethargy, and temperature instability. Analyze cues: SGA newborns are on the guide's at-risk list, and poor feeding, lethargy, and temperature instability are all listed signs of hypoglycemia. Prioritize hypotheses: hypoglycemia can progress to apnea or seizures, so it outranks the other explanations. Take action: check glucose per protocol, warm skin-to-skin, and treat and escalate per protocol. Evaluate outcomes: recheck glucose, temperature, and feeding.",
+          "Some sleepiness is normal, but an at-risk newborn who misses feeds with temperature instability shows warning signs. Waiting 3 hours could let hypoglycemia worsen.",
+          "Warming is needed, but treating the temperature alone misses that the temperature, lethargy, and poor feeding together point to hypoglycemia in an at-risk newborn.",
+          "Jaundice can cause sleepiness, but no yellowing is described and the newborn is only 5 hours old. Glucose is the urgent, testable hypothesis in an SGA newborn."
+        ]
+      },
+      {
+        "stem": "A 1-hour-old, 4,300-g infant of a mother with type 1 diabetes has a heel-stick glucose just below the unit's treatment threshold. The newborn is pink, has good tone, is not jittery, and is rooting while skin-to-skin. The protocol lists buccal dextrose gel, a feeding, and a recheck. Which action should the nurse take?",
+        "options": [
+          "Call the provider for an immediate IV dextrose bolus because the newborn is an infant of a diabetic mother",
+          "Hold feeding until a repeat glucose confirms the value, so that the result is not falsely raised",
+          "Move the newborn to the warmer for continuous observation and give the dextrose gel there",
+          "Give the dextrose gel, start a breastfeed skin-to-skin, and recheck the glucose per protocol"
+        ],
+        "answer": 3,
+        "explanations": [
+          "IV dextrose is used to escalate symptomatic or refractory hypoglycemia. This newborn is asymptomatic and stable, so the protocol's first-line steps come first. Being an IDM is the reason for screening, not a reason to skip them.",
+          "Holding the feed delays the main treatment. Feeding is part of the intervention, not something that spoils the result.",
+          "The gel is right, but taking a stable newborn away from the parent gives up skin-to-skin, which supports glucose and temperature, and delays the breastfeed.",
+          "CJMM — Recognize cues: an LGA infant of a diabetic mother, a low glucose, and NO symptoms (pink, good tone, not jittery, rooting). Analyze cues: this is asymptomatic hypoglycemia in a stable newborn. Generate solutions: the guide says to feed early and frequently when stable and treat low glucose according to protocol, and to escalate symptomatic hypoglycemia. Take action: give the gel, start the feed skin-to-skin, and recheck. Evaluate outcomes: the recheck value, plus watching for jitteriness, lethargy, poor feeding, apnea, or seizures, which would trigger escalation."
+        ]
+      },
+      {
+        "stem": "The nurse teaches the parent of a 2-hour-old infant of a diabetic mother about the newborn's glucose plan. Which parent statement indicates correct understanding?",
+        "options": [
+          "\"Since my diabetes was well controlled with insulin, his blood sugar checks are just a precaution we can skip.\"",
+          "\"I'll keep him skin-to-skin, breastfeed early and on cue, and tell you if he's shaky or too sleepy to eat.\"",
+          "\"I'll let him sleep through the first night so he can recover from birth, then start regular feeds in the morning.\"",
+          "\"Once he's had one good feed and a normal check, he won't need any more sugar checks while we're here.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Infants of diabetic mothers need glucose surveillance per protocol whatever the parent's control. The newborn's own insulin output can still be high after birth.",
+          "CJMM — Evaluate outcomes: this statement includes all three parts of the plan. Skin-to-skin may help prevent hypoglycemia, early and frequent feeding when stable is the primary measure, and the parent can recognize warning signs (jitteriness, poor feeding, lethargy) and report them so symptomatic hypoglycemia is escalated.",
+          "Long gaps without feeding are exactly what lets glucose fall in an at-risk newborn. The guide calls for early and frequent feeding.",
+          "Surveillance continues for the period the protocol sets. One normal value after one feed does not end the risk window."
+        ]
+      },
+      {
+        "stem": "A 52-hour-old breastfed newborn has yellow skin from the face to the abdomen. The newborn is sleepy at the breast, the parent hears few swallows, and there have been 2 wet diapers in the past 24 hours. Weight is down 9% from birth. Which action should the nurse take?",
+        "options": [
+          "Reassure the parent that jaundice on day 2 to 3 is physiologic and continue the current feeding routine",
+          "Advise giving water between breastfeeds to help flush the bilirubin out through the urine",
+          "Observe a full feeding, report the low output and weight loss, and anticipate a bilirubin level",
+          "Recommend stopping breastfeeding for 48 hours and switching to formula until the jaundice clears"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Jaundice after 24 hours can be physiologic, but here it is spreading and paired with low output and poor transfer, so an unchanged routine misses a feeding problem that is driving the bilirubin up.",
+          "Water adds no calories and does not increase stooling, which is how bilirubin is mostly cleared. It displaces milk intake and can worsen both jaundice and weight loss.",
+          "CJMM — Recognize cues: jaundice spreading to the abdomen, a sleepy newborn with few swallows, low urine output, and a 9% weight loss. Analyze cues: these point to poor milk transfer, and the guide warns that poor milk transfer can worsen hyperbilirubinemia. Prioritize hypotheses: jaundice made worse by ineffective feeding. Generate solutions and take action: assess bilirubin risk, feeding adequacy, output, and progression (observe a feed, count output, report), and obtain lactation support. Evaluate outcomes: more swallows and diapers, weight trend, and bilirubin trend.",
+          "Stopping breastfeeding is not the first step. The problem is milk transfer, which is fixed by assessing and improving the latch and supplementing as prescribed, not by stopping."
+        ]
+      },
+      {
+        "stem": "The nurse reviews four breastfed term newborns at 0600. Which newborn should the nurse report to the provider for prompt bilirubin evaluation first?",
+        "options": [
+          "A 14-hour-old with yellow color on the face and sclera noted at the last assessment",
+          "A 60-hour-old with yellow face and chest who feeds every 2–3 hours and has 6 wet diapers",
+          "A 72-hour-old with yellow face and upper chest whose bilirubin is trending down after feeding support",
+          "A 4-day-old with faint yellow sclera who is alert, feeding well, and has had 4 stools today"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: jaundice that is visible at 14 hours of age. Analyze cues: jaundice in the first 24 hours is concerning and pathologic until evaluated, because it points to a rapid rise in bilirubin (for example, hemolysis). Prioritize hypotheses: early-onset jaundice carries the highest risk of rising quickly to dangerous levels. Take action: report it now and anticipate a bilirubin level and a risk assessment.",
+          "Jaundice after 24 hours with good feeding and good output is consistent with physiologic jaundice. It still needs monitoring, but it is not the priority.",
+          "A downward bilirubin trend after feeding support shows the intervention is working. This is an expected improvement, not a priority.",
+          "Faint scleral yellowing on day 4 with good feeding and frequent stools (which clear bilirubin) is reassuring."
+        ]
+      },
+      {
+        "stem": "A 48-hour-old breastfed newborn with mild facial jaundice is being discharged with a bilirubin recheck scheduled in 2 days. Which parent statement indicates a need for further teaching?",
+        "options": [
+          "\"I'll breastfeed at least 8 to 12 times a day and wake her if she sleeps too long.\"",
+          "\"Putting her by a sunny window should clear the yellow, so the recheck probably isn't needed.\"",
+          "\"I'll keep track of her wet and dirty diapers so I know she's getting enough milk.\"",
+          "\"If the yellow spreads to her belly or legs, or she's too sleepy to feed, I'll call right away.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Correct understanding: frequent, effective feeding supports milk transfer and stooling, and poor milk transfer worsens hyperbilirubinemia.",
+          "CJMM — Evaluate outcomes: the parent plans to replace the follow-up bilirubin with window sunlight. Sunlight is not a safe or reliable treatment (it can burn or chill the newborn), and skipping the recheck removes the evaluation of jaundice progression. Take action: stress keeping the bilirubin appointment and the feeding and output monitoring that the guide ties to bilirubin risk.",
+          "Correct understanding: output shows feeding adequacy, which the guide lists as part of assessing bilirubin risk.",
+          "Correct understanding: spreading jaundice and poor feeding are progression signs that need prompt evaluation."
+        ]
+      },
+      {
+        "stem": "A term newborn is placed on the radiant warmer immediately after birth. At 30 seconds the newborn is limp, is not breathing, and has a heart rate of about 80/min. The nurse is timing the 1-minute Apgar score. Which action should the nurse take?",
+        "options": [
+          "Wait until 1 minute to assign the Apgar score, so the team has a baseline before interventions begin",
+          "Place the newborn skin-to-skin on the parent's chest, since it helps stabilize heart rate and breathing",
+          "Obtain a heel-stick glucose, since poor tone and apnea can be signs of newborn hypoglycemia",
+          "Begin drying and stimulation, open the airway, and call the resuscitation team now"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The guide is explicit that resuscitation is not delayed to complete the Apgar. Waiting 30 more seconds in an apneic, bradycardic newborn wastes the most important time.",
+          "Skin-to-skin is for a stable newborn. An apneic, limp newborn needs airway support on the warmer, not transfer to the parent.",
+          "Hypoglycemia can cause apnea and poor tone, but breathing comes first. A glucose check can follow once ventilation is established.",
+          "CJMM — Recognize cues: apnea, poor tone, and a heart rate below 100/min at 30 seconds. Analyze cues: the newborn is not making a normal transition and needs resuscitation. Prioritize hypotheses: inadequate breathing is the immediate threat to life. Take action: the Apgar describes condition and response to transition at 1 and 5 minutes, but resuscitation should not be delayed to complete the score, so start drying, stimulation, and airway positioning and call for help, then record the score at the scheduled times."
+        ]
+      },
+      {
+        "stem": "A newborn's Apgar scores were 6 at 1 minute and 9 at 5 minutes. The parent asks, \"Does that 6 mean something is wrong with her?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"It shows how she was adjusting to life outside the womb at that moment, and the 9 shows she adjusted well.\"",
+          "\"A score of 6 means she needed resuscitation, so she will go to the NICU for observation as a precaution.\"",
+          "\"The score predicts how she will develop. The 9 at 5 minutes means you can expect normal development.\"",
+          "\"The score is mainly how we decide whether to start resuscitation, and the 6 showed she was close to needing it.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Analyze cues: a moderate 1-minute score that rose to 9 by 5 minutes. Generate solutions: the Apgar, scored at 1 and 5 minutes, describes newborn condition and response to transition. The rise from 6 to 9 is evidence of a successful transition. Take action: give accurate, reassuring information without predicting the future.",
+          "A 1-minute score of 6 often reflects color and tone that are still transitioning. A 5-minute score of 9 does not call for NICU admission.",
+          "The Apgar describes condition at specific moments. It does not predict long-term development, so this promise overstates what the score means.",
+          "The guide warns that resuscitation is NOT based on waiting for the Apgar. It starts from real-time assessment of breathing, heart rate, and tone, so this misstates the score's purpose."
+        ]
+      },
+      {
+        "stem": "A client gives birth to live twins at 36 weeks' gestation. Their history includes one birth at 39 weeks (the child is living) and one miscarriage at 10 weeks. The nurse documents the obstetric history after this birth for the newborn admission record. Which GTPAL is correct?",
+        "options": [
+          "G4 T1 P2 A1 L3",
+          "G3 T1 P2 A1 L3",
+          "G3 T1 P1 A1 L3",
+          "G3 T2 P0 A1 L3"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Counting the twins as two pregnancies (G4) and two preterm births (P2) breaks the rule that G counts pregnancies and a twin pregnancy is one birth event.",
+          "G is right, but P2 counts each twin as a separate preterm birth. Twins are one birth event in P and two children only in L.",
+          "CJMM — Analyze cues: count each element separately. G = pregnancies: the 39-week birth, the miscarriage, and the twin pregnancy = 3 (G counts pregnancies, not babies). T = 1 (the 39-week birth). P = 1, because the twins were born at 36 weeks, which is before term, and a twin pregnancy is ONE birth event in T or P. A = 1 (the 10-week loss). L = 1 + 2 = 3 living children. Take action: document G3 T1 P1 A1 L3, and note that preterm twins are also at risk for hypoglycemia and need glucose surveillance.",
+          "Thirty-six weeks is before term, so this pregnancy belongs in P, not T. Classifying it as term misses the preterm birth (and the newborns' preterm risks)."
+        ]
+      },
+      {
+        "stem": "A client's first day of the last menstrual period was August 25, 2025, and their cycles are regular at 28 days. They give birth on April 20, 2026. The nurse uses Naegele's rule to decide whether the newborn needs preterm glucose surveillance. Which conclusion is correct?",
+        "options": [
+          "EDD June 1, 2026; the newborn is about 36 weeks and needs only routine care",
+          "EDD June 1, 2026; the newborn is about 34 weeks and preterm, so glucose surveillance is needed",
+          "EDD May 18, 2026; the newborn is about 36 weeks and preterm, so glucose surveillance is needed",
+          "EDD December 1, 2025; the newborn is post-term, so routine care is appropriate"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The EDD is right, but the gestational age is wrong. Six weeks before 40 weeks is 34 weeks. Even 36 weeks would be preterm and would need surveillance, so 'routine care only' is wrong either way.",
+          "CJMM — Analyze cues: Naegele's rule is LMP + 7 days − 3 months + 1 year. August 25 + 7 days = September 1; − 3 months = June 1; + 1 year = June 1, 2026. April 20 to June 1 is 42 days (10 days left in April + 31 in May + 1 = 42), which is 6 weeks before 40 weeks, so the newborn is about 34 weeks. Prioritize hypotheses: preterm newborns are on the guide's at-risk list for hypoglycemia. Take action: begin glucose surveillance per protocol.",
+          "May 18 comes from subtracting 7 days instead of adding them. The guessed gestational age then follows from the wrong due date.",
+          "December 1 comes from adding 3 months without adding the year (the steps reversed). That date is before the LMP plus a pregnancy length, so it cannot be right."
+        ]
+      }
+    ],
+    "matfin-wk09-benign-gyn": [
+      {
+        "stem": "A 27-year-old client reports a thin, gray-white vaginal discharge with a fishy odor that is worse after intercourse. They have mild discomfort but almost no itching. Vaginal pH is 5.0, the whiff test is positive, and clue cells are seen on microscopy. They have one male partner. Which plan of care should the nurse anticipate?",
+        "options": [
+          "Vaginal clotrimazole cream nightly, with no partner treatment needed",
+          "Oral metronidazole for the client and partner, with no sex until both finish",
+          "Oral metronidazole or vaginal gel for the client, with advice to avoid douching",
+          "Single-dose oral fluconazole, with advice to wear cotton underwear"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Clotrimazole is an azole antifungal for candida. A pH of 5.0 with clue cells and no itching points to BV, not yeast, so this misreads the cues.",
+          "Metronidazole is the right drug, but treating the partner and abstaining until both finish is the plan for trichomoniasis, which is sexually transmitted. Routine partner treatment is not indicated for uncomplicated BV.",
+          "CJMM — Recognize cues: thin gray discharge, fishy odor stronger after sex, little itch, pH above 4.5, positive whiff test, clue cells. Analyze cues: fishy odor + clue cells + elevated pH is the guide's match for bacterial vaginosis (BV), a loss of protective lactobacilli and an overgrowth of other flora. Generate solutions: BV is treated with metronidazole, oral or vaginal gel. Take action: give the prescribed metronidazole, teach the client to avoid douching, and explain that BV is a flora imbalance, not poor hygiene. Routine partner treatment is not indicated for uncomplicated BV.",
+          "Fluconazole treats yeast, which presents with intense itching, thick white discharge, and a normal pH (4.5 or below). These cues are BV."
+        ]
+      },
+      {
+        "stem": "A client at 22 weeks' gestation reports intense vulvar itching and burning with a thick, white, curd-like discharge and no odor. Vaginal pH is 4.2, and the wet mount shows budding yeast and pseudohyphae. Which prescription should the nurse clarify with the provider?",
+        "options": [
+          "Clotrimazole vaginal cream at bedtime for 7 days",
+          "Fluconazole 150 mg by mouth as a single dose",
+          "Miconazole vaginal suppository at bedtime for 7 days",
+          "Return visit if symptoms persist after the course"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A vaginal azole such as clotrimazole is the generally preferred treatment for yeast in pregnancy, so this order is appropriate.",
+          "CJMM — Recognize cues: intense itching, thick white 'cottage-cheese' discharge, no odor, normal pH (4.2), budding yeast/pseudohyphae, and a second cue: pregnancy. Analyze cues: this is candida vulvovaginitis. Prioritize hypotheses: the treatment is an azole, but the route matters in pregnancy. Oral fluconazole is reserved for appropriate nonpregnant clients, and topical (vaginal) azoles are generally preferred in pregnancy. Take action: question the oral fluconazole and ask whether a vaginal azole can be used instead.",
+          "Miconazole is also a topical azole, which is appropriate for a pregnant client with candida.",
+          "Follow-up for persistent symptoms is reasonable teaching and does not put the client or fetus at risk."
+        ]
+      },
+      {
+        "stem": "A 24-year-old client has a frothy, yellow-green, malodorous discharge, dysuria, and vulvar itching. The speculum exam shows small red spots on the cervix. Vaginal pH is 5.8, and NAAT is positive for Trichomonas. Oral metronidazole is prescribed. Which instruction is the priority for the nurse to include?",
+        "options": [
+          "Your partner needs treatment, and avoid sex until you both finish and symptoms resolve.",
+          "Avoid douching and scented washes, because they disrupt your normal vaginal bacteria.",
+          "This is an overgrowth of your own vaginal bacteria, so your partner does not need treatment.",
+          "Wear cotton underwear and change out of damp clothes to keep the area dry."
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: frothy yellow-green discharge, 'strawberry cervix', pH above 4.5, positive NAAT. Analyze cues: trichomoniasis is a sexually transmitted infection. Prioritize hypotheses: the biggest threat to cure is reinfection from an untreated partner. Take action: teach that sexual partners need treatment and that the client should avoid sex until treatment is completed and symptoms are gone. Add STI testing and safer-sex counseling based on risk. Evaluate outcomes: no recurrence after both are treated.",
+          "Avoiding douching protects the vaginal flora and is reasonable advice, but it does not prevent reinfection from an untreated partner. Right idea, wrong priority.",
+          "This describes BV, a flora imbalance. Trichomoniasis is sexually transmitted, so telling the client the partner needs no treatment invites reinfection.",
+          "Reducing moisture helps prevent yeast overgrowth, but it does nothing for a sexually transmitted protozoal infection."
+        ]
+      },
+      {
+        "stem": "The clinic nurse is calling four clients with their vaginitis results. For which client should the nurse arrange treatment of the client's sexual partner?",
+        "options": [
+          "A client with a fishy odor, pH 5.2, clue cells, and one long-term partner",
+          "A client with thick white discharge, pH 4.0, and pseudohyphae after antibiotics",
+          "A client with a second BV episode this year, pH 5.4, and a positive whiff test",
+          "A client with frothy green discharge, pH 6.0, and motile organisms on wet mount"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Fishy odor, pH above 4.5, and clue cells are BV. Routine partner treatment is not indicated for uncomplicated BV, even with a long-term partner.",
+          "Thick white discharge, a normal pH, and pseudohyphae after antibiotics are yeast. Routine partner treatment is not indicated for uncomplicated yeast.",
+          "Recurrent BV is tempting because it feels sexually linked, but BV is still a flora imbalance, and the guide does not call for routine partner treatment.",
+          "CJMM — Recognize cues: frothy green discharge, pH 6.0, and motile trichomonads on the wet mount. Analyze cues: this is trichomoniasis. Prioritize hypotheses: of the four, only trichomoniasis is sexually transmitted, so only that partner must be treated to prevent ping-pong reinfection. Take action: arrange partner treatment and teach abstinence until treatment is completed and symptoms resolve."
+        ]
+      },
+      {
+        "stem": "A client with a history of recurrent vaginitis asks how to keep a healthy vaginal environment. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"Taking antibiotics can upset the normal bacteria, so I'll watch for symptoms after a course.\"",
+          "\"Changing out of a wet swimsuit soon after swimming can help prevent an overgrowth.\"",
+          "\"Douching after my period will help restore the acidic pH that keeps infection away.\"",
+          "\"Scented sprays and some hygiene products can throw off my normal vaginal flora.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is accurate. Antibiotics kill protective lactobacilli and are a classic trigger for yeast overgrowth.",
+          "This is accurate. Moisture retention is a listed disruptor of vaginal flora, so changing out of wet clothing helps.",
+          "CJMM — Recognize cues: the client wants to protect the vaginal flora. Analyze cues: normal vaginal pH is 3.8–4.5, kept acidic by lactobacilli. Antibiotics, the menstrual cycle, sexual activity, contraceptives, hygiene products, STIs, and moisture retention can disrupt that balance. Douching washes out protective lactobacilli and is specifically discouraged (for example, in BV). Take action: correct the douching belief. Evaluate outcomes: the client can name practices that protect the lactobacilli.",
+          "This is accurate. Hygiene products are a listed disruptor of the vaginal environment."
+        ]
+      },
+      {
+        "stem": "A client is diagnosed with bacterial vaginosis and prescribed oral metronidazole. Which instructions should the nurse include? Select all that apply.",
+        "options": [
+          "Avoid douching, because it disrupts the protective vaginal bacteria.",
+          "BV is a shift in your vaginal bacteria, not a sign of poor hygiene.",
+          "Your partner must be treated at the same time to prevent reinfection.",
+          "Take the full course of metronidazole even if the odor clears early.",
+          "Use a scented feminine wash daily until the odor is completely gone.",
+          "Avoid alcohol while taking metronidazole and for a few days after."
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—douching washes out lactobacilli and is specifically discouraged in BV.",
+          "Correct—the guide says to counsel that BV is a flora imbalance, not simply poor hygiene. This reduces shame and pointless over-washing.",
+          "Incorrect—routine partner treatment is not indicated for uncomplicated BV. Partner treatment is the rule for trichomoniasis, which is sexually transmitted.",
+          "Correct—finishing the prescribed course even after symptoms improve is basic antimicrobial adherence and reduces recurrence.",
+          "Incorrect—hygiene products are a listed disruptor of vaginal flora. Scented washes can worsen the imbalance.",
+          "Correct—metronidazole taken with alcohol can cause a disulfiram-like reaction (flushing, nausea, vomiting), so clients avoid alcohol during treatment and for a short time after."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client finished a 10-day course of amoxicillin for sinusitis 3 days ago. They now have intense vulvar itching and a thick white discharge without odor, and vaginal pH is 4.3. The client asks, \"Did I catch this from my partner?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"The antibiotic likely reduced your protective bacteria, letting yeast overgrow.\"",
+          "\"This pattern suggests an infection that spreads through sex, so your partner needs testing.\"",
+          "\"The antibiotic raised your vaginal pH, which allowed odor-causing bacteria to grow.\"",
+          "\"This is most likely from your partner, because yeast is passed during intercourse.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: recent antibiotic course, intense itching, thick white discharge, no odor, and a normal pH (4.5 or below). Analyze cues: this matches candida vulvovaginitis. Antibiotics are a listed disruptor of vaginal flora; when lactobacilli are killed, yeast can overgrow. Prioritize hypotheses: yeast, not an STI. Take action: explain the antibiotic link, and note that routine partner treatment is not indicated for uncomplicated yeast.",
+          "Sexually transmitted vaginitis (trichomoniasis) causes frothy yellow-green malodorous discharge with a pH often above 4.5. These cues do not fit, and the response creates unnecessary alarm.",
+          "A raised pH with odor-causing bacteria describes BV. Here the pH is normal and there is no odor, which fits yeast.",
+          "Uncomplicated yeast is not treated as a sexually transmitted infection, and the antibiotic history is the far more likely trigger."
+        ]
+      },
+      {
+        "stem": "A 31-year-old client with a known 6-cm right ovarian cyst calls the clinic and is told to come in. On arrival, they report sudden, severe right lower pelvic pain that began 40 minutes ago while exercising, and they have vomited twice. The abdomen is guarded. HR 116, BP 102/64. Which action should the nurse take first?",
+        "options": [
+          "Give the prescribed ibuprofen and recheck the pain in 30 minutes",
+          "Notify the provider at once for urgent evaluation and ultrasound",
+          "Apply a heating pad and position the client with knees flexed",
+          "Schedule a transvaginal ultrasound for the next available day"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Analgesia fits the routine unilateral discomfort of an uncomplicated cyst. Treating sudden severe pain with guarding as routine delays care for a possible torsion or hemorrhage.",
+          "CJMM — Recognize cues: a known ovarian cyst, SUDDEN severe unilateral pain, vomiting, guarding, and tachycardia. Analyze cues: the guide flags this cluster as possible ovarian torsion or cyst rupture/hemorrhage, not routine cyst discomfort. Prioritize hypotheses: torsion threatens the ovary's blood supply, and rupture with hemorrhage can cause shock (HR 116 is an early cue). Take action: notify the provider immediately for urgent evaluation (ultrasound, possible laparoscopy). Evaluate outcomes: trend HR, BP, and pain while awaiting evaluation.",
+          "Comfort measures may help, but they are not the first action when the cues suggest a surgical emergency.",
+          "A transvaginal ultrasound is the right test, but 'next available day' is far too slow. The guide calls for urgent evaluation."
+        ]
+      },
+      {
+        "stem": "A 36-year-old client with ultrasound-confirmed uterine fibroids reports heavy periods and pelvic pressure. They plan to try to conceive next year and ask what treatment to expect. Which response by the nurse is most accurate?",
+        "options": [
+          "\"Fibroids are precancerous, so they usually need removal before you conceive.\"",
+          "\"A hysterectomy is the standard treatment once fibroids cause heavy bleeding.\"",
+          "\"Treatment is based on your symptoms and your plans to become pregnant.\"",
+          "\"Fibroids shrink once you become pregnant, so treatment can wait until then.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Fibroids are benign growths. Calling them precancerous is inaccurate and creates unnecessary fear.",
+          "Hysterectomy ends fertility. Management is individualized to symptoms and fertility goals, so a uterus-removing surgery is not the default for this client.",
+          "CJMM — Recognize cues: symptomatic fibroids (heavy bleeding, pelvic pressure) and a stated fertility goal. Analyze cues: fibroids (leiomyomas) are benign, estrogen-responsive smooth-muscle growths. Generate solutions: management depends on symptoms and fertility goals and ranges from observation to medication/hormonal management, procedures, or surgery. Take action: give an accurate explanation that respects the client's plan to conceive.",
+          "Fibroids are estrogen-responsive, and they typically shrink after menopause, when estrogen falls, not with pregnancy. Waiting for pregnancy to shrink them is inaccurate."
+        ]
+      },
+      {
+        "stem": "A 38-year-old client has spotting after intercourse and occasional spotting between periods. Cycles are regular, and Hgb is 13.1 g/dL. The speculum exam shows a small, smooth, red growth protruding from the cervical os. Which plan should the nurse anticipate?",
+        "options": [
+          "Observation only, with a recheck after the client reaches menopause",
+          "Hysterectomy, since bleeding between periods suggests malignancy",
+          "Letrozole to suppress estrogen and shrink the growth over 3 months",
+          "Removal of the growth in the office, with the tissue sent to the lab"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The polyp is causing symptoms, so removal is indicated. Waiting years for menopause leaves the bleeding untreated and the tissue undiagnosed.",
+          "Polyps are usually benign. Jumping to hysterectomy is an extreme, fertility-ending response to a lesion that is removed simply.",
+          "Letrozole is used for ovulation induction in PMOS. It is not the management for a symptomatic polyp.",
+          "CJMM — Recognize cues: postcoital and intermenstrual spotting, regular cycles, normal Hgb, and a smooth red growth at the cervical os. Analyze cues: this fits a cervical polyp, a usually benign growth that can cause irregular, intermenstrual, or postcoital bleeding. Generate solutions: polyps are removed when indicated by forceps, hysteroscopy, or D&C. Take action: prepare for a simple office removal, with the tissue sent for evaluation (outside the guide: removed tissue is sent to pathology to confirm it is benign)."
+        ]
+      },
+      {
+        "stem": "A 50-year-old perimenopausal client had fibroids found on a routine ultrasound. They have no heavy bleeding, pain, pressure, or urinary symptoms, and Hgb is 13.4 g/dL. The client asks whether surgery is needed. Which response by the nurse best reflects expected management?",
+        "options": [
+          "\"Observation is reasonable, because fibroids often shrink after menopause.\"",
+          "\"Surgery is advised, because fibroids grow faster as estrogen falls.\"",
+          "\"Hormone therapy is started now to keep the fibroids from growing larger.\"",
+          "\"An endometrial biopsy is needed now to confirm the fibroids are benign.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: asymptomatic fibroids, normal Hgb, and approaching menopause. Analyze cues: fibroids are estrogen-responsive and often shrink after menopause. Generate solutions: management depends on symptoms and fertility goals, and observation is an option. Take action: support observation with follow-up. Evaluate outcomes: the client reports any new heavy bleeding, pressure, or urinary symptoms.",
+          "This reverses the physiology. Fibroids depend on estrogen, so falling estrogen tends to shrink them, not speed their growth.",
+          "Estrogen-containing hormone therapy would not shrink an estrogen-responsive growth. Asymptomatic fibroids do not need treatment to prevent growth.",
+          "Fibroids are diagnosed by ultrasound. An endometrial biopsy is used for endometrial concerns such as postmenopausal bleeding, which this client does not have."
+        ]
+      },
+      {
+        "stem": "A 26-year-old client has a 4-cm follicular cyst on transvaginal ultrasound. The plan is observation with a repeat ultrasound in 6–8 weeks. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"Many cysts like mine go away on their own, so watching it makes sense.\"",
+          "\"A dull ache on that side is common, and I can use the pain reliever I was prescribed.\"",
+          "\"I'll go to the ED if I feel faint or my belly suddenly becomes rigid.\"",
+          "\"If sudden severe pain with vomiting starts, I'll rest and mention it at my next scan.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is accurate. Functional cysts often resolve, which is why observation with a repeat ultrasound is used.",
+          "This is accurate. Mild unilateral pain or pressure is a typical symptom and can be managed with analgesia.",
+          "This is accurate. Syncope and abdominal rigidity (guarding) suggest rupture or hemorrhage, which needs emergency care.",
+          "CJMM — Recognize cues: a functional (follicular) cyst under observation. Analyze cues: functional cysts are often asymptomatic or cause mild unilateral pain or pressure, and observation/analgesia is appropriate. Prioritize hypotheses: sudden severe unilateral pain, nausea/vomiting, guarding, or syncope may signal torsion or rupture/hemorrhage, which needs urgent evaluation. Take action: correct the plan to wait. Evaluate outcomes: the client can state which symptoms need urgent care."
+        ]
+      },
+      {
+        "stem": "A 64-year-old client, para 5 with all vaginal births, worked for years stocking shelves. They report a feeling of 'something coming down' and difficulty emptying the bowel completely. The exam shows a bulge in the posterior vaginal wall that increases with bearing down. The nurse recognizes these findings are most consistent with which condition?",
+        "options": [
+          "Cystocele",
+          "Rectocele",
+          "Enterocele",
+          "Uterine prolapse"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A cystocele is the bladder bulging into the ANTERIOR vaginal wall and usually causes urinary symptoms, not bowel-emptying difficulty.",
+          "CJMM — Recognize cues: multiple vaginal births and heavy lifting (listed risk factors), a sense of 'something coming down', bowel-emptying difficulty, and a POSTERIOR vaginal wall bulge. Analyze cues: in a rectocele, the rectum bulges into the posterior vaginal wall, which explains the bowel symptoms. Take action: report the findings and anticipate pelvic floor therapy, lifestyle/dietary changes, a pessary, or surgery as needed.",
+          "An enterocele is small intestine bulging into the vagina, usually at the vaginal apex. It is not the classic posterior-wall bulge with bowel-emptying difficulty.",
+          "Uterine prolapse is the uterus descending into the vaginal canal, typically with the cervix seen low in the canal, not a posterior wall bulge."
+        ]
+      },
+      {
+        "stem": "A 70-year-old client with uterine prolapse is fitted with a ring pessary because they want to avoid surgery. Which statement by the client indicates the teaching was effective?",
+        "options": [
+          "\"Once it's in place, the pessary stays there permanently and needs no care.\"",
+          "\"The pessary should cure the prolapse, so I won't need my Kegel exercises.\"",
+          "\"I can take the pessary out to clean it, and I'll keep my follow-up visits.\"",
+          "\"If I notice discharge or bleeding, I'll wait until my yearly checkup.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "A pessary is removable and requires cleaning and follow-up. Believing it needs no care risks irritation and infection.",
+          "A pessary supports the organ mechanically but does not cure the prolapse. Pelvic floor therapy/Kegels remain part of management.",
+          "CJMM — Evaluate outcomes: a pessary is a removable support device. Effective teaching means the client knows it is removed for cleaning and needs ongoing follow-up. Generate solutions: a pessary supports the prolapsed organ but does not repair it, so pelvic floor exercises and lifestyle measures still apply. New discharge or bleeding should be reported (outside the guide: pessaries can irritate or erode vaginal tissue).",
+          "Discharge or bleeding with a pessary needs prompt follow-up, not a wait until the yearly exam."
+        ]
+      },
+      {
+        "stem": "A 48-year-old client, para 3 with vaginal births and a BMI of 33, has mild pelvic pressure at the end of the day from an early cystocele. They want to avoid surgery and are not bothered enough to want a device yet. Which plan should the nurse reinforce first?",
+        "options": [
+          "Pelvic floor physical therapy with Kegels and weight management",
+          "Surgical repair now, before the prolapse progresses any further",
+          "Anticholinergic medication to relieve the pressure sensation",
+          "Strict bed rest with the hips elevated until the pressure eases"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: mild symptoms, early cystocele, modifiable risk factor (increased body mass), and a preference to avoid surgery and devices. Generate solutions: POP management includes pelvic floor physical therapy/Kegels, lifestyle and dietary changes, pessary, and surgery when needed. Take action: begin with the least invasive options that match the client's goals: pelvic floor training and weight management. Evaluate outcomes: less pressure and no progression at follow-up.",
+          "Surgery is reserved for when it is needed. Mild symptoms in a client who wants to avoid surgery call for conservative care first.",
+          "Anticholinergics treat urge incontinence/overactive bladder. They do not support pelvic organs and would not relieve prolapse pressure.",
+          "Lying down may ease pressure briefly, but bed rest is not a management strategy and causes deconditioning. It does not strengthen pelvic support."
+        ]
+      },
+      {
+        "stem": "An 81-year-old client recovering from a hip fracture uses a walker. They are continent when they reach the bathroom, but they have urine leakage on the way most mornings. Urinalysis is normal, and the postvoid residual is 30 mL. Which intervention should the nurse prioritize?",
+        "options": [
+          "Begin pelvic floor muscle training three times a day",
+          "Ask the provider about an anticholinergic medication",
+          "Set up scheduled toileting and a clear path to the toilet",
+          "Insert an indwelling catheter to keep the client dry"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Pelvic floor training targets stress incontinence (weak support/urethral closure). This client's bladder and sphincter work, so the problem is access.",
+          "Anticholinergics treat urge/overactive bladder. There is no urgency pattern here, and these drugs add retention, constipation, and confusion risk in an older adult.",
+          "CJMM — Recognize cues: continent once at the toilet, leakage while trying to get there, limited mobility, normal UA, and a low postvoid residual. Analyze cues: the urinary system works, but mobility prevents reaching the toilet in time, which is functional incontinence. Generate solutions: scheduled toileting, mobility aids, a clear path, clothing adaptations, and caregiver support. Take action: remove the barriers. Evaluate outcomes: fewer leakage episodes on the way to the bathroom.",
+          "An indwelling catheter is not a treatment for functional incontinence. It adds infection risk and does not address the mobility barrier."
+        ]
+      },
+      {
+        "stem": "A 68-year-old client reports constant dribbling of urine, a weak stream, and a feeling that the bladder never fully empties. The bladder is palpable above the symphysis pubis after voiding. Which action should the nurse take first?",
+        "options": [
+          "Teach Kegel exercises to strengthen the urethral sphincter",
+          "Measure a postvoid residual with a bladder scan",
+          "Request an anticholinergic to calm bladder spasms",
+          "Start a timed-voiding schedule every 2 hours"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Kegels address stress incontinence. Strengthening the outlet does nothing for a bladder that is not emptying.",
+          "CJMM — Recognize cues: dribbling, weak stream, incomplete emptying, and a palpable bladder after voiding. Analyze cues: this is overflow incontinence from retention and an overdistended bladder. Prioritize hypotheses: retention is the problem, not weak support or urgency. Take action: assess the postvoid residual first, then look for the cause (obstruction, medications); catheterization may be needed. Evaluate outcomes: residual volume falls once retention is relieved.",
+          "Anticholinergics cause urinary retention and would worsen overflow incontinence. This is unsafe given the retention cues.",
+          "Timed voiding helps urge and functional incontinence, but it does not quantify or relieve retention. The residual must be assessed first."
+        ]
+      },
+      {
+        "stem": "A 72-year-old client started an anticholinergic medication 2 weeks ago for urge incontinence. At the follow-up visit, which finding should the nurse report to the provider before the client continues the drug?",
+        "options": [
+          "The client is unable to void, with lower abdominal fullness since last night",
+          "The client has a dry mouth relieved by sipping water and sugar-free gum",
+          "The client has fewer urgent trips to the bathroom since the drug was started",
+          "The client wakes once to void at night instead of three times as before"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: inability to void with suprapubic fullness in an older adult on an anticholinergic. Analyze cues: the guide warns that anticholinergics can cause dry mouth, constipation, blurred vision, and urinary retention, and should be used cautiously in at-risk clients. Prioritize hypotheses: acute urinary retention is the dangerous adverse effect. Take action: hold further doses pending provider review, assess the bladder, and report. Evaluate outcomes: bladder emptied and medication reconsidered.",
+          "Dry mouth is an expected, manageable anticholinergic effect. Self-care measures are working, so it does not require stopping the drug.",
+          "Fewer urgency episodes is the therapeutic goal and shows the drug is working, not a reason to report.",
+          "Less nocturia is also evidence of a good response for overactive bladder."
+        ]
+      },
+      {
+        "stem": "A 45-year-old client reports urine leakage when they jog, sneeze, or lift their toddler. They smoke half a pack a day, their BMI is 32, and they often have constipation. Urinalysis is normal. Which interventions should the nurse discuss? Select all that apply.",
+        "options": [
+          "Daily pelvic floor (Kegel) muscle training",
+          "A gradual weight-loss plan",
+          "Smoking cessation resources",
+          "Fiber and fluid measures to prevent constipation",
+          "An anticholinergic to suppress bladder contractions",
+          "Scheduled toileting with caregiver assistance"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—pelvic floor training strengthens urethral support and is first-line for stress incontinence.",
+          "Correct—extra body mass raises intra-abdominal pressure. Weight loss is listed when appropriate (BMI 32).",
+          "Correct—stopping smoking is a listed stress incontinence measure (outside the guide: chronic cough adds repeated pressure on the pelvic floor).",
+          "Correct—treating constipation is listed, because straining strains the pelvic floor.",
+          "Incorrect—anticholinergics are for urge incontinence/overactive bladder. This client has no urgency, and the drug adds dry mouth and constipation.",
+          "Incorrect—scheduled toileting with caregiver support is for functional incontinence. This client is independent and mobile."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 58-year-old client with overactive bladder has done bladder training and timed voiding for 6 weeks. Which finding best shows the plan is working?",
+        "options": [
+          "The client now limits fluids to 750 mL a day to avoid accidents",
+          "The client wears a pad every day and changes it about four times",
+          "The client avoids leaving home for more than an hour at a time",
+          "The client goes 3 hours between voids, with nocturia down from 4 to 1"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Severe fluid restriction is a coping behavior, not evidence of bladder retraining. It concentrates urine and can worsen bladder irritation (outside the guide). It also points to ongoing fear of leakage.",
+          "Needing a pad changed four times a day shows continued leakage, not improvement.",
+          "Staying close to home shows urgency is still limiting quality of life. Supporting quality of life is a stated nursing goal.",
+          "CJMM — Evaluate outcomes: the goal of bladder training in urge incontinence is longer intervals between voids and fewer urgency episodes (including nocturia), with better quality of life. A 3-hour voiding interval and less nocturia are direct evidence of success. Recognize cues: the other findings are coping behaviors that hide ongoing symptoms."
+        ]
+      }
+    ],
+    "matfin-wk10-menstrual": [
+      {
+        "stem": "A 23-year-old client is tracking their periods. Their last period began March 3 and bleeding lasted 6 days (through March 8). The next period began April 1. Which conclusion by the nurse is correct?",
+        "options": [
+          "The cycle is 24 days, at the low end of the expected range",
+          "The cycle is 23 days, shorter than the expected range",
+          "The cycle is 30 days, within the expected range",
+          "The cycle is 29 days, within the expected range"
+        ],
+        "answer": 3,
+        "explanations": [
+          "24 days comes from counting from the last day of bleeding (March 8) to April 1. That is the exam trap: count from the first day of bleeding.",
+          "23 days comes from counting from the day after bleeding stopped. This misplaces day 1 and wrongly labels a normal cycle as short.",
+          "30 days comes from a counting error (adding a day or treating March as 30 days long). The correct count is 29.",
+          "CJMM — Recognize cues: first day of bleeding March 3, next first day of bleeding April 1. Analyze cues: cycle length is counted from the FIRST day of one period to the first day of the next, not from the last day of bleeding. March has 31 days, so March 3 to April 1 is 29 days. Take action: compare with the guide's normal cycle length of 24–38 days. Evaluate outcomes: 29 days is normal, so no follow-up is needed for cycle length."
+        ]
+      },
+      {
+        "stem": "The nurse at a women's health clinic reviews four phone messages. Which client should the nurse call back first?",
+        "options": [
+          "A 30-year-old with a 6-day period, breast tenderness, and mild cramping",
+          "A 19-year-old who has soaked through a pad every 45 minutes for 3 hours",
+          "A 36-year-old whose period lasted 8 days this month instead of the usual 5",
+          "A 25-year-old whose cycles have ranged from 26 to 31 days over the past year"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A 6-day period with breast tenderness and mild cramping is normal: duration is usually 3–7 days, and these symptoms are expected.",
+          "CJMM — Recognize cues: soaking a pad every 45 minutes for 3 hours. Analyze cues: menstrual flow is typically under 80 mL per cycle, and soaking more than 1 pad an hour is too much and needs assessment. The guide's red flag pairs this with dizziness, syncope, tachycardia, or hypotension. Prioritize hypotheses: possible significant blood loss outranks pattern variations. Take action: call this client first and assess for dizziness, HR, and other signs of hemodynamic compromise.",
+          "An 8-day period is just outside the usual 3–7 days (or under 8) and deserves follow-up, but it is not as urgent as heavy, ongoing blood loss. Right concern, wrong priority.",
+          "A 5-day variation at age 25 is within the expected regularity (under 9 days for ages 18–25)."
+        ]
+      },
+      {
+        "stem": "The nurse reviews 12 months of cycle-tracking data for four clients. Which client's pattern falls outside the expected range for regularity?",
+        "options": [
+          "A 22-year-old whose cycles range from 27 to 35 days",
+          "A 44-year-old whose cycles range from 26 to 34 days",
+          "A 33-year-old whose cycles range from 25 to 33 days",
+          "A 30-year-old whose cycles are consistently 36 days"
+        ],
+        "answer": 2,
+        "explanations": [
+          "An 8-day variation at age 22 is within the under-9-day standard for ages 18–25.",
+          "An 8-day variation at age 44 is within the under-9-day standard for ages 42–45. The trap is assuming the stricter standard applies to every adult.",
+          "CJMM — Recognize cues: each client's age and cycle-to-cycle variation. Analyze cues: the Week 10 slides define regularity as variation under 7 days at ages 26–41, and under 9 days at ages 18–25 and 42–45. Each of the first three clients varies by 8 days. Prioritize hypotheses: 8 days is acceptable at 22 and 44 but not at 33. Take action: flag the 33-year-old's irregular cycles for further menstrual history and evaluation.",
+          "A consistent 36-day cycle is regular, and 36 days is inside the normal cycle length of 24–38 days."
+        ]
+      },
+      {
+        "stem": "A client who is trying to conceive has regular 34-day cycles. They plan to have intercourse 'on day 14, when ovulation happens.' Which response by the nurse is most accurate?",
+        "options": [
+          "\"Ovulation is closer to day 20, about 14 days before your next period.\"",
+          "\"Ovulation is closer to day 17, halfway through your 34-day cycle.\"",
+          "\"Ovulation happens on day 14 for everyone, so your plan is correct.\"",
+          "\"Ovulation is closer to day 27, about a week before your next period.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a regular but longer 34-day cycle. Analyze cues: the luteal phase is fairly constant at about 14 days, so ovulation occurs about 14 days BEFORE the next period, not always on day 14. Generate solutions: 34 − 14 = about day 20. The extra length of a longer cycle sits in the follicular phase. Take action: correct the timing so the client can plan intercourse around day 20.",
+          "Halving the cycle assumes the two phases are equal. The luteal phase is the fixed one (~14 days), so the midpoint misplaces ovulation in a long cycle.",
+          "Day 14 holds only for a 28-day cycle. The exam trap is assuming everyone ovulates on day 14.",
+          "This shortens the luteal phase to about a week. The luteal phase is about 14 days."
+        ]
+      },
+      {
+        "stem": "A 29-year-old client reports that for about a week before each period they have severe irritability, hopelessness, and fatigue. They have missed work 3 months in a row, and they argue with their partner. The symptoms go away within a few days after bleeding starts, and they feel well the rest of the month. Which conclusion should the nurse make?",
+        "options": [
+          "Premenstrual syndrome, because the symptoms happen in the luteal phase",
+          "Perimenopause, because hormone fluctuations are causing mood changes",
+          "Premenstrual dysphoric disorder, because the symptoms impair function",
+          "Primary dysmenorrhea, because the symptoms are linked to menstruation"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The luteal timing fits both PMS and PMDD. Missed work and relationship conflict show significant impairment, which moves this beyond PMS.",
+          "Perimenopause is a transition that usually begins in the 40s, with irregular cycles from fluctuating, falling estrogen. A 29-year-old with a clear cyclic pattern does not fit.",
+          "CJMM — Recognize cues: luteal-phase (premenstrual) mood symptoms that resolve after menses, missed work, and relationship conflict. Analyze cues: PMS and PMDD are both cyclic luteal-phase conditions. PMDD is distinguished by more severe symptoms with significant functional impairment and reduced quality of life. Prioritize hypotheses: missing work 3 months in a row is functional impairment, so this is PMDD. Take action: report the pattern and support further evaluation and treatment (outside the guide: a prospective symptom diary helps confirm the cyclic pattern).",
+          "Primary dysmenorrhea is painful menstruation from prostaglandins. It is pain during menses, not mood symptoms before menses."
+        ]
+      },
+      {
+        "stem": "The nurse teaches a group of college students about the menstrual cycle. Which statement by a student indicates a need for further teaching?",
+        "options": [
+          "\"After ovulation, the corpus luteum makes progesterone to keep the uterine lining thick.\"",
+          "\"Estrogen is the main hormone in the first half of the cycle as a follicle matures.\"",
+          "\"My period starts when progesterone falls because the corpus luteum breaks down.\"",
+          "\"A surge of FSH from the pituitary is what makes the follicle release the egg.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is accurate. In the luteal phase, the corpus luteum produces progesterone (and some estrogen) to thicken and maintain the endometrium.",
+          "This is accurate. In the follicular phase, FSH supports follicle development, and estrogen rises and is dominant.",
+          "This is accurate. Without pregnancy, the corpus luteum regresses, hormones fall, and menses begins.",
+          "CJMM — Analyze cues: in the HPO axis, the hypothalamus releases GnRH pulses, and GnRH stimulates the pituitary to release FSH and LH. FSH stimulates follicle development, and an LH surge triggers ovulation (rupture of the mature follicle). Take action: correct the student's swap of FSH for LH. Evaluate outcomes: the student can match each hormone to its event."
+        ]
+      },
+      {
+        "stem": "A 27-year-old competitive runner had regular cycles until 4 months ago and has had no period since. They have lost 6 kg while training for a marathon and say, \"I can't be pregnant. We use condoms, and it's obviously from my training.\" Which action should the nurse anticipate first?",
+        "options": [
+          "Referral to a sports dietitian for an energy-intake assessment",
+          "Serum FSH, LH, and thyroid levels to look for a hormonal cause",
+          "A urine or serum pregnancy test",
+          "A pelvic ultrasound to look for a structural cause"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Nutrition support may become part of the plan for a functional hypothalamic cause, but it comes after pregnancy is excluded. Correct, but not yet.",
+          "Hormone testing is part of the workup, but it comes after a pregnancy test. The client's certainty is a cue to resist, not a reason to skip the first test.",
+          "CJMM — Recognize cues: previously regular cycles and no menses for 4 months, so this meets the definition of secondary amenorrhea (3 cycles if previously regular). Analyze cues: a functional hypothalamic cause is plausible with intense training and weight loss. Prioritize hypotheses: pregnancy is the most common cause of secondary amenorrhea and must be ruled out first, even when it seems unlikely and the client uses condoms. Take action: anticipate a pregnancy test first, then history, exam, labs, and imaging as indicated.",
+          "Imaging for structural causes comes later, as indicated. Pregnancy must be ruled out first."
+        ]
+      },
+      {
+        "stem": "The school nurse reviews health histories for four students who have not yet had a menstrual period. Which student meets the definition of primary amenorrhea and should be referred for evaluation now?",
+        "options": [
+          "A 15-year-old with breast development and pubic hair",
+          "A 14-year-old with no breast development or pubic hair",
+          "A 13-year-old with no breast development or pubic hair",
+          "A 15½-year-old with breast development and pubic hair"
+        ],
+        "answer": 1,
+        "explanations": [
+          "With normal secondary sexual characteristics, the threshold is age 16. At 15, this student does not yet meet the definition.",
+          "CJMM — Recognize cues: each student's age and secondary sexual characteristics. Analyze cues: primary amenorrhea is no menses by age 14 with NO secondary sexual characteristics, or by age 16 WITH normal secondary sexual characteristics. Prioritize hypotheses: only the 14-year-old without breast or pubic hair development meets a threshold. Take action: refer for evaluation of structural, genetic, hypothalamic/pituitary, endocrine, or ovarian causes.",
+          "With no secondary sexual characteristics, the threshold is age 14. At 13, this student does not yet meet the definition.",
+          "This is the closest trap. With normal development, the threshold is 16, and 15½ is still under it."
+        ]
+      },
+      {
+        "stem": "Four clients report missed periods at a gynecology visit. All have negative pregnancy tests. Which client meets the definition of secondary amenorrhea?",
+        "options": [
+          "A 31-year-old whose regular cycles have been absent for the last 3 cycles",
+          "A 26-year-old whose irregular cycles have been absent for the last 4 cycles",
+          "A 35-year-old whose regular cycles have been absent for the last 2 cycles",
+          "A 24-year-old whose irregular cycles have been absent for the last 5 cycles"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: whether each client's cycles were previously regular or irregular, and how many cycles were missed. Analyze cues: secondary amenorrhea is no menses for 3 cycles if previously regular, or 6 cycles if previously irregular. Prioritize hypotheses: only the 31-year-old with previously regular cycles and 3 missed cycles meets the definition. Take action: evaluate for lactation, functional hypothalamic, hormonal, and structural causes (pregnancy already excluded).",
+          "A client with previously irregular cycles needs 6 missed cycles. 4 does not meet the definition yet.",
+          "A client with previously regular cycles needs 3 missed cycles. 2 does not meet the definition yet.",
+          "This is the closest trap. A client with previously irregular cycles needs 6 missed cycles, and 5 is one short."
+        ]
+      },
+      {
+        "stem": "A 17-year-old client has crampy lower abdominal pain on the first 2 days of each period. The pain began about a year after menarche, and the pelvic exam is normal. Ibuprofen is recommended. The client asks how ibuprofen helps \"more than just numbing the pain.\" Which explanation by the nurse is most accurate?",
+        "options": [
+          "\"It suppresses ovulation, so your uterine lining stays thinner.\"",
+          "\"It relaxes your pelvic floor muscles so they stop spasming.\"",
+          "\"It lowers estrogen, which is what triggers your cramping.\"",
+          "\"It reduces prostaglandins, which cause your uterus to cramp.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Suppressing ovulation and thinning the lining is how hormonal contraceptives, another listed treatment, help. It is not how NSAIDs work.",
+          "The cramping comes from uterine smooth-muscle contractions driven by prostaglandins, not pelvic floor spasm.",
+          "NSAIDs do not lower estrogen, and estrogen is not the cause of primary dysmenorrhea. Prostaglandins are.",
+          "CJMM — Recognize cues: cramping on the first days of menses, onset after cycles became ovulatory, normal pelvic exam. Analyze cues: this is primary dysmenorrhea, painful menstruation without pelvic pathology, caused by prostaglandins that drive uterine contractions. Generate solutions: NSAIDs are first-line because they target that mechanism. Take action: explain the mechanism (outside the guide: NSAIDs inhibit prostaglandin synthesis and work best started at or just before the onset of menses). Evaluate outcomes: less pain and fewer missed school days."
+        ]
+      },
+      {
+        "stem": "Four clients report painful periods. Which client should the nurse identify as most likely to need evaluation for an underlying cause?",
+        "options": [
+          "A 16-year-old with cramps on days 1–2 that ease with scheduled ibuprofen",
+          "A 33-year-old with new menstrual pain this year, heavier flow, and pain with intercourse",
+          "A 20-year-old with mild cramping and breast tenderness the day before menses",
+          "A 22-year-old whose cramps improved after starting a combined hormonal contraceptive"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Cramping on days 1–2 that responds to NSAIDs in a teen is classic primary dysmenorrhea. It does not need a pathology workup.",
+          "CJMM — Recognize cues: new-onset menstrual pain later in life, heavier bleeding, and dyspareunia. Analyze cues: these suggest secondary dysmenorrhea, menstrual pain from underlying pathology such as endometriosis, adhesions, fibroids, or PID. Prioritize hypotheses: the other three fit primary dysmenorrhea or expected symptoms. Take action: anticipate evaluation of the underlying cause (history, pelvic exam, imaging, STI testing as indicated), then treatment of the cause and the pain.",
+          "Mild cramping and breast tenderness are expected menstrual symptoms.",
+          "Improvement with hormonal contraception fits primary dysmenorrhea, for which hormonal contraceptives are a listed treatment."
+        ]
+      },
+      {
+        "stem": "A 29-year-old client is being evaluated for possible endometriosis. Which findings in the client's history support this suspicion? Select all that apply.",
+        "options": [
+          "Severe menstrual pain that has worsened over several years",
+          "Deep pain during intercourse",
+          "Painful bowel movements that occur mainly during menses",
+          "Thick dark hair growth on the chin and lower abdomen",
+          "Frothy yellow-green vaginal discharge with itching",
+          "Unable to conceive after 14 months of trying"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explanations": [
+          "Correct—severe and worsening dysmenorrhea is a hallmark of endometriosis, a secondary cause of menstrual pain.",
+          "Correct—dyspareunia is a listed endometriosis symptom.",
+          "Correct—bowel symptoms that follow the cycle reflect endometrial-like implants near the bowel.",
+          "Incorrect—hirsutism is a sign of androgen excess and suggests PMOS, not endometriosis.",
+          "Incorrect—frothy yellow-green discharge with itching suggests trichomoniasis, a vaginal infection.",
+          "Correct—infertility is a listed consequence of endometriosis."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 34-year-old client with known fibroids calls back to the clinic on day 2 of their period. They have soaked a pad every 40 minutes for 4 hours and feel dizzy when they stand. On arrival, HR is 124 and BP is 90/56. Which action should the nurse take first?",
+        "options": [
+          "Draw a CBC and wait for the hemoglobin result before calling the provider",
+          "Teach iron-rich foods and give the prescribed oral iron supplement",
+          "Schedule a pelvic ultrasound to measure the size of the fibroids",
+          "Lie the client down, stay with them, and notify the provider at once"
+        ],
+        "answer": 3,
+        "explanations": [
+          "A CBC is part of the AUB assessment, but waiting for results before calling delays care for a client with shock-like vital signs.",
+          "Iron supplementation treats iron-deficiency anemia once the client is stable. It does nothing for active hemodynamic compromise.",
+          "Ultrasound helps evaluate structural causes (the L in PALM), but finding the cause comes after the client is stabilized.",
+          "CJMM — Recognize cues: soaking more than 1 pad an hour, dizziness on standing, tachycardia, and hypotension. Analyze cues: this matches the guide's red flag for significant blood loss from abnormal uterine bleeding. Prioritize hypotheses: hemodynamic instability outranks finding the cause. Take action: protect the client from falls by lying them down, stay with them, and notify the provider at once for prompt assessment (IV access, labs, and treatment will follow). Evaluate outcomes: trend HR, BP, and bleeding."
+        ]
+      },
+      {
+        "stem": "A 25-year-old client with PMOS reports periods that come every 6 to 10 weeks and are sometimes very heavy. The pregnancy test is negative, coagulation studies are normal, and the pelvic ultrasound shows no polyps, fibroids, or endometrial thickening. Using PALM-COEIN, the nurse recognizes this bleeding is best classified as which cause?",
+        "options": [
+          "Endometrial disorder (E, nonstructural)",
+          "Coagulopathy (C, nonstructural)",
+          "Ovulatory dysfunction (O, nonstructural)",
+          "Malignancy/hyperplasia (M, structural)"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Endometrial (E) refers to a primary disorder of the endometrium itself. The cues point to anovulation from PMOS.",
+          "Coagulopathy (C) is a bleeding disorder. Coagulation studies are normal, so this misreads the labs.",
+          "CJMM — Recognize cues: PMOS, infrequent and unpredictable heavy menses, negative pregnancy test, normal coagulation studies, and no structural lesion on ultrasound. Analyze cues: PMOS causes anovulation, so the bleeding comes from ovulatory dysfunction, the O in COEIN. Prioritize hypotheses: the workup has already excluded PALM structural causes and coagulopathy. Take action: anticipate cause-based treatment such as combined oral contraceptives for cycle regulation.",
+          "The ultrasound showed no endometrial thickening or other lesion, so a structural (PALM) cause such as hyperplasia is not supported. Anovulation from PMOS explains the pattern."
+        ]
+      },
+      {
+        "stem": "A 58-year-old client whose last menstrual period was 6 years ago reports 2 weeks of light vaginal spotting. They say, \"It's probably just the last of my menopause hormones settling down.\" They are not taking hormone therapy. Which action should the nurse anticipate?",
+        "options": [
+          "Reassurance, with a recheck if the spotting continues for 6 more months",
+          "Evaluation of the endometrium, such as ultrasound or biopsy",
+          "Starting low-dose hormone therapy to stabilize the uterine lining",
+          "A CBC and oral iron if the hemoglobin is found to be low"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Watchful waiting accepts the client's incorrect explanation and could delay diagnosis of endometrial hyperplasia or cancer.",
+          "CJMM — Recognize cues: any bleeding 6 years after the final period, with no hormone therapy. Analyze cues: menopause is 12 consecutive months without menses, so this client is well past it, and bleeding now is abnormal. Prioritize hypotheses: malignancy/hyperplasia (the M in PALM) must be excluded. Postmenopausal bleeding is never dismissed as normal menopause. Take action: anticipate endometrial evaluation (pelvic ultrasound and endometrial biopsy as indicated).",
+          "Starting hormones before evaluation could mask or worsen an endometrial problem. Hormone therapy needs an individualized risk/benefit assessment, not use as a bleeding fix.",
+          "A CBC may be part of the AUB assessment, but light spotting is not a hemoglobin problem. The priority is finding the cause."
+        ]
+      },
+      {
+        "stem": "A 24-year-old client comes to the clinic about acne. They have periods every 45–90 days, coarse hair on the chin, and a BMI of 34. A provider suspects PMOS. The client says they do not plan pregnancy for several years. Which additional assessment should the nurse prioritize?",
+        "options": [
+          "Fasting glucose or glucose tolerance, a lipid panel, and blood pressure",
+          "Serum FSH to check whether early menopause is causing the irregular cycles",
+          "A hysterosalpingogram to evaluate tubal patency before future attempts",
+          "A thyroid panel alone, because thyroid disease best explains these findings"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: irregular, infrequent menses, hirsutism, acne, and an elevated BMI. Analyze cues: irregular menses + androgen excess + weight gain/insulin resistance suggests PMOS (formerly PCOS), which carries metabolic risks: insulin resistance, impaired glucose tolerance, type 2 diabetes, dyslipidemia, hypertension, and cardiovascular disease. Prioritize hypotheses: the guide's NCLEX connection is to think beyond fertility. Take action: prioritize glucose, lipid, and blood pressure assessment even though the client is not seeking pregnancy.",
+          "Early ovarian insufficiency would not explain androgen excess and insulin resistance. The cluster points to PMOS.",
+          "Tubal evaluation is a fertility workup. The client is not trying to conceive, and anovulation, not tubal blockage, is the PMOS fertility issue.",
+          "Thyroid testing may be part of a broad workup (outside the guide), but 'alone' ignores the metabolic risk assessment the guide emphasizes for PMOS."
+        ]
+      },
+      {
+        "stem": "A 28-year-old client with PMOS, insulin resistance, and anovulatory cycles wants to become pregnant now. The nurse reviews the new prescriptions. Which one should the nurse clarify with the provider?",
+        "options": [
+          "Letrozole on cycle days 3–7",
+          "Metformin with the evening meal",
+          "A combined oral contraceptive daily",
+          "Referral for nutrition and exercise counseling"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Letrozole is the guide's agent for ovulation induction in PMOS. It matches the goal of pregnancy (outside the guide: the typical regimen is days 3–7).",
+          "Metformin addresses insulin resistance, a metabolic indication listed for PMOS. It does not conflict with conception.",
+          "CJMM — Recognize cues: PMOS with insulin resistance and anovulation, and a goal of pregnancy NOW. Analyze cues: each PMOS treatment matches a goal. Letrozole is for ovulation/fertility, metformin for metabolic indications, lifestyle measures for everyone, and combined oral contraceptives for cycle regulation and androgen symptoms when pregnancy is NOT desired. Prioritize hypotheses: a COC prevents ovulation and conflicts with the client's goal. Take action: clarify the COC before the client starts it.",
+          "Lifestyle intervention is first-line for every client with PMOS and supports both metabolic health and ovulation."
+        ]
+      },
+      {
+        "stem": "The nurse teaches a 30-year-old client newly diagnosed with PMOS. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"My acne and the extra hair on my face come from higher androgen levels.\"",
+          "\"I should have my blood sugar, cholesterol, and blood pressure checked regularly.\"",
+          "\"If I get pregnant, I'm at higher risk for gestational diabetes.\"",
+          "\"Once I finish having children, PMOS won't really affect my health anymore.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is accurate. Hirsutism, acne, and alopecia reflect androgen excess in PMOS.",
+          "This is accurate. Ongoing metabolic screening is the guide's NCLEX connection for PMOS.",
+          "This is accurate. Gestational diabetes is a listed PMOS metabolic risk.",
+          "CJMM — Recognize cues: the client's understanding of a chronic condition. Analyze cues: PMOS (Polyendocrine Metabolic Ovarian Syndrome) has endocrine, metabolic, reproductive, and mental-health effects, including insulin resistance, type 2 diabetes, dyslipidemia, hypertension, and cardiovascular disease risk. These risks do not end with childbearing. Take action: reinforce lifelong metabolic screening and lifestyle measures. Evaluate outcomes: the client describes PMOS as a long-term metabolic condition, not only a fertility problem."
+        ]
+      },
+      {
+        "stem": "A 50-year-old client has had hot flashes and night sweats for a year. Their cycles became irregular about 3 years ago, and their last period was 7 months ago. They say, \"I'm finally in menopause, so we can stop using condoms.\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"Yes. Hot flashes with 7 months of no periods confirm that you are in menopause.\"",
+          "\"Yes. After 6 months without a period, your ovaries no longer release eggs.\"",
+          "\"Not yet. Menopause is 12 months in a row without a period, so keep using contraception.\"",
+          "\"Not yet. Menopause starts at age 55, so you need contraception until then.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Hot flashes are a low-estrogen effect common in perimenopause too. Symptoms do not replace the 12-month definition.",
+          "There is no 6-month rule. Sporadic ovulation can occur until menopause is confirmed at 12 consecutive months.",
+          "CJMM — Recognize cues: age 50, irregular cycles for 3 years, vasomotor symptoms, and amenorrhea for 7 months. Analyze cues: this is perimenopause, a transition commonly lasting 2–8 years with fluctuating, falling estrogen and irregular cycles. Menopause is diagnosed only after 12 consecutive months without menstruation (average age about 51). Prioritize hypotheses: ovulation can still occur in perimenopause. Take action: advise continuing contraception until the 12-month criterion is met (outside the guide: pregnancy remains possible during perimenopause).",
+          "Menopause is defined by 12 months without menses, not by a set age. The average age is about 51, not a fixed cutoff of 55."
+        ]
+      },
+      {
+        "stem": "A 54-year-old client who is 2 years past menopause reports vaginal dryness, pain with intercourse, and poor sleep from night sweats. They smoke and rarely exercise. Which teaching points should the nurse include? Select all that apply.",
+        "options": [
+          "Use a vaginal moisturizer or lubricant to ease dryness and painful intercourse.",
+          "Do weight-bearing exercise, such as brisk walking, to help protect bone.",
+          "Hormone therapy can be considered after reviewing your personal risks and benefits.",
+          "Quit smoking, which also lowers your risk of bone loss.",
+          "Hormone therapy is advised for everyone after menopause to prevent bone loss.",
+          "Avoid exercise on days with night sweats to keep estrogen levels stable."
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—vaginal moisturizers and lubricants are the guide's management for low-estrogen vaginal dryness and dyspareunia.",
+          "Correct—weight-bearing activity counters the increased bone loss after menopause.",
+          "Correct—the guide says hormone therapy may be considered after an individualized risk/benefit assessment.",
+          "Correct—smoking cessation is listed in menopause management (outside the guide: smoking accelerates bone loss).",
+          "Incorrect—hormone therapy is individualized after a risk/benefit assessment, not advised for everyone.",
+          "Incorrect—exercise does not lower estrogen. Exercise is recommended, and skipping it gives up its bone and sleep benefits."
+        ],
+        "type": "sata"
+      }
+    ],
+    "matfin-wk11-sexual-health": [
+      {
+        "stem": "A 24-year-old client is seen in a college health clinic for a sore throat. While the nurse is getting the health history, the client crosses their arms when the nurse says the next questions are about sexual health. The client says, \"Why does that matter for a sore throat?\" Which response by the nurse is best?",
+        "options": [
+          "\"These are routine questions we ask every client, so you can just answer yes or no and we'll move on quickly.\"",
+          "\"May I ask about your sexual health? Your answers help me pick the right tests for your symptoms, and they stay private.\"",
+          "\"You can skip this part today if you are uncomfortable, and we can cover it later at your annual physical.\"",
+          "\"Most people your age are sexually active, so I'll assume you are and ask about your partners first.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Calling the questions routine and pushing for yes/no answers skips asking permission and explaining relevance. Closed answers also miss the detail the 5 Ps need, such as which body sites were exposed.",
+          "CJMM — Recognize cues: closed body language and a direct question about why sexual history matters. Analyze cues: the client does not yet see why the questions are relevant, so trust is the barrier to an accurate history. Generate solutions: the guide's therapeutic-communication rules are to ask permission, explain why the questions matter, and ensure privacy. Take action: this response does all three, and it ties the questions to the symptom (oral exposure can be a source of a pharyngeal STI). Evaluate outcomes: the client relaxes and gives a fuller history across the 5 Ps.",
+          "Offering to skip sounds respectful, but it gives up a clinically relevant history. Oral exposure can matter for a sore throat, and the nurse has not yet tried explaining why the questions matter.",
+          "This assumes sexual activity based on the client's age group. The guide warns against assuming sexual practices or partners, and assumptions shut down disclosure."
+        ]
+      },
+      {
+        "stem": "A nursing student is getting a sexual history from a 41-year-old client who mentions being married for 15 years. The client is being seen for new vaginal discharge. Which question by the student requires the nurse to intervene?",
+        "options": [
+          "\"What types of sexual contact do you have, such as oral, vaginal, or anal?\"",
+          "\"Have you or a partner had a sexually transmitted infection in the past?\"",
+          "\"Since you're married, I'll mark down one partner. Is that right?\"",
+          "\"Are you hoping to become pregnant, avoid pregnancy, or are you unsure?\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is a neutral, behavior-based Practices question. It identifies which body sites were exposed, which tells the provider which sites to test.",
+          "This neutral question covers Past history of STIs, including partner history. It is clinically relevant to new discharge.",
+          "CJMM — Recognize cues: the student shapes the Partners question around the client's marital status. Analyze cues: the guide says not to assume sexual practices or partners based on identity or relationship status. A leading question invites a socially expected answer and can hide new or multiple partners, or a partner's own risk. Take action: the nurse steps in and models a neutral, open question, such as \"How many partners have you had in the past year, and what are their genders?\" Evaluate outcomes: an accurate Partners history guides which tests are needed for the new discharge.",
+          "This covers Pregnancy intention with open, nonjudgmental choices, including uncertainty. It is an appropriate part of the 5 Ps."
+        ]
+      },
+      {
+        "stem": "A nurse is documenting a 5 Ps sexual history and is filling in the \"Protection from STIs\" section. Which client statements belong in this section? Select all that apply.",
+        "options": [
+          "\"I take a pill every day to lower my chance of getting HIV.\"",
+          "\"I had chlamydia two years ago and finished the antibiotics.\"",
+          "\"We use condoms for vaginal sex but not for oral sex.\"",
+          "\"I finished the hepatitis B shots and two doses of the HPV vaccine.\"",
+          "\"I've had three new partners since January.\"",
+          "\"My last partner was treated at the same time I was.\""
+        ],
+        "answer": [
+          0,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—daily PrEP is HIV pre-exposure prophylaxis, which is part of Protection.",
+          "Incorrect—a prior chlamydia infection and its treatment belong in Past history of STIs.",
+          "Correct—barrier use, including where it is not used, is Protection. The gap during oral sex is a teaching target.",
+          "Correct—vaccination against hepatitis B and HPV is part of Protection.",
+          "Incorrect—the number of new partners belongs in Partners, even though it raises risk.",
+          "Incorrect—whether a partner was treated belongs in Past history (treatment and partner treatment), not Protection."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client who speaks Portuguese comes to the clinic with a partner, who offers to interpret. The nurse notes bruises in different stages of healing on the client's upper arms. The client looks at the partner before answering every question. Which action should the nurse take first?",
+        "options": [
+          "Ask the partner to interpret the IPV screening questions, watching the client's face for signs of distress",
+          "Explain that clinic policy includes time alone with every client, and bring in a professional interpreter",
+          "Ask the client in English, using simple words, whether they feel safe at home",
+          "Document the bruises and plan to screen at the next visit, when the client might come alone"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Using the partner as interpreter breaks both IPV screening rules. A possible abuser can change the questions and answers, and asking in front of them may put the client in danger.",
+          "CJMM — Recognize cues: bruises at different stages of healing, a partner who controls communication, and a client who looks to the partner before answering. Analyze cues: this pattern is consistent with possible IPV, and honest screening is impossible with the partner present. Prioritize hypotheses: the client's safety and a private, accurate screen come first. Take action: the guide says to screen privately, never with the partner present, and to use a professional interpreter, not the partner. Presenting private time as routine policy avoids alarming the partner. Evaluate outcomes: the client can disclose safely in their own language.",
+          "Simple English still risks misunderstanding, and the partner is still in the room. This fails both the language rule and the privacy rule.",
+          "Documenting objective findings is part of the nurse's role, but delaying the screen misses what may be the only chance to assess safety. A controlling partner may never let the client come alone."
+        ]
+      },
+      {
+        "stem": "During a private screening, a client discloses that their partner has pushed them and \"checks my phone and takes my paycheck.\" They say, \"I'm not ready to leave. Please don't call the police.\" The client has no urgent injuries, and no mandatory-reporting law applies. Which response by the nurse is best?",
+        "options": [
+          "\"I believe you. It's your decision. Can we talk about a safety plan and some resources you can use whenever you're ready?\"",
+          "\"I hear you, but this will likely get worse over time. I strongly encourage you to go to a shelter tonight.\"",
+          "\"I understand. Would it help if I talked with your partner about how this behavior is affecting your health?\"",
+          "\"Thank you for telling me. I'll need to report this, but I'll make sure your partner doesn't find out it came from you.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: disclosure of physical, financial, and controlling abuse, no urgent injury, a clear statement of readiness, and no reporting law that applies. Analyze cues: the client is the expert on their own safety, and pressure to leave can backfire. Generate solutions: the guide's nurse role is to listen, validate, believe, assess immediate safety, offer resources and safety planning, and respect autonomy, without pushing the client to leave or report unless the law requires it. Take action: validate, affirm choice, and offer safety planning. Evaluate outcomes: the client accepts resources and knows they can come back.",
+          "Pushing the client to leave tonight overrides their autonomy. The guide says not to pressure clients to leave, and pressure can damage trust and keep the client from coming back.",
+          "Talking to the partner confronts the suspected abuser and discloses what the client said. The guide warns against this because it can increase danger to the client.",
+          "No mandatory-reporting law applies here, so reporting against the client's wishes breaks confidentiality. Confidentiality and its limits should also have been explained before screening, not after."
+        ]
+      },
+      {
+        "stem": "In an urgent care exam room, a client discloses that their partner \"said he'd kill me if I talked to anyone\" and has a gun at home. The partner is in the waiting room and has just asked the front desk how much longer the visit will take. Which action is the nurse's priority?",
+        "options": [
+          "Complete a detailed body map of the client's injuries and quote the client's words in the record",
+          "Call security and follow the facility's emergency protocol to keep the client in a safe, private area",
+          "Go to the waiting room and tell the partner the visit will take longer because tests are needed",
+          "Give the client hotline numbers on a small card that can be hidden, and plan the next visit"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Documenting objective findings and the client's own words matters, but it is the wrong priority while the client is in immediate danger.",
+          "CJMM — Recognize cues: a death threat, access to a firearm, and the partner on site and growing impatient. Analyze cues: these cues point to immediate danger, not routine follow-up. Prioritize hypotheses: imminent harm outranks documentation and resource planning. Take action: the guide's SAFETY FIRST rule is to prioritize a safe environment and emergency support, without confronting the suspected abuser. Activating security and the emergency protocol does this. Evaluate outcomes: the client stays safe while advocates or law enforcement get involved.",
+          "Approaching the partner risks confronting the suspected abuser and tipping them off. The guide says not to confront the abuser. Any stalling should be handled by security under protocol.",
+          "A hideable resource card is a good safety-planning tool, but sending the client out toward an armed partner who has threatened their life ignores the immediate danger."
+        ]
+      },
+      {
+        "stem": "A nurse is precepting a nursing student before the student does IPV screening in a prenatal clinic. Which statement by the student indicates a need for further teaching?",
+        "options": [
+          "\"I'll start by saying that we ask everyone these questions, because relationships can affect health.\"",
+          "\"I'll ask direct questions, such as whether anyone has hit, threatened, or controlled you.\"",
+          "\"I'll tell the client that everything they share is completely confidential, no matter what.\"",
+          "\"If the client discloses abuse, I'll write down what I see and the client's own words.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "A normalizing, nonjudgmental framing statement is exactly what the guide recommends. It reduces shame and does not single out the client.",
+          "Direct, behavior-based questions about threats, fear, control, and physical or sexual harm are recommended. They get more accurate answers than vague questions such as \"Is everything OK at home?\"",
+          "CJMM — Analyze cues: the guide says to explain confidentiality and its limits before screening. Promising complete confidentiality is not true when a mandatory-reporting duty applies, such as suspected child abuse or certain injuries, depending on the law. Prioritize hypotheses: a false promise that is later broken destroys trust and may put the client at risk. Take action: teach the student to explain the limits of confidentiality up front, so the client can decide what to share. Evaluate outcomes: the student's revised script includes the limits.",
+          "Documenting objective findings and the client's own words is part of the nurse's role. It creates an accurate record that can support the client later."
+        ]
+      },
+      {
+        "stem": "A nurse is preparing to screen a postpartum client for intimate partner violence. The client's adult sister usually interprets because the client's preferred language is Arabic. Which actions are appropriate? Select all that apply.",
+        "options": [
+          "Screen when the client is alone, after visitors step out for a routine part of the assessment",
+          "Ask the sister to interpret, because a family member may help the client feel more at ease",
+          "Use a normalizing framing statement before asking specific behavior-based questions",
+          "Explain confidentiality and its limits before asking the screening questions",
+          "Encourage the client to report the partner to police if they disclose abuse",
+          "Connect a professional medical interpreter by phone or video for the screening"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—private screening is required. Making private time a routine part of care protects the client.",
+          "Incorrect—family members cannot interpret IPV screening. They may be involved, may protect the abuser, or may cause the client to hold back.",
+          "Correct—a normalizing statement, followed by direct questions about threats, fear, control, and harm, is the recommended approach.",
+          "Correct—confidentiality and its limits are explained before screening, so the client can decide what to disclose.",
+          "Incorrect—respect autonomy. The nurse does not pressure the client to report unless the law requires it.",
+          "Correct—a professional interpreter keeps the screen private and accurate."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 22-year-old client calls the clinic at 0900. They say a condom broke during anal sex with a new partner at about 2300 last night, and the partner's HIV status is unknown. The client has no symptoms and asks to book a routine STI screening \"in a couple of weeks.\" Which response by the nurse is best?",
+        "options": [
+          "\"Testing works best a few weeks after exposure, so a visit in 2 weeks is a good plan.\"",
+          "\"Starting daily PrEP now will protect you from this exposure and future ones. I'll book you for a PrEP visit.\"",
+          "\"You need to be seen today about HIV PEP. It is time-sensitive and works best the sooner it is started.\"",
+          "\"Since you have no symptoms, watch for fever or a rash over the next month and call if either develops.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Follow-up testing does have a window, but waiting 2 weeks closes the window for PEP. This misses the time-sensitive action.",
+          "PrEP is taken BEFORE potential exposure. It does not treat an exposure that already happened. PEP covers this event, and PrEP can be discussed later for ongoing protection.",
+          "CJMM — Recognize cues: a recent, high-risk exposure (a broken condom during anal sex with a partner of unknown HIV status) about 10 hours ago. Analyze cues: this is a possible HIV exposure that has already happened, so post-exposure prophylaxis is what applies. Prioritize hypotheses: the guide calls PEP an urgent, time-sensitive evaluation after possible exposure, so the timing outranks routine screening. Take action: arrange same-day evaluation for PEP, and add baseline STI testing and risk-reduction teaching. Evaluate outcomes: PEP is started as soon as possible after exposure.",
+          "Watching for symptoms is passive and ignores the time window for PEP. Many STIs are asymptomatic, so feeling well is not reassuring."
+        ]
+      },
+      {
+        "stem": "A nurse reviews STI-prevention teaching with a 21-year-old client who just finished the HPV vaccine series. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll still use condoms, because the vaccine doesn't protect against chlamydia or gonorrhea.\"",
+          "\"I should ask whether I also need the hepatitis A and hepatitis B vaccines.\"",
+          "\"Having fewer partners will lower my chance of getting an STI.\"",
+          "\"Now that I'm vaccinated against HPV, I can skip my cervical screening tests.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is correct. The HPV vaccine does not protect against bacterial STIs, so condoms are still needed.",
+          "This is correct. The guide lists hepatitis A and B vaccination, when indicated, as STI prevention.",
+          "This is correct. Reducing the number of partners is one of the guide's prevention strategies.",
+          "CJMM — Evaluate outcomes: the nurse checks the client's understanding of layered prevention. The guide notes that HPV vaccination prevents MANY cancer-causing and wart-causing types, not all, and says to continue recommended cervical screening. Analyze cues: stopping screening would miss precancerous changes from types the vaccine does not cover, or from infection that happened before vaccination. Take action: reteach that the vaccine and screening work together."
+        ]
+      },
+      {
+        "stem": "A 19-year-old client's routine urine NAAT is positive for chlamydia. The client says, \"I feel completely fine. No burning, no discharge. Maybe the test is wrong, and I don't want to take antibiotics for nothing.\" Which response by the nurse best addresses the client's concern?",
+        "options": [
+          "\"Chlamydia often has no symptoms. Untreated, it can cause PID, which can lead to infertility or ectopic pregnancy.\"",
+          "\"We can repeat the test in a month. If it's still positive and you have symptoms by then, we'll treat it.\"",
+          "\"The test is very accurate, so the result is right. Your partner is probably the one who needs treatment.\"",
+          "\"If symptoms appear later, you can start treatment then. Antibiotics work the same at any stage.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: a positive NAAT in a client with no symptoms who is doubting the result. Analyze cues: the guide's IMPORTANT box says many STIs are asymptomatic, and people can be infected and transmit infection while feeling well. Prioritize hypotheses: untreated chlamydia can ascend and cause PID, infertility, and ectopic pregnancy. Take action: correct the misconception and link treatment to preventing these complications, so the client agrees to treatment and partner management. Evaluate outcomes: the client completes treatment, and partners are notified and treated.",
+          "Waiting for symptoms delays treatment while the infection can ascend and spread to partners. Many clients never develop symptoms.",
+          "Partner treatment matters, but it does not replace treating the client. This also skips the client's actual concern.",
+          "Treatment cannot undo complications. Tubal scarring from PID is permanent, so waiting for symptoms is unsafe."
+        ]
+      },
+      {
+        "stem": "A client at 14 weeks' gestation has a positive chlamydia NAAT at the first prenatal visit. The nurse reviews the prescriptions. Which prescription should the nurse question?",
+        "options": [
+          "Notify the client's partner for evaluation and treatment",
+          "Doxycycline 100 mg orally twice daily for 7 days",
+          "Repeat NAAT testing after treatment as directed",
+          "Avoid sex until treatment is complete and the partner is treated"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Partner notification and treatment are standard STI care and prevent reinfection. This prescription is appropriate.",
+          "CJMM — Recognize cues: chlamydia in a client who is pregnant. Analyze cues: the guide says doxycycline is commonly first-line in NONPREGNANT adults, and azithromycin is the alternative in pregnancy. Doxycycline is a tetracycline that is avoided in pregnancy because of effects on fetal bones and teeth. Take action: hold the dose and clarify with the provider, expecting azithromycin. Evaluate outcomes: the client is treated with a drug safe in pregnancy, and the infection is confirmed cleared.",
+          "Retesting after treatment is appropriate, especially in pregnancy, to confirm the infection has cleared.",
+          "The guide says to avoid sex until treatment is complete and partners are treated. This prescription is appropriate."
+        ]
+      },
+      {
+        "stem": "A client is seen after a partner tested positive for gonorrhea. During the 5 Ps history, the client reports receptive oral and vaginal sex with that partner. The client has no symptoms. Which plan should the nurse anticipate?",
+        "options": [
+          "A vaginal NAAT only; if it is positive, ceftriaxone IM alone and a test-of-cure visit",
+          "No testing because the client has no symptoms; treat only if discharge or dysuria develops",
+          "A urine NAAT only, then oral azithromycin alone if the result comes back positive",
+          "NAAT of vaginal and throat sites; ceftriaxone IM plus chlamydia treatment unless excluded"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Testing only the vaginal site can miss a throat infection after oral exposure. This plan also leaves out chlamydia coverage when chlamydia has not been excluded.",
+          "Gonorrhea is often asymptomatic, and the client has a known exposure. Waiting for symptoms allows ascending infection (PID) and further spread.",
+          "Urine testing misses throat infection, and azithromycin alone is not standard gonorrhea treatment. The guide names ceftriaxone IM, and resistance is a major concern.",
+          "CJMM — Recognize cues: a known gonorrhea exposure, oral and vaginal contact, and no symptoms. Analyze cues: the Practices history identifies which body sites were exposed. The guide says to do NAAT at exposed sites, and gonorrhea is often asymptomatic. Generate solutions: the guide's standard treatment is ceftriaxone IM, with chlamydia treatment added if chlamydia is not excluded. Take action: test the vaginal and throat sites and expect dual coverage. Evaluate outcomes: all exposed sites are treated, which matters given antimicrobial resistance."
+        ]
+      },
+      {
+        "stem": "A client reports tingling and burning on the labia for 2 days, followed by a cluster of painful small blisters that broke open this morning. The client asks, \"Can you just draw blood to see if it's herpes?\" Which action should the nurse anticipate?",
+        "options": [
+          "Swab the open lesions now for HSV PCR testing",
+          "Draw blood for HSV antibodies and recheck in 2 weeks",
+          "Wait until the lesions heal, then do HSV testing",
+          "Diagnose on appearance alone and skip testing"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: prodromal tingling and burning, then painful grouped vesicles that have opened into ulcers. Analyze cues: this is the classic HSV presentation. The guide says lesion PCR is preferred when lesions are present. Take action: swab the base of the fresh lesions now, while viral material can be detected. Evaluate outcomes: a confirmed diagnosis guides antiviral therapy and teaching.",
+          "Blood antibody testing does not confirm that these lesions are caused by HSV. Lesion PCR is preferred when lesions are present.",
+          "Waiting until the lesions heal removes the best sample. Lesion PCR has to be done while lesions are present.",
+          "Diagnosing on appearance alone skips confirmation. Other causes of genital ulcers exist, and the guide prefers lesion PCR."
+        ]
+      },
+      {
+        "stem": "A client with recurrent genital HSV-2 had six outbreaks last year and started daily suppressive valacyclovir 6 months ago. Which finding best shows that the therapy is working?",
+        "options": [
+          "A repeat HSV test is now negative, so the virus has been cleared",
+          "The client has had one mild, short outbreak in 6 months",
+          "The client's partner no longer needs to use condoms",
+          "The client stopped having outbreaks after the first week"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Antivirals do not remove HSV. The infection is lifelong, so a negative test is not a goal of therapy, and expecting one misunderstands the drug.",
+          "CJMM — Evaluate outcomes: the guide says HSV has no cure, and antivirals (acyclovir, valacyclovir, famciclovir) reduce symptoms and shedding. Recurrences can still happen. Analyze cues: fewer, milder, shorter outbreaks are the realistic measure of success. Going from six outbreaks a year to one mild one in 6 months shows the drug is working. Take action: reinforce daily adherence, and teach that transmission can still occur without visible lesions.",
+          "Antivirals reduce shedding but do not stop it, and the guide notes that transmission can occur without visible lesions. Stopping barrier protection is unsafe teaching.",
+          "This is too early and absolute to show treatment effect. A recurrence would not mean failure, so judging success after one week is not a valid evaluation."
+        ]
+      },
+      {
+        "stem": "A client has visible genital warts removed with cryotherapy. The client says, \"Good, so the HPV is gone now.\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"Yes. Cryotherapy kills the virus along with the wart, so the HPV infection is cleared.\"",
+          "\"The cryotherapy cleared the warts. Starting the HPV vaccine now will treat the virus that's left.\"",
+          "\"The treatment removed the warts, but no medicine clears HPV itself. Keep up with your cervical screening.\"",
+          "\"Yes, the warts are gone. The types of HPV that cause warts are also the types that cause cancer.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Removing the lesion is not the same as clearing the virus. The guide is explicit that no medication eradicates HPV.",
+          "The vaccine PREVENTS infection with covered types. It does not treat an existing infection, so this is a misleading reason to give it.",
+          "CJMM — Recognize cues: the client believes that removing the lesion cured the virus. Analyze cues: the guide says no medication eradicates HPV itself. Treatment targets visible lesions or precancerous changes, and recommended cervical screening continues. Take action: clarify what treatment does and does not do, and reinforce screening. Evaluate outcomes: the client can explain that lesions may come back and keeps up with screening.",
+          "Wart-causing types and high-risk (cancer-causing) types are generally different groups. The guide separates them, and confusing them could cause either false alarm or false reassurance."
+        ]
+      },
+      {
+        "stem": "A sexually active 20-year-old client has lower abdominal pain, temperature 38.2 °C (100.8 °F), and cervical motion tenderness on exam. The urine hCG is negative. The NAAT result will take 48 hours. Which plan should the nurse anticipate?",
+        "options": [
+          "Hold antibiotics until the NAAT confirms chlamydia or gonorrhea, so the right drug is chosen",
+          "Give acetaminophen for the fever and reassess the pain at a follow-up visit in 48 hours",
+          "Schedule an outpatient pelvic ultrasound next week before deciding on any treatment",
+          "Start empiric broad-spectrum antibiotics today and arrange partner evaluation and treatment"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Waiting 48 hours for results allows more tubal damage. Empiric treatment exists for exactly this situation.",
+          "Treating only the symptoms leaves the infection untreated and lets tubal scarring progress.",
+          "Imaging may be part of the workup depending on how the client presents, but it should not delay treatment. A week of delay greatly increases the risk of sequelae.",
+          "CJMM — Recognize cues: pelvic pain, fever, and cervical motion tenderness in a sexually active client, with pregnancy ruled out. Analyze cues: this fits PID, an ascending infection often linked to chlamydia or gonorrhea. Prioritize hypotheses: the guide's NCLEX PRIORITY says suspected PID needs prompt evaluation and empiric treatment, because delay increases tubal damage and infertility. Take action: start broad-spectrum antibiotics now, and make sure partners are evaluated and treated. Evaluate outcomes: fever and tenderness improve, and the client completes the full regimen."
+        ]
+      },
+      {
+        "stem": "A client is going home on a 14-day oral antibiotic regimen for PID. On day 3, the client calls the clinic and the nurse reviews the plan. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"My partner has an appointment tomorrow to be checked and treated.\"",
+          "\"The pain is almost gone, so I'll save the rest of the pills in case it comes back.\"",
+          "\"We won't have sex until I finish the pills and my partner is treated too.\"",
+          "\"If I get a fever or the pain gets worse, I'll call right away.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "This is correct. The guide says to make sure partners are evaluated and treated, which prevents reinfection.",
+          "CJMM — Evaluate outcomes: feeling better on day 3 shows the treatment is working, but it does not mean the infection has cleared. Analyze cues: the guide says to complete the full PID regimen. Stopping early risks persistent or recurrent PID, tubo-ovarian abscess, and tubal scarring, which leads to infertility, ectopic pregnancy, and chronic pelvic pain. Take action: reteach finishing every dose, even when symptoms improve.",
+          "This is correct. Avoiding sex until treatment is complete and partners are treated is the guide's prevention teaching.",
+          "This is correct. Worsening pain or fever may mean treatment failure or an abscess, which needs prompt evaluation."
+        ]
+      },
+      {
+        "stem": "A client at 7 weeks' gestation, confirmed by positive hCG, calls the clinic about light spotting and dull left-sided pelvic pain. They were treated for PID 3 years ago, and no intrauterine pregnancy has been seen on ultrasound yet. Vital signs are stable. Which conclusion should guide the nurse's next action?",
+        "options": [
+          "The PID history raises the risk of ectopic pregnancy, so the client needs same-day evaluation",
+          "Spotting and mild cramping are common in early pregnancy, so the next routine visit is enough",
+          "The pain suggests the PID has come back, so the client should restart the previous antibiotics",
+          "Pelvic pain after PID is usually chronic pain from scarring, so heat and NSAIDs should help"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: early pregnancy, one-sided pelvic pain, spotting, no intrauterine pregnancy seen yet, and a history of PID. Analyze cues: the guide lists tubal scarring after PID as a cause of ectopic pregnancy. Prioritize hypotheses: a tubal ectopic is the life-threatening possibility and has to be ruled out before more benign explanations, even with stable vital signs now. Take action: arrange same-day evaluation (ultrasound and hCG workup), and teach the client to go to the emergency department for severe pain, shoulder pain, or dizziness. Evaluate outcomes: pregnancy location is confirmed.",
+          "Spotting can be benign, but this dismisses one-sided pain in a client whose PID history raises ectopic risk. That is the cue that turns this into an urgent evaluation.",
+          "Recurrent PID is possible, but the positive pregnancy changes what comes first. Restarting old antibiotics without an evaluation ignores the ectopic risk.",
+          "Chronic pelvic pain is a known sequela of PID, but labeling this as chronic pain in a newly pregnant client with one-sided pain and spotting would miss an ectopic."
+        ]
+      },
+      {
+        "stem": "A 27-year-old client treated today for gonorrhea says they use condoms \"sometimes\" and have stopped their birth control pills. The nurse has finished the Partners, Practices, Protection, and Past history parts of the 5 Ps. Which question should the nurse ask next to complete the history and guide the plan?",
+        "options": [
+          "\"Would you like to restart the same birth control pill you were using before?\"",
+          "\"Have you had any symptoms of a yeast infection since you stopped the pill?\"",
+          "\"Are you hoping to become pregnant, trying to avoid pregnancy, or not sure right now?\"",
+          "\"Have you ever had an abnormal Pap test or a positive HPV result?\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This assumes the client wants to avoid pregnancy and steers them toward a method before learning their goals. It skips the Pregnancy intention step.",
+          "Symptom review is not one of the 5 Ps, and this question does not assess the pregnancy risk raised by stopping contraception.",
+          "CJMM — Recognize cues: inconsistent condom use, a stopped contraceptive, and an STI being treated. Analyze cues: the remaining P is Pregnancy intention, which the guide defines as the desire to become pregnant, avoid pregnancy, or uncertainty, plus contraception needs. Generate solutions: the answer decides whether the nurse moves to contraceptive counseling or preconception care, which includes testing and treating the STI and partner before conception. Take action: ask an open, nonjudgmental intention question that includes uncertainty as an option. Evaluate outcomes: the plan matches the client's stated goals.",
+          "Pap and HPV history fit under Past history, which is already done. This question does not cover the missing P."
+        ]
+      }
+    ],
+    "matfin-wk12-breast-gyn": [
+      {
+        "stem": "A 44-year-old client had silicone breast implants placed submuscularly 6 years ago. They have no pain or change in breast shape and have never had breast imaging. They are scheduling a screening mammogram. Which teaching by the nurse is most appropriate?",
+        "options": [
+          "\"Since your implants feel normal, imaging for rupture is needed only if you notice a change in shape or pain.\"",
+          "\"An MRI or ultrasound for silent rupture is due now, then every 2–3 years. Tell the mammography staff about your implants.\"",
+          "\"Your screening mammogram will also check the implants for rupture, so no separate imaging study is needed.\"",
+          "\"Implants need yearly MRI from the time they are placed, so you are several scans behind and should go today.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Silicone rupture is often silent, which is why the screening is scheduled rather than based on symptoms. Waiting for symptoms misses it.",
+          "CJMM — Recognize cues: silicone implants placed 6 years ago, no symptoms, and no imaging so far. Analyze cues: the lecture notes FDA-recommended MRI or ultrasound 5–6 years after placement, then every 2–3 years, to screen for silicone implant rupture, which can be silent. Implants also need extra mammographic views and can make reading the images harder. Take action: teach that rupture screening is now due and that the client should tell the mammography staff, so the right views are taken. Evaluate outcomes: the client schedules both and can explain why.",
+          "A screening mammogram is for breast cancer, not for implant rupture. Implants actually make mammograms harder to read and need extra views.",
+          "The interval is wrong. Screening starts 5–6 years after placement, then every 2–3 years, not every year from placement."
+        ]
+      },
+      {
+        "stem": "On postoperative day 1 after bilateral breast augmentation, a client calls the surgical clinic. They report that the right breast has become much larger and tighter than the left over the past 3 hours, with new purple bruising and pain rising from 3/10 to 8/10. Which action should the nurse take?",
+        "options": [
+          "Tell the client to take the prescribed opioid and apply ice, then call back if the pain is not better in 4 hours",
+          "Explain that one-sided swelling is expected while implants settle and should even out over several weeks",
+          "Arrange for the client to be seen by the surgeon right away for a possible hematoma",
+          "Tell the client to wear a tighter compression bra overnight and come to the routine 1-week visit"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Pain medication and ice treat symptoms while the bleeding continues. A 4-hour wait is unsafe with these cues.",
+          "Some swelling is expected after surgery, but rapid, ONE-sided enlargement with bruising and rising pain is not. This reassurance misreads the cues.",
+          "CJMM — Recognize cues: sudden one-sided enlargement, tightness, new bruising, and sharply rising pain within hours of surgery. Analyze cues: the guide lists hematoma among implant risks, and rapid unilateral swelling with ecchymosis is its typical picture. Prioritize hypotheses: active bleeding into the implant pocket outranks expected postoperative swelling. Take action: arrange urgent evaluation by the surgeon, since drainage may be needed. Evaluate outcomes: the bleeding is controlled and the implant is protected.",
+          "Compression does not replace evaluation for active bleeding, and waiting a week for the routine visit delays care for an acute complication."
+        ]
+      },
+      {
+        "stem": "A 36-year-old client with known fibrocystic breast changes reports bilateral lumpy, tender breasts that are worst the week before menses. Which finding from the nurse's assessment should be reported for further evaluation?",
+        "options": [
+          "Several small, mobile, tender nodules in the upper outer quadrants of both breasts",
+          "Breast tenderness that eases within a few days after menstrual bleeding begins",
+          "Discomfort that improves with an NSAID and a well-fitting supportive bra",
+          "A firm area in one breast with new skin retraction that persists after menses"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Mobile, tender nodules in both breasts are the expected fibrocystic picture.",
+          "Tenderness that is cyclic and eases with menses fits fibrocystic changes.",
+          "Improvement with NSAIDs and support shows that self-care is working. This is an expected outcome, not a red flag.",
+          "CJMM — Recognize cues: one finding breaks the fibrocystic pattern. Analyze cues: the guide describes fibrocystic changes as bilateral, cyclic, tender, mobile lumps without skin retraction. A persistent, one-sided firm area with skin retraction matches the persistent changes the guide lists for breast cancer (thickening, skin texture changes, retraction). Prioritize hypotheses: malignancy has to be ruled out before the change is put down to a known benign condition. Take action: report the finding for diagnostic imaging and possible biopsy."
+        ]
+      },
+      {
+        "stem": "A 20-year-old client had imaging and a biopsy confirming a fibroadenoma, a firm, rubbery, freely mobile mass. The provider recommends watchful waiting. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I'll come back in about 6 months so the provider can recheck the lump.\"",
+          "\"I'll get a clinical breast exam every year from my provider.\"",
+          "\"Since it's benign, I don't need to do anything unless it starts to hurt.\"",
+          "\"I'll do a monthly self-exam and report it if the lump changes.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is correct. The lecture notes reevaluation in 6 months.",
+          "This is correct. An annual clinical breast exam is part of the plan.",
+          "CJMM — Evaluate outcomes: the nurse checks whether the client understands the follow-up plan. Analyze cues: the lecture's watchful-waiting plan for fibroadenoma is reevaluation in 6 months, monthly self-exam, and an annual clinical breast exam. A fibroadenoma may or may not be tender, so pain is not the trigger to watch for. Changes in size or feel are. Take action: reteach the follow-up plan and what changes to report.",
+          "This is correct. The lecture lists monthly self-exam for fibroadenoma follow-up, and changes are reported."
+        ]
+      },
+      {
+        "stem": "A breastfeeding client on day 2 of oral antibiotics for mastitis has a temperature of 37.4 °C (99.3 °F), down from 38.7 °C (101.7 °F). The left breast is less red. The nurse notes a cracked, abraded left nipple and a shallow latch. Which intervention best lowers this client's risk of recurrence?",
+        "options": [
+          "Help with infant positioning and a deeper latch to let the cracked nipple heal",
+          "Advise pumping and discarding milk from the left breast until antibiotics are done",
+          "Recommend a firm underwire bra worn day and night to compress the inflamed tissue",
+          "Ask the provider to switch to IV antibiotics because the fever has not fully resolved"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: the fever is falling and redness is improving on antibiotics, so treatment is working. A cracked nipple and a shallow latch are still present. Analyze cues: the guide names a cracked or abraded nipple as a mastitis risk factor and lists optimizing positioning and latch, handwashing, and a supportive bra in management. Generate solutions: fixing the latch heals the nipple and empties the breast well. Take action: give hands-on latch help. Evaluate outcomes: the nipple heals and the client has no recurrence.",
+          "The guide says to continue routine breastfeeding with mastitis. Discarding milk is not necessary and can reduce supply.",
+          "The guide calls for a SUPPORTIVE bra. A tight underwire bra worn around the clock can compress ducts and cause milk stasis.",
+          "The temperature trend shows the oral antibiotics are working. Escalating to IV therapy is not supported by these cues."
+        ]
+      },
+      {
+        "stem": "A 45-year-old client whose mother had breast cancer asks what they can do to lower their own risk. History: menarche at age 10, dense breast tissue on mammogram, no children, and 3 glasses of wine every night. The client is sedentary and their BMI is 24. Which risk factor should the nurse focus counseling on first?",
+        "options": [
+          "Family history of breast cancer in the client's mother",
+          "Nightly alcohol use of about 3 drinks",
+          "Dense breast tissue noted on the mammogram",
+          "Early menarche at 10 years of age"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Family history is a real risk, but it is nonmodifiable. It calls for screening and possibly genetic counseling, not lifestyle change.",
+          "CJMM — Analyze cues: sort the history into the lecture's nonmodifiable and modifiable risk factors. Family history, breast density, and early menarche are nonmodifiable. Nulliparity, alcohol, smoking, high BMI, a high-fat diet, and a sedentary lifestyle are modifiable or associated. Prioritize hypotheses: of the risks the client can act on, alcohol is the largest daily exposure (inactivity is the other). Generate solutions: counsel cutting down alcohol and adding activity. Evaluate outcomes: the client sets a specific alcohol-reduction goal.",
+          "Breast density is a nonmodifiable risk factor. It may affect how the client is screened, but the client cannot change it.",
+          "Early menarche is a nonmodifiable risk factor and cannot be changed now."
+        ]
+      },
+      {
+        "stem": "A nurse teaches a 41-year-old client about breast cancer screening using the course's stated recommendations. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"I should start getting screening mammograms now that I'm over 40.\"",
+          "\"Knowing how my breasts normally look and feel helps me notice changes.\"",
+          "\"If I notice a new lump or nipple discharge, I'll call without waiting.\"",
+          "\"I'll do a careful self-exam every month instead of a mammogram.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "This is correct. The course recommends starting screening mammography at age 40.",
+          "This is correct. Breast awareness is encouraged in the lecture.",
+          "This is correct. Persistent changes such as a lump or nipple discharge are warning signs that need prompt evaluation.",
+          "CJMM — Evaluate outcomes: the lecture says screening mammography starts at age 40 (annual/biannual, as stated in the course slides). Breast self-exam is not recommended as a formal screening method, though breast awareness is encouraged. Analyze cues: replacing mammography with self-exam would miss early, nonpalpable cancers, and early disease is often asymptomatic. Take action: reteach that mammography is the screening test and that breast awareness adds to it but does not replace it."
+        ]
+      },
+      {
+        "stem": "A nurse is teaching breast awareness to a 52-year-old client. Which changes should the client be taught to report promptly? Select all that apply.",
+        "options": [
+          "A new thickening in one breast that does not go away after a menstrual cycle",
+          "Swelling or a lump in one armpit",
+          "Lumpy, tender breasts on both sides that are worse the week before menses",
+          "A nipple that has newly turned inward, with skin texture changes nearby",
+          "Breasts that have looked slightly different in size since puberty, with no change",
+          "New, persistent swelling or asymmetry of one breast"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—a persistent lump or thickening in one breast is a listed warning sign.",
+          "Correct—an axillary lump or swelling can mean nodal spread and should be reported.",
+          "Incorrect—bilateral, cyclic tenderness with lumpiness fits fibrocystic changes, not a red flag.",
+          "Correct—new nipple retraction and skin texture changes are listed warning signs.",
+          "Incorrect—slight asymmetry that has been stable since puberty is not a new change. The warning sign is NEW or unusual asymmetry.",
+          "Correct—unusual swelling or asymmetry of one breast is a listed warning sign."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A client's stereotactic needle-guided biopsy shows invasive ductal carcinoma. The provider orders hormone receptor status and HER2/neu testing on the tissue. The client asks, \"Didn't the biopsy already tell you it's cancer? Why more tests?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"These tests double-check the biopsy, because needle biopsies are often wrong about whether it's cancer.\"",
+          "\"These tests show whether the cancer has spread to your lymph nodes, which decides the type of surgery.\"",
+          "\"These tests screen your family members for the BRCA gene, so they can decide about their own screening.\"",
+          "\"These markers describe your tumor's features, which help your team choose the treatments likely to work.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "The biopsy is what makes the diagnosis. Marker testing characterizes the tumor; it does not recheck whether it is cancer. Calling biopsies \"often wrong\" also creates needless doubt.",
+          "Lymph node status is assessed with sentinel lymph node biopsy or axillary dissection, not with receptor or HER2 testing of the tumor.",
+          "BRCA is an inherited gene mutation tested in the client's blood or saliva. HER2/neu and hormone receptors are features of the tumor, not tests for family members.",
+          "CJMM — Analyze cues: the client confuses diagnosis with characterization. Generate solutions: the guide lists hormone receptor status, DNA ploidy, cell-proliferative indices, and HER2/neu in the diagnostic and staging workup. These markers describe the tumor's biology and guide the choice of adjuvant therapy, such as hormone-blocking or HER2-targeted treatment. Take action: explain this in plain language. Evaluate outcomes: the client understands that the results shape the treatment plan."
+        ]
+      },
+      {
+        "stem": "A client is scheduled for a modified radical mastectomy. Which statement by the client indicates correct understanding of the procedure?",
+        "options": [
+          "\"They'll take my breast tissue, skin, and nipple, plus lymph nodes from under my arm.\"",
+          "\"They'll take only the tumor and a rim of tissue, and keep most of my breast.\"",
+          "\"They'll take my breast, nipple, lymph nodes, and the chest muscle underneath.\"",
+          "\"They'll take all the breast tissue but leave my skin, nipple, and areola in place.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: compare the client's description with the lecture's procedure table. A modified radical mastectomy is like a simple mastectomy (all breast tissue, breast skin, nipple, and areola) plus axillary lymph node dissection. The chest-wall muscles are kept. Take action: confirm the client's understanding and prepare them for care after axillary node removal.",
+          "This describes a lumpectomy (breast-conserving surgery).",
+          "Removing the underlying chest-wall muscles is a RADICAL mastectomy. The \"modified\" procedure spares the muscles.",
+          "This describes a nipple-sparing mastectomy."
+        ]
+      },
+      {
+        "stem": "A client with early-stage breast cancer plans immediate reconstruction. The client wants to keep their own breast skin but understands that the nipple and areola must be removed because the tumor is close to them. The surgeon agrees that all breast tissue must be removed. Which procedure matches this plan?",
+        "options": [
+          "Nipple-sparing mastectomy",
+          "Skin-sparing mastectomy",
+          "Simple (total) mastectomy",
+          "Breast-conserving lumpectomy"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A nipple-sparing mastectomy keeps the nipple and areola, which the tumor's location rules out here.",
+          "CJMM — Analyze cues: the requirements are that all breast tissue is removed, the nipple and areola are removed, and the breast skin is kept. Generate solutions: in the lecture's table, a skin-sparing mastectomy removes breast tissue, nipple, and areola while the breast skin remains, with sentinel or axillary node dissection as needed. The saved skin envelope supports immediate reconstruction. Take action: reinforce the surgeon's teaching that matches this plan.",
+          "A simple (total) mastectomy removes the breast skin too, which the client wants to keep.",
+          "A lumpectomy keeps most of the breast tissue, but the surgeon says all breast tissue must be removed."
+        ]
+      },
+      {
+        "stem": "A client returns from a left modified radical mastectomy with axillary lymph node dissection. The nurse reviews the postoperative prescriptions. Which prescription should the nurse question?",
+        "options": [
+          "Elevate the left arm on a pillow above heart level",
+          "Measure and record surgical drain output each shift",
+          "Check BP and draw labs from the left arm every 4 hours",
+          "Encourage gentle hand squeezing on the left as tolerated"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Elevating the affected arm helps lymph drainage and is appropriate.",
+          "Monitoring drain output is routine after mastectomy and helps detect bleeding or fluid buildup.",
+          "CJMM — Recognize cues: the left axillary nodes were removed. Analyze cues: removing axillary nodes impairs lymph drainage from that arm, which raises the risk of lymphedema and infection. Blood pressure cuffs, venipuncture, and injections on the affected side add to this risk. Take action: clarify the prescription so BP and blood draws use the right arm, and place a limb alert on the left arm. Evaluate outcomes: the left arm stays free of swelling and infection.",
+          "Gentle hand exercises on the affected side promote lymph flow and are an appropriate early activity."
+        ]
+      },
+      {
+        "stem": "On postoperative day 2 after a right mastectomy, a client turns away during the dressing change and says, \"I can't look at it. I don't even feel like myself anymore.\" Which response by the nurse is most therapeutic?",
+        "options": [
+          "\"Many people feel that way at first. Reconstruction can make the chest look much like it did before.\"",
+          "\"You don't have to look today. Can you tell me more about what feels different about yourself?\"",
+          "\"It's important to look at the incision before discharge so you can care for it safely at home.\"",
+          "\"You should focus on the fact that the surgery removed the cancer. That's what matters most.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Normalizing can help, but jumping to reconstruction moves past the client's feelings toward a fix they did not ask about.",
+          "CJMM — Recognize cues: avoiding the incision and a statement about a changed sense of self. Analyze cues: these are signs of a body-image disturbance and grief, which are expected after mastectomy. The guide lists emotional support as part of nursing care. Generate solutions: respect the client's pace and invite them to talk about their feelings. Take action: use an open-ended, accepting response. Evaluate outcomes: the client voices their feelings and, over time, looks at and cares for the incision.",
+          "Incision care teaching is needed before discharge, but pushing it now ignores the emotional cue and puts the task first.",
+          "This is false reassurance and minimizes the loss. It tells the client how to feel and shuts down the conversation."
+        ]
+      },
+      {
+        "stem": "A 32-year-old client's cervical screening shows a positive high-risk HPV result and high-grade cellular changes on the Pap test. The client asks, \"Does this mean I have cervical cancer?\" Which response by the nurse is most accurate?",
+        "options": [
+          "\"It shows cell changes linked to HPV. A colposcopy with biopsy is the next step to find out exactly what they are.\"",
+          "\"Yes, a high-grade Pap result is a cancer diagnosis, and the next step is imaging to find out how far it has spread.\"",
+          "\"Not necessarily. Most HPV clears on its own, so we'll just repeat the Pap and HPV test in about 3 years.\"",
+          "\"It means you have an active HPV infection, so the first step is to start antiviral medicine to clear it.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: high-risk HPV with high-grade changes. Analyze cues: the guide says HPV causes cellular changes at the squamous-columnar junction. Pap and HPV testing are SCREENING tests. Colposcopy and biopsy make the diagnosis, and imaging is used for staging after cancer is confirmed. Take action: explain that the result is abnormal and needs follow-up, not a diagnosis, and support timely colposcopy. Evaluate outcomes: the client keeps the colposcopy appointment.",
+          "A screening Pap does not diagnose cancer, and staging imaging comes only after a biopsy confirms it.",
+          "Routine rescreening is for normal results. High-grade changes need diagnostic follow-up now, and a 3-year delay could let disease progress.",
+          "No medication eradicates HPV itself. Treatment targets precancerous changes after they are diagnosed."
+        ]
+      },
+      {
+        "stem": "A 61-year-old client, 9 years past menopause, mentions at a diabetes follow-up visit that they have had painless vaginal spotting several times this month. They have hypertension, a BMI of 36, and no pregnancies. They say, \"It's probably just my hormones settling down.\" Which action should the nurse take?",
+        "options": [
+          "Agree that light spotting is common after menopause and suggest the client track it on a calendar",
+          "Teach the client to use a water-based lubricant, since vaginal dryness is the most likely cause",
+          "Recommend a Pap test at the next annual visit, since the Pap is the screening test for this bleeding",
+          "Report the bleeding to the provider and expect a transvaginal ultrasound and endometrial biopsy"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Postmenopausal bleeding is never normal. Simply tracking it delays the evaluation of a classic endometrial cancer sign.",
+          "Atrophy can cause spotting, but assuming that cause without evaluation misses endometrial cancer in a client with several risk factors.",
+          "There is no routine screening test for endometrial cancer, and a Pap test samples the cervix, not the endometrium. Waiting for an annual visit also delays care.",
+          "CJMM — Recognize cues: painless bleeding 9 years after menopause, with diabetes, hypertension, nulliparity, and obesity. Analyze cues: the guide's classic endometrial cancer presentation is abnormal painless vaginal bleeding. Diabetes, hypertension, and nulliparity are listed risks, and the cross-week table says postmenopausal bleeding should never be dismissed as normal menopause. Take action: report the bleeding and expect ultrasound and endometrial biopsy. Evaluate outcomes: the evaluation is completed promptly."
+        ]
+      },
+      {
+        "stem": "A nurse reviews the history of a 58-year-old client being evaluated for endometrial cancer. Which findings are risk factors for this cancer? Select all that apply.",
+        "options": [
+          "Polycystic ovary syndrome with irregular cycles since adolescence",
+          "Type 2 diabetes treated with metformin",
+          "Four full-term pregnancies",
+          "Natural menopause at 56 years of age",
+          "Natural menopause at 44 years of age",
+          "No pregnancies"
+        ],
+        "answer": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—PCOS (PMOS) is a listed risk factor.",
+          "Correct—diabetes is a listed risk factor.",
+          "Incorrect—nulliparity is the risk. Several term pregnancies are not a listed risk factor.",
+          "Correct—late menopause is a listed risk factor.",
+          "Incorrect—LATE menopause is the risk. Menopause at 44 is early and is not a listed risk factor.",
+          "Correct—nulliparity is a listed risk factor."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 64-year-old client with a BRCA1 mutation reports 3 months of bloating, feeling full after a few bites, urinary frequency, and needing to loosen their pants. They say, \"I think it's just my IBS acting up with age.\" Their weight is unchanged. Which action should the nurse take first?",
+        "options": [
+          "Suggest a low-FODMAP diet trial for 4–6 weeks before any further workup",
+          "Report the symptoms and expect evaluation with transvaginal ultrasound and CA-125",
+          "Collect a urine culture, since frequency suggests a urinary tract infection",
+          "Reassure the client that these symptoms are vague and common with aging"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A diet trial puts the symptoms down to IBS without evaluation and delays diagnosis of a cancer that is already usually found late.",
+          "CJMM — Recognize cues: persistent bloating, early satiety, urinary frequency, and increasing waist size in an older client with a BRCA1 mutation. Analyze cues: the guide lists exactly these as vague early symptoms of ovarian cancer, with older age and BRCA1/2 as risks. Because there is no good screening test, it is often diagnosed at stage III/IV. Prioritize hypotheses: the cluster has to be treated as possible ovarian cancer, not explained away. Take action: report it and expect transvaginal ultrasound and CA-125, with MRI or CT if needed. Evaluate outcomes: the workup is done promptly.",
+          "A UTI might explain frequency, but not the bloating, early satiety, and growing waist. This anchors on one cue.",
+          "Calling the symptoms vague is exactly why ovarian cancer is diagnosed late. Persistent clustered symptoms in a high-risk client need evaluation."
+        ]
+      },
+      {
+        "stem": "A nurse reviews gynecologic cancer screening with a 50-year-old client. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"My Pap and HPV tests look for cervical changes before they turn into cancer.\"",
+          "\"There isn't a routine screening test for uterine cancer, so I'll report any unusual bleeding.\"",
+          "\"My yearly Pap test will also find ovarian cancer early if I ever develop it.\"",
+          "\"Bloating and feeling full quickly that last for weeks are worth reporting.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This is correct. Pap/HPV screening detects HPV-related cellular changes at the cervix.",
+          "This is correct. Endometrial cancer has no routine screening, and abnormal painless bleeding is its classic sign.",
+          "CJMM — Evaluate outcomes: the guide says ovarian cancer has no good screening test, and a Pap samples the cervix, not the ovaries. Analyze cues: this belief could lead the client to ignore vague symptoms because they think a normal Pap rules out ovarian cancer. Take action: reteach that Pap/HPV screening is only for cervical cancer, and review ovarian warning symptoms. Evaluate outcomes: the client can say which cancers have screening tests and which do not.",
+          "This is correct. Persistent bloating and early satiety are vague early ovarian symptoms worth reporting."
+        ]
+      },
+      {
+        "stem": "A 71-year-old client has had vulvar itching for 5 months. They used over-the-counter antifungal cream twice without relief. The nurse now notes a small, raised, whitish lesion on the labia majora that bleeds slightly when touched. Which action is most appropriate?",
+        "options": [
+          "Recommend a stronger prescription antifungal, since yeast often resists OTC products",
+          "Teach perineal hygiene and cotton underwear, and recheck the area in 3 months",
+          "Report the lesion to the provider and expect a biopsy of the suspicious area",
+          "Apply a barrier ointment and reassure the client that this itching is due to age"
+        ],
+        "answer": 2,
+        "explanations": [
+          "A third round of antifungal treatment delays diagnosis. Failure to respond and a lesion that bleeds point away from yeast.",
+          "Hygiene teaching is reasonable for irritation, but a 3-month wait with a bleeding lesion is unsafe.",
+          "CJMM — Recognize cues: an older client with persistent vulvar itching that did not respond to treatment, now with a raised lesion that bleeds. Analyze cues: the guide says vulvar cancer is more common in females in their mid-60s to 70s and presents with persistent itching, a mass, bleeding, or pain. It is mostly squamous cell carcinoma, and about half of cases are HPV-associated. Prioritize hypotheses: malignancy outranks yeast after two failed courses of treatment. Take action: report the lesion and expect a biopsy. Evaluate outcomes: a tissue diagnosis guides treatment.",
+          "Putting the symptom down to age is false reassurance, and the guide says suspicious lesions are biopsied."
+        ]
+      },
+      {
+        "stem": "A 59-year-old client completed treatment for HPV-related cervical cancer 2 years ago. They now report new vaginal bleeding, vaginal pain, and burning with urination. The urinalysis is negative for infection. Which conclusion should guide the nurse's next action?",
+        "options": [
+          "The symptoms are most likely late effects of past treatment and can be managed with comfort measures",
+          "The negative urinalysis rules out a urinary cause, so the bleeding is most likely from vaginal atrophy",
+          "The bleeding is most likely from the urinary tract, so a referral to urology should be the first step",
+          "The symptoms may mean vaginal cancer spreading from the cervix, so prompt evaluation is needed"
+        ],
+        "answer": 3,
+        "explanations": [
+          "Treatment late effects are possible, but assuming them without evaluation could miss recurrence in a client at known risk.",
+          "A negative urinalysis rules out infection, not cancer. Jumping to atrophy ignores the cervical cancer history.",
+          "The urinary symptoms are part of the vaginal cancer picture. Starting with a urology referral misreads the pattern and delays gynecologic evaluation.",
+          "CJMM — Recognize cues: a history of HPV-related cervical cancer, new vaginal bleeding and pain, and urinary symptoms without infection. Analyze cues: the guide says most vaginal cancers are metastatic from the cervix and HPV-associated. They may cause vaginal bleeding or pain and urinary symptoms, and squamous cell carcinoma over age 50 is most common. Prioritize hypotheses: recurrence or spread has to be ruled out first. Take action: report the symptoms and expect prompt gynecologic-oncology evaluation. Evaluate outcomes: the diagnosis is confirmed or excluded quickly."
+        ]
+      }
+    ],
+    "matfin-wk13-family-planning": [
+      {
+        "stem": "A fertility clinic nurse returns four calls from clients who have been trying to conceive with regular, unprotected intercourse. Which client should the nurse advise to schedule an infertility evaluation now rather than continue trying?",
+        "options": [
+          "A 26-year-old with regular 28-day cycles who has been trying for 8 months",
+          "A 31-year-old with regular cycles and no history of pelvic disease, trying for 10 months",
+          "A 24-year-old who has been trying for 11 months and whose partner has no known health problems",
+          "A 38-year-old with a history of treated pelvic inflammatory disease, trying for 7 months"
+        ],
+        "answer": 3,
+        "explanations": [
+          "At 26 with regular cycles and 8 months of trying, this client does not yet meet the 1-year definition and has no age or risk factor that justifies early workup.",
+          "Ten months of trying at 31 with regular cycles and no pelvic history is still within the expected window. The definition is not met, and no added risk factor is present.",
+          "Eleven months is close to the threshold, but this young client has no risk factor. Waiting the final month is reasonable, so this client is not the priority for early referral.",
+          "CJMM — Recognize cues: age 38 and a history of PID, even though the client has tried for less than 12 months. Analyze cues: infertility is defined as no conception after 1 year of regular, unprotected intercourse, but evaluation may begin EARLIER based on age or risk factors. Age-related decline in ovarian reserve and tubal damage from PID are both listed female factors. Prioritize hypotheses: this client has two risk factors that make waiting another 5 months costly. Take action: recommend evaluation now, including tubal patency testing and evaluation of both partners."
+        ]
+      },
+      {
+        "stem": "A client has the obstetric history G3 P0030. All three pregnancies were confirmed by ultrasound and ended in spontaneous loss at 8–10 weeks. The client says, \"Everyone keeps telling me I'm infertile.\" Which conclusion by the nurse is most accurate?",
+        "options": [
+          "The client meets the definition of primary infertility because there are no living children",
+          "The client has impaired fecundity, because conception occurs but does not result in a live birth",
+          "The client has secondary infertility, because there have been prior pregnancies",
+          "The client does not meet any fertility diagnosis, because conception has occurred three times"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Primary infertility means the client is unable to conceive a first child. This client has conceived three times, so the label misreads the cue.",
+          "CJMM — Recognize cues: G3 means three pregnancies; P0030 means 0 term, 0 preterm, 3 abortions/losses, 0 living. Analyze cues: the client CAN conceive, so the problem is not conception. Impaired fecundity is the inability to achieve a live birth: pregnancy may occur but does not result in a live birth. Prioritize hypotheses: the accurate label redirects the workup toward pregnancy loss rather than ovulation or tubal factors. Take action: validate the client's grief, clarify the term, and support the referral.",
+          "Secondary infertility is the inability to conceive ANOTHER child after a prior pregnancy. This client conceives repeatedly, so the problem is carrying to a live birth, not conceiving.",
+          "Conceiving does not rule out a fertility diagnosis. Three losses with no live birth fit impaired fecundity, so dismissing the concern misses a real problem."
+        ]
+      },
+      {
+        "stem": "A couple presents for a first infertility visit after 14 months of unprotected intercourse. The female partner, age 33, has cycles of 35–60 days. The male partner states, \"I have a child from a prior relationship, so I don't need testing.\" Which parts of the workup should the nurse anticipate? Select all that apply.",
+        "options": [
+          "Semen analysis for the male partner",
+          "Hysterosalpingogram (HSG) to assess tubal patency",
+          "Confirmation of ovulation using cycle history and a progesterone level",
+          "Pelvic or transvaginal ultrasound",
+          "Ovulation-induction medication started at this visit before any testing",
+          "Evaluation of the female partner only, since the male partner has fathered a child"
+        ],
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanations": [
+          "Correct—both partners are evaluated. A prior pregnancy does not rule out a current male factor, since sperm production can change with age, illness, medications or exposures.",
+          "Correct—tubal damage is a major female factor, and HSG checks tubal patency.",
+          "Correct—irregular long cycles are a cue for ovulatory dysfunction, so ovulation is confirmed with cycle history and progesterone as appropriate.",
+          "Correct—ultrasound evaluates the ovaries and uterus (fibroids, anomalies, ovarian reserve).",
+          "Incorrect—treatment follows the workup. Starting ovulation induction before identifying the cause skips a possible reversible cause and the male and tubal evaluation.",
+          "Incorrect—fathering a child in the past does not exclude a male factor now. Both partners are evaluated."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 30-year-old client with 13 months of unsuccessful attempts at conception has irregular menses, fatigue, and weight gain. Results: TSH 9.8 mIU/L (elevated), prolactin within normal limits, semen analysis normal. The provider's plan lists several next steps. Which step should the nurse expect to come first?",
+        "options": [
+          "Treat the thyroid disorder and reassess cycles once it is controlled",
+          "Begin timed intercourse with an ovulation-induction medication",
+          "Schedule intrauterine insemination around the next ovulation",
+          "Refer the couple for in vitro fertilization with ICSI"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: elevated TSH with fatigue, weight gain and irregular menses; the semen analysis is normal. Analyze cues: thyroid disorders are a listed female factor that disrupts ovulation. Prioritize hypotheses: hypothyroidism is a reversible cause of the infertility. Generate solutions / Take action: the guide's first treatment principle is to treat a reversible underlying cause when identified (e.g., thyroid disorder). Evaluate outcomes: regular cycles and spontaneous ovulation once the client is euthyroid.",
+          "Ovulation induction may be needed later, but stimulating ovulation while a reversible thyroid cause is untreated skips the first step. This is right action, wrong order.",
+          "IUI treats problems such as sperm transport. The semen analysis is normal and the cause is endocrine, so IUI does not address the cue.",
+          "IVF with ICSI is costly, stressful and meant for factors such as severe male factor or failed simpler therapy. Jumping to it ignores a treatable cause."
+        ]
+      },
+      {
+        "stem": "A client calls the fertility clinic 5 days after oocyte retrieval following ovarian stimulation. The client reports gaining 2.7 kg (6 lb) in 2 days, a tight, swollen abdomen with severe pain, vomiting twice today, and urinating \"much less than usual.\" Which response by the nurse is the priority?",
+        "options": [
+          "\"Bloating is common after stimulation; rest, drink extra fluids, and call back if it is not better by tomorrow.\"",
+          "\"These symptoms need to be evaluated urgently; please come to the clinic or emergency department now.\"",
+          "\"Take your prescribed antiemetic, keep a record of your intake and output, and we will review it tomorrow.\"",
+          "\"Weigh yourself again this evening; if you have gained another kilogram, call the after-hours line.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Mild bloating can occur, but rapid weight gain, severe pain, vomiting and low urine output are OHSS warning signs. Home rest and waiting until tomorrow delays urgent evaluation.",
+          "CJMM — Recognize cues: recent ovarian stimulation, rapid weight gain, severe abdominal bloating and pain, vomiting, and decreased urine output. Analyze cues: this cluster matches the guide's OHSS warning signs. Prioritize hypotheses: ovarian hyperstimulation syndrome is the priority hypothesis over expected post-retrieval discomfort, because it can progress to fluid shifts and respiratory compromise. Take action: the guide states these signs require urgent clinical evaluation, so direct the client to be seen now. Evaluate outcomes: weight, abdominal girth, urine output and breathing are reassessed in person.",
+          "Antiemetics and I&O tracking treat one symptom and add data, but the cluster already meets the threshold for urgent evaluation. This is a reasonable action at the wrong time.",
+          "Another weight check adds a cue the nurse already has. The client has already gained 2.7 kg with decreased urine output, so delaying for more data is unsafe."
+        ]
+      },
+      {
+        "stem": "The nurse reviews assisted reproduction options with a couple preparing for their first IVF cycle. Which statement by the couple indicates a need for further teaching?",
+        "options": [
+          "\"With IVF, the eggs are retrieved and fertilized in a lab, and then an embryo is placed in the uterus.\"",
+          "\"If ICSI is used, a single sperm is injected directly into each egg.\"",
+          "\"Because IVF bypasses the tubes, our ages and egg quality shouldn't affect our chances much.\"",
+          "\"The injections can cause side effects, and we should report rapid weight gain or bloating.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This accurately describes IVF: oocytes are retrieved, fertilized in a laboratory, and the embryo is transferred to the uterus.",
+          "This accurately describes ICSI, in which a single sperm is injected into an oocyte.",
+          "CJMM — Evaluate outcomes: the nurse checks the couple's understanding after teaching. Analyze cues: the guide states success varies with age, egg/sperm quality and uterine environment, and that treatment can be costly and emotionally stressful. Bypassing the tubes does not remove the effect of age or gamete quality, so this statement reflects unrealistic expectations. Take action: correct the misconception, set realistic expectations, and support coping, which is part of the nursing role.",
+          "Teaching about injection side effects and reporting OHSS signs such as rapid weight gain and bloating is part of the nursing role, and this statement shows understanding."
+        ]
+      },
+      {
+        "stem": "A nursing student is preparing a community presentation on unintended pregnancy. Which statement by the student indicates a need for further teaching?",
+        "options": [
+          "\"About 43% of U.S. pregnancies are unintended, according to our course slides.\"",
+          "\"Unintended pregnancy can lead to delayed prenatal care and mental health concerns for the parent.\"",
+          "\"Higher rates in lower-income groups mostly show that those individuals make poorer choices.\"",
+          "\"Children from unintended pregnancies may face physical, mental health, and school challenges.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "This matches the slide's stated figure that 43% of U.S. pregnancies are unintended.",
+          "Delayed prenatal care, violence exposure and mental health concerns for mothers are impacts listed in the slides.",
+          "CJMM — Analyze cues: the slides report higher rates among people with lower income, less than high-school education, ages 18–24, cohabitating individuals and women of color. Prioritize hypotheses: the guide states these patterns reflect structural and access-related inequities, NOT individual blame. Take action: correct the student, because a blaming frame undermines the unbiased, noncoercive counseling nurses are expected to provide. Evaluate outcomes: the student reframes the disparity in terms of access, affordability and other social determinants.",
+          "Physical and mental health problems and school challenges for children are impacts listed in the slides."
+        ]
+      },
+      {
+        "stem": "A 19-year-old client who is uninsured and works two part-time jobs comes to a clinic after a negative pregnancy test and says, \"I don't want to get pregnant right now. What should I use?\" Which response by the nurse is best?",
+        "options": [
+          "\"The implant is the most effective option, so I'd recommend that we schedule its insertion for you today.\"",
+          "\"Most people your age do well on the pill, so let's start with that and see how it works for you.\"",
+          "\"Since cost is a concern, condoms are the most affordable choice, and they also protect against STIs.\"",
+          "\"Tell me about your plans for pregnancy, what you've used before, and what matters most to you in a method.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "The implant is highly effective, but recommending it before learning the client's goals steers the decision and undermines reproductive autonomy. This is coercive counseling.",
+          "Choosing a method based on the client's age, without exploring their goals, access or ability to take a daily pill, is not individualized and assumes what the client wants.",
+          "Condoms may fit some clients, but deciding for the client based on cost alone skips their goals and preferences. Affordable options are part of the discussion, not the opening answer.",
+          "CJMM — Recognize cues: a young, uninsured client with limited time and resources who is asking for help choosing. Analyze cues: ages 18–24 and lower income are linked to higher unintended pregnancy rates, so access and affordability matter. Generate solutions: the guide calls for unbiased, noncoercive counseling that discusses the client's goals, access, affordability, confidentiality and reproductive autonomy. Take action: start by exploring the client's goals and priorities, then present options that fit them."
+        ]
+      },
+      {
+        "stem": "A 27-year-old client who has migraines preceded by flashing zigzag lights asks for a method that is highly effective and \"something I don't have to think about every day.\" Which method should the nurse anticipate the provider will recommend?",
+        "options": [
+          "Transdermal contraceptive patch changed once a week",
+          "Combined vaginal ring replaced once a month",
+          "Etonogestrel implant placed in the inner upper arm",
+          "Extended-cycle combined oral contraceptive pill"
+        ],
+        "answer": 2,
+        "explanations": [
+          "The patch is a combined hormonal method containing estrogen. A weekly schedule does not remove the estrogen-related stroke risk in migraine with aura.",
+          "The ring is also CHC. Vaginal delivery does not make it estrogen-free, so it carries the same contraindication. This is the common trap.",
+          "CJMM — Recognize cues: migraine preceded by visual aura, plus a preference for a low-maintenance, highly effective method. Analyze cues: migraine with aura is a contraindication to estrogen because of stroke risk, and ALL combined methods (pill, patch, ring) contain estrogen plus progestin. Generate solutions: a progestin-only LARC avoids estrogen and requires no daily action. Take action: anticipate the etonogestrel implant, which is highly effective, reversible and lasts 3 years per the Week 13 slides.",
+          "Any combined pill contains estrogen and is contraindicated with migraine with aura. It also requires daily action, which the client wants to avoid."
+        ]
+      },
+      {
+        "stem": "A nurse in a family planning clinic reviews four new contraceptive prescriptions. Which prescription should the nurse question before the client leaves?",
+        "options": [
+          "Copper IUD for a 25-year-old who wants a hormone-free method",
+          "Combined vaginal ring for a 32-year-old with factor V Leiden thrombophilia",
+          "Levonorgestrel IUD for a 41-year-old with heavy, painful menses",
+          "Etonogestrel implant for a 17-year-old who forgets daily medications"
+        ],
+        "answer": 1,
+        "explanations": [
+          "The copper IUD is hormone-free and highly effective, so it matches this client's stated goal.",
+          "CJMM — Recognize cues: a combined (estrogen-containing) ring prescribed for a client with a known thrombophilia. Analyze cues: estrogen increases the risk of venous thromboembolism, and current/past DVT/PE or thrombophilia is listed as a reason to avoid estrogen. Prioritize hypotheses: this is the one prescription that could cause serious harm. Take action: hold the prescription and contact the provider to discuss an estrogen-free option such as an IUD or implant.",
+          "The levonorgestrel IUD often reduces menstrual bleeding and cramps, which makes it a good fit for heavy, painful menses.",
+          "The implant requires no daily action, so it addresses this client's adherence problem. It is appropriate for adolescents."
+        ]
+      },
+      {
+        "stem": "A 29-year-old client who started the contraceptive patch 3 months ago calls the clinic and reports a sudden, severe headache that started an hour ago, along with blurred vision in one eye. The client asks whether they can take ibuprofen and remove the patch. Which response by the nurse is best?",
+        "options": [
+          "\"Headache is a common side effect of the patch. Take ibuprofen and call us if it lasts more than a day.\"",
+          "\"Remove the patch now, use a backup method, and we can schedule you for a visit this week.\"",
+          "\"Lie down in a dark room, and call back if the vision changes are still there in a few hours.\"",
+          "\"These can be signs of a clot or stroke. You need emergency evaluation now; call 911 or go to the ED.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Mild headache is a common CHC side effect, but a sudden severe headache with vision change is an ACHES warning sign. This response misreads the cue.",
+          "Removing the patch stops further estrogen exposure, but it does nothing for a possible stroke that is happening now. A visit later this week delays emergency care.",
+          "Treating this as a migraine delays evaluation of a possible stroke. Waiting a few hours for the vision change to clear is unsafe.",
+          "CJMM — Recognize cues: an estrogen-containing method, a SUDDEN SEVERE headache, and eye/vision changes. Analyze cues: these are the H and E of ACHES, which may signal thromboembolism or stroke. Prioritize hypotheses: a stroke is the priority hypothesis over a routine side effect. Take action: direct the client to emergency evaluation immediately. Evaluate outcomes: the client confirms they are going to the ED now."
+        ]
+      },
+      {
+        "stem": "The nurse is teaching a client who is starting a combined oral contraceptive. Which symptoms should the nurse instruct the client to treat as emergency warning signs that require urgent evaluation? Select all that apply.",
+        "options": [
+          "Sudden chest pain with shortness of breath",
+          "Breast tenderness during the first cycle",
+          "Pain and swelling in one calf",
+          "Severe abdominal pain",
+          "Light spotting between periods in the first months",
+          "Sudden loss of vision or seeing flashing lights"
+        ],
+        "answer": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "explanations": [
+          "Correct—chest pain or shortness of breath (C) may signal pulmonary embolism or an arterial event.",
+          "Incorrect—breast tenderness is a common CHC effect, not a sign of a clot.",
+          "Correct—severe pain or swelling in one leg (S) may signal DVT.",
+          "Correct—severe abdominal pain (A) may signal a thrombosis, such as in the abdomen or liver.",
+          "Incorrect—spotting and breakthrough bleeding are common, especially early, and are not ACHES signs.",
+          "Correct—eye and vision changes (E) may signal stroke or a retinal clot."
+        ],
+        "type": "sata"
+      },
+      {
+        "stem": "A 23-year-old client started a combined oral contraceptive 6 months ago to manage very heavy, crampy periods and acne. Before starting, their Hgb was 10.1 g/dL with low ferritin. Which finding at the 6-month visit best shows that the method is meeting the client's noncontraceptive goals?",
+        "options": [
+          "Hgb 12.4 g/dL, shorter and lighter periods, and fewer acne lesions",
+          "BP 122/78, up from 116/74, with no reported headaches",
+          "Weight unchanged from baseline and no breast tenderness",
+          "Negative urine pregnancy test and no breakthrough bleeding this month"
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Evaluate outcomes: the client's goals were less bleeding and cramping, correction of anemia, and less acne. Analyze cues: CHC benefits include cycle regulation, reduced menstrual bleeding/cramps, and reduced dysmenorrhea, anemia and acne/hirsutism. Hgb rising from 10.1 to 12.4 with lighter periods and clearer skin directly shows those benefits.",
+          "A small BP rise with no headaches is a safety check that the method is tolerated, but it does not measure the client's goals of less bleeding, anemia and acne.",
+          "Stable weight and no breast tenderness show the absence of side effects. They do not show the bleeding, anemia or acne benefits the client wanted.",
+          "A negative pregnancy test reflects contraceptive effectiveness, not the noncontraceptive goals of correcting the anemia, heavy menses and acne."
+        ]
+      },
+      {
+        "stem": "A client who is exclusively breastfeeding is being discharged 2 days after a vaginal birth. The client asks to start the combined pill \"right away so I don't forget.\" Which response by the nurse is most appropriate?",
+        "options": [
+          "\"Estrogen right after birth needs careful review because of clot risk; let's talk with your provider about options.\"",
+          "\"That's a good plan; starting now gives you the best protection before your periods return.\"",
+          "\"The pill is fine, but the patch would be easier for you to remember with a newborn at home.\"",
+          "\"You won't need any contraception while you are breastfeeding, so we can wait and discuss it at your visit.\""
+        ],
+        "answer": 0,
+        "explanations": [
+          "CJMM — Recognize cues: 2 days postpartum and breastfeeding, requesting an estrogen-containing method. Analyze cues: estrogen increases the risk of venous thromboembolism, and the guide lists the early postpartum period and breastfeeding as situations that require careful risk assessment before CHC. Generate solutions: estrogen-free options (implant, levonorgestrel IUD, copper IUD) avoid this concern. Take action: support the goal of reliable contraception, but involve the provider before starting estrogen.",
+          "Starting CHC immediately postpartum ignores the higher clot risk of the early postpartum period. Supporting the client's goal is right, but this method at this time needs review.",
+          "The patch is also a combined estrogen method. Changing the delivery route does not address early postpartum clot risk.",
+          "Breastfeeding alone is not a reliable plan for this client, and dismissing the request leaves them without the contraception they asked for. The issue is the method, not the need."
+        ]
+      },
+      {
+        "stem": "A client who had a levonorgestrel IUD placed 8 months ago calls and says, \"I can't feel the strings anymore, and my period is about 2 weeks late.\" Which instruction by the nurse is best?",
+        "options": [
+          "\"Strings often curl up near the cervix; wait for your next period, and call if you still can't feel them.\"",
+          "\"Try to feel higher in the vagina, and gently pull the strings down so they are easier to check.\"",
+          "\"Missed periods are common with this IUD, so this is expected; we'll check the strings at your annual visit.\"",
+          "\"Use a backup method and come in today for a pregnancy test and an exam to check the IUD's position.\""
+        ],
+        "answer": 3,
+        "explanations": [
+          "Waiting another cycle leaves a possible pregnancy or expelled IUD unevaluated, and the client may be unprotected meanwhile. Two PAINS cues together require prompt evaluation.",
+          "The guide states not to attempt to reposition or remove an IUD yourself. Pulling on the strings could displace or remove the device.",
+          "Lighter or absent bleeding can occur with the levonorgestrel IUD, but combined with missing strings it cannot be assumed to be expected. This misses the second cue.",
+          "CJMM — Recognize cues: missing strings (S in PAINS) plus a late period (P in PAINS). Analyze cues: missing strings suggest possible expulsion or displacement, which leaves the client unprotected, and a late period raises concern for pregnancy, including ectopic pregnancy. Prioritize hypotheses: pregnancy and expulsion outrank an expected bleeding change. Take action: the guide's NCLEX priority states missing/changed strings and pregnancy symptoms require prompt evaluation; instruct backup contraception and prompt assessment, and never attempt to reposition the IUD."
+        ]
+      },
+      {
+        "stem": "The nurse is teaching a client who just had an etonogestrel implant (Nexplanon) inserted. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"My bleeding may become irregular and hard to predict, especially at first.\"",
+          "\"According to my clinic, this rod protects me for 3 years before it needs to be replaced.\"",
+          "\"When I want to get pregnant, I can make a small cut and slide the rod out myself.\"",
+          "\"It works mainly by stopping ovulation and making my cervical mucus thicker.\""
+        ],
+        "answer": 2,
+        "explanations": [
+          "Irregular or unpredictable bleeding is the most common effect of the implant, so this statement is accurate.",
+          "The Week 13 slides state a duration of 3 years, so this statement is accurate.",
+          "CJMM — Evaluate outcomes: check the client's understanding after insertion teaching. Analyze cues: the guide states that both insertion and removal of the implant require a trained clinician. Self-removal risks injury, infection and incomplete removal. Take action: reteach that removal is a clinic procedure. Fertility returns after removal because the method is reversible.",
+          "The progestin in the implant suppresses ovulation and thickens cervical mucus, so this statement is accurate."
+        ]
+      },
+      {
+        "stem": "A 34-year-old client with heavy menstrual bleeding and painful cramps wants long-term contraception that requires no daily action. They have no plans for pregnancy for at least 5 years. Which method best meets this client's needs?",
+        "options": [
+          "Copper IUD, because it is hormone-free and highly effective",
+          "Etonogestrel implant, because it requires no daily action",
+          "Combined vaginal ring, because it regulates the cycle",
+          "Levonorgestrel IUD, because it often reduces bleeding and cramps"
+        ],
+        "answer": 3,
+        "explanations": [
+          "The copper IUD is highly effective and long-acting, but it may INCREASE cramping and bleeding, which would worsen this client's main complaint. This is the trap.",
+          "The implant meets the no-daily-action goal, but irregular, unpredictable bleeding is common, so it does not reliably treat heavy menses and cramps.",
+          "The ring can regulate cycles, but it requires monthly action and is not a long-acting method, so it does not meet the client's 5-year, low-maintenance goal.",
+          "CJMM — Recognize cues: heavy menses, painful cramps, a desire for long-term no-daily-action contraception. Analyze cues: the levonorgestrel IUD thickens cervical mucus, thins the endometrium, and often reduces menstrual bleeding and cramps. Generate solutions: compare LARC options against both the contraceptive goal AND the menstrual symptoms. Take action: the levonorgestrel IUD is the only option that meets every need."
+        ]
+      },
+      {
+        "stem": "A clinic nurse receives four phone messages from clients using LARC methods. Which client should the nurse call back first?",
+        "options": [
+          "A client with an implant placed 4 months ago who has irregular, unpredictable spotting most weeks",
+          "A client with a levonorgestrel IUD placed 6 weeks ago who has light spotting between periods",
+          "A client with a copper IUD placed 3 weeks ago who has a fever of 38.4°C, chills, and painful sex",
+          "A client with a copper IUD placed 2 months ago whose periods are heavier with more cramping"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Irregular, unpredictable bleeding is the most common effect of the implant. It is expected and not urgent.",
+          "Irregular spotting is expected in the first months after a levonorgestrel IUD is placed, so this can wait.",
+          "CJMM — Recognize cues: fever, chills (N: not feeling well) and dyspareunia (A: abdominal pain or dyspareunia) shortly after IUD insertion. Analyze cues: all IUDs carry a risk of infection, particularly around insertion. Prioritize hypotheses: pelvic infection is the priority hypothesis among these four, because the other clients describe expected effects of their methods. Take action: call this client first and arrange prompt evaluation, per the guide's NCLEX priority.",
+          "Heavier bleeding and cramping are expected with the copper IUD. This client needs follow-up, but it is not as urgent as a possible infection."
+        ]
+      },
+      {
+        "stem": "A client with a BMI of 35 comes to the clinic 84 hours (3.5 days) after unprotected intercourse and requests emergency contraception. The client declines any device or pelvic procedure. Which option should the nurse anticipate?",
+        "options": [
+          "Levonorgestrel 1.5 mg (Plan B), purchased over the counter today",
+          "Ulipristal acetate 30 mg (Ella), prescribed and taken today",
+          "A urine pregnancy test now, with treatment decided after a repeat test in 2 weeks",
+          "Starting a combined oral contraceptive today, with condoms for the first week"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Levonorgestrel is OTC and convenient, but this client is past its best window of 72 hours and has a higher body weight. Both cues lower its effectiveness.",
+          "CJMM — Recognize cues: 84 hours since intercourse, BMI 35, and the client declines an IUD. Analyze cues: levonorgestrel is most effective within 72 hours and may be less effective at higher body weight. Ulipristal works up to 120 hours, is generally more effective later in the 5-day window, and may be more effective at higher body weight. Generate solutions: the copper IUD would be most effective but has been declined, which respects the client's autonomy. Take action: anticipate a prescription for ulipristal taken as soon as possible.",
+          "Emergency contraception must be taken within its time window. Waiting 2 weeks for a repeat test lets the 120-hour window close.",
+          "Starting a regular CHC addresses ongoing contraception but is not emergency contraception for this exposure. It does not take the place of ulipristal."
+        ]
+      },
+      {
+        "stem": "The nurse is teaching a client about emergency contraception options. Which statement by the client indicates a need for further teaching?",
+        "options": [
+          "\"Plan B works best if I take it as soon as possible after sex.\"",
+          "\"If I turn out to be already pregnant, the pill will end that pregnancy.\"",
+          "\"Ella needs a prescription but works for up to 5 days after sex.\"",
+          "\"A copper IUD placed within 5 days would also keep protecting me after.\""
+        ],
+        "answer": 1,
+        "explanations": [
+          "Levonorgestrel is most effective as soon as possible, especially within 72 hours, so this statement is accurate.",
+          "CJMM — Evaluate outcomes: this statement shows the misconception flagged in the guide's EXAM TRAP. Analyze cues: emergency contraception prevents pregnancy; it does NOT terminate an established pregnancy. Take action: clarify that EC works before a pregnancy is established and will not end one, and suggest a pregnancy test if the next period is late.",
+          "Ulipristal is prescription-only and effective up to 120 hours (5 days), so this statement is accurate.",
+          "The copper IUD can be inserted within 5 days, is the most effective EC, and provides ongoing contraception, so this statement is accurate."
         ]
       }
     ]

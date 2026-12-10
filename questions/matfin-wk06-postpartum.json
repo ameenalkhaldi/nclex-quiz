@@ -1,0 +1,387 @@
+{
+  "topic": "matfin-wk06-postpartum",
+  "label": "Maternity Final: Week 6 — Normal Postpartum",
+  "questions": [
+    {
+      "stem": "On postpartum day 4 after a vaginal birth, a client's fundus is 1 fingerbreadth below the umbilicus, slightly soft, and midline after voiding. Lochia is still rubra, moderate, with occasional small clots and no odor. Temperature is 37.2°C (99°F). The birth record notes \"placenta delivered with a ragged maternal surface.\" Which conclusion should the nurse report?",
+      "options": [
+        "Expected involution, because the fundus is midline and the client has just voided",
+        "Uterine infection, because the lochia has not progressed to serosa on schedule",
+        "Subinvolution, most likely from retained placental fragments",
+        "Bladder distention, because a full bladder keeps the fundus high and soft"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: on day 4 the fundus is only 1 fingerbreadth below the umbilicus and slightly soft, lochia is still rubra, and the placenta was ragged. Analyze cues: the fundus normally reaches the umbilicus by about 12 hours and then descends about 1 fingerbreadth (1 cm) a day, so on day 4 it should be about 4 fingerbreadths below. A high, soft uterus means involution is delayed (subinvolution). Prioritize hypotheses: the guide lists retained placental fragments, infection, and a distended bladder as causes. The bladder is empty, and there is no fever or foul odor, but the ragged placenta points to retained tissue. Take action: report to the provider (expect ultrasound and possible uterotonic or removal). Evaluate outcomes: the fundus descends and lochia progresses.",
+        "incorrect": [
+          "Midline position and an empty bladder are reassuring, but the HEIGHT for day 4 and the softness are not. Involution is judged on location, firmness, AND height (guide).",
+          "Infection is a cause of subinvolution, but there is no fever, foul odor, or uterine tenderness here. Persistent rubra alone does not prove infection, and the ragged placenta is the stronger cue.",
+          "A full bladder can displace and soften the uterus, but the client has just voided and the fundus is midline, not deviated. This misreads the cues."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse returns phone calls from four clients who gave birth vaginally. Which client needs to be seen first?",
+      "options": [
+        "Day 2: dark red lochia with a small gush and a few grape-sized clots on standing after a nap",
+        "Day 9: pinkish-brown discharge that increases slightly after a long walk, then slows with rest",
+        "Day 18: yellowish-white discharge with a mild, earthy odor and no pelvic pain or fever",
+        "Day 10: discharge that had turned pinkish-brown is now bright red with golf ball–sized clots"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: on day 10 the lochia went from serosa back to bright red, with large clots. Analyze cues: the guide says a return to bright red after lochia had lightened, an increasing amount, foul odor, or large clots require evaluation. Prioritize hypotheses: late (secondary) bleeding from subinvolution or retained fragments, which can become heavy quickly. Take action: have this client evaluated first, ask about pad saturation and dizziness, and give instructions to seek emergency care if bleeding is heavy. Evaluate outcomes: the source is identified and bleeding is controlled.",
+        "incorrect": [
+          "Day 2 rubra with a gush and small clots on standing is lochia that pooled while lying down. It is expected if the flow then settles.",
+          "Day 9 serosa that briefly increases with activity and slows with rest is within expected limits. Pacing activity is appropriate teaching.",
+          "Day 18 lochia alba (yellowish-white) with a mild earthy, not foul, odor is expected and can continue up to about 6 weeks."
+        ]
+      }
+    },
+    {
+      "stem": "A client who is Rh-negative with a negative antibody screen gave birth on Tuesday at 2240. Cord blood results posted Wednesday at 0900 show that the newborn is Rh-positive. The client plans to leave Thursday afternoon. What is the latest time by which Rh immune globulin should be given?",
+      "options": [
+        "Thursday at 2240",
+        "Friday at 2240",
+        "Saturday at 0900",
+        "Friday at 0900"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: Rh-negative, unsensitized client with an Rh-positive newborn. Analyze cues: the guide says to give Rh immune globulin within 72 hours of birth to prevent sensitization. The clock starts at the BIRTH (when fetal Rh-positive cells enter maternal circulation), not when the results post: Tuesday 2240 + 72 hours = Friday 2240. Take action: because the client leaves Thursday, give it before discharge, well inside the window. Evaluate outcomes: no anti-D antibodies form, which protects future Rh-positive pregnancies.",
+        "incorrect": [
+          "Thursday 2240 is only 48 hours after birth. Giving it by then is fine, but it is not the deadline.",
+          "This counts 72 hours from the lab result instead of from the birth. It would put the dose after the window has closed.",
+          "Friday 0900 is not 72 hours from birth or from the result. It is a miscount that is about 14 hours early."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews the records of four Rh-negative postpartum clients whose newborns are Rh-positive. For which client should the nurse clarify a prescription for Rh immune globulin before giving it?",
+      "options": [
+        "Antibody screen positive for anti-D antibodies formed in a prior pregnancy",
+        "Received Rh immune globulin at 28 weeks; antibody screen negative at admission",
+        "Gave birth 70 hours ago; antibody screen negative, and dose not yet given",
+        "Newborn's direct Coombs test negative; client's antibody screen negative"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: this client already has anti-D antibodies from a previous pregnancy. Analyze cues: Rh immune globulin works by PREVENTING sensitization (guide). Once the client has made their own anti-D antibodies, it cannot reverse that and offers no benefit. Prioritize hypotheses: this client is already sensitized, so future pregnancies need high-risk monitoring instead. Take action: clarify the prescription with the provider. Evaluate outcomes: the client is referred for appropriate follow-up in future pregnancies.",
+        "incorrect": [
+          "An antepartum dose at 28 weeks does not replace the postpartum dose. The newborn is Rh-positive, so the postpartum dose is still given within 72 hours.",
+          "At 70 hours the client is still inside the 72-hour window. Give it now; the order should not be delayed by questioning it.",
+          "A negative newborn direct Coombs and a negative maternal screen describe an unsensitized client, which is exactly the person who should receive it."
+        ]
+      }
+    },
+    {
+      "stem": "On postpartum day 2, a client who slept well overnight asks the nurse to watch them change a diaper and says, \"I want to get this right before we go home. Am I holding her okay?\" Which nursing action best fits the client's current phase?",
+      "options": [
+        "Postpone teaching and focus on meeting the client's own needs for rest and food",
+        "Encourage the client to talk through the birth experience before any teaching",
+        "Give a short demonstration, have the client return it, and praise what they do well",
+        "Refer the client to a parenting class that starts after the 6-week checkup"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a rested client who is initiating infant care, seeking feedback, and worried about competence. Analyze cues: this is the taking-hold phase (guide: taking-in, taking-hold, letting-go), when clients focus on mastering infant care and are most ready to learn, but feel anxious about doing it well. Generate solutions and Take action: brief demonstration, return demonstration, and specific praise to build confidence. Evaluate outcomes: the client performs care correctly and voices more confidence.",
+        "incorrect": [
+          "Meeting rest and food needs fits the taking-in phase, in the first day or so. This client is past that and ready to learn, so postponing wastes the teachable moment.",
+          "Reviewing the birth story is a taking-in behavior. The client is asking for skill feedback now.",
+          "Delaying until after 6 weeks misses the taking-hold readiness and leaves the client without skills at discharge. A later class can supplement but not replace teaching now."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews follow-up calls from four postpartum clients. Which client needs urgent mental health evaluation?",
+      "options": [
+        "Day 4: cries at commercials and feels irritable, but enjoys holding the baby and naps well",
+        "Day 19: cries daily, can't sleep even when the baby sleeps, and says \"I'm failing as a parent\"",
+        "Day 6: feels overwhelmed by the steady stream of visitors and asks for help limiting them",
+        "Day 3: retells the birth story often and wants the partner to handle the diaper changes"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: daily crying on day 19, insomnia even when given the chance to sleep, and feelings of worthlessness. Analyze cues: the guide says baby blues are mild and generally resolve by about day 10. Symptoms persisting well past that, with insomnia and guilt, fit postpartum depression. Prioritize hypotheses: persistent or severe depression requires urgent assessment and treatment (guide). Take action: arrange prompt evaluation, screen for safety (including thoughts of self-harm or harming the baby), and involve support persons. Evaluate outcomes: the client is connected to treatment and support.",
+        "incorrect": [
+          "Day-4 tearfulness and irritability with intact enjoyment of the baby and normal sleep is classic baby blues: mild and expected to resolve by about day 10.",
+          "Feeling overwhelmed by visitors is a common, situational stressor. Helping the client set limits is appropriate and not urgent.",
+          "Retelling the birth and relying on others for care on day 3 fits the taking-in phase, which is expected."
+        ]
+      }
+    },
+    {
+      "stem": "Five hours after a vaginal birth with epidural anesthesia, a client has voided three times, 60–90 mL each time, and says they still feel \"full down there.\" The fundus is firm, 2 fingerbreadths above the umbilicus, and displaced to the right. Lochia is moderate rubra. Which action should the nurse take?",
+      "options": [
+        "Document adequate output, because the client has voided three times since the birth",
+        "Massage the fundus vigorously and ask the provider to increase the oxytocin infusion",
+        "Encourage the client to drink more oral fluids to increase the volume of each void",
+        "Perform a bladder scan, and catheterize per protocol if the residual volume is high"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: frequent small voids, a feeling of fullness, and a fundus that is high and displaced to the right. Analyze cues: small, frequent voids after an epidural suggest urinary retention with overflow. The guide notes that bladder distention displaces the uterus and impairs contraction, which raises the risk of bleeding. Prioritize hypotheses: bladder retention, not atony (the fundus is still firm). Take action: confirm with a bladder scan and catheterize per protocol if the residual is high. Evaluate outcomes: after emptying, the fundus returns to midline at the expected height and stays firm.",
+        "incorrect": [
+          "Counting voids misses the cue. Small voids with persistent fullness and a displaced fundus mean the bladder is not emptying.",
+          "The fundus is firm, so the problem is displacement, not atony. Massage and more oxytocin do not empty a full bladder, which is the cause.",
+          "More fluid adds to a bladder that is not emptying and delays the needed intervention."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student is assessing the fundus of a client 2 hours after a vaginal birth. Which action by the student requires the nurse to intervene?",
+      "options": [
+        "Cupping the fundus with one hand while the other hand rests at the client's side",
+        "Asking the client to empty the bladder before beginning the assessment",
+        "Positioning the client supine with the head flat and the knees slightly flexed",
+        "Measuring fundal height in fingerbreadths above or below the umbilicus"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the student palpates with one hand while the other hand is not supporting the uterus. Analyze cues: during fundal assessment the nonpalpating hand is placed just above the symphysis pubis to anchor the lower uterine segment. Without that support, downward pressure can overstretch the ligaments and, rarely, contribute to uterine inversion, and it is more painful. Take action: intervene and coach two-handed technique. Evaluate outcomes: the student supports the lower segment and accurately documents location, firmness, and height (guide).",
+        "incorrect": [
+          "Emptying the bladder first is correct. A full bladder displaces the uterus and gives a false height and position (guide).",
+          "Supine with knees slightly flexed relaxes the abdomen for accurate palpation. This is correct.",
+          "Documenting height relative to the umbilicus in fingerbreadths (or cm) is standard. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "On postpartum day 2 after a cesarean birth, a client suddenly reports sharp chest pain that worsens with breathing and says, \"I can't catch my breath.\" HR is 122/min, RR 30/min, and SpO2 88% on room air. The fundus is firm and lochia is light. What is the nurse's first action?",
+      "options": [
+        "Obtain a 12-lead ECG and a troponin level to rule out a cardiac cause of the pain",
+        "Raise the head of the bed, apply oxygen, and call the rapid response team",
+        "Give the prescribed oral analgesic for incisional pain and reassess in 30 minutes",
+        "Coach the client to use the incentive spirometer and then walk in the hallway"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sudden pleuritic chest pain, dyspnea, tachycardia, tachypnea, and hypoxemia after a cesarean. Analyze cues: chest pain and shortness of breath are postpartum danger signs needing urgent evaluation (guide). The postpartum hypercoagulable state plus surgery makes pulmonary embolism the leading hypothesis, and the firm fundus and light lochia rule out hemorrhage. Prioritize hypotheses: impaired gas exchange is the immediate threat (airway and breathing first). Take action: position upright, give oxygen, and summon rapid response. Evaluate outcomes: SpO2 and work of breathing improve while diagnostic testing and treatment begin.",
+        "incorrect": [
+          "An ECG and troponin may be ordered, but diagnostics come after supporting oxygenation and calling for help. This is the right test at the wrong priority.",
+          "Treating this as incisional pain misreads sudden dyspnea and hypoxemia, and waiting 30 minutes is unsafe.",
+          "Spirometry and walking prevent complications. They are not treatment for an acute embolism, and exertion could worsen hypoxemia."
+        ]
+      }
+    },
+    {
+      "stem": "On postpartum day 3, a client reports a \"pulled muscle\" in the left calf. The left calf is 3 cm larger than the right, warm, and tender. Vital signs are stable, and the client denies chest pain and shortness of breath. Which action should the nurse take?",
+      "options": [
+        "Massage the calf gently and apply a warm pack to relieve the muscle spasm",
+        "Encourage walking in the hallway to improve circulation in the affected leg",
+        "Have the client rest, avoid rubbing the leg, and notify the provider promptly",
+        "Apply a sequential compression device to the left leg and reassess in 1 hour"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: one calf swollen, warm, and tender. Analyze cues: the guide lists unilateral leg swelling or pain as a postpartum danger sign that needs urgent evaluation. Pregnancy and the postpartum period are hypercoagulable, so deep vein thrombosis is the priority hypothesis over muscle strain. Prioritize hypotheses: the main risk is dislodging the clot and causing pulmonary embolism. Take action: limit activity of the leg, do not massage it, and notify the provider for diagnostic testing (e.g., Doppler ultrasound) and anticoagulation. Evaluate outcomes: watch for chest pain or dyspnea that would signal PE.",
+        "incorrect": [
+          "Massaging a possible clot can dislodge it. Accepting the client's 'pulled muscle' explanation misreads the cues.",
+          "Walking is prevention, not management of a suspected DVT that has not yet been diagnosed or treated. It is unsafe before evaluation.",
+          "Compression devices are used to prevent clots. Applying one to a leg with a suspected DVT can dislodge the clot, and waiting an hour delays evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "Before discharge, the nurse evaluates a client's understanding of postpartum warning signs. Which client statements show correct understanding? Select all that apply.",
+      "options": [
+        "\"If I soak through a pad in an hour or less, I'll get help right away.\"",
+        "\"A bad headache this week is just from lack of sleep, so I'll rest it off.\"",
+        "\"If my discharge starts to smell foul or I get a fever, I'll call.\"",
+        "\"Pain and swelling in only one leg needs to be checked that day.\"",
+        "\"Chest pain after birth is usually muscle strain from all the pushing.\"",
+        "\"If I have thoughts of hurting myself or the baby, I'll get help immediately.\""
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: compare each statement with the guide's postpartum danger signs (heavy or increasing bleeding, severe headache or visual changes, chest pain, shortness of breath, unilateral leg swelling or pain, fever, foul lochia, thoughts of harming self or baby), all of which need urgent evaluation. Statements that explain away a headache or chest pain show the teaching has not been learned and need reteaching.",
+        "incorrect": [
+          "Correct—soaking a pad in an hour or less is heavy bleeding, a danger sign that needs immediate help.",
+          "Incorrect—a severe headache (especially with visual changes) can signal postpartum preeclampsia. It is a danger sign, not something to sleep off.",
+          "Correct—fever and foul lochia suggest uterine infection and are listed danger signs.",
+          "Correct—unilateral leg pain or swelling suggests DVT and needs same-day evaluation.",
+          "Incorrect—chest pain is a danger sign (possible PE or cardiac cause) that needs emergency evaluation. Blaming it on pushing delays care.",
+          "Correct—thoughts of harming oneself or the baby require immediate help (call 911 or the crisis line)."
+        ]
+      }
+    },
+    {
+      "stem": "A client is 12 hours after an uncomplicated vaginal birth. Which nursing actions support uterine involution and hemostasis? Select all that apply.",
+      "options": [
+        "Remind the client to void every 2 to 3 hours, even without an urge",
+        "Encourage frequent breastfeeding and skin-to-skin contact",
+        "Limit oral fluids so that the bladder fills more slowly",
+        "Assess fundal firmness and height after the client voids",
+        "Keep the client on bed rest for 24 hours to reduce bleeding",
+        "Massage the fundus firmly and continuously, even when it is firm"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: a firm, midline uterus supports hemostasis, and a full bladder displaces the uterus and impairs contraction (guide). Take action: schedule voiding, encourage breastfeeding (nipple stimulation releases oxytocin, which contracts the uterus), and assess the fundus after voiding for an accurate reading. Evaluate outcomes: the fundus stays firm, midline, and descends about 1 fingerbreadth a day.",
+        "incorrect": [
+          "Correct—sensation may be reduced after birth, so timed voiding prevents distention that displaces the uterus and leads to bleeding.",
+          "Correct—breastfeeding and skin-to-skin release oxytocin, which contracts the uterus and promotes involution.",
+          "Incorrect—restricting fluids risks dehydration and does not prevent retention. The goal is regular emptying, not less urine.",
+          "Correct—assessing after voiding gives an accurate height and position, so displacement is not mistaken for subinvolution.",
+          "Incorrect—early ambulation is encouraged to prevent DVT and promote voiding. Bed rest does not reduce normal lochia.",
+          "Incorrect—massage is for a boggy fundus. Massaging a firm uterus is painful and can tire the muscle, which promotes relaxation."
+        ]
+      }
+    },
+    {
+      "stem": "A client who is Rh-negative received Rh immune globulin 36 hours after giving birth to an Rh-positive newborn. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"This keeps my body from making antibodies that could harm a future Rh-positive baby.\"",
+        "\"This shot treats the Rh antibodies my baby already has, so she won't get jaundice.\"",
+        "\"I need to tell my provider early in any future pregnancy that I'm Rh-negative.\"",
+        "\"I may need another dose after a future miscarriage or bleeding during pregnancy.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client thinks the injection treats the newborn. Analyze cues: Rh immune globulin is given to the Rh-negative PARENT to prevent sensitization (guide). It protects FUTURE Rh-positive pregnancies and has no effect on the newborn who was just born. Take action: reteach the purpose. Evaluate outcomes: the client explains that the shot prevents their own antibody formation.",
+        "incorrect": [
+          "This is correct. Preventing maternal anti-D formation protects future Rh-positive fetuses.",
+          "This is correct. Rh status guides care in every pregnancy, including antepartum prophylaxis.",
+          "This is correct. Any event that can mix fetal and maternal blood (miscarriage, bleeding, trauma, invasive procedures) is an indication for another dose."
+        ]
+      }
+    },
+    {
+      "stem": "A client going home on postpartum day 2 reviews expected changes in vaginal discharge. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"It should change from red to pinkish-brown and later to a creamy yellowish-white.\"",
+        "\"Some whitish-yellow discharge can keep going for up to about 6 weeks.\"",
+        "\"It's normal for the flow to get heavier each day as I get more active at home.\"",
+        "\"A foul smell or clots bigger than a small plum mean that I should call.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client expects the amount of lochia to increase day by day. Analyze cues: lochia should steadily DECREASE in amount and lighten in color (rubra → serosa → alba). The guide lists an increasing amount as a finding that needs evaluation. A brief increase with exertion that settles with rest is different from flow that keeps getting heavier. Take action: reteach that increasing flow should be reported. Evaluate outcomes: the client names an increasing amount, a return to bright red, foul odor, and large clots as reasons to call.",
+        "incorrect": [
+          "This is the correct rubra → serosa → alba progression from the guide.",
+          "This is correct. Lochia alba can continue up to about 6 weeks (guide).",
+          "This is correct. Foul odor and large clots are listed warning signs that require evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A client on postpartum day 5 has subinvolution, and the provider prescribes methylergonovine 0.2 mg orally every 6 hours. Before the first dose, BP is 152/98 (baseline 118/74), and the client reports a mild headache. Which action should the nurse take?",
+      "options": [
+        "Give the dose, because methylergonovine will firm the uterus and lower blood loss",
+        "Give the dose with acetaminophen for the headache and recheck BP in 1 hour",
+        "Give half the dose now and recheck the BP before the next scheduled dose",
+        "Hold the dose, and report the BP and headache to the provider"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: new hypertension (152/98 from 118/74) and a headache before a vasoconstricting drug. Analyze cues: the guide notes that methylergonovine is avoided with hypertension, because it causes vasoconstriction that can raise BP further. A new headache with elevated BP is also a postpartum danger sign (possible postpartum preeclampsia). Prioritize hypotheses: giving the drug could worsen a hypertensive emergency. Take action: hold the dose and notify the provider of both the BP and the headache. Evaluate outcomes: the provider selects an alternative and evaluates the hypertension.",
+        "incorrect": [
+          "The indication (why give it) is right, but this ignores the hold criterion (when to hold it). Elevated BP contraindicates this drug.",
+          "Treating the headache masks a possible danger sign, and giving the drug still exposes the client to dangerous vasoconstriction.",
+          "Nurses do not change a prescribed dose on their own, and any dose is unsafe while the client is hypertensive."
+        ]
+      }
+    },
+    {
+      "stem": "Seven hours after a vaginal birth, a client stands up for the first time since sleeping and reports a \"gush\" of dark red blood with a few small clots. The nurse finds the fundus firm, midline, and at the umbilicus, and the flow then slows to a moderate amount on a fresh pad. Vital signs are unchanged from baseline. Which conclusion is most accurate?",
+      "options": [
+        "Lochia pooled in the vagina while the client was lying down; continue routine monitoring",
+        "The uterus is relaxing intermittently, so the fundus should be massaged every 15 minutes",
+        "A laceration is likely bleeding, because the fundus is firm despite the large gush",
+        "Retained placental fragments are likely, because clots are present this soon after birth"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a single gush of DARK red blood with small clots on first standing, then a moderate flow, a firm midline fundus at the umbilicus, and stable vital signs. Analyze cues: lochia collects in the vagina when the client lies down and drains on standing. A firm uterus at the expected height for 7 hours and a flow that settles are reassuring. Prioritize hypotheses: pooling, not active bleeding. Take action: reassure, change the pad, and continue routine fundus and lochia checks. Evaluate outcomes: the flow stays moderate or less and the fundus stays firm.",
+        "incorrect": [
+          "Massage is for a boggy fundus. This fundus is firm, and repeated massage of a firm uterus is painful and unnecessary.",
+          "Laceration bleeding is a continuous trickle of BRIGHT red blood with a firm fundus. A single dark gush that then slows fits pooling.",
+          "Small clots in early rubra, especially after lying down, are expected. Retained fragments show up as a high, soft uterus and persistent or late heavy bleeding."
+        ]
+      }
+    },
+    {
+      "stem": "At a 3-week visit, a client says, \"My partner and I are working out who does night feeds, and I miss work more than I expected. I also feel a little sad about not being pregnant anymore.\" The client sleeps between feeds, is eating well, and enjoys the baby. Which response by the nurse is best?",
+      "options": [
+        "\"These feelings suggest postpartum depression, so I'd like you to see a mental health provider today.\"",
+        "\"Shifting roles and missing parts of your old life are normal at this stage; let's talk about support.\"",
+        "\"It sounds like you are still in the taking-in phase, so rest should be your main focus right now.\"",
+        "\"Missing work this early can signal weak attachment, so let's plan more time holding the baby.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: renegotiating partner roles, missing the old self and work, and mild sadness about the end of pregnancy, with normal sleep, appetite, and enjoyment of the baby. Analyze cues: this is the letting-go phase (guide), when the client accepts the new role, gives up the former self-image, and adjusts relationships. Prioritize hypotheses: expected adaptation, not depression (functioning and enjoyment are intact). Take action: validate the feelings and discuss support, shared roles, and plans for returning to work. Evaluate outcomes: the client voices a workable plan, and the nurse reviews when to call about mood changes.",
+        "incorrect": [
+          "Normal sleep, appetite, and enjoyment of the baby argue against depression. An urgent referral would pathologize normal adjustment.",
+          "Taking-in is the dependent, rest-focused phase of the first day or so. This client is weeks past it.",
+          "Missing work is not a sign of poor attachment. The client enjoys the baby, and this response adds guilt."
+        ]
+      }
+    },
+    {
+      "stem": "On postpartum day 3 after a cesarean birth that followed prolonged rupture of membranes, a client's temperature is 38.6°C (101.5°F) and HR is 108/min. The uterus is tender to palpation, and the lochia has a foul odor. Which action should the nurse take?",
+      "options": [
+        "Push oral fluids, because a fever in the first days after birth is usually from dehydration",
+        "Apply ice packs to the abdomen and recheck the temperature again in 4 hours",
+        "Report findings of possible uterine infection and anticipate cultures and IV antibiotics",
+        "Explain that foul-smelling lochia is common after cesarean birth and will clear soon"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a fever above 38°C after the first 24 hours, tachycardia, uterine tenderness, and foul lochia, with risk factors (cesarean, prolonged ROM). Analyze cues: fever and foul lochia are guide-listed postpartum danger signs, and infection is a guide-listed cause of subinvolution. Prioritize hypotheses: endometritis, which can progress to sepsis. Take action: report promptly and prepare for cultures, labs, and antibiotics per order. Evaluate outcomes: the temperature falls, tenderness resolves, and lochia loses its odor.",
+        "incorrect": [
+          "A low-grade temperature in the first 24 hours can reflect dehydration, but 38.6°C on day 3 with foul lochia and a tender uterus is infection until proven otherwise.",
+          "Ice packs and waiting 4 hours delay treatment and do not address the source of the fever.",
+          "Foul lochia is never an expected finding. Normal lochia has a fleshy, not foul, odor, and reassurance would delay care."
+        ]
+      }
+    },
+    {
+      "stem": "The postpartum nurse receives report on four clients. Which client should the nurse assess first?",
+      "options": [
+        "Day 1: afterpains rated 5/10 during breastfeeding, with a firm fundus at the umbilicus",
+        "Day 2: tearful after a visitor left, saying, \"I don't even know why I'm crying\"",
+        "Day 2: soaked the bedsheets with sweat overnight and is voiding large amounts",
+        "Day 2: headache rated 8/10 not relieved by acetaminophen, and seeing \"sparkles\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a severe headache unrelieved by analgesia, with visual disturbance. Analyze cues: severe headache or visual changes are guide-listed postpartum danger signs. Preeclampsia can appear or worsen after birth, and eclamptic seizures can follow these symptoms. Prioritize hypotheses: postpartum preeclampsia with severe features is the most dangerous possibility. Take action: assess first: BP, neuro status, reflexes, and notify the provider. Evaluate outcomes: BP is controlled and the client remains seizure-free.",
+        "incorrect": [
+          "Afterpains with breastfeeding and a firm fundus at the umbilicus on day 1 are expected (oxytocin release). They need comfort measures, not first assessment.",
+          "Brief, unexplained tearfulness on day 2 fits baby blues. Support is needed, but it is not the most urgent finding.",
+          "Night sweats and large urine output are normal postpartum diuresis, as the body sheds pregnancy fluid."
+        ]
+      }
+    },
+    {
+      "stem": "Six hours after birth, a client's fundus was 2 fingerbreadths above the umbilicus, deviated to the right, and soft, with heavy lochia. The nurse performed a straight catheterization per protocol and drained 650 mL of urine. Which finding 15 minutes later best indicates that the intervention was effective?",
+      "options": [
+        "Fundus firm, midline, at the umbilicus, with a moderate flow of lochia",
+        "Fundus firm, 2 fingerbreadths above the umbilicus, still deviated right",
+        "Client reports relief of the pelvic pressure and says they want to sleep",
+        "Urine in the collection container is clear yellow with no visible sediment"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the goal of emptying the bladder was to let the uterus return to position and contract (guide: a full bladder displaces the uterus and impairs contraction, leading to bleeding). A fundus that is firm, midline, at the expected height for 6 hours, with lochia down to moderate, shows the cause was corrected and hemostasis restored. Take action: continue scheduled voiding and fundal checks.",
+        "incorrect": [
+          "Firmness improved, but the fundus is still high and deviated, which suggests a remaining distention or another cause. The outcome is not yet met.",
+          "Comfort is a good sign but subjective. It does not confirm uterine position, tone, or a reduction in bleeding.",
+          "Normal-looking urine says nothing about whether the uterus has returned to midline and contracted."
+        ]
+      }
+    }
+  ]
+}

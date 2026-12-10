@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk12-breast-gyn",
+  "label": "Maternity Final: Week 12 — Breast & Gynecologic Complications",
+  "questions": [
+    {
+      "stem": "A 44-year-old client had silicone breast implants placed submuscularly 6 years ago. They have no pain or change in breast shape and have never had breast imaging. They are scheduling a screening mammogram. Which teaching by the nurse is most appropriate?",
+      "options": [
+        "\"Since your implants feel normal, imaging for rupture is needed only if you notice a change in shape or pain.\"",
+        "\"An MRI or ultrasound for silent rupture is due now, then every 2–3 years. Tell the mammography staff about your implants.\"",
+        "\"Your screening mammogram will also check the implants for rupture, so no separate imaging study is needed.\"",
+        "\"Implants need yearly MRI from the time they are placed, so you are several scans behind and should go today.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: silicone implants placed 6 years ago, no symptoms, and no imaging so far. Analyze cues: the lecture notes FDA-recommended MRI or ultrasound 5–6 years after placement, then every 2–3 years, to screen for silicone implant rupture, which can be silent. Implants also need extra mammographic views and can make reading the images harder. Take action: teach that rupture screening is now due and that the client should tell the mammography staff, so the right views are taken. Evaluate outcomes: the client schedules both and can explain why.",
+        "incorrect": [
+          "Silicone rupture is often silent, which is why the screening is scheduled rather than based on symptoms. Waiting for symptoms misses it.",
+          "A screening mammogram is for breast cancer, not for implant rupture. Implants actually make mammograms harder to read and need extra views.",
+          "The interval is wrong. Screening starts 5–6 years after placement, then every 2–3 years, not every year from placement."
+        ]
+      }
+    },
+    {
+      "stem": "On postoperative day 1 after bilateral breast augmentation, a client calls the surgical clinic. They report that the right breast has become much larger and tighter than the left over the past 3 hours, with new purple bruising and pain rising from 3/10 to 8/10. Which action should the nurse take?",
+      "options": [
+        "Tell the client to take the prescribed opioid and apply ice, then call back if the pain is not better in 4 hours",
+        "Explain that one-sided swelling is expected while implants settle and should even out over several weeks",
+        "Arrange for the client to be seen by the surgeon right away for a possible hematoma",
+        "Tell the client to wear a tighter compression bra overnight and come to the routine 1-week visit"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: sudden one-sided enlargement, tightness, new bruising, and sharply rising pain within hours of surgery. Analyze cues: the guide lists hematoma among implant risks, and rapid unilateral swelling with ecchymosis is its typical picture. Prioritize hypotheses: active bleeding into the implant pocket outranks expected postoperative swelling. Take action: arrange urgent evaluation by the surgeon, since drainage may be needed. Evaluate outcomes: the bleeding is controlled and the implant is protected.",
+        "incorrect": [
+          "Pain medication and ice treat symptoms while the bleeding continues. A 4-hour wait is unsafe with these cues.",
+          "Some swelling is expected after surgery, but rapid, ONE-sided enlargement with bruising and rising pain is not. This reassurance misreads the cues.",
+          "Compression does not replace evaluation for active bleeding, and waiting a week for the routine visit delays care for an acute complication."
+        ]
+      }
+    },
+    {
+      "stem": "A 36-year-old client with known fibrocystic breast changes reports bilateral lumpy, tender breasts that are worst the week before menses. Which finding from the nurse's assessment should be reported for further evaluation?",
+      "options": [
+        "Several small, mobile, tender nodules in the upper outer quadrants of both breasts",
+        "Breast tenderness that eases within a few days after menstrual bleeding begins",
+        "Discomfort that improves with an NSAID and a well-fitting supportive bra",
+        "A firm area in one breast with new skin retraction that persists after menses"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: one finding breaks the fibrocystic pattern. Analyze cues: the guide describes fibrocystic changes as bilateral, cyclic, tender, mobile lumps without skin retraction. A persistent, one-sided firm area with skin retraction matches the persistent changes the guide lists for breast cancer (thickening, skin texture changes, retraction). Prioritize hypotheses: malignancy has to be ruled out before the change is put down to a known benign condition. Take action: report the finding for diagnostic imaging and possible biopsy.",
+        "incorrect": [
+          "Mobile, tender nodules in both breasts are the expected fibrocystic picture.",
+          "Tenderness that is cyclic and eases with menses fits fibrocystic changes.",
+          "Improvement with NSAIDs and support shows that self-care is working. This is an expected outcome, not a red flag."
+        ]
+      }
+    },
+    {
+      "stem": "A 20-year-old client had imaging and a biopsy confirming a fibroadenoma, a firm, rubbery, freely mobile mass. The provider recommends watchful waiting. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll come back in about 6 months so the provider can recheck the lump.\"",
+        "\"I'll get a clinical breast exam every year from my provider.\"",
+        "\"Since it's benign, I don't need to do anything unless it starts to hurt.\"",
+        "\"I'll do a monthly self-exam and report it if the lump changes.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks whether the client understands the follow-up plan. Analyze cues: the lecture's watchful-waiting plan for fibroadenoma is reevaluation in 6 months, monthly self-exam, and an annual clinical breast exam. A fibroadenoma may or may not be tender, so pain is not the trigger to watch for. Changes in size or feel are. Take action: reteach the follow-up plan and what changes to report.",
+        "incorrect": [
+          "This is correct. The lecture notes reevaluation in 6 months.",
+          "This is correct. An annual clinical breast exam is part of the plan.",
+          "This is correct. The lecture lists monthly self-exam for fibroadenoma follow-up, and changes are reported."
+        ]
+      }
+    },
+    {
+      "stem": "A breastfeeding client on day 2 of oral antibiotics for mastitis has a temperature of 37.4 °C (99.3 °F), down from 38.7 °C (101.7 °F). The left breast is less red. The nurse notes a cracked, abraded left nipple and a shallow latch. Which intervention best lowers this client's risk of recurrence?",
+      "options": [
+        "Help with infant positioning and a deeper latch to let the cracked nipple heal",
+        "Advise pumping and discarding milk from the left breast until antibiotics are done",
+        "Recommend a firm underwire bra worn day and night to compress the inflamed tissue",
+        "Ask the provider to switch to IV antibiotics because the fever has not fully resolved"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the fever is falling and redness is improving on antibiotics, so treatment is working. A cracked nipple and a shallow latch are still present. Analyze cues: the guide names a cracked or abraded nipple as a mastitis risk factor and lists optimizing positioning and latch, handwashing, and a supportive bra in management. Generate solutions: fixing the latch heals the nipple and empties the breast well. Take action: give hands-on latch help. Evaluate outcomes: the nipple heals and the client has no recurrence.",
+        "incorrect": [
+          "The guide says to continue routine breastfeeding with mastitis. Discarding milk is not necessary and can reduce supply.",
+          "The guide calls for a SUPPORTIVE bra. A tight underwire bra worn around the clock can compress ducts and cause milk stasis.",
+          "The temperature trend shows the oral antibiotics are working. Escalating to IV therapy is not supported by these cues."
+        ]
+      }
+    },
+    {
+      "stem": "A 45-year-old client whose mother had breast cancer asks what they can do to lower their own risk. History: menarche at age 10, dense breast tissue on mammogram, no children, and 3 glasses of wine every night. The client is sedentary and their BMI is 24. Which risk factor should the nurse focus counseling on first?",
+      "options": [
+        "Family history of breast cancer in the client's mother",
+        "Nightly alcohol use of about 3 drinks",
+        "Dense breast tissue noted on the mammogram",
+        "Early menarche at 10 years of age"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: sort the history into the lecture's nonmodifiable and modifiable risk factors. Family history, breast density, and early menarche are nonmodifiable. Nulliparity, alcohol, smoking, high BMI, a high-fat diet, and a sedentary lifestyle are modifiable or associated. Prioritize hypotheses: of the risks the client can act on, alcohol is the largest daily exposure (inactivity is the other). Generate solutions: counsel cutting down alcohol and adding activity. Evaluate outcomes: the client sets a specific alcohol-reduction goal.",
+        "incorrect": [
+          "Family history is a real risk, but it is nonmodifiable. It calls for screening and possibly genetic counseling, not lifestyle change.",
+          "Breast density is a nonmodifiable risk factor. It may affect how the client is screened, but the client cannot change it.",
+          "Early menarche is a nonmodifiable risk factor and cannot be changed now."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse teaches a 41-year-old client about breast cancer screening using the course's stated recommendations. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I should start getting screening mammograms now that I'm over 40.\"",
+        "\"Knowing how my breasts normally look and feel helps me notice changes.\"",
+        "\"If I notice a new lump or nipple discharge, I'll call without waiting.\"",
+        "\"I'll do a careful self-exam every month instead of a mammogram.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the lecture says screening mammography starts at age 40 (annual/biannual, as stated in the course slides). Breast self-exam is not recommended as a formal screening method, though breast awareness is encouraged. Analyze cues: replacing mammography with self-exam would miss early, nonpalpable cancers, and early disease is often asymptomatic. Take action: reteach that mammography is the screening test and that breast awareness adds to it but does not replace it.",
+        "incorrect": [
+          "This is correct. The course recommends starting screening mammography at age 40.",
+          "This is correct. Breast awareness is encouraged in the lecture.",
+          "This is correct. Persistent changes such as a lump or nipple discharge are warning signs that need prompt evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse is teaching breast awareness to a 52-year-old client. Which changes should the client be taught to report promptly? Select all that apply.",
+      "options": [
+        "A new thickening in one breast that does not go away after a menstrual cycle",
+        "Swelling or a lump in one armpit",
+        "Lumpy, tender breasts on both sides that are worse the week before menses",
+        "A nipple that has newly turned inward, with skin texture changes nearby",
+        "Breasts that have looked slightly different in size since puberty, with no change",
+        "New, persistent swelling or asymmetry of one breast"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the lecture's persistent warning changes are a lump or thickening in one breast, unusual swelling or asymmetry, an axillary lump or swelling, skin color or texture changes, and nipple retraction, tenderness, irritation, or discharge. Analyze cues: the key words are NEW, PERSISTENT, and usually ONE-SIDED. Bilateral cyclic tenderness and long-standing stable asymmetry are not new changes. Take action: teach the client to report the red-flag changes promptly.",
+        "incorrect": [
+          "Correct—a persistent lump or thickening in one breast is a listed warning sign.",
+          "Correct—an axillary lump or swelling can mean nodal spread and should be reported.",
+          "Incorrect—bilateral, cyclic tenderness with lumpiness fits fibrocystic changes, not a red flag.",
+          "Correct—new nipple retraction and skin texture changes are listed warning signs.",
+          "Incorrect—slight asymmetry that has been stable since puberty is not a new change. The warning sign is NEW or unusual asymmetry.",
+          "Correct—unusual swelling or asymmetry of one breast is a listed warning sign."
+        ]
+      }
+    },
+    {
+      "stem": "A client's stereotactic needle-guided biopsy shows invasive ductal carcinoma. The provider orders hormone receptor status and HER2/neu testing on the tissue. The client asks, \"Didn't the biopsy already tell you it's cancer? Why more tests?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"These tests double-check the biopsy, because needle biopsies are often wrong about whether it's cancer.\"",
+        "\"These tests show whether the cancer has spread to your lymph nodes, which decides the type of surgery.\"",
+        "\"These tests screen your family members for the BRCA gene, so they can decide about their own screening.\"",
+        "\"These markers describe your tumor's features, which help your team choose the treatments likely to work.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the client confuses diagnosis with characterization. Generate solutions: the guide lists hormone receptor status, DNA ploidy, cell-proliferative indices, and HER2/neu in the diagnostic and staging workup. These markers describe the tumor's biology and guide the choice of adjuvant therapy, such as hormone-blocking or HER2-targeted treatment. Take action: explain this in plain language. Evaluate outcomes: the client understands that the results shape the treatment plan.",
+        "incorrect": [
+          "The biopsy is what makes the diagnosis. Marker testing characterizes the tumor; it does not recheck whether it is cancer. Calling biopsies \"often wrong\" also creates needless doubt.",
+          "Lymph node status is assessed with sentinel lymph node biopsy or axillary dissection, not with receptor or HER2 testing of the tumor.",
+          "BRCA is an inherited gene mutation tested in the client's blood or saliva. HER2/neu and hormone receptors are features of the tumor, not tests for family members."
+        ]
+      }
+    },
+    {
+      "stem": "A client is scheduled for a modified radical mastectomy. Which statement by the client indicates correct understanding of the procedure?",
+      "options": [
+        "\"They'll take my breast tissue, skin, and nipple, plus lymph nodes from under my arm.\"",
+        "\"They'll take only the tumor and a rim of tissue, and keep most of my breast.\"",
+        "\"They'll take my breast, nipple, lymph nodes, and the chest muscle underneath.\"",
+        "\"They'll take all the breast tissue but leave my skin, nipple, and areola in place.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: compare the client's description with the lecture's procedure table. A modified radical mastectomy is like a simple mastectomy (all breast tissue, breast skin, nipple, and areola) plus axillary lymph node dissection. The chest-wall muscles are kept. Take action: confirm the client's understanding and prepare them for care after axillary node removal.",
+        "incorrect": [
+          "This describes a lumpectomy (breast-conserving surgery).",
+          "Removing the underlying chest-wall muscles is a RADICAL mastectomy. The \"modified\" procedure spares the muscles.",
+          "This describes a nipple-sparing mastectomy."
+        ]
+      }
+    },
+    {
+      "stem": "A client with early-stage breast cancer plans immediate reconstruction. The client wants to keep their own breast skin but understands that the nipple and areola must be removed because the tumor is close to them. The surgeon agrees that all breast tissue must be removed. Which procedure matches this plan?",
+      "options": [
+        "Nipple-sparing mastectomy",
+        "Skin-sparing mastectomy",
+        "Simple (total) mastectomy",
+        "Breast-conserving lumpectomy"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the requirements are that all breast tissue is removed, the nipple and areola are removed, and the breast skin is kept. Generate solutions: in the lecture's table, a skin-sparing mastectomy removes breast tissue, nipple, and areola while the breast skin remains, with sentinel or axillary node dissection as needed. The saved skin envelope supports immediate reconstruction. Take action: reinforce the surgeon's teaching that matches this plan.",
+        "incorrect": [
+          "A nipple-sparing mastectomy keeps the nipple and areola, which the tumor's location rules out here.",
+          "A simple (total) mastectomy removes the breast skin too, which the client wants to keep.",
+          "A lumpectomy keeps most of the breast tissue, but the surgeon says all breast tissue must be removed."
+        ]
+      }
+    },
+    {
+      "stem": "A client returns from a left modified radical mastectomy with axillary lymph node dissection. The nurse reviews the postoperative prescriptions. Which prescription should the nurse question?",
+      "options": [
+        "Elevate the left arm on a pillow above heart level",
+        "Measure and record surgical drain output each shift",
+        "Check BP and draw labs from the left arm every 4 hours",
+        "Encourage gentle hand squeezing on the left as tolerated"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the left axillary nodes were removed. Analyze cues: removing axillary nodes impairs lymph drainage from that arm, which raises the risk of lymphedema and infection. Blood pressure cuffs, venipuncture, and injections on the affected side add to this risk. Take action: clarify the prescription so BP and blood draws use the right arm, and place a limb alert on the left arm. Evaluate outcomes: the left arm stays free of swelling and infection.",
+        "incorrect": [
+          "Elevating the affected arm helps lymph drainage and is appropriate.",
+          "Monitoring drain output is routine after mastectomy and helps detect bleeding or fluid buildup.",
+          "Gentle hand exercises on the affected side promote lymph flow and are an appropriate early activity."
+        ]
+      }
+    },
+    {
+      "stem": "On postoperative day 2 after a right mastectomy, a client turns away during the dressing change and says, \"I can't look at it. I don't even feel like myself anymore.\" Which response by the nurse is most therapeutic?",
+      "options": [
+        "\"Many people feel that way at first. Reconstruction can make the chest look much like it did before.\"",
+        "\"You don't have to look today. Can you tell me more about what feels different about yourself?\"",
+        "\"It's important to look at the incision before discharge so you can care for it safely at home.\"",
+        "\"You should focus on the fact that the surgery removed the cancer. That's what matters most.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: avoiding the incision and a statement about a changed sense of self. Analyze cues: these are signs of a body-image disturbance and grief, which are expected after mastectomy. The guide lists emotional support as part of nursing care. Generate solutions: respect the client's pace and invite them to talk about their feelings. Take action: use an open-ended, accepting response. Evaluate outcomes: the client voices their feelings and, over time, looks at and cares for the incision.",
+        "incorrect": [
+          "Normalizing can help, but jumping to reconstruction moves past the client's feelings toward a fix they did not ask about.",
+          "Incision care teaching is needed before discharge, but pushing it now ignores the emotional cue and puts the task first.",
+          "This is false reassurance and minimizes the loss. It tells the client how to feel and shuts down the conversation."
+        ]
+      }
+    },
+    {
+      "stem": "A 32-year-old client's cervical screening shows a positive high-risk HPV result and high-grade cellular changes on the Pap test. The client asks, \"Does this mean I have cervical cancer?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"It shows cell changes linked to HPV. A colposcopy with biopsy is the next step to find out exactly what they are.\"",
+        "\"Yes, a high-grade Pap result is a cancer diagnosis, and the next step is imaging to find out how far it has spread.\"",
+        "\"Not necessarily. Most HPV clears on its own, so we'll just repeat the Pap and HPV test in about 3 years.\"",
+        "\"It means you have an active HPV infection, so the first step is to start antiviral medicine to clear it.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: high-risk HPV with high-grade changes. Analyze cues: the guide says HPV causes cellular changes at the squamous-columnar junction. Pap and HPV testing are SCREENING tests. Colposcopy and biopsy make the diagnosis, and imaging is used for staging after cancer is confirmed. Take action: explain that the result is abnormal and needs follow-up, not a diagnosis, and support timely colposcopy. Evaluate outcomes: the client keeps the colposcopy appointment.",
+        "incorrect": [
+          "A screening Pap does not diagnose cancer, and staging imaging comes only after a biopsy confirms it.",
+          "Routine rescreening is for normal results. High-grade changes need diagnostic follow-up now, and a 3-year delay could let disease progress.",
+          "No medication eradicates HPV itself. Treatment targets precancerous changes after they are diagnosed."
+        ]
+      }
+    },
+    {
+      "stem": "A 61-year-old client, 9 years past menopause, mentions at a diabetes follow-up visit that they have had painless vaginal spotting several times this month. They have hypertension, a BMI of 36, and no pregnancies. They say, \"It's probably just my hormones settling down.\" Which action should the nurse take?",
+      "options": [
+        "Agree that light spotting is common after menopause and suggest the client track it on a calendar",
+        "Teach the client to use a water-based lubricant, since vaginal dryness is the most likely cause",
+        "Recommend a Pap test at the next annual visit, since the Pap is the screening test for this bleeding",
+        "Report the bleeding to the provider and expect a transvaginal ultrasound and endometrial biopsy"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: painless bleeding 9 years after menopause, with diabetes, hypertension, nulliparity, and obesity. Analyze cues: the guide's classic endometrial cancer presentation is abnormal painless vaginal bleeding. Diabetes, hypertension, and nulliparity are listed risks, and the cross-week table says postmenopausal bleeding should never be dismissed as normal menopause. Take action: report the bleeding and expect ultrasound and endometrial biopsy. Evaluate outcomes: the evaluation is completed promptly.",
+        "incorrect": [
+          "Postmenopausal bleeding is never normal. Simply tracking it delays the evaluation of a classic endometrial cancer sign.",
+          "Atrophy can cause spotting, but assuming that cause without evaluation misses endometrial cancer in a client with several risk factors.",
+          "There is no routine screening test for endometrial cancer, and a Pap test samples the cervix, not the endometrium. Waiting for an annual visit also delays care."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse reviews the history of a 58-year-old client being evaluated for endometrial cancer. Which findings are risk factors for this cancer? Select all that apply.",
+      "options": [
+        "Polycystic ovary syndrome with irregular cycles since adolescence",
+        "Type 2 diabetes treated with metformin",
+        "Four full-term pregnancies",
+        "Natural menopause at 56 years of age",
+        "Natural menopause at 44 years of age",
+        "No pregnancies"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the guide lists age, early menarche or late menopause, nulliparity, PCOS (PMOS), diabetes, hypertension, and hormone therapy as endometrial cancer risks. Type I disease starts as endometrial hyperplasia, so conditions that bring more years of estrogen exposure without progesterone raise risk. Prioritize hypotheses: PCOS, diabetes, late menopause, and nulliparity all point toward higher risk. Multiparity and early menopause are not listed risks.",
+        "incorrect": [
+          "Correct—PCOS (PMOS) is a listed risk factor.",
+          "Correct—diabetes is a listed risk factor.",
+          "Incorrect—nulliparity is the risk. Several term pregnancies are not a listed risk factor.",
+          "Correct—late menopause is a listed risk factor.",
+          "Incorrect—LATE menopause is the risk. Menopause at 44 is early and is not a listed risk factor.",
+          "Correct—nulliparity is a listed risk factor."
+        ]
+      }
+    },
+    {
+      "stem": "A 64-year-old client with a BRCA1 mutation reports 3 months of bloating, feeling full after a few bites, urinary frequency, and needing to loosen their pants. They say, \"I think it's just my IBS acting up with age.\" Their weight is unchanged. Which action should the nurse take first?",
+      "options": [
+        "Suggest a low-FODMAP diet trial for 4–6 weeks before any further workup",
+        "Report the symptoms and expect evaluation with transvaginal ultrasound and CA-125",
+        "Collect a urine culture, since frequency suggests a urinary tract infection",
+        "Reassure the client that these symptoms are vague and common with aging"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: persistent bloating, early satiety, urinary frequency, and increasing waist size in an older client with a BRCA1 mutation. Analyze cues: the guide lists exactly these as vague early symptoms of ovarian cancer, with older age and BRCA1/2 as risks. Because there is no good screening test, it is often diagnosed at stage III/IV. Prioritize hypotheses: the cluster has to be treated as possible ovarian cancer, not explained away. Take action: report it and expect transvaginal ultrasound and CA-125, with MRI or CT if needed. Evaluate outcomes: the workup is done promptly.",
+        "incorrect": [
+          "A diet trial puts the symptoms down to IBS without evaluation and delays diagnosis of a cancer that is already usually found late.",
+          "A UTI might explain frequency, but not the bloating, early satiety, and growing waist. This anchors on one cue.",
+          "Calling the symptoms vague is exactly why ovarian cancer is diagnosed late. Persistent clustered symptoms in a high-risk client need evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse reviews gynecologic cancer screening with a 50-year-old client. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"My Pap and HPV tests look for cervical changes before they turn into cancer.\"",
+        "\"There isn't a routine screening test for uterine cancer, so I'll report any unusual bleeding.\"",
+        "\"My yearly Pap test will also find ovarian cancer early if I ever develop it.\"",
+        "\"Bloating and feeling full quickly that last for weeks are worth reporting.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide says ovarian cancer has no good screening test, and a Pap samples the cervix, not the ovaries. Analyze cues: this belief could lead the client to ignore vague symptoms because they think a normal Pap rules out ovarian cancer. Take action: reteach that Pap/HPV screening is only for cervical cancer, and review ovarian warning symptoms. Evaluate outcomes: the client can say which cancers have screening tests and which do not.",
+        "incorrect": [
+          "This is correct. Pap/HPV screening detects HPV-related cellular changes at the cervix.",
+          "This is correct. Endometrial cancer has no routine screening, and abnormal painless bleeding is its classic sign.",
+          "This is correct. Persistent bloating and early satiety are vague early ovarian symptoms worth reporting."
+        ]
+      }
+    },
+    {
+      "stem": "A 71-year-old client has had vulvar itching for 5 months. They used over-the-counter antifungal cream twice without relief. The nurse now notes a small, raised, whitish lesion on the labia majora that bleeds slightly when touched. Which action is most appropriate?",
+      "options": [
+        "Recommend a stronger prescription antifungal, since yeast often resists OTC products",
+        "Teach perineal hygiene and cotton underwear, and recheck the area in 3 months",
+        "Report the lesion to the provider and expect a biopsy of the suspicious area",
+        "Apply a barrier ointment and reassure the client that this itching is due to age"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an older client with persistent vulvar itching that did not respond to treatment, now with a raised lesion that bleeds. Analyze cues: the guide says vulvar cancer is more common in females in their mid-60s to 70s and presents with persistent itching, a mass, bleeding, or pain. It is mostly squamous cell carcinoma, and about half of cases are HPV-associated. Prioritize hypotheses: malignancy outranks yeast after two failed courses of treatment. Take action: report the lesion and expect a biopsy. Evaluate outcomes: a tissue diagnosis guides treatment.",
+        "incorrect": [
+          "A third round of antifungal treatment delays diagnosis. Failure to respond and a lesion that bleeds point away from yeast.",
+          "Hygiene teaching is reasonable for irritation, but a 3-month wait with a bleeding lesion is unsafe.",
+          "Putting the symptom down to age is false reassurance, and the guide says suspicious lesions are biopsied."
+        ]
+      }
+    },
+    {
+      "stem": "A 59-year-old client completed treatment for HPV-related cervical cancer 2 years ago. They now report new vaginal bleeding, vaginal pain, and burning with urination. The urinalysis is negative for infection. Which conclusion should guide the nurse's next action?",
+      "options": [
+        "The symptoms are most likely late effects of past treatment and can be managed with comfort measures",
+        "The negative urinalysis rules out a urinary cause, so the bleeding is most likely from vaginal atrophy",
+        "The bleeding is most likely from the urinary tract, so a referral to urology should be the first step",
+        "The symptoms may mean vaginal cancer spreading from the cervix, so prompt evaluation is needed"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a history of HPV-related cervical cancer, new vaginal bleeding and pain, and urinary symptoms without infection. Analyze cues: the guide says most vaginal cancers are metastatic from the cervix and HPV-associated. They may cause vaginal bleeding or pain and urinary symptoms, and squamous cell carcinoma over age 50 is most common. Prioritize hypotheses: recurrence or spread has to be ruled out first. Take action: report the symptoms and expect prompt gynecologic-oncology evaluation. Evaluate outcomes: the diagnosis is confirmed or excluded quickly.",
+        "incorrect": [
+          "Treatment late effects are possible, but assuming them without evaluation could miss recurrence in a client at known risk.",
+          "A negative urinalysis rules out infection, not cancer. Jumping to atrophy ignores the cervical cancer history.",
+          "The urinary symptoms are part of the vaginal cancer picture. Starting with a urology referral misreads the pattern and delays gynecologic evaluation."
+        ]
+      }
+    }
+  ]
+}

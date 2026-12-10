@@ -1,0 +1,387 @@
+{
+  "topic": "matfin-wk05-feeding",
+  "label": "Maternity Final: Week 5 — Newborn Feeding & Lactation",
+  "questions": [
+    {
+      "stem": "A breastfed newborn weighed 3,480 g at birth and weighs 3,120 g at 60 hours of age. The parent says, \"He nurses for 30 minutes every time.\" During a feed the nurse sees rapid, shallow sucking and hears no swallowing. The newborn has had 2 wet diapers in the past 24 hours. Which action should the nurse take?",
+      "options": [
+        "Document a 10.3% loss, which is expected until the milk comes in, and recheck the weight tomorrow",
+        "Document an 11.5% loss, and begin formula after every feed per the unit's supplementation protocol",
+        "Document a 10.3% loss, observe and correct the latch, and notify the provider about a feeding plan",
+        "Document a 10.3% loss, and advise the parent to lengthen each feed to 45 minutes per breast"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a 360 g loss at 60 hours, shallow sucking with no audible swallowing, and only 2 wet diapers. Analyze cues: % loss = (birth − current) ÷ birth × 100 = (3,480 − 3,120) ÷ 3,480 × 100 = 360 ÷ 3,480 = 10.3%. A loss of more than 10% is beyond the usual 5–10% first-week range. Prioritize hypotheses: the guide links poor milk transfer to inadequate intake, poor urine output, and hyperbilirubinemia, and the cues here (no swallows, low output) point to ineffective transfer, not just a normal early loss. Generate solutions: fix the feeding PROCESS and get a plan for added calories. Take action: observe a full feed, correct to a deep latch, refer for lactation support, and notify the provider about supplementation (ideally expressed milk) with pumping to protect supply. Evaluate outcomes: audible swallows, rising output, and a stable or rising weight.",
+        "incorrect": [
+          "The math is right, but the conclusion is wrong. A loss above 10% with no swallowing and low output is not an expected pre-milk loss, and waiting a day lets dehydration and jaundice progress.",
+          "This divides by today's weight (360 ÷ 3,120 = 11.5%). Percent loss always uses birth weight as the base. Starting formula by protocol also skips assessing and fixing the latch, which is the cause.",
+          "The guide warns against judging intake by feeding duration. Longer feeds with a shallow latch only add nipple trauma and newborn fatigue; they do not increase milk transfer."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews four breastfed term newborns before discharge rounds. Which newborn should the nurse assess first?",
+      "options": [
+        "72 hours old: birth weight 4,000 g, now 3,640 g; 5 wet diapers and yellow seedy stools today",
+        "40 hours old: birth weight 2,900 g, now 2,640 g; 1 wet diaper since birth and sleepy at the breast",
+        "48 hours old: birth weight 3,500 g, now 3,290 g; 3 wet diapers and green-brown stools today",
+        "96 hours old: birth weight 3,750 g, now 3,450 g; 5 wet diapers and audible swallowing at feeds"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: compute each loss against birth weight. 4,000 → 3,640 = 360 ÷ 4,000 = 9.0%; 2,900 → 2,640 = 260 ÷ 2,900 = 9.0%; 3,500 → 3,290 = 210 ÷ 3,500 = 6.0%; 3,750 → 3,450 = 300 ÷ 3,750 = 8.0%. Analyze cues: the two 9% losses are NOT equal in meaning. The 40-hour-old reached 9% a full day earlier, so the curve is steeper, and has had only 1 wet diaper since birth and is sleepy at the breast, which are signs of poor milk transfer. Prioritize hypotheses: inadequate intake heading toward dehydration and hyperbilirubinemia. Take action: assess this newborn first, observe a full feed, and escalate per the feeding plan. Evaluate outcomes: output and weight trend at the next check.",
+        "incorrect": [
+          "The 9% loss matches the 40-hour-old, but at 72 hours with 5 wet diapers and yellow seedy stools, this newborn shows effective transfer. Output and stool change outweigh the number alone.",
+          "A 6% loss at 48 hours with 3 wet diapers and transitional stools is an expected pattern. This newborn is stable.",
+          "An 8% loss at 96 hours with 5 wet diapers and audible swallowing is within the expected first-week range, with clear signs that milk is transferring."
+        ]
+      }
+    },
+    {
+      "stem": "The parent of a 3-week-old formula-fed infant who weighs 3.6 kg reports giving 4 oz (120 mL) every 3 hours around the clock. \"He finishes every bottle, then spits up a lot.\" The formula provides 20 kcal/oz. Using an estimated need of 110–120 kcal/kg/day, which conclusion is correct?",
+      "options": [
+        "Needs about 33–36 oz/day; current intake is slightly low and the volume should be increased",
+        "Needs about 20–22 oz/day; the extra intake supports catch-up growth, so it should continue",
+        "Needs about 26–29 oz/day; current intake is close enough, so continue and burp more often",
+        "Needs about 20–22 oz/day; 32 oz/day exceeds need, so teach the parent to follow satiety cues"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: large volumes, every bottle finished, and frequent large spit-ups. Analyze cues: need = 3.6 kg × 110–120 kcal/kg/day = 396–432 kcal/day. At 20 kcal/oz, 396 ÷ 20 = 19.8 oz and 432 ÷ 20 = 21.6 oz, so about 20–22 oz/day. Actual intake = 8 feeds × 4 oz = 32 oz = 640 kcal/day (about 178 kcal/kg/day). Prioritize hypotheses: overfeeding causing spit-up, because 'finishing the bottle' is being used as the stopping point. Generate solutions: the guide's formula teaching includes responsive feeding. Take action: teach hunger and satiety cues (turning away, slowing, relaxed hands), paced feeding, and smaller volumes offered on cue. Evaluate outcomes: less spit-up with steady weight gain.",
+        "incorrect": [
+          "The arithmetic is inflated. 3.6 × 110–120 = 396–432 kcal, which at 20 kcal/oz is about 20–22 oz, not 33–36. Increasing the volume would worsen the overfeeding.",
+          "The range is right, but healthy term infants do not need extra 'catch-up' calories. Intake about 50% above need, with large spit-ups, is overfeeding to correct.",
+          "26–29 oz/day overestimates the need. Burping is reasonable, but it does not address the real problem: volume well above need, driven by finishing every bottle instead of following cues."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student reports, \"This newborn weighed 3,200 g at birth and 2,900 g this morning at 72 hours. I calculated a 10.3% loss, so I think the baby needs formula.\" The newborn breastfeeds 10 times a day with audible swallowing and had 5 wet diapers yesterday. Which response by the nurse is correct?",
+      "options": [
+        "\"Use birth weight as the base: 300 ÷ 3,200 = 9.4%, an expected loss, so keep feeding on cue.\"",
+        "\"Your math is right, but with this much output a 10.3% loss needs no further follow-up.\"",
+        "\"Use birth weight as the base: 300 ÷ 3,200 = 9.4%, near the limit, so start formula today.\"",
+        "\"Today's weight is the correct base, so 10.3% is right and the provider should be notified.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the student divided by today's weight (300 ÷ 2,900 = 10.3%). Analyze cues: % loss = (birth − current) ÷ birth × 100 = 300 ÷ 3,200 × 100 = 9.4%, within the usual 5–10% first-week loss. Prioritize hypotheses: the guide says to judge feeding by the whole picture (swallowing, output, weight trend), and here 10 feeds with audible swallowing and 5 wet diapers show effective transfer. Take action: correct the calculation and continue on-cue breastfeeding without supplementation. Evaluate outcomes: follow the weight trend and output, expecting gain after the milk is in.",
+        "incorrect": [
+          "The student's math is not right; the denominator is wrong. Saying a loss over 10% 'needs no follow-up' also teaches the wrong threshold.",
+          "The calculation is corrected, but formula is not indicated. A 9.4% loss with strong signs of milk transfer is expected, and unneeded formula can reduce demand and milk supply.",
+          "This keeps the wrong denominator. Percent loss is always calculated against birth weight, and escalating on a miscalculated number is not justified by these cues."
+        ]
+      }
+    },
+    {
+      "stem": "A breastfed newborn weighed 3,400 g at birth and 3,110 g on day 3, when a lactation consultant corrected a shallow latch. On day 5 the newborn weighs 3,190 g. Which conclusion about the intervention is best supported?",
+      "options": [
+        "Not effective, because the newborn is still 6.2% below birth weight on day 5",
+        "Not yet measurable, because weight cannot be judged until the 2-week visit",
+        "Effective so far, because the newborn gained 80 g and is now 6.2% below birth weight",
+        "Effective, because the newborn is back within 2% of birth weight by day 5"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: weight trend is one of the guide's markers of feeding effectiveness. Day 3: (3,400 − 3,110) ÷ 3,400 = 290 ÷ 3,400 = 8.5% below birth weight. Day 5: (3,400 − 3,190) ÷ 3,400 = 210 ÷ 3,400 = 6.2% below. The newborn has turned the corner and gained 80 g in 2 days after the latch was corrected. Analyze cues: newborns are not expected to be back at birth weight on day 5; regaining it by about 10–14 days is typical. Take action: continue the plan and keep tracking output and weight.",
+        "incorrect": [
+          "Still being below birth weight on day 5 is expected. The direction of the trend (now gaining) is what shows the intervention worked.",
+          "Weight is checked serially during the first week precisely so that feeding problems are caught early. Waiting 2 weeks would miss a failing plan.",
+          "The number is wrong. 210 ÷ 3,400 = 6.2% below birth weight, not within 2%. The conclusion is correct, but the evidence is miscalculated."
+        ]
+      }
+    },
+    {
+      "stem": "On day 3, a parent says, \"She nurses 40 minutes on each side, so I know she's getting enough.\" During a feed the nurse sees the newborn's lips tucked in and cheeks dimpling with each suck, and hears no swallowing. The newborn has had 2 wet diapers today and is jaundiced to the chest. Which response by the nurse is best?",
+      "options": [
+        "\"Long feeds show she's getting plenty, so keep feeding on demand and we'll watch the jaundice.\"",
+        "\"Time at the breast can't show intake; let's deepen her latch and listen for swallows together.\"",
+        "\"Since feeds are so long, let's limit each side to 15 minutes so she doesn't tire herself out.\"",
+        "\"Long feeds with jaundice mean your milk supply is low, so let's plan to start formula tonight.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: long feeds, tucked lips, dimpled cheeks, no audible swallowing, low output, and jaundice. Analyze cues: the guide's exam trap is relying on feeding duration. Effectiveness is judged by latch, suck/swallow pattern, audible swallowing, satisfaction, output, and weight. Prioritize hypotheses: a shallow latch means poor milk transfer, which explains both the low output and the rising jaundice. Generate solutions and Take action: correct to a deep latch (flanged lips, wide gape) and teach the parent to listen for swallowing, with a lactation referral. Evaluate outcomes: audible swallows, more wet diapers, and fading jaundice.",
+        "incorrect": [
+          "This falls for the duration trap. With no swallows, low output, and jaundice, long feeds signal ineffective transfer, not plenty of milk.",
+          "Shortening feeds does nothing to fix a shallow latch and further reduces the little milk the newborn is getting.",
+          "This jumps to a supply diagnosis. The cues point to a latch/transfer problem. Formula without correcting the latch skips the cause and can lower supply."
+        ]
+      }
+    },
+    {
+      "stem": "A 3-day-old breastfed newborn has jaundice that now extends to the abdomen, is still passing dark meconium, and has breastfed 5 times in the past 24 hours. The provider is following the bilirubin level. Which plan best addresses the contributing cause?",
+      "options": [
+        "Shorten each feed to 10 minutes per side so the newborn does not burn extra calories",
+        "Place the bassinet near a sunny window between feeds to help break down the bilirubin",
+        "Supplement with formula after every feed until the jaundice has faded completely",
+        "Wake the newborn to feed at least 8 times a day and have a lactation consultant observe"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: progressing jaundice, meconium still present on day 3, and only 5 feeds in 24 hours. Analyze cues: the guide links poor milk transfer to hyperbilirubinemia. Bilirubin leaves mostly in stool, and low intake slows stooling, so more bilirubin is reabsorbed. Prioritize hypotheses: infrequent or ineffective feeding is driving the jaundice. Generate solutions: increase effective feeds. Take action: wake the newborn for at least 8–12 feeds in 24 hours and get the feed observed for latch and transfer. Evaluate outcomes: stools transition to yellow, output rises, and bilirubin trends down.",
+        "incorrect": [
+          "Shorter feeds reduce intake even further, which slows stooling and worsens jaundice.",
+          "Window sunlight is not a safe or reliable treatment. It risks temperature instability and sunburn, and it does nothing about the feeding problem behind the jaundice.",
+          "Supplementation is a provider decision when specific indications are met. Routine formula after every feed does not correct the feeding process and can undermine the milk supply."
+        ]
+      }
+    },
+    {
+      "stem": "During a day-4 home visit, the nurse finds a breastfed newborn lethargic and hard to wake for feeds. The anterior fontanel is sunken, the mucous membranes are dry, and the axillary temperature is 37.9°C (100.2°F). The parent reports 1 wet diaper with dark urine in 24 hours. Which action should the nurse take first?",
+      "options": [
+        "Notify the provider now and arrange for immediate evaluation of the newborn",
+        "Teach the parent to offer the breast every 2 hours and recheck output tomorrow",
+        "Remove a layer of clothing and recheck the axillary temperature in 30 minutes",
+        "Weigh the newborn and calculate the percentage of weight lost since birth"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: lethargy, a sunken fontanel, dry mucous membranes, near-absent dark urine output, and a borderline-high temperature. Analyze cues: the guide warns that poor milk transfer can progress to dehydration with poor urine output. Lethargy plus a sunken fontanel shows it is significant, and in a newborn an elevated temperature also raises concern for infection. Prioritize hypotheses: moderate-to-severe dehydration (possibly hypernatremic) or sepsis, both time-sensitive. Take action: escalate now for immediate evaluation. Evaluate outcomes: the newborn is assessed and rehydrated, and the feeding plan is rebuilt afterward.",
+        "incorrect": [
+          "More frequent feeds is the right long-term step, but a lethargic newborn cannot feed effectively. Waiting until tomorrow delays care for a deteriorating newborn.",
+          "Overbundling can raise temperature, but this ignores the dehydration cues. Rechecking in 30 minutes is a delay.",
+          "The weight is useful data, but the cues already show an urgent problem. Assessment that does not change the immediate need for escalation should not come first."
+        ]
+      }
+    },
+    {
+      "stem": "A term newborn breastfed well in the first hour after birth but has slept swaddled in the bassinet for the past 5 hours. Blood glucose has been within normal limits. The parent says, \"He's not interested in eating, so I'm letting him sleep.\" Which action is most appropriate?",
+      "options": [
+        "Offer 15 mL of formula by bottle, because a sleepy newborn takes a bottle more easily",
+        "Let the newborn sleep until he cries, because crying shows that he is ready to feed",
+        "Unswaddle the newborn, place him skin-to-skin, and help the parent watch for feeding cues",
+        "Gently flick the newborn's feet and try to latch him while he stays snugly swaddled"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a stable newborn who has not fed in 5 hours and is staying swaddled. Analyze cues: swaddling and separation suppress feeding cues. The guide's support measures are skin-to-skin, early feeding cues, positioning, and frequent feeding. Prioritize hypotheses: the issue is sleepiness and a lack of cues, not a lack of milk. Generate solutions and Take action: unwrap, place skin-to-skin, and coach the parent to latch at early cues (rooting, hand-to-mouth); hand expression of colostrum onto the lips can also help. Evaluate outcomes: the newborn wakes, roots, and latches with swallowing.",
+        "incorrect": [
+          "Supplementation is not indicated in a stable newborn with normal glucose. A bottle bypasses breastfeeding at the very time supply is being established.",
+          "Crying is a LATE hunger cue. Waiting for it often produces a disorganized newborn who latches poorly, and it lets the interval stretch even longer.",
+          "Stimulation can help, but a newborn kept swaddled stays drowsy and cannot get close to the breast for a deep latch. Skin-to-skin works better."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews breastfeeding dyads on postpartum day 3. Which findings should prompt a referral for lactation support? Select all that apply.",
+      "options": [
+        "Nipple pain of 7/10 that continues through the whole feed",
+        "Hourly cluster feeding for several hours in the evening",
+        "A nipple that comes out creased like a new lipstick after feeds",
+        "Rhythmic sucking with no audible swallowing across several feeds",
+        "Three wet diapers and transitional stools on day 3",
+        "Weight loss of 11% since birth"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize and analyze cues against the guide's referral triggers: pain, poor latch, ineffective transfer, and inadequate output. Take action: refer when any of these appear. Pain throughout the feed and a creased nipple signal a shallow latch. Sucking without swallowing signals poor transfer. An 11% loss exceeds the expected first-week range. Cluster feeding and day-3 output of 3 wet diapers with transitional stools are expected.",
+        "incorrect": [
+          "Correct—pain that lasts the whole feed (not just brief latch-on tenderness) is a guide referral trigger and usually means a shallow latch.",
+          "Incorrect—evening cluster feeding is a normal newborn pattern that helps build supply. It is not a sign of failure.",
+          "Correct—a nipple that is wedged or creased after a feed shows it was compressed in a shallow latch (poor latch).",
+          "Correct—sucking without audible swallowing points to ineffective milk transfer, even if feeds look long.",
+          "Incorrect—about 3 wet diapers with stools changing from meconium on day 3 is expected output. It does not suggest inadequate intake.",
+          "Correct—a loss above 10% exceeds the expected 5–10% and reflects inadequate intake. It needs a full feeding assessment and referral."
+        ]
+      }
+    },
+    {
+      "stem": "A client on day 2 has a sore right nipple. After the nurse teaches latch technique, which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll wait until her mouth opens wide, like a yawn, before bringing her on.\"",
+        "\"I'll bring her up to my breast instead of leaning forward over her.\"",
+        "\"Her chin should touch first, with more areola covered below than above.\"",
+        "\"If it pinches the whole feed, I'll keep going so she doesn't lose the latch.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client plans to tolerate pinching pain through the whole feed. Analyze cues: ongoing pain means a shallow latch, which damages the nipple and transfers milk poorly. The guide lists pain and poor latch as reasons to intervene and refer. Generate solutions and Take action: reteach the client to break suction with a clean finger in the corner of the newborn's mouth and relatch deeply, and to ask for lactation help if pain persists. Evaluate outcomes: the client relatches, and comfort and swallowing improve.",
+        "incorrect": [
+          "Waiting for a wide gape is correct. It lets the newborn take in breast tissue, not just the nipple.",
+          "Bringing the newborn to the breast keeps the client's posture aligned and supports a deep latch. Leaning over the newborn is the error.",
+          "Chin-first, asymmetric latch with more areola covered below is correct deep-latch technique."
+        ]
+      }
+    },
+    {
+      "stem": "A parent who will feed powdered formula reviews preparation and storage before discharge. Which statement by the parent indicates a need for further teaching?",
+      "options": [
+        "\"I'll put the water in first, then add the exact number of level scoops on the label.\"",
+        "\"If she stops partway through a bottle, I'll refrigerate it and finish it at the next feed.\"",
+        "\"I can mix a day's bottles ahead, refrigerate them, and use them within 24 hours.\"",
+        "\"I'll warm a bottle in a bowl of warm water and test a few drops on my wrist.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the parent plans to save a partly finished bottle. Analyze cues: once a feed starts, the infant's saliva introduces bacteria that multiply in formula, so leftover formula is discarded (generally within about an hour of starting the feed) and never saved for later. Generate solutions: the guide's formula teaching covers safe preparation, storage, and handling. Take action: reteach that leftovers are thrown away and suggest preparing smaller amounts. Evaluate outcomes: the parent states the discard rule correctly.",
+        "incorrect": [
+          "Measuring water first, then adding level scoops exactly as labeled, keeps the concentration safe. This is correct.",
+          "Bottles prepared ahead and refrigerated right away are generally used within 24 hours. This is correct.",
+          "Warming in a bowl of water (not a microwave) and testing on the wrist avoids hot spots and burns. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse observes a parent bottle-feeding a 2-day-old with formula. Which action by the parent requires the nurse to intervene?",
+      "options": [
+        "Holds the newborn semi-upright with the head higher than the stomach",
+        "Pauses midway through the feed to burp the newborn over the shoulder",
+        "Jiggles the nipple to restart sucking after the newborn turns away",
+        "Tilts the bottle so that formula fills the nipple and keeps air out"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the newborn turned away and relaxed, which are satiety cues, and the parent tried to restart sucking. Analyze cues: the guide calls for responsive feeding. Pushing past fullness overrides the newborn's self-regulation and leads to overfeeding and spit-up. Take action: teach the parent to stop when the newborn shows fullness (turning away, releasing the nipple, relaxed hands, falling asleep) rather than aiming to empty the bottle. Evaluate outcomes: the parent ends feeds on cue.",
+        "incorrect": [
+          "Semi-upright positioning reduces aspiration and ear problems. This is correct.",
+          "Burping partway through and at the end releases swallowed air. This is correct.",
+          "Keeping formula in the nipple limits swallowed air. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "The parent of a 6-week-old says money is tight, so they have been \"adding extra water to make the formula last.\" Today the infant is unusually sleepy and puffy, and the parent saw the infant's arm \"twitch\" for a few seconds. Which action should the nurse take first?",
+      "options": [
+        "Arrange immediate emergency evaluation for a possible electrolyte imbalance",
+        "Refer the family to WIC so that they can afford full-strength formula from now on",
+        "Teach the parent to mix the formula exactly as the label directs from now on",
+        "Advise the parent to switch to whole cow's milk, which costs less than formula"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: diluted formula, lethargy, edema, and possible seizure activity. Analyze cues: overdiluted formula gives too much free water and too little sodium, which can cause water intoxication and hyponatremia with seizures. Prioritize hypotheses: a hyponatremic seizure is life-threatening and outranks teaching. Take action: arrange emergency evaluation now. Generate solutions: once the infant is safe, address the cause with correct preparation (part of the guide's safe-preparation teaching) and resources. Evaluate outcomes: sodium corrects, seizures stop, and the family mixes formula correctly.",
+        "incorrect": [
+          "A WIC referral addresses the cost that led to diluting, but it is a follow-up action. It comes after the infant is evaluated.",
+          "Correct mixing teaching is essential, but it is not first when the infant may already be seizing.",
+          "Whole cow's milk is not appropriate before 12 months (it is low in iron and too high in solute load). It adds a new risk and ignores the emergency."
+        ]
+      }
+    },
+    {
+      "stem": "A newborn born at 36 weeks 2 days and weighing 2,650 g is breastfeeding. The newborn falls asleep after 3 to 4 minutes at the breast, and few swallows are heard. Which plan should the nurse anticipate?",
+      "options": [
+        "Feed only when the newborn wakes and cries, to avoid tiring the newborn out",
+        "Feed at least every 3 hours, check for swallows, and express milk after feeds",
+        "Switch to bottles of formula until the newborn reaches 40 weeks' corrected age",
+        "Limit feeds to 10 minutes and give glucose water after each feed for extra calories"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a late-preterm newborn who tires within minutes and has few swallows. Analyze cues: late-preterm newborns are sleepier, have weaker suck stamina, and often fail to give hunger cues, so they are at high risk for poor milk transfer, dehydration, and hyperbilirubinemia (guide). Generate solutions: structured, frequent feeding with assessment of transfer. Take action: feed at least every 3 hours (waking if needed), watch for audible swallowing, have the parent express milk to give as needed and protect supply, and arrange lactation support. Evaluate outcomes: adequate output and weight trend.",
+        "incorrect": [
+          "Late-preterm newborns often do not wake or cry reliably for feeds. Waiting for crying leads to long gaps and inadequate intake.",
+          "This abandons breastfeeding unnecessarily. The plan is supported breastfeeding with expressed milk, not formula only.",
+          "Limiting time cuts intake, and glucose water gives few calories while filling the stomach. Neither supports transfer or supply."
+        ]
+      }
+    },
+    {
+      "stem": "On day 4, a breastfeeding client reports nipple pain through every feed despite repositioning by staff. The nurse hears clicking. The newborn cannot extend the tongue past the lower gum, and the tongue tip looks heart-shaped when the newborn cries. Weight is 9% below birth weight. Which action is best?",
+      "options": [
+        "Apply a nipple shield and continue the current feeding plan until the pain resolves",
+        "Reassure the client that nipple pain peaks on day 4 and then resolves by day 7",
+        "Have the client pump exclusively and bottle-feed until the nipples have healed",
+        "Refer the dyad for lactation support and report the tongue findings to the provider"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: pain that persists despite repositioning, clicking, restricted tongue extension, and a heart-shaped tongue tip. Analyze cues: these suggest a tight lingual frenulum (tongue-tie) that prevents a deep latch, which causes both nipple pain and poor transfer (9% loss, close to the limit). Prioritize hypotheses: an anatomic latch problem, not a technique problem. Take action: the guide says to refer for lactation support when pain, poor latch, or ineffective transfer occurs, and the tongue findings need provider evaluation. Evaluate outcomes: pain decreases, swallowing is audible, and weight improves.",
+        "incorrect": [
+          "A nipple shield started without a full evaluation can mask the problem and may reduce transfer further. Continuing the 'current plan' ignores that it has already failed.",
+          "Pain through every feed with these oral findings is not expected soreness. Reassurance delays care while the loss climbs.",
+          "Exclusive pumping may become part of a plan, but making that change without evaluating the cause gives up on fixing the latch."
+        ]
+      }
+    },
+    {
+      "stem": "At discharge, the parent of an exclusively breastfed newborn asks, \"Why does she need vitamin D drops if breast milk is the perfect food?\" Which response by the nurse is best?",
+      "options": [
+        "\"The drops replace the iron that breast milk lacks, which prevents anemia early on.\"",
+        "\"The drops are needed only while supply is low, so you can stop once milk is plentiful.\"",
+        "\"Breast milk is low in vitamin D, so 400 IU daily protects her bones as she grows.\"",
+        "\"The drops help clear jaundice, so you can stop them when her skin color is normal.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Generate solutions and Take action (medication reasoning, 'why give it'): human milk is the ideal food but contains little vitamin D, so exclusively or partially breastfed infants get 400 IU of vitamin D daily, starting in the first days, to prevent rickets and support bone mineralization. Evaluate outcomes: the parent states the purpose and gives the drops daily while continuing to breastfeed.",
+        "incorrect": [
+          "This confuses vitamin D with iron. Iron is a separate topic (stores usually last several months in term infants), and the drops are not an iron supplement.",
+          "The need does not depend on milk volume. Even an abundant supply is low in vitamin D, so the drops continue.",
+          "Vitamin D does not treat jaundice. Jaundice is managed with effective feeding and phototherapy when indicated, and stopping the drops based on skin color is incorrect."
+        ]
+      }
+    },
+    {
+      "stem": "A client who will return to work at 8 weeks is pumping and storing breast milk. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"I'll thaw frozen milk in the microwave on low so it warms up quickly and evenly.\"",
+        "\"Freshly pumped milk can stay in the back of the refrigerator for up to 4 days.\"",
+        "\"Once I thaw frozen milk, I'll use it within 24 hours and won't refreeze it.\"",
+        "\"I'll label each container with the date and always use the oldest milk first.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client plans to microwave breast milk. Analyze cues: microwaves heat unevenly, creating hot spots that can burn the infant's mouth, and high heat damages protective components of the milk. Take action: teach thawing in the refrigerator overnight or under warm running water, or in a bowl of warm water, and swirling (not shaking hard) to mix. Evaluate outcomes: the client describes a safe thawing method.",
+        "incorrect": [
+          "Refrigerating fresh milk for up to 4 days, at the back where the temperature is steadiest, is within standard guidance. This is correct.",
+          "Thawed milk is used within 24 hours and not refrozen. This is correct.",
+          "Dating containers and rotating oldest-first prevents milk from expiring. This is correct."
+        ]
+      }
+    },
+    {
+      "stem": "A parent asks how to know when to offer the breast. The 1-day-old newborn is in light sleep in the bassinet. Which behaviors should the nurse teach the parent are EARLY feeding cues? Select all that apply.",
+      "options": [
+        "Rooting and turning the head toward a touch on the cheek",
+        "Bringing the hands to the mouth and sucking on a fist",
+        "Crying loudly with a red face and stiff, flailing arms",
+        "Turning the head away and releasing the nipple",
+        "Lip smacking and sucking movements during light sleep",
+        "Relaxed, open hands while drifting off to sleep"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: the guide's feeding support includes responding to early feeding cues. Take action: teach the parent to offer the breast at rooting, hand-to-mouth activity, and lip smacking or sucking movements, before crying. Crying is a late cue, and turning away or relaxed hands signal fullness. Evaluate outcomes: the parent latches the newborn at early cues and feeds go more smoothly.",
+        "incorrect": [
+          "Correct—rooting is a classic early cue that the newborn is ready to feed.",
+          "Correct—hand-to-mouth activity and fist sucking are early hunger cues.",
+          "Incorrect—crying is a LATE cue. By then the newborn is disorganized and often needs calming before a deep latch is possible.",
+          "Incorrect—turning away and releasing the nipple are satiety cues, the signal to end, not start, a feed.",
+          "Correct—lip smacking and sucking motions, even in light sleep, are early cues to begin a feed.",
+          "Incorrect—relaxed, open hands and falling asleep signal fullness, not hunger."
+        ]
+      }
+    },
+    {
+      "stem": "A 60-hour-old breastfed newborn has jaundice that the provider is monitoring with bilirubin levels, 3 wet diapers today, and an 8% weight loss. The nurse reviews new prescriptions. Which prescription should the nurse question?",
+      "options": [
+        "Breastfeed at least 8 to 12 times in 24 hours, waking the newborn as needed",
+        "Give 30 mL of glucose water by bottle after each breastfeed to lower bilirubin",
+        "Lactation consultation today to observe a full feed and assess milk transfer",
+        "Weigh daily and record every wet and stooled diaper on the feeding log"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a jaundiced breastfed newborn with acceptable output and an 8% loss. Analyze cues: bilirubin is cleared mainly through stool, which depends on adequate milk intake. Water or glucose water does not lower bilirubin; it fills the stomach, displaces milk calories, and reduces breastfeeding demand. Prioritize hypotheses: this order would worsen intake and the jaundice. Take action: question it with the provider. Evaluate outcomes: the plan focuses on frequent effective feeding, as the guide recommends for poor-transfer jaundice.",
+        "incorrect": [
+          "Frequent feeding (8–12 times in 24 hours) increases intake and stooling, which clears bilirubin. This is appropriate.",
+          "Observing a full feed matches the guide: assess the feeding process, not duration. This is appropriate.",
+          "Daily weight and output tracking are the guide's measures of intake. This is appropriate."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "topic": "matfin-wk01-fetal-genetics",
+  "label": "Maternity Final: Week 1 — Fetal Development, Genetics & Framework",
+  "questions": [
+    {
+      "stem": "A client who is trying to conceive drinks 3 to 4 glasses of wine on weekends. The nurse advises stopping alcohol now, before a pregnancy test is positive. Which client statement shows they understand the reason for this timing?",
+      "options": [
+        "\"The baby is most at risk late in pregnancy, so stopping now just makes it an easier habit to keep.\"",
+        "\"Alcohol can't reach the embryo until the placenta takes over, so the real risk starts after 12 weeks.\"",
+        "\"The organs start forming in the first 2 to 8 weeks after conception, often before I'd know I'm pregnant.\"",
+        "\"Alcohol mostly slows growth, and growth happens after week 8, so that's the period I'm protecting.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: regular alcohol use while actively trying to conceive. Analyze cues: the embryonic period (end of week 2 through week 8 after fertilization) is when the basic structures of the major organs form, so it is the critical period for teratogens. Prioritize hypotheses: this window often opens before a missed period or a positive test, so waiting for confirmation leaves the embryo exposed during organ formation. Evaluate outcomes: a client who can link the timing of organ formation to the advice has understood the teaching.",
+        "incorrect": [
+          "This reverses the risk. Later exposure still harms growth and brain maturation, but the period of greatest risk for major structural defects is the embryonic period, early in pregnancy.",
+          "This misreads placental function. Substances reach the embryo from implantation onward, and the embryonic period (through week 8) is the critical window. Waiting until 12 weeks leaves the organ-forming period unprotected.",
+          "This is half true. Growth and maturation do continue in the fetal period after week 8, but the embryonic period is when organ structures form, so it is the critical window for teratogens. Protecting only the later period misses it."
+        ]
+      }
+    },
+    {
+      "stem": "A 20-week anatomy ultrasound shows that one fetal kidney did not develop. The provider orders a fetal echocardiogram. The client asks, \"Why are they checking the heart when the problem is the kidney?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"The kidneys and heart both develop from the mesoderm, so a problem in one can mean the other was affected.\"",
+        "\"The kidneys and the heart both come from the endoderm, the inner tissue layer, so they develop side by side in early pregnancy.\"",
+        "\"A missing kidney puts extra strain on the fetal heart, so the echo checks whether heart failure has started.\"",
+        "\"The ductus venosus carries blood from the kidneys to the heart, so a kidney problem often changes heart blood flow.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a urinary-system anomaly found on ultrasound and a prescribed fetal echo. Analyze cues: the mesoderm gives rise to the skeletal, urinary, circulatory, and reproductive systems. Prioritize hypotheses: an insult to the mesoderm during the embryonic period can affect several mesodermal systems at once, so the heart is checked for an associated anomaly. Take action: give an accurate, plain-language explanation so the client can make informed decisions about follow-up.",
+        "incorrect": [
+          "This uses the wrong germ layer. The endoderm forms the respiratory system, liver, pancreas, and digestive system. The kidneys and heart are mesodermal.",
+          "This sounds plausible but gives the wrong reason. The echo screens for a structural defect that arose in the same germ layer at the same time, not for heart failure from a missing kidney.",
+          "This misstates fetal circulation. The ductus venosus shunts blood from the umbilical vein to the inferior vena cava, bypassing most of the liver. It has nothing to do with the kidneys."
+        ]
+      }
+    },
+    {
+      "stem": "Records show a client took a medication that damaged ectodermal tissue during the fourth week after fertilization. When planning the newborn's assessment, which findings should the nurse watch for most closely? Select all that apply.",
+      "options": [
+        "An open lesion or sac along the spine",
+        "A failed newborn hearing screen",
+        "Abnormal skin, hair, or nail formation",
+        "A low urine output in the first 24 hours",
+        "A heart murmur with poor feeding",
+        "Jaundice from impaired liver function"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the ectoderm forms the CNS, special senses, and skin and glands. The fourth week after fertilization falls in the embryonic period, the critical window. Generate solutions: focus the assessment on neural tube integrity, hearing and vision, and skin. The urinary and circulatory systems come from the mesoderm, and the liver comes from the endoderm.",
+        "incorrect": [
+          "Correct—the neural tube (CNS) is ectodermal, so look for a neural tube defect.",
+          "Correct—the special senses (hearing, vision) arise from the ectoderm.",
+          "Correct—skin and its glands and appendages are ectodermal.",
+          "Incorrect—the urinary system comes from the mesoderm. This is a real newborn assessment, but it is not the ectoderm-specific focus.",
+          "Incorrect—the circulatory system comes from the mesoderm, not the ectoderm.",
+          "Incorrect—the liver is an endodermal organ, so an ectodermal insult would not explain it."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 26 weeks' gestation had a normal random blood glucose at the first prenatal visit at 10 weeks. They ask why they now need a glucose challenge test. Which explanation by the nurse is most accurate?",
+      "options": [
+        "\"hCG from the placenta peaks around now, and high hCG levels raise blood sugar.\"",
+        "\"As the placenta grows, it makes more hPL, a hormone that increases insulin resistance later in pregnancy.\"",
+        "\"Relaxin from the placenta slows digestion, so sugar stays in the bloodstream longer.\"",
+        "\"The placenta stops making progesterone in the second trimester, and that lets blood sugar rise.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a normal early glucose and a new screen ordered in the late second trimester. Analyze cues: the placenta produces hPL (hCS), which antagonizes insulin to keep glucose available to the fetus. Its output rises as the placenta grows. Prioritize hypotheses: insulin resistance is greatest in the second half of pregnancy, which is why a normal early value does not rule out gestational diabetes. Take action: explain the reason so the client keeps the appointment. (Outside fact: the routine screen is done at 24–28 weeks.)",
+        "incorrect": [
+          "This uses the wrong hormone and the wrong timing. hCG peaks in the first trimester and then falls, and it is not the hormone that drives insulin resistance.",
+          "This misassigns the hormone's role. Relaxin softens ligaments and connective tissue. It does not explain rising insulin resistance.",
+          "This reverses the physiology. The placenta keeps making progesterone throughout pregnancy to maintain it, and hPL is the main insulin antagonist."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse teaches a client at 12 weeks' gestation about what the placenta does. Which client statement indicates a need for further teaching?",
+      "options": [
+        "\"The placenta makes hormones, like progesterone, that help keep the pregnancy going.\"",
+        "\"My baby gets oxygen and nutrients through the placenta, and it sends wastes back to me.\"",
+        "\"The placenta filters out most medicines and alcohol, so very little of them reaches the baby.\"",
+        "\"Some of my antibodies cross the placenta and give the baby protection after birth.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the statement that the placenta filters out medicines and alcohol is false and unsafe. Many drugs, alcohol, and nicotine cross the placenta. Believing it is a barrier could lead the client to take non-prescribed drugs or drink. Take action: correct this belief and reinforce avoiding alcohol, tobacco and nicotine, and non-prescribed drugs, as the guide teaches.",
+        "incorrect": [
+          "Accurate. Placental hormone production includes hCG, hPL/hCS, estrogen, progesterone, and relaxin. Progesterone maintains the pregnancy.",
+          "Accurate. Gas, nutrient, and waste exchange is a core placental function.",
+          "Accurate. The placenta is an immune interface, and maternal IgG crosses to give the newborn passive immunity (outside detail: IgG). No re-teaching is needed."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse reviews a nursing student's newborn admission note: \"Umbilical cord: 2 veins, 1 artery, Wharton's jelly intact, no bleeding.\" What should the nurse do next?",
+      "options": [
+        "Cosign the note, because a cord with three vessels and intact Wharton's jelly is normal",
+        "Notify the provider right away that the newborn has an abnormal umbilical cord",
+        "Ask the student to change the note to read \"3-vessel cord\" without listing the vessels",
+        "Inspect the cord with the student, since a normal cord has 2 arteries and 1 vein"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the note lists 2 veins and 1 artery. Analyze cues: a normal cord has two arteries and one vein, cushioned by Wharton's jelly. The entry is either a documentation error or a true anomaly. Prioritize hypotheses: a reversed label is most likely, but the nurse cannot know without looking. Take action: verify by direct inspection before charting or escalating, and use it to teach. The larger, thin-walled vessel is the vein, and the vein carries oxygenated blood to the fetus. Evaluate outcomes: the record matches what is actually seen.",
+        "incorrect": [
+          "Counting three vessels is not enough. The note as written describes an abnormal vessel pattern, so cosigning it would put inaccurate data in the record.",
+          "This escalates before verifying. The most likely explanation is a labeling error, so inspect the cord first and notify the provider only if a true anomaly is confirmed.",
+          "This hides the discrepancy instead of resolving it. The vessels have not been verified, and vague charting could mask a real anomaly."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 39 weeks' gestation has had ruptured membranes for 18 hours and is leaking only a scant amount of fluid. The fetal monitor now shows abrupt, V-shaped drops in the FHR during contractions, with a quick return to baseline. Which action should the nurse take first?",
+      "options": [
+        "Turn the client to a side-lying position",
+        "Give oxygen and an IV fluid bolus for uteroplacental insufficiency",
+        "Document a reassuring pattern and continue routine monitoring",
+        "Place a gloved hand in the vagina to lift the presenting part"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: prolonged rupture with little fluid left, and abrupt V-shaped decelerations. Analyze cues: amniotic fluid cushions and protects the cord. With the fluid gone, the cord is easily compressed, and V-shaped drops are variable decelerations (cord compression). Prioritize hypotheses: cord compression from oligohydramnios, not uteroplacental insufficiency. Take action: reposition the client to take pressure off the cord. Evaluate outcomes: the decelerations lessen or resolve. If they persist, notify the provider.",
+        "incorrect": [
+          "This treats the wrong pattern. Oxygen and fluids are the response to late decelerations (uteroplacental insufficiency), which fall after the contraction peak. These decelerations are abrupt and V-shaped.",
+          "This misreads the cues. Recurrent variable decelerations after the protective fluid is lost need intervention, not routine monitoring.",
+          "This is the action for a prolapsed cord: a palpable cord with sudden bradycardia. No cord has been seen or felt, so this is not the first step here."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 32 weeks' gestation sprained an ankle and plans to take ibuprofen 600 mg every 6 hours for a week. Which concern should the nurse explain when advising the client to check with the provider first?",
+      "options": [
+        "Ibuprofen can close the foramen ovale early, which keeps blood from passing between the fetal atria.",
+        "Ibuprofen can narrow the ductus venosus, which forces placental blood through the fetal liver.",
+        "Ibuprofen can constrict the umbilical vein, which reduces the oxygen that reaches the fetus.",
+        "Ibuprofen can narrow the ductus arteriosus, which shunts blood away from the fetal lungs."
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a third-trimester client planning regular NSAID doses. Analyze cues: the ductus arteriosus shunts blood from the pulmonary artery to the aorta, bypassing the fluid-filled fetal lungs. Prostaglandins keep it open. Prioritize hypotheses: NSAIDs block prostaglandins and can constrict the ductus early, overloading the fetal right heart and pulmonary circulation. Take action: advise against unprescribed NSAIDs and have the client ask the provider for safer options. (Outside fact: NSAID-induced ductal constriction in the third trimester, and acetaminophen as the usual alternative.)",
+        "incorrect": [
+          "This uses the wrong shunt. The foramen ovale is a flap between the right and left atria that closes from pressure changes after birth. NSAID constriction affects the ductus arteriosus.",
+          "This uses the wrong shunt. The ductus venosus carries umbilical venous blood to the inferior vena cava, bypassing most of the liver, and it is not the NSAID-sensitive vessel.",
+          "This misstates the risk. The umbilical vein carries oxygenated blood toward the fetus, but NSAID ductal constriction, not umbilical vein constriction, is the documented third-trimester concern."
+        ]
+      }
+    },
+    {
+      "stem": "A term newborn is 8 hours old. The nurse hears a soft heart murmur. The newborn is pink with good tone and is breastfeeding well. HR 138, RR 44, SpO2 98% on room air. The parent asks, \"Is something wrong with the heart?\" Which response by the nurse is best?",
+      "options": [
+        "\"A murmur means the foramen ovale will stay open, so your baby will need a procedure to close it later.\"",
+        "\"The vessels that bypassed the lungs before birth can take days to close, so a soft murmur is common. I'll keep checking.\"",
+        "\"The murmur means the ductus venosus didn't close, which can affect how the liver handles blood.\"",
+        "\"I'm calling the provider for an emergency heart ultrasound, because any murmur needs to be checked right away.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a soft murmur in a pink, well-perfused, feeding newborn with normal vital signs and SpO2. Analyze cues: after the first breaths, the fetal shunts (ductus arteriosus, foramen ovale) close functionally over hours to days. Flow through a ductus that is still closing can cause a transient murmur. Prioritize hypotheses: transitional circulation is more likely than a critical defect when there are no cues of compromise. Generate solutions and take action: reassure the parent accurately, keep assessing, and report cyanosis, tachypnea, or poor feeding. Evaluate outcomes: the murmur resolves, or the provider evaluates it if it persists. (Outside fact: transient murmurs are common in the first days.)",
+        "incorrect": [
+          "This is inaccurate and alarming. A murmur at 8 hours does not mean the foramen ovale will stay open, and most close on their own.",
+          "This names the wrong shunt. The ductus venosus is a hepatic bypass and does not cause a heart murmur.",
+          "This overreacts given the stable cues. A newborn with a murmur is reported per protocol, but this one is pink with normal SpO2 and vital signs, so an emergency echo is not the priority. Continued assessment is."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student traces a red blood cell that leaves the placenta carrying oxygen. Which path should the nurse confirm as the main route that cell takes to reach the fetal aorta?",
+      "options": [
+        "Umbilical vein → ductus venosus → inferior vena cava → right atrium → foramen ovale → left atrium → left ventricle → aorta",
+        "Umbilical artery → ductus venosus → inferior vena cava → right atrium → foramen ovale → left atrium → left ventricle → aorta",
+        "Umbilical vein → ductus venosus → inferior vena cava → right atrium → right ventricle → lungs → left atrium → aorta",
+        "Umbilical vein → liver → ductus arteriosus → left atrium → foramen ovale → right ventricle → aorta"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: oxygenated blood leaves the placenta in the single umbilical vein. The ductus venosus carries it to the inferior vena cava, bypassing most of the liver. In the right atrium, much of it crosses the foramen ovale into the left atrium, then the left ventricle, then the aorta. The ductus arteriosus moves the blood that does reach the pulmonary artery into the aorta, so the fetal lungs are largely bypassed.",
+        "incorrect": [
+          "This starts in the wrong vessel. The umbilical arteries carry blood from the fetus toward the placenta, not oxygenated blood from it.",
+          "This sends the blood through the lungs. Fetal lungs are fluid-filled and largely bypassed, which is the purpose of the foramen ovale and ductus arteriosus.",
+          "This mislabels the shunts. The ductus arteriosus connects the pulmonary artery to the aorta, not the liver to the left atrium. The foramen ovale passes blood from the right atrium to the left, not back to the right side."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 10 weeks' gestation has Marfan syndrome, an autosomal dominant disorder. The other parent is unaffected. Their first child is affected. The client says, \"Since our first child got it, this baby will probably be fine.\" Which response by the nurse is accurate?",
+      "options": [
+        "\"Each pregnancy has a 25% chance, so the odds do favor this baby.\"",
+        "\"The chance is lower this time, because the gene was already passed on once.\"",
+        "\"Each pregnancy has its own 50% chance, whatever happened with your first child.\"",
+        "\"Every child of an affected parent inherits a dominant condition, so this baby will be affected.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: one affected parent, an autosomal dominant disorder, and a gambler's-fallacy belief. Analyze cues: an affected heterozygous parent passes the dominant allele with each conception at a 50% chance. Each pregnancy is independent. Take action: correct the misconception without judgment, give accurate risk information, and offer referral to genetic counseling to support an informed choice.",
+        "incorrect": [
+          "25% is the risk when both parents carry an autosomal recessive allele, not the risk for a dominant disorder with one affected parent.",
+          "This is the gambler's fallacy. Chance has no memory, and the risk is 50% in every pregnancy.",
+          "This overstates the risk. A heterozygous affected parent has one normal allele to pass on, so the risk is 50%, not 100%."
+        ]
+      }
+    },
+    {
+      "stem": "Both partners have sickle cell trait. After counseling, which statement shows the couple understands the risk for each pregnancy?",
+      "options": [
+        "\"There's a 50% chance the baby will have sickle cell disease and a 50% chance the baby will be a carrier.\"",
+        "\"Each baby has a 25% chance of the disease, a 50% chance of being a carrier, and a 25% chance of neither.\"",
+        "\"Since neither of us has the disease, our children can be carriers but can't have the disease.\"",
+        "\"If our first child has the disease, the next three children will be unaffected or carriers.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: sickle cell disease is autosomal recessive, and both partners are heterozygous carriers. A Punnett square gives 1/4 affected, 2/4 carriers, and 1/4 neither, and these odds apply to each pregnancy. Evaluate outcomes: a statement with the correct distribution, applied per pregnancy, shows the couple understands. The nurse supports their informed, voluntary decisions about testing.",
+        "incorrect": [
+          "This doubles the disease risk. A child is affected only by inheriting the recessive allele from both carrier parents, which is a 25% chance.",
+          "This misunderstands recessive inheritance. Two unaffected carriers can each pass the allele, so each child has a 25% chance of the disease.",
+          "This assumes the 1-in-4 ratio happens in order. Each pregnancy independently carries a 25% risk."
+        ]
+      }
+    },
+    {
+      "stem": "A pregnant client is a known carrier of hemophilia A, an X-linked recessive disorder. Their partner does not have hemophilia. After teaching, which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"If we have a son, he has a 50% chance of having hemophilia.\"",
+        "\"If we have a daughter, she has a 50% chance of being a carrier like me.\"",
+        "\"If we have a daughter, she has a 50% chance of having hemophilia.\"",
+        "\"A son who has hemophilia would have gotten the gene from me, not his father.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the mother is X^H X^h and the father is X^H Y. Each son gets the mother's X and the father's Y, so 50% are affected. Each daughter gets an X from each parent. She always receives the father's normal X^H, so she has a 50% chance of being a carrier and is not expected to be affected. Evaluate outcomes: the statement that a daughter has a 50% chance of hemophilia confuses carrier status with disease and needs correction.",
+        "incorrect": [
+          "Accurate. A son has a 50% chance of inheriting the mother's affected X, and with no second X to compensate, he would be affected.",
+          "Accurate. A daughter has a 50% chance of inheriting the affected X, which makes her a carrier, because the father's normal X protects her.",
+          "Accurate. Sons get their X chromosome from the mother and their Y chromosome from the father, so an X-linked allele in a son came from the mother."
+        ]
+      }
+    },
+    {
+      "stem": "Amniocentesis results for a client at 17 weeks show a fetal karyotype of 45,X. The client asks, \"What does that number mean?\" Which response by the nurse explains the result accurately?",
+      "options": [
+        "\"The baby has an extra chromosome, which is called a trisomy.\"",
+        "\"The baby has 45 chromosomes because one sex chromosome is missing. This is called a monosomy.\"",
+        "\"A piece of the X chromosome is missing, but the total number of chromosomes is normal.\"",
+        "\"The result is a screening estimate, and a diagnostic test is needed to confirm it.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a karyotype of 45 instead of the normal 46. Analyze cues: a missing chromosome is a monosomy, here monosomy X (Turner syndrome, outside detail). An extra chromosome, such as 47 in trisomy 21, is a trisomy. Both are chromosomal number abnormalities. Take action: explain the result in plain language, support the client's emotional response, and make sure the provider and genetic counselor discuss what it means. Amniocentesis is diagnostic, so this result confirms the finding.",
+        "incorrect": [
+          "This reverses the abnormality. A trisomy gives 47 chromosomes, not 45.",
+          "This describes a structural deletion, where the number stays at 46. A count of 45 means a whole chromosome is missing.",
+          "This confuses screening with diagnosis. A karyotype from amniocentesis is a diagnostic test that confirms the condition. It is not a risk estimate."
+        ]
+      }
+    },
+    {
+      "stem": "A client's amniocentesis results are in the chart. The client's mother calls the prenatal unit and says, \"I'm the grandmother, and my daughter said it was okay to tell me the results. Is the baby healthy?\" Which response by the nurse is best?",
+      "options": [
+        "\"I can share the results once you give me your daughter's date of birth to confirm who you are.\"",
+        "\"Since this is family history that affects you too, I can tell you whether the results were normal.\"",
+        "\"I'm not able to share any information. Your daughter can tell you herself, or I can let her know you called.\"",
+        "\"The results look reassuring, but you'll need to talk with your daughter about the details.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a third party asking for genetic test results over the phone, claiming verbal permission. Analyze cues: genetic counseling must protect privacy, confidentiality, and client autonomy. The nurse cannot verify consent from a phone claim. Take action: disclose nothing, not even whether results are normal, and offer to pass along the message. Evaluate outcomes: the client controls who learns their results.",
+        "incorrect": [
+          "A date of birth confirms nothing about consent and is easy for a relative to know. Results go to the client unless there is documented authorization.",
+          "This misuses the idea of family history. The client's results belong to the client, and relatives have no right to them, even when the findings might affect them.",
+          "Even \"reassuring\" is a disclosure. Hinting at the result breaches confidentiality as much as reading it out."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 11 weeks' gestation hesitates when offered cell-free DNA screening. Their partner says, \"We're doing it. I need to know.\" The client looks down and says nothing. Which action should the nurse take?",
+      "options": [
+        "Talk with the client alone about the test's purpose and limits, and confirm the choice is theirs",
+        "Have the client sign the consent, since the partner's concern shows the couple wants the information",
+        "Recommend the test, because screening early gives the couple the most options later",
+        "Reschedule the discussion for the next visit so the couple can come to an agreement at home"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a hesitant, silent client and a partner speaking for them. Analyze cues: genetic counseling must support informed, voluntary decisions and protect autonomy. The client's nonverbal cues suggest they are not choosing freely. Generate solutions: a private conversation lets the client ask questions and decline without pressure. It is also a chance to screen for coercion. Take action: explain what screening can and cannot tell them, and affirm that the client decides. Evaluate outcomes: the client states their own choice.",
+        "incorrect": [
+          "This substitutes the partner's wishes for the client's consent. The pregnant client must make a voluntary, informed decision.",
+          "Recommending the test makes the decision for the client. The guide says to support informed choice, not to steer it.",
+          "This delays without addressing the problem. Sending the couple home to \"agree\" keeps the pressure on, and screening options depend on gestational age."
+        ]
+      }
+    },
+    {
+      "stem": "A low-risk client at 13 weeks' gestation is told that a first-trimester screen was \"screen-negative\" for trisomy 21. The client says, \"Great, so we know for sure the baby doesn't have Down syndrome.\" Which response by the nurse is best?",
+      "options": [
+        "\"That's right. A negative result rules it out, so no other testing is needed.\"",
+        "\"It means a low chance, not no chance. Only a diagnostic test like amniocentesis can rule it out.\"",
+        "\"The screen isn't accurate this early, so you should repeat it in the second trimester to be sure.\"",
+        "\"You should have amniocentesis now to confirm the negative result before you share the news.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client is treating a screening result as a diagnosis. Analyze cues: screening estimates risk, and diagnostic testing confirms or rules out a condition. A negative screen lowers the probability but can miss affected pregnancies. Take action: correct the misunderstanding and explain the test's limits, without pushing the client toward further testing. Evaluate outcomes: the client can explain the difference between a lower chance and a certain result.",
+        "incorrect": [
+          "This confirms the error. A screening test never rules out a condition.",
+          "This invents a problem with the test. First-trimester screening is valid at this gestation. The issue is that screening only estimates risk, not that it was done too early.",
+          "This steers a low-risk client toward an invasive procedure. Explaining the options is appropriate, but recommending amniocentesis takes the decision away from the client."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 12 weeks' gestation receives a cell-free DNA result reported as high chance for trisomy 18. They say, \"I need to know for sure before I make any decisions.\" Which tests could give the client a definitive answer? Select all that apply.",
+      "options": [
+        "Chorionic villus sampling with karyotype",
+        "Repeat cell-free DNA screening in 2 weeks",
+        "Amniocentesis with karyotype after 15 weeks",
+        "Second-trimester maternal serum (quad) screen",
+        "Nuchal translucency ultrasound measurement"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: screening estimates risk, and diagnostic testing confirms or rules out a condition. CVS and amniocentesis sample fetal or placental cells for a karyotype, so they are diagnostic. cfDNA, serum markers, and NT are screening tools. The nurse explains each test's purpose and limits and supports the client's informed choice. (Outside detail: amniocentesis is usually done at 15 weeks or later.)",
+        "incorrect": [
+          "Correct—CVS gives a karyotype from placental tissue. It is diagnostic.",
+          "Incorrect—repeating a screening test still gives only a risk estimate.",
+          "Correct—amniocentesis gives a fetal karyotype. It is diagnostic.",
+          "Incorrect—the quad screen is a serum screening test. It estimates risk.",
+          "Incorrect—NT is an ultrasound screening marker, not a diagnosis."
+        ]
+      }
+    },
+    {
+      "stem": "At a first prenatal visit, a client mentions that a cousin \"has some kind of muscle disease that runs in the family\" and asks whether the baby could get it. Which action should the nurse take first?",
+      "options": [
+        "Reassure the client that a cousin is too distant a relative to affect the baby's risk",
+        "Refer the client straight to a genetic counselor so they can answer the question",
+        "Obtain a detailed family history: who is affected, how they are related, and the diagnosis",
+        "Ask the provider to order carrier testing for muscular dystrophy"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a possible heritable disorder in the extended family, with no name or pattern yet. Analyze cues: risk depends on the diagnosis and the inheritance pattern (autosomal dominant, autosomal recessive, or X-linked), so it cannot be judged without details. Take action: the nurse's role starts with a thorough family history, then explaining test purposes and making the referral. The history guides which referral and tests are appropriate. (Outside detail: a three-generation pedigree.)",
+        "incorrect": [
+          "This is false reassurance. An X-linked or recessive disorder in a cousin can still matter, so dismissing it skips the assessment.",
+          "This is the right action at the wrong time. A referral is likely, but the family history comes first so the counselor has data to work with.",
+          "This jumps ahead. The disorder has not been identified, and the nurse does not choose a specific genetic test for the client."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 18 weeks' gestation has just learned that amniocentesis confirmed trisomy 18. The provider has left the room. The client is crying and says, \"I don't even know what to ask.\" Which action should the nurse take first?",
+      "options": [
+        "Hand the client printed information on trisomy 18 to read at home",
+        "Explain the options for continuing or ending the pregnancy so the client can start planning",
+        "Schedule a genetic counseling appointment before the client leaves",
+        "Sit with the client, acknowledge the news, and invite them to share feelings and questions"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: acute distress right after a diagnostic result. Analyze cues: a client this upset cannot take in information well. Supporting emotional responses is a named nursing role in genetic counseling. Prioritize hypotheses: emotional support and presence come first. Take action: stay with the client, use therapeutic communication, and let them lead. Information and referral follow when they are ready. Evaluate outcomes: the client is able to voice questions.",
+        "incorrect": [
+          "Written material has a place, but handing it over now replaces support with paper while the client is too distressed to read it.",
+          "This pushes decisions too early. Options counseling is appropriate once the client is ready, and launching into it now ignores the emotional cues.",
+          "Referral is appropriate, but it is not first. The immediate need is presence and support in the room."
+        ]
+      }
+    }
+  ]
+}

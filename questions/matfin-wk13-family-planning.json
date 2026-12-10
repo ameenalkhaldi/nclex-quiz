@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk13-family-planning",
+  "label": "Maternity Final: Week 13 — Family Planning & Infertility",
+  "questions": [
+    {
+      "stem": "A fertility clinic nurse returns four calls from clients who have been trying to conceive with regular, unprotected intercourse. Which client should the nurse advise to schedule an infertility evaluation now rather than continue trying?",
+      "options": [
+        "A 26-year-old with regular 28-day cycles who has been trying for 8 months",
+        "A 31-year-old with regular cycles and no history of pelvic disease, trying for 10 months",
+        "A 24-year-old who has been trying for 11 months and whose partner has no known health problems",
+        "A 38-year-old with a history of treated pelvic inflammatory disease, trying for 7 months"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: age 38 and a history of PID, even though the client has tried for less than 12 months. Analyze cues: infertility is defined as no conception after 1 year of regular, unprotected intercourse, but evaluation may begin EARLIER based on age or risk factors. Age-related decline in ovarian reserve and tubal damage from PID are both listed female factors. Prioritize hypotheses: this client has two risk factors that make waiting another 5 months costly. Take action: recommend evaluation now, including tubal patency testing and evaluation of both partners.",
+        "incorrect": [
+          "At 26 with regular cycles and 8 months of trying, this client does not yet meet the 1-year definition and has no age or risk factor that justifies early workup.",
+          "Ten months of trying at 31 with regular cycles and no pelvic history is still within the expected window. The definition is not met, and no added risk factor is present.",
+          "Eleven months is close to the threshold, but this young client has no risk factor. Waiting the final month is reasonable, so this client is not the priority for early referral."
+        ]
+      }
+    },
+    {
+      "stem": "A client has the obstetric history G3 P0030. All three pregnancies were confirmed by ultrasound and ended in spontaneous loss at 8–10 weeks. The client says, \"Everyone keeps telling me I'm infertile.\" Which conclusion by the nurse is most accurate?",
+      "options": [
+        "The client meets the definition of primary infertility because there are no living children",
+        "The client has impaired fecundity, because conception occurs but does not result in a live birth",
+        "The client has secondary infertility, because there have been prior pregnancies",
+        "The client does not meet any fertility diagnosis, because conception has occurred three times"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: G3 means three pregnancies; P0030 means 0 term, 0 preterm, 3 abortions/losses, 0 living. Analyze cues: the client CAN conceive, so the problem is not conception. Impaired fecundity is the inability to achieve a live birth: pregnancy may occur but does not result in a live birth. Prioritize hypotheses: the accurate label redirects the workup toward pregnancy loss rather than ovulation or tubal factors. Take action: validate the client's grief, clarify the term, and support the referral.",
+        "incorrect": [
+          "Primary infertility means the client is unable to conceive a first child. This client has conceived three times, so the label misreads the cue.",
+          "Secondary infertility is the inability to conceive ANOTHER child after a prior pregnancy. This client conceives repeatedly, so the problem is carrying to a live birth, not conceiving.",
+          "Conceiving does not rule out a fertility diagnosis. Three losses with no live birth fit impaired fecundity, so dismissing the concern misses a real problem."
+        ]
+      }
+    },
+    {
+      "stem": "A couple presents for a first infertility visit after 14 months of unprotected intercourse. The female partner, age 33, has cycles of 35–60 days. The male partner states, \"I have a child from a prior relationship, so I don't need testing.\" Which parts of the workup should the nurse anticipate? Select all that apply.",
+      "options": [
+        "Semen analysis for the male partner",
+        "Hysterosalpingogram (HSG) to assess tubal patency",
+        "Confirmation of ovulation using cycle history and a progesterone level",
+        "Pelvic or transvaginal ultrasound",
+        "Ovulation-induction medication started at this visit before any testing",
+        "Evaluation of the female partner only, since the male partner has fathered a child"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: 14 months without conception (meets the 1-year definition) and irregular 35–60 day cycles, which suggest ovulatory dysfunction. Analyze cues: infertility can be male, female, combined or unexplained, so BOTH partners are evaluated. Generate solutions: the guide's workup includes history and physical, confirming ovulation, ovarian reserve testing, pelvic/transvaginal ultrasound, tubal patency (HSG) and semen analysis. Take action: begin the full couple workup before treatment.",
+        "incorrect": [
+          "Correct—both partners are evaluated. A prior pregnancy does not rule out a current male factor, since sperm production can change with age, illness, medications or exposures.",
+          "Correct—tubal damage is a major female factor, and HSG checks tubal patency.",
+          "Correct—irregular long cycles are a cue for ovulatory dysfunction, so ovulation is confirmed with cycle history and progesterone as appropriate.",
+          "Correct—ultrasound evaluates the ovaries and uterus (fibroids, anomalies, ovarian reserve).",
+          "Incorrect—treatment follows the workup. Starting ovulation induction before identifying the cause skips a possible reversible cause and the male and tubal evaluation.",
+          "Incorrect—fathering a child in the past does not exclude a male factor now. Both partners are evaluated."
+        ]
+      }
+    },
+    {
+      "stem": "A 30-year-old client with 13 months of unsuccessful attempts at conception has irregular menses, fatigue, and weight gain. Results: TSH 9.8 mIU/L (elevated), prolactin within normal limits, semen analysis normal. The provider's plan lists several next steps. Which step should the nurse expect to come first?",
+      "options": [
+        "Treat the thyroid disorder and reassess cycles once it is controlled",
+        "Begin timed intercourse with an ovulation-induction medication",
+        "Schedule intrauterine insemination around the next ovulation",
+        "Refer the couple for in vitro fertilization with ICSI"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: elevated TSH with fatigue, weight gain and irregular menses; the semen analysis is normal. Analyze cues: thyroid disorders are a listed female factor that disrupts ovulation. Prioritize hypotheses: hypothyroidism is a reversible cause of the infertility. Generate solutions / Take action: the guide's first treatment principle is to treat a reversible underlying cause when identified (e.g., thyroid disorder). Evaluate outcomes: regular cycles and spontaneous ovulation once the client is euthyroid.",
+        "incorrect": [
+          "Ovulation induction may be needed later, but stimulating ovulation while a reversible thyroid cause is untreated skips the first step. This is right action, wrong order.",
+          "IUI treats problems such as sperm transport. The semen analysis is normal and the cause is endocrine, so IUI does not address the cue.",
+          "IVF with ICSI is costly, stressful and meant for factors such as severe male factor or failed simpler therapy. Jumping to it ignores a treatable cause."
+        ]
+      }
+    },
+    {
+      "stem": "A client calls the fertility clinic 5 days after oocyte retrieval following ovarian stimulation. The client reports gaining 2.7 kg (6 lb) in 2 days, a tight, swollen abdomen with severe pain, vomiting twice today, and urinating \"much less than usual.\" Which response by the nurse is the priority?",
+      "options": [
+        "\"Bloating is common after stimulation; rest, drink extra fluids, and call back if it is not better by tomorrow.\"",
+        "\"These symptoms need to be evaluated urgently; please come to the clinic or emergency department now.\"",
+        "\"Take your prescribed antiemetic, keep a record of your intake and output, and we will review it tomorrow.\"",
+        "\"Weigh yourself again this evening; if you have gained another kilogram, call the after-hours line.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: recent ovarian stimulation, rapid weight gain, severe abdominal bloating and pain, vomiting, and decreased urine output. Analyze cues: this cluster matches the guide's OHSS warning signs. Prioritize hypotheses: ovarian hyperstimulation syndrome is the priority hypothesis over expected post-retrieval discomfort, because it can progress to fluid shifts and respiratory compromise. Take action: the guide states these signs require urgent clinical evaluation, so direct the client to be seen now. Evaluate outcomes: weight, abdominal girth, urine output and breathing are reassessed in person.",
+        "incorrect": [
+          "Mild bloating can occur, but rapid weight gain, severe pain, vomiting and low urine output are OHSS warning signs. Home rest and waiting until tomorrow delays urgent evaluation.",
+          "Antiemetics and I&O tracking treat one symptom and add data, but the cluster already meets the threshold for urgent evaluation. This is a reasonable action at the wrong time.",
+          "Another weight check adds a cue the nurse already has. The client has already gained 2.7 kg with decreased urine output, so delaying for more data is unsafe."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews assisted reproduction options with a couple preparing for their first IVF cycle. Which statement by the couple indicates a need for further teaching?",
+      "options": [
+        "\"With IVF, the eggs are retrieved and fertilized in a lab, and then an embryo is placed in the uterus.\"",
+        "\"If ICSI is used, a single sperm is injected directly into each egg.\"",
+        "\"Because IVF bypasses the tubes, our ages and egg quality shouldn't affect our chances much.\"",
+        "\"The injections can cause side effects, and we should report rapid weight gain or bloating.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the nurse checks the couple's understanding after teaching. Analyze cues: the guide states success varies with age, egg/sperm quality and uterine environment, and that treatment can be costly and emotionally stressful. Bypassing the tubes does not remove the effect of age or gamete quality, so this statement reflects unrealistic expectations. Take action: correct the misconception, set realistic expectations, and support coping, which is part of the nursing role.",
+        "incorrect": [
+          "This accurately describes IVF: oocytes are retrieved, fertilized in a laboratory, and the embryo is transferred to the uterus.",
+          "This accurately describes ICSI, in which a single sperm is injected into an oocyte.",
+          "Teaching about injection side effects and reporting OHSS signs such as rapid weight gain and bloating is part of the nursing role, and this statement shows understanding."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student is preparing a community presentation on unintended pregnancy. Which statement by the student indicates a need for further teaching?",
+      "options": [
+        "\"About 43% of U.S. pregnancies are unintended, according to our course slides.\"",
+        "\"Unintended pregnancy can lead to delayed prenatal care and mental health concerns for the parent.\"",
+        "\"Higher rates in lower-income groups mostly show that those individuals make poorer choices.\"",
+        "\"Children from unintended pregnancies may face physical, mental health, and school challenges.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: the slides report higher rates among people with lower income, less than high-school education, ages 18–24, cohabitating individuals and women of color. Prioritize hypotheses: the guide states these patterns reflect structural and access-related inequities, NOT individual blame. Take action: correct the student, because a blaming frame undermines the unbiased, noncoercive counseling nurses are expected to provide. Evaluate outcomes: the student reframes the disparity in terms of access, affordability and other social determinants.",
+        "incorrect": [
+          "This matches the slide's stated figure that 43% of U.S. pregnancies are unintended.",
+          "Delayed prenatal care, violence exposure and mental health concerns for mothers are impacts listed in the slides.",
+          "Physical and mental health problems and school challenges for children are impacts listed in the slides."
+        ]
+      }
+    },
+    {
+      "stem": "A 19-year-old client who is uninsured and works two part-time jobs comes to a clinic after a negative pregnancy test and says, \"I don't want to get pregnant right now. What should I use?\" Which response by the nurse is best?",
+      "options": [
+        "\"The implant is the most effective option, so I'd recommend that we schedule its insertion for you today.\"",
+        "\"Most people your age do well on the pill, so let's start with that and see how it works for you.\"",
+        "\"Since cost is a concern, condoms are the most affordable choice, and they also protect against STIs.\"",
+        "\"Tell me about your plans for pregnancy, what you've used before, and what matters most to you in a method.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a young, uninsured client with limited time and resources who is asking for help choosing. Analyze cues: ages 18–24 and lower income are linked to higher unintended pregnancy rates, so access and affordability matter. Generate solutions: the guide calls for unbiased, noncoercive counseling that discusses the client's goals, access, affordability, confidentiality and reproductive autonomy. Take action: start by exploring the client's goals and priorities, then present options that fit them.",
+        "incorrect": [
+          "The implant is highly effective, but recommending it before learning the client's goals steers the decision and undermines reproductive autonomy. This is coercive counseling.",
+          "Choosing a method based on the client's age, without exploring their goals, access or ability to take a daily pill, is not individualized and assumes what the client wants.",
+          "Condoms may fit some clients, but deciding for the client based on cost alone skips their goals and preferences. Affordable options are part of the discussion, not the opening answer."
+        ]
+      }
+    },
+    {
+      "stem": "A 27-year-old client who has migraines preceded by flashing zigzag lights asks for a method that is highly effective and \"something I don't have to think about every day.\" Which method should the nurse anticipate the provider will recommend?",
+      "options": [
+        "Transdermal contraceptive patch changed once a week",
+        "Combined vaginal ring replaced once a month",
+        "Etonogestrel implant placed in the inner upper arm",
+        "Extended-cycle combined oral contraceptive pill"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: migraine preceded by visual aura, plus a preference for a low-maintenance, highly effective method. Analyze cues: migraine with aura is a contraindication to estrogen because of stroke risk, and ALL combined methods (pill, patch, ring) contain estrogen plus progestin. Generate solutions: a progestin-only LARC avoids estrogen and requires no daily action. Take action: anticipate the etonogestrel implant, which is highly effective, reversible and lasts 3 years per the Week 13 slides.",
+        "incorrect": [
+          "The patch is a combined hormonal method containing estrogen. A weekly schedule does not remove the estrogen-related stroke risk in migraine with aura.",
+          "The ring is also CHC. Vaginal delivery does not make it estrogen-free, so it carries the same contraindication. This is the common trap.",
+          "Any combined pill contains estrogen and is contraindicated with migraine with aura. It also requires daily action, which the client wants to avoid."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse in a family planning clinic reviews four new contraceptive prescriptions. Which prescription should the nurse question before the client leaves?",
+      "options": [
+        "Copper IUD for a 25-year-old who wants a hormone-free method",
+        "Combined vaginal ring for a 32-year-old with factor V Leiden thrombophilia",
+        "Levonorgestrel IUD for a 41-year-old with heavy, painful menses",
+        "Etonogestrel implant for a 17-year-old who forgets daily medications"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a combined (estrogen-containing) ring prescribed for a client with a known thrombophilia. Analyze cues: estrogen increases the risk of venous thromboembolism, and current/past DVT/PE or thrombophilia is listed as a reason to avoid estrogen. Prioritize hypotheses: this is the one prescription that could cause serious harm. Take action: hold the prescription and contact the provider to discuss an estrogen-free option such as an IUD or implant.",
+        "incorrect": [
+          "The copper IUD is hormone-free and highly effective, so it matches this client's stated goal.",
+          "The levonorgestrel IUD often reduces menstrual bleeding and cramps, which makes it a good fit for heavy, painful menses.",
+          "The implant requires no daily action, so it addresses this client's adherence problem. It is appropriate for adolescents."
+        ]
+      }
+    },
+    {
+      "stem": "A 29-year-old client who started the contraceptive patch 3 months ago calls the clinic and reports a sudden, severe headache that started an hour ago, along with blurred vision in one eye. The client asks whether they can take ibuprofen and remove the patch. Which response by the nurse is best?",
+      "options": [
+        "\"Headache is a common side effect of the patch. Take ibuprofen and call us if it lasts more than a day.\"",
+        "\"Remove the patch now, use a backup method, and we can schedule you for a visit this week.\"",
+        "\"Lie down in a dark room, and call back if the vision changes are still there in a few hours.\"",
+        "\"These can be signs of a clot or stroke. You need emergency evaluation now; call 911 or go to the ED.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an estrogen-containing method, a SUDDEN SEVERE headache, and eye/vision changes. Analyze cues: these are the H and E of ACHES, which may signal thromboembolism or stroke. Prioritize hypotheses: a stroke is the priority hypothesis over a routine side effect. Take action: direct the client to emergency evaluation immediately. Evaluate outcomes: the client confirms they are going to the ED now.",
+        "incorrect": [
+          "Mild headache is a common CHC side effect, but a sudden severe headache with vision change is an ACHES warning sign. This response misreads the cue.",
+          "Removing the patch stops further estrogen exposure, but it does nothing for a possible stroke that is happening now. A visit later this week delays emergency care.",
+          "Treating this as a migraine delays evaluation of a possible stroke. Waiting a few hours for the vision change to clear is unsafe."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is teaching a client who is starting a combined oral contraceptive. Which symptoms should the nurse instruct the client to treat as emergency warning signs that require urgent evaluation? Select all that apply.",
+      "options": [
+        "Sudden chest pain with shortness of breath",
+        "Breast tenderness during the first cycle",
+        "Pain and swelling in one calf",
+        "Severe abdominal pain",
+        "Light spotting between periods in the first months",
+        "Sudden loss of vision or seeing flashing lights"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions / Take action: teach ACHES so the client can recognize cues at home. A = severe abdominal pain, C = chest pain/shortness of breath, H = severe headache, E = eye/vision changes, S = severe leg pain/swelling. These may signal thromboembolism or stroke from estrogen. Common, non-urgent effects include nausea, breast tenderness, headache, spotting/breakthrough bleeding, mood changes and fluid retention. Evaluate outcomes: the client can tell an expected effect from an emergency.",
+        "incorrect": [
+          "Correct—chest pain or shortness of breath (C) may signal pulmonary embolism or an arterial event.",
+          "Incorrect—breast tenderness is a common CHC effect, not a sign of a clot.",
+          "Correct—severe pain or swelling in one leg (S) may signal DVT.",
+          "Correct—severe abdominal pain (A) may signal a thrombosis, such as in the abdomen or liver.",
+          "Incorrect—spotting and breakthrough bleeding are common, especially early, and are not ACHES signs.",
+          "Correct—eye and vision changes (E) may signal stroke or a retinal clot."
+        ]
+      }
+    },
+    {
+      "stem": "A 23-year-old client started a combined oral contraceptive 6 months ago to manage very heavy, crampy periods and acne. Before starting, their Hgb was 10.1 g/dL with low ferritin. Which finding at the 6-month visit best shows that the method is meeting the client's noncontraceptive goals?",
+      "options": [
+        "Hgb 12.4 g/dL, shorter and lighter periods, and fewer acne lesions",
+        "BP 122/78, up from 116/74, with no reported headaches",
+        "Weight unchanged from baseline and no breast tenderness",
+        "Negative urine pregnancy test and no breakthrough bleeding this month"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the client's goals were less bleeding and cramping, correction of anemia, and less acne. Analyze cues: CHC benefits include cycle regulation, reduced menstrual bleeding/cramps, and reduced dysmenorrhea, anemia and acne/hirsutism. Hgb rising from 10.1 to 12.4 with lighter periods and clearer skin directly shows those benefits.",
+        "incorrect": [
+          "A small BP rise with no headaches is a safety check that the method is tolerated, but it does not measure the client's goals of less bleeding, anemia and acne.",
+          "Stable weight and no breast tenderness show the absence of side effects. They do not show the bleeding, anemia or acne benefits the client wanted.",
+          "A negative pregnancy test reflects contraceptive effectiveness, not the noncontraceptive goals of correcting the anemia, heavy menses and acne."
+        ]
+      }
+    },
+    {
+      "stem": "A client who is exclusively breastfeeding is being discharged 2 days after a vaginal birth. The client asks to start the combined pill \"right away so I don't forget.\" Which response by the nurse is most appropriate?",
+      "options": [
+        "\"Estrogen right after birth needs careful review because of clot risk; let's talk with your provider about options.\"",
+        "\"That's a good plan; starting now gives you the best protection before your periods return.\"",
+        "\"The pill is fine, but the patch would be easier for you to remember with a newborn at home.\"",
+        "\"You won't need any contraception while you are breastfeeding, so we can wait and discuss it at your visit.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: 2 days postpartum and breastfeeding, requesting an estrogen-containing method. Analyze cues: estrogen increases the risk of venous thromboembolism, and the guide lists the early postpartum period and breastfeeding as situations that require careful risk assessment before CHC. Generate solutions: estrogen-free options (implant, levonorgestrel IUD, copper IUD) avoid this concern. Take action: support the goal of reliable contraception, but involve the provider before starting estrogen.",
+        "incorrect": [
+          "Starting CHC immediately postpartum ignores the higher clot risk of the early postpartum period. Supporting the client's goal is right, but this method at this time needs review.",
+          "The patch is also a combined estrogen method. Changing the delivery route does not address early postpartum clot risk.",
+          "Breastfeeding alone is not a reliable plan for this client, and dismissing the request leaves them without the contraception they asked for. The issue is the method, not the need."
+        ]
+      }
+    },
+    {
+      "stem": "A client who had a levonorgestrel IUD placed 8 months ago calls and says, \"I can't feel the strings anymore, and my period is about 2 weeks late.\" Which instruction by the nurse is best?",
+      "options": [
+        "\"Strings often curl up near the cervix; wait for your next period, and call if you still can't feel them.\"",
+        "\"Try to feel higher in the vagina, and gently pull the strings down so they are easier to check.\"",
+        "\"Missed periods are common with this IUD, so this is expected; we'll check the strings at your annual visit.\"",
+        "\"Use a backup method and come in today for a pregnancy test and an exam to check the IUD's position.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: missing strings (S in PAINS) plus a late period (P in PAINS). Analyze cues: missing strings suggest possible expulsion or displacement, which leaves the client unprotected, and a late period raises concern for pregnancy, including ectopic pregnancy. Prioritize hypotheses: pregnancy and expulsion outrank an expected bleeding change. Take action: the guide's NCLEX priority states missing/changed strings and pregnancy symptoms require prompt evaluation; instruct backup contraception and prompt assessment, and never attempt to reposition the IUD.",
+        "incorrect": [
+          "Waiting another cycle leaves a possible pregnancy or expelled IUD unevaluated, and the client may be unprotected meanwhile. Two PAINS cues together require prompt evaluation.",
+          "The guide states not to attempt to reposition or remove an IUD yourself. Pulling on the strings could displace or remove the device.",
+          "Lighter or absent bleeding can occur with the levonorgestrel IUD, but combined with missing strings it cannot be assumed to be expected. This misses the second cue."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is teaching a client who just had an etonogestrel implant (Nexplanon) inserted. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"My bleeding may become irregular and hard to predict, especially at first.\"",
+        "\"According to my clinic, this rod protects me for 3 years before it needs to be replaced.\"",
+        "\"When I want to get pregnant, I can make a small cut and slide the rod out myself.\"",
+        "\"It works mainly by stopping ovulation and making my cervical mucus thicker.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: check the client's understanding after insertion teaching. Analyze cues: the guide states that both insertion and removal of the implant require a trained clinician. Self-removal risks injury, infection and incomplete removal. Take action: reteach that removal is a clinic procedure. Fertility returns after removal because the method is reversible.",
+        "incorrect": [
+          "Irregular or unpredictable bleeding is the most common effect of the implant, so this statement is accurate.",
+          "The Week 13 slides state a duration of 3 years, so this statement is accurate.",
+          "The progestin in the implant suppresses ovulation and thickens cervical mucus, so this statement is accurate."
+        ]
+      }
+    },
+    {
+      "stem": "A 34-year-old client with heavy menstrual bleeding and painful cramps wants long-term contraception that requires no daily action. They have no plans for pregnancy for at least 5 years. Which method best meets this client's needs?",
+      "options": [
+        "Copper IUD, because it is hormone-free and highly effective",
+        "Etonogestrel implant, because it requires no daily action",
+        "Combined vaginal ring, because it regulates the cycle",
+        "Levonorgestrel IUD, because it often reduces bleeding and cramps"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: heavy menses, painful cramps, a desire for long-term no-daily-action contraception. Analyze cues: the levonorgestrel IUD thickens cervical mucus, thins the endometrium, and often reduces menstrual bleeding and cramps. Generate solutions: compare LARC options against both the contraceptive goal AND the menstrual symptoms. Take action: the levonorgestrel IUD is the only option that meets every need.",
+        "incorrect": [
+          "The copper IUD is highly effective and long-acting, but it may INCREASE cramping and bleeding, which would worsen this client's main complaint. This is the trap.",
+          "The implant meets the no-daily-action goal, but irregular, unpredictable bleeding is common, so it does not reliably treat heavy menses and cramps.",
+          "The ring can regulate cycles, but it requires monthly action and is not a long-acting method, so it does not meet the client's 5-year, low-maintenance goal."
+        ]
+      }
+    },
+    {
+      "stem": "A clinic nurse receives four phone messages from clients using LARC methods. Which client should the nurse call back first?",
+      "options": [
+        "A client with an implant placed 4 months ago who has irregular, unpredictable spotting most weeks",
+        "A client with a levonorgestrel IUD placed 6 weeks ago who has light spotting between periods",
+        "A client with a copper IUD placed 3 weeks ago who has a fever of 38.4°C, chills, and painful sex",
+        "A client with a copper IUD placed 2 months ago whose periods are heavier with more cramping"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: fever, chills (N: not feeling well) and dyspareunia (A: abdominal pain or dyspareunia) shortly after IUD insertion. Analyze cues: all IUDs carry a risk of infection, particularly around insertion. Prioritize hypotheses: pelvic infection is the priority hypothesis among these four, because the other clients describe expected effects of their methods. Take action: call this client first and arrange prompt evaluation, per the guide's NCLEX priority.",
+        "incorrect": [
+          "Irregular, unpredictable bleeding is the most common effect of the implant. It is expected and not urgent.",
+          "Irregular spotting is expected in the first months after a levonorgestrel IUD is placed, so this can wait.",
+          "Heavier bleeding and cramping are expected with the copper IUD. This client needs follow-up, but it is not as urgent as a possible infection."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a BMI of 35 comes to the clinic 84 hours (3.5 days) after unprotected intercourse and requests emergency contraception. The client declines any device or pelvic procedure. Which option should the nurse anticipate?",
+      "options": [
+        "Levonorgestrel 1.5 mg (Plan B), purchased over the counter today",
+        "Ulipristal acetate 30 mg (Ella), prescribed and taken today",
+        "A urine pregnancy test now, with treatment decided after a repeat test in 2 weeks",
+        "Starting a combined oral contraceptive today, with condoms for the first week"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: 84 hours since intercourse, BMI 35, and the client declines an IUD. Analyze cues: levonorgestrel is most effective within 72 hours and may be less effective at higher body weight. Ulipristal works up to 120 hours, is generally more effective later in the 5-day window, and may be more effective at higher body weight. Generate solutions: the copper IUD would be most effective but has been declined, which respects the client's autonomy. Take action: anticipate a prescription for ulipristal taken as soon as possible.",
+        "incorrect": [
+          "Levonorgestrel is OTC and convenient, but this client is past its best window of 72 hours and has a higher body weight. Both cues lower its effectiveness.",
+          "Emergency contraception must be taken within its time window. Waiting 2 weeks for a repeat test lets the 120-hour window close.",
+          "Starting a regular CHC addresses ongoing contraception but is not emergency contraception for this exposure. It does not take the place of ulipristal."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is teaching a client about emergency contraception options. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"Plan B works best if I take it as soon as possible after sex.\"",
+        "\"If I turn out to be already pregnant, the pill will end that pregnancy.\"",
+        "\"Ella needs a prescription but works for up to 5 days after sex.\"",
+        "\"A copper IUD placed within 5 days would also keep protecting me after.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: this statement shows the misconception flagged in the guide's EXAM TRAP. Analyze cues: emergency contraception prevents pregnancy; it does NOT terminate an established pregnancy. Take action: clarify that EC works before a pregnancy is established and will not end one, and suggest a pregnancy test if the next period is late.",
+        "incorrect": [
+          "Levonorgestrel is most effective as soon as possible, especially within 72 hours, so this statement is accurate.",
+          "Ulipristal is prescription-only and effective up to 120 hours (5 days), so this statement is accurate.",
+          "The copper IUD can be inserted within 5 days, is the most effective EC, and provides ongoing contraception, so this statement is accurate."
+        ]
+      }
+    }
+  ]
+}

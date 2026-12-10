@@ -33,7 +33,19 @@ ORDER = ["upper-gi", "lower-gi", "neoplasms-cancer", "neuro",
          "peds2-wk6-immuno-sensory", "peds2-wk7-cardiovascular",
          "peds2-wk8-neurologic", "peds2-wk9-musculoskeletal",
          "acutefin-blood", "acutefin-renal", "acutefin-endocrine",
-         "acutefin-fractures"]
+         "acutefin-fractures",
+         "matfin-wk01-fetal-genetics",
+         "matfin-wk02-prenatal",
+         "matfin-wk03-labor-fhr",
+         "matfin-wk05-feeding",
+         "matfin-wk06-postpartum",
+         "matfin-wk07-complications",
+         "matfin-wk08-newborn",
+         "matfin-wk09-benign-gyn",
+         "matfin-wk10-menstrual",
+         "matfin-wk11-sexual-health",
+         "matfin-wk12-breast-gyn",
+         "matfin-wk13-family-planning"]
 
 
 def normalize(q, topic, idx):

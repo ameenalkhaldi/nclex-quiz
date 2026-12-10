@@ -1,0 +1,387 @@
+{
+  "topic": "matfin-wk02-prenatal",
+  "label": "Maternity Final: Week 2 — Normal Pregnancy & Prenatal Care",
+  "questions": [
+    {
+      "stem": "A client at 16 weeks' gestation reports this obstetric history: a tubal ectopic pregnancy treated with methotrexate at 7 weeks, a son born at 39 weeks who is living, and a stillborn daughter born at 30 weeks. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL should the nurse document?",
+      "options": [
+        "G4 T1 P1 A1 L1",
+        "G3 T1 P1 A1 L1",
+        "G4 T1 P0 A2 L1",
+        "G4 T1 P1 A1 L2"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: G counts every pregnancy, including the current one: ectopic + son + stillbirth + current = G4. T: the son at 39 weeks = 1. P: the stillbirth at 30 weeks was a birth after 20 weeks but before term = 1. A: the ectopic ended before 20 weeks = 1. L: one living child. Result: G4 T1 P1 A1 L1. The current pregnancy counts in G only until it ends.",
+        "incorrect": [
+          "G3 leaves out the current pregnancy, which counts in G.",
+          "This counts the 30-week stillbirth as an abortion. A loss at 20 weeks or later is a birth (preterm here), even when the baby is not living.",
+          "L counts living children only. The stillborn daughter counts in P but not in L."
+        ]
+      }
+    },
+    {
+      "stem": "A client gave birth to a living newborn at 38 weeks today. Earlier history: triplets born at 33 weeks, all living; an elective termination at 9 weeks; and a spontaneous loss at 21 weeks. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL is correct after today's birth?",
+      "options": [
+        "G4 T1 P1 A2 L4",
+        "G6 T1 P4 A1 L4",
+        "G4 T1 P2 A1 L2",
+        "G4 T1 P2 A1 L4"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: four pregnancies (today's, triplets, termination, 21-week loss) = G4. T: today's 38-week birth = 1. P: the triplet pregnancy at 33 weeks is one birth event, plus the loss at 21 weeks, which is past 20 weeks = 2. A: the termination at 9 weeks = 1. L: today's newborn plus three triplets = 4. Result: G4 T1 P2 A1 L4. G and T/P count pregnancies, while L counts children.",
+        "incorrect": [
+          "This counts the 21-week loss as an abortion. It happened at 20 weeks or later, so it is a preterm birth.",
+          "This counts babies instead of pregnancies. Triplets are one pregnancy in G and one birth event in P.",
+          "L counts each living child, so the triplets add 3, for a total of 4."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 12 weeks' gestation has twins, born at 38 weeks, who are both living, and a spontaneous loss at 19 weeks 6 days. A colleague asks the nurse to check the GTPAL before it is entered in the chart. (Use term = 37 0/7 weeks or later, preterm = 20 0/7 to 36 6/7 weeks, abortion = loss before 20 weeks.) Which GTPAL is accurate?",
+      "options": [
+        "G4 T2 P0 A1 L2",
+        "G3 T1 P0 A1 L2",
+        "G3 T1 P1 A0 L2",
+        "G3 T1 P0 A1 L1"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: three pregnancies (twins, the 19-week loss, current) = G3. The twin pregnancy at 38 weeks is one term birth event = T1. P = 0. The loss at 19 weeks 6 days is before the 20-week cutoff = A1. Two living twins = L2. Result: G3 T1 P0 A1 L2. Evaluate outcomes: checking against the exact gestational cutoff catches the 19 6/7-week trap.",
+        "incorrect": [
+          "This counts babies instead of pregnancies. Twins add one to G and one to T, not two.",
+          "This rounds 19 6/7 weeks up to 20. The loss was before the cutoff, so it is an abortion, not a preterm birth.",
+          "L counts children, not pregnancies. Both twins are living, so L = 2."
+        ]
+      }
+    },
+    {
+      "stem": "A nursing student reviews the chart of a client at 24 weeks' gestation whose history is documented as G3 T1 P0 A1 L1. Which statement by the student indicates a need for further teaching?",
+      "options": [
+        "\"The current pregnancy counts in the G, but it won't count in T, P, A, or L until it ends.\"",
+        "\"This client has one living child.\"",
+        "\"Because the client is gravida 3, they have given birth three times.\"",
+        "\"One of the client's earlier pregnancies ended before 20 weeks.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: gravida counts pregnancies, not births. This client has had three pregnancies: one term birth (T1), one abortion (A1), and the current pregnancy. Only one has ended in a birth. Confusing gravida with para (birth outcomes) is the guide's named exam trap, so this statement needs correction.",
+        "incorrect": [
+          "Accurate. The current pregnancy is included in G and is not counted in T/P/A/L until its outcome.",
+          "Accurate. L1 means one living child.",
+          "Accurate. A1 means one pregnancy ended before the 20-week cutoff."
+        ]
+      }
+    },
+    {
+      "stem": "At a first prenatal visit, a client with regular 28-day cycles reports that the first day of their last menstrual period was October 30, 2026. Using Naegele's rule, which estimated date of birth should the nurse document?",
+      "options": [
+        "July 30, 2027",
+        "August 6, 2026",
+        "August 6, 2027",
+        "July 23, 2027"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Take action: apply Naegele's rule to the first day of the LMP. October 30, 2026 + 7 days = November 6, 2026. Subtract 3 months = August 6, 2026. Add 1 year = August 6, 2027. Check: this is 280 days (40 weeks) after the LMP. The regular 28-day cycle makes the rule valid for this client.",
+        "incorrect": [
+          "This skips the +7 days step (October 30 − 3 months = July 30, then + 1 year).",
+          "This forgets to add 1 year. A birth date before the LMP is impossible.",
+          "This subtracts 7 days instead of adding them (October 23 → July 23 → 2027)."
+        ]
+      }
+    },
+    {
+      "stem": "A client with regular 28-day cycles reports that their last menstrual period began on November 12, 2026. A student calculates the EDB and asks the nurse to verify it. Which date is correct by Naegele's rule?",
+      "options": [
+        "August 19, 2027",
+        "August 19, 2026",
+        "August 12, 2027",
+        "August 5, 2027"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Take action: November 12, 2026 − 3 months = August 12, 2026. Add 7 days = August 19, 2026. Add 1 year = August 19, 2027 (adding the 7 days first gives the same date: November 19 − 3 months = August 19). Evaluate outcomes: the EDB falls in the next calendar year, about 40 weeks after the LMP, which confirms the answer is reasonable.",
+        "incorrect": [
+          "This leaves out the +1 year step, which puts the EDB before the LMP.",
+          "This leaves out the +7 days step (November 12 − 3 months = August 12, then + 1 year).",
+          "This subtracts 7 days instead of adding them (August 12 − 7 = August 5, then + 1 year)."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a positive pregnancy test reports cycles that range from 35 to 60 days. They are unsure when their last period started: \"sometime in August, I think.\" Which action should the nurse take to establish the due date?",
+      "options": [
+        "Apply Naegele's rule to August 1 as the best estimate and document that EDB",
+        "Apply Naegele's rule, then add 7 to 32 days to adjust for the longer cycles",
+        "Wait until fundal height can be measured at 20 weeks and date the pregnancy from it",
+        "Anticipate an early ultrasound to date the pregnancy, since the LMP is not reliable"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: very irregular cycles and an uncertain LMP. Analyze cues: Naegele's rule assumes a reliable LMP and a regular 28-day cycle, and neither applies here. Prioritize hypotheses: an EDB based on the LMP could be off by weeks, which affects test timing and decisions about preterm or post-term care. Take action: expect ultrasound dating, which the guide names for uncertain dates (outside detail: a first-trimester ultrasound is most accurate).",
+        "incorrect": [
+          "This guesses a date and treats it as exact. A rough LMP plus irregular cycles makes any EDB from Naegele's rule unreliable.",
+          "This adjustment assumes a steady, predictable long cycle. Cycles of 35 to 60 days vary too much, and the LMP itself is unknown.",
+          "Fundal height is a growth check, not a dating method. Waiting until 20 weeks also loses the most accurate early dating window."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 6 weeks' gestation has a positive serum hCG and is scheduled for a transvaginal ultrasound. The client says, \"The blood test already proves I'm pregnant, so I'd rather skip the ultrasound.\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"You're right. A positive blood test is a positive sign, so the ultrasound is optional.\"",
+        "\"hCG is a probable sign. The ultrasound, which shows the embryo itself, is what confirms the pregnancy.\"",
+        "\"A blood test is a presumptive sign, because it depends on what your body reports.\"",
+        "\"The blood test only becomes a positive sign after the level is rechecked and doubles in 48 hours.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client is treating hCG as proof. Analyze cues: a positive urine or serum hCG is a probable (objective) sign. It suggests pregnancy but is not conclusive, because it is not attributable to the fetus. Ultrasound visualization of the embryo or fetus is a positive (diagnostic) sign. Take action: correct the misconception and explain the purpose of the ultrasound. (Outside detail: it also confirms an intrauterine location and helps date the pregnancy.)",
+        "incorrect": [
+          "This is the exact trap the guide flags. hCG is probable, not positive.",
+          "This misclassifies the test. Presumptive signs are subjective symptoms the client reports, such as amenorrhea or nausea. A lab test is objective, so it is a probable sign.",
+          "Serial hCG trends help assess viability, but no hCG value is ever a positive sign. Only findings attributable to the fetus are."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse reviews a student's documentation of findings in a client at 20 weeks' gestation. Which entry is classified correctly?",
+      "options": [
+        "Client reports feeling the baby move since 18 weeks: positive sign",
+        "Ballottement felt during the bimanual exam: positive sign",
+        "Fetal movement palpated by the examiner through the abdomen: positive sign",
+        "Bluish-purple discoloration of the cervix: presumptive sign"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: sort each finding by who perceives it and what it comes from. Presumptive signs are subjective and reported by the pregnant person. Probable signs are objective but not conclusive. Positive signs are attributable to the fetus. Fetal movement palpated by a clinician is a positive sign.",
+        "incorrect": [
+          "Movement the client feels (quickening) is subjective, so it is a presumptive sign. Only clinician-palpated movement is positive.",
+          "Ballottement is a probable sign. Other things can rebound like a fetus, so it is not conclusive.",
+          "Chadwick sign is an objective exam finding, so it is a probable sign, not a presumptive one."
+        ]
+      }
+    },
+    {
+      "stem": "Four clients are certain they are pregnant. Each set of findings is documented in their chart. Which client's findings have NOT yet confirmed the pregnancy?",
+      "options": [
+        "Amenorrhea, fatigue, fetal heart tones of 158/min by Doppler, and urinary frequency",
+        "Nausea, breast tenderness, a fetal pole with cardiac activity on ultrasound, and Hegar sign",
+        "Quickening, abdominal enlargement, and fetal movement palpated by the midwife",
+        "Positive serum hCG, Goodell sign, Chadwick sign, Hegar sign, and ballottement"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: look in each set for at least one finding attributable to the fetus. Analyze cues: Doppler fetal heart tones, ultrasound visualization, and clinician-palpated fetal movement are positive signs. The last set has five objective findings, but every one is probable: hCG, Goodell, Chadwick, Hegar, ballottement. Prioritize hypotheses: a long list of probable signs still does not confirm pregnancy. Each of the other sets contains a positive sign.",
+        "incorrect": [
+          "This set is confirmed. Fetal heart tones by Doppler are a positive sign, even alongside presumptive symptoms.",
+          "This set is confirmed. Ultrasound visualization of the embryo is a positive sign.",
+          "This set is confirmed. Fetal movement palpated by a clinician is a positive sign. Quickening alone would not be."
+        ]
+      }
+    },
+    {
+      "stem": "At a routine 24-week visit, a client's BP is 114/70, fundal height is 24 cm, and FHR is 146. The client mentions losing their job last month and says, \"I skip lunch most days so we can make rent.\" Which action should the nurse take next?",
+      "options": [
+        "Review the recommended weight gain for the second trimester with the client",
+        "Ask more about food access and refer the client to nutrition assistance and social services",
+        "Reassure the client that the fundal height shows the baby is growing well",
+        "Schedule a growth ultrasound to check that skipped meals aren't affecting the fetus"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: normal vital signs and fetal growth, but food insecurity and a new job loss. Analyze cues: prenatal care assesses nutrition, emotional health, and social needs, not just vital signs and fundal height. Prioritize hypotheses: ongoing missed meals threaten maternal and fetal nutrition even when growth is currently on track. Take action: assess further and connect the client with resources. (Outside detail: WIC and social work.) Evaluate outcomes: the client has a plan for reliable food access.",
+        "incorrect": [
+          "Weight-gain teaching doesn't help a client who cannot afford food. The barrier is access, not knowledge.",
+          "This uses normal findings to dismiss a social-needs cue, which is the kind of normalizing the guide warns against.",
+          "There is no growth concern to evaluate. Fundal height matches gestational age. The problem to address is the cause, food insecurity."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 28 weeks' gestation says, \"For the past 3 weeks I can't sleep, I've stopped enjoying anything, and I feel like a failure.\" Their partner says they are \"just hormonal.\" Which action should the nurse take?",
+      "options": [
+        "Screen the client with a validated depression tool and ask directly about thoughts of self-harm",
+        "Explain that mood swings are common in pregnancy and usually improve after the birth",
+        "Teach sleep hygiene, such as a regular bedtime and avoiding screens before bed",
+        "Document the concern and plan to reassess the client's mood at the next visit"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: anhedonia, insomnia, and worthlessness lasting 3 weeks. Analyze cues: these are depressive symptoms, not ordinary mood swings. Prenatal care includes emotional health, and the guide says to assess rather than normalize. Prioritize hypotheses: perinatal depression, with a possible safety risk. Take action: use a structured screen and ask about self-harm, then refer based on the findings. (Outside detail: EPDS or PHQ-9.)",
+        "incorrect": [
+          "This normalizes a red flag and repeats the partner's dismissal. Persistent anhedonia is not an expected mood swing.",
+          "This treats one symptom and misses the larger problem. Sleep hygiene doesn't address possible depression or assess safety.",
+          "This is correct documentation but the wrong timing. Waiting weeks without screening or a safety assessment could miss suicidal thoughts."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse provides self-care teaching to a client at 10 weeks' gestation. Which client statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll stop vaping, since the nicotine reaches the baby just like with cigarettes.\"",
+        "\"I'll check with my provider before I take any herbal supplement or over-the-counter medicine.\"",
+        "\"Once I'm past the first trimester, a glass of wine on the weekend should be fine.\"",
+        "\"I'll keep a water bottle with me and drink fluids throughout the day.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the guide teaches avoiding alcohol throughout pregnancy. Alcohol crosses the placenta, and no trimester or amount has been shown to be safe (outside detail: there is no known safe amount). The belief that alcohol becomes safe after the first trimester is a common misconception that needs correction.",
+        "incorrect": [
+          "Accurate. The guide says to avoid tobacco and nicotine, and vaping delivers nicotine.",
+          "Accurate. Avoiding non-prescribed drugs includes checking OTC and herbal products with the provider.",
+          "Accurate. Hydration is part of the guide's self-care teaching."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 9 weeks' gestation says, \"Nothing works for my nausea, so a friend gave me cannabis gummies. They really help, and it's natural.\" The client has no weight loss, ketonuria, or signs of dehydration. Which response by the nurse is best?",
+      "options": [
+        "\"Since it's legal and natural, it's a reasonable choice if it lets you keep food down.\"",
+        "\"Cutting back to half a gummy at bedtime would lower the amount that reaches the baby.\"",
+        "\"Cannabis is safest after the first trimester, so you could switch to it in a few weeks.\"",
+        "\"It does reach the baby, so I'd advise stopping. Let's ask your provider about safer nausea options.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a non-prescribed substance used to manage a common discomfort, and no signs of hyperemesis. Analyze cues: the guide teaches avoiding non-prescribed drugs. THC crosses the placenta, and \"natural\" does not mean safe (outside detail: guidance recommends against cannabis use in pregnancy). Generate solutions: the client's real need is nausea control, so offer a safe alternative. Take action: advise stopping without judgment and involve the provider. Evaluate outcomes: the nausea is controlled without cannabis.",
+        "incorrect": [
+          "Legal status does not make a substance safe in pregnancy. This endorses a non-prescribed drug.",
+          "A smaller dose still exposes the fetus and leaves the nausea untreated. The advice is to stop and replace, not to reduce.",
+          "No trimester has been established as safe for cannabis. This invents a safety window."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 31 weeks' gestation calls about \"bad heartburn.\" On questioning, they also report a headache that acetaminophen has not relieved, seeing \"sparkles,\" and swollen hands and face. They gained 3 lb (1.4 kg) since their visit last week. Which instruction should the nurse give?",
+      "options": [
+        "\"Come in now so we can check your blood pressure and evaluate these symptoms.\"",
+        "\"Take an antacid, eat smaller meals, and call back if the heartburn doesn't improve.\"",
+        "\"Lie on your left side for an hour, drink extra water, and recheck the swelling.\"",
+        "\"Rest tonight, and keep your appointment next week so we can recheck your weight.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a severe, persistent headache, visual changes, facial and hand swelling, rapid weight gain, and upper-abdominal \"heartburn.\" Analyze cues: the guide says to assess common discomforts for red flags, and severe headache and visual changes must be reported. Together these suggest a hypertensive disorder such as preeclampsia (outside detail: epigastric pain can mean liver involvement). Prioritize hypotheses: preeclampsia, not reflux. Take action: arrange evaluation the same day. Evaluate outcomes: BP and lab results guide the next steps.",
+        "incorrect": [
+          "This treats the symptom the client called about and misses the red-flag cluster. Epigastric pain with headache and visual changes is not routine heartburn.",
+          "These comfort measures suit dependent ankle edema. Facial swelling with headache and visual changes needs evaluation now.",
+          "Waiting a week ignores warning signs the guide says to report right away."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 34 weeks' gestation says, \"I keep wetting myself. There's been a small trickle since last night, and it's worse when I stand up. I've had to pee a lot this whole pregnancy.\" Which action should the nurse take?",
+      "options": [
+        "Teach Kegel exercises to strengthen the pelvic floor and reduce leaking",
+        "Advise the client to limit fluids in the evening to cut down on leaking",
+        "Have the client come in now to be checked for ruptured membranes",
+        "Suggest wearing a pad and calling back if the amount increases"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a continuous trickle that is worse with standing, which is different from the urinary frequency they have had all along. Analyze cues: urinary frequency is a common, presumptive symptom. A steady, uncontrolled leak can be amniotic fluid. The guide lists fluid leakage as a red flag to report. Prioritize hypotheses: preterm rupture of membranes, with risk of infection and cord compression, until ruled out. Take action: arrange evaluation now. (Outside detail: ask about the time it started, the color, and the odor.)",
+        "incorrect": [
+          "This assumes stress incontinence. Kegels are useful teaching, but only after ROM has been ruled out.",
+          "Limiting fluids would not stop leaking amniotic fluid and could dehydrate the client. The guide teaches hydration.",
+          "This delays evaluation of a possible preterm ROM. Any fluid leakage needs to be assessed, not just watched."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 36 weeks' gestation calls and says, \"The baby has been moving a lot less today than usual.\" They have no pain, bleeding, or fluid leakage. Which response by the nurse is best?",
+      "options": [
+        "\"Babies move less near term because there's less room, so that's expected now.\"",
+        "\"Drink a cold, sugary drink tonight and call back tomorrow if you're still worried.\"",
+        "\"Do your usual kick count before bed and report the results at your next visit.\"",
+        "\"Come to labor and delivery now so we can monitor the baby's heart rate.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client reports a clear decrease from the baby's usual movement pattern. Analyze cues: decreased fetal movement is one of the guide's red flags to report, and it can be an early sign of fetal compromise. Prioritize hypotheses: fetal well-being must be checked. Take action: arrange prompt evaluation. (Outside detail: a nonstress test.) Evaluate outcomes: a reactive fetal assessment is reassuring.",
+        "incorrect": [
+          "This is the classic normalizing myth. The character of movement may change near term, but the amount should not drop. Normalizing it is what the guide warns against.",
+          "This delays evaluation until tomorrow. A drink does not rule out compromise, and waiting overnight is unsafe.",
+          "Kick counts monitor movement routinely. Once the client reports a decrease, deferring to the next visit is too late."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse returns calls from pregnant clients. Which reports require same-day evaluation? Select all that apply.",
+      "options": [
+        "A client at 26 weeks with bright-red vaginal bleeding that soaked a panty liner",
+        "A client at 20 weeks with a temperature of 38.6°C (101.5°F) and chills",
+        "A client at 32 weeks with ankle swelling at the end of the day that is gone by morning",
+        "A client at 30 weeks with blurred vision and a persistent headache",
+        "A client at 18 weeks with a stuffy nose and an occasional mild nosebleed",
+        "A client at 24 weeks with increased thin, white, odorless vaginal discharge"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize and analyze cues: the guide's red flags are severe or persistent headache, visual changes, bleeding, fluid leakage, fever, severe abdominal pain, and decreased fetal movement. Discomforts must be assessed rather than assumed normal. Swelling that resolves overnight, congestion, and odorless leukorrhea are common, expected changes (outside detail). Take action: arrange same-day evaluation for the red flags and give self-care teaching with return precautions for the rest.",
+        "incorrect": [
+          "Correct—vaginal bleeding is a red flag and needs same-day evaluation.",
+          "Correct—fever is a red flag that can mean infection, which is risky for both the client and the fetus.",
+          "Incorrect—dependent ankle edema that resolves overnight is a common discomfort. Facial or hand swelling with headache would change this.",
+          "Correct—visual changes with a persistent headache are red flags for a hypertensive disorder.",
+          "Incorrect—nasal congestion and mild nosebleeds are common from increased vascularity. Teach comfort measures.",
+          "Incorrect—increased white, odorless discharge (leukorrhea) is expected. Itching, odor, or color change would need evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 10 weeks' gestation is scheduled for a transabdominal ultrasound to confirm dating tomorrow morning. Which preparation instruction should the nurse give?",
+      "options": [
+        "\"Don't eat or drink anything after midnight so your stomach is empty.\"",
+        "\"Empty your bladder right before the scan so the uterus is easier to see.\"",
+        "\"Drink several glasses of water beforehand and don't urinate until after the scan.\"",
+        "\"Eat a high-carbohydrate meal 1 hour before so the baby is active.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Generate solutions: the guide says to explain the purpose, preparation, and follow-up for each prenatal test. Take action: in early pregnancy the uterus is still low in the pelvis, so a full bladder lifts it and gives an acoustic window for a transabdominal scan (outside detail). Evaluate outcomes: the scan gives a clear view for accurate dating.",
+        "incorrect": [
+          "This confuses fasting lab tests with ultrasound. An empty stomach does not help imaging, and an empty bladder would make the scan worse.",
+          "This is the preparation for a transvaginal ultrasound, not a transabdominal one.",
+          "Fetal activity isn't needed to measure dating. Carbohydrate loading has no role in this test."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 12 weeks' gestation smokes half a pack of cigarettes a day, drinks 2 or 3 beers on weekends, takes OTC ibuprofen for headaches, and works outdoors in summer heat. Which teaching points should the nurse include? Select all that apply.",
+      "options": [
+        "Stop drinking alcohol completely for the rest of the pregnancy",
+        "Quit smoking, with referral to cessation support",
+        "Cutting down to 5 cigarettes a day makes smoking safe to continue",
+        "Check with the provider before taking any over-the-counter pain reliever",
+        "Switch to e-cigarettes as a safe substitute for smoking",
+        "Carry water and drink fluids regularly while working in the heat"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions: the guide's self-care teaching covers balanced nutrition, hydration, and avoiding alcohol, tobacco and nicotine, and non-prescribed drugs. Take action: teach complete alcohol avoidance, quitting smoking with support, checking with the provider before OTC drugs (outside detail: NSAIDs are generally avoided, especially later in pregnancy), and hydration. Reducing cigarettes or switching to e-cigarettes still exposes the fetus to nicotine.",
+        "incorrect": [
+          "Correct—the guide teaches avoiding alcohol, and no amount is known to be safe.",
+          "Correct—tobacco avoidance is core teaching, and support improves quit rates.",
+          "Incorrect—fewer cigarettes still expose the fetus to nicotine and carbon monoxide. The goal is to quit.",
+          "Correct—avoiding non-prescribed drugs includes reviewing OTC analgesics with the provider.",
+          "Incorrect—e-cigarettes deliver nicotine, which the guide says to avoid.",
+          "Correct—hydration is part of the guide's self-care teaching, especially with heat exposure."
+        ]
+      }
+    }
+  ]
+}

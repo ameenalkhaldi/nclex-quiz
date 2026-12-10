@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk08-newborn",
+  "label": "Maternity Final: Week 8 — Newborn Care & Assessment",
+  "questions": [
+    {
+      "stem": "A term newborn is born vaginally to a client whose gestational diabetes was managed with insulin. At 2 minutes the newborn is crying, pink centrally, HR 152/min, RR 50/min, with good tone. The newborn has a glucose check due per protocol at 1 hour. Which plan for the first hour is best?",
+      "options": [
+        "Place the newborn under the radiant warmer for the bath and glucose check, then return them to the parent to feed",
+        "Swaddle the newborn in the bassinet beside the parent and hold the first feeding until the 1-hour glucose result",
+        "Dry the newborn on the parent's chest, add a hat and warm blanket, and support an early breastfeed",
+        "Give a small bottle of formula in the warmer first so the glucose is stable before skin-to-skin begins"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a vigorous, stable term newborn (normal HR, RR, central color, tone) who is an infant of a diabetic mother. Analyze cues: stability means no resuscitation need; being an IDM means hypoglycemia risk. Prioritize hypotheses: the main threats in the first hour are heat loss and falling glucose. Generate solutions: immediate skin-to-skin stabilizes temperature, heart rate, and breathing, supports breastfeeding, and may help prevent hypoglycemia; early, frequent feeding when stable is the guide's first-line glucose measure. Take action: dry on the chest, hat and warm blanket, help an early latch, and check glucose per protocol. Evaluate outcomes: temperature, breathing, and the protocol glucose result.",
+        "incorrect": [
+          "Separating a stable newborn for a bath removes the skin-to-skin that protects temperature and glucose, and a bath adds evaporative heat loss. The glucose check can be done skin-to-skin.",
+          "The bassinet loses the warming and glucose-protective benefits of skin-to-skin, and delaying the first feed for a lab is backwards: early feeding is how hypoglycemia is prevented in a stable IDM.",
+          "Feeding early is right, but taking a stable newborn away from the parent for a bottle trades a protective intervention (skin-to-skin with an early breastfeed) for a separation the newborn's condition does not call for."
+        ]
+      }
+    },
+    {
+      "stem": "After an uncomplicated term birth, the provider waited 45 seconds before clamping the cord. The nurse explains the reason to the parents. Which parent statement indicates a need for further teaching?",
+      "options": [
+        "\"Waiting let more of the placenta's blood flow into the baby, so she has more blood volume.\"",
+        "\"The extra blood helps build her iron stores, so she's less likely to become anemic.\"",
+        "\"Since she got that extra blood, she won't need the vitamin K shot after all.\"",
+        "\"The provider waited under a minute, which is about how long the delay usually lasts.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the parent has mixed up two different interventions. Delayed cord clamping (lecture: 30–60 seconds) increases newborn blood volume and improves iron stores, reducing anemia. It does nothing for clotting. Vitamin K is given for clotting factors the newborn cannot yet make, so it is still needed. Take action: clarify that the delay is about blood volume and iron, and that the vitamin K injection is still recommended.",
+        "incorrect": [
+          "Correct understanding: the delay lets placental blood transfuse into the newborn and raises blood volume.",
+          "Correct understanding: more blood volume means more iron stores, which lowers the risk of anemia in early infancy.",
+          "Correct understanding: 45 seconds falls within the 30–60 seconds the lecture teaches."
+        ]
+      }
+    },
+    {
+      "stem": "During a cesarean birth in a cool operating room, a term newborn has been dried and placed on the parent's chest, but the newborn's hair is still damp and the drying towel is wrapped around the newborn. The axillary temperature is 36.3 °C (97.3 °F). The newborn is pink and breathing easily. Which action should the nurse take first?",
+      "options": [
+        "Obtain a heel-stick glucose, since cold stress uses up the newborn's glucose stores",
+        "Remove the damp towel, dry the head, add a hat, and cover both with dry warm blankets",
+        "Ask the staff to raise the operating room temperature and recheck the newborn in 30 minutes",
+        "Move the newborn to the nursery radiant warmer until the temperature reaches the normal range"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a temperature just below the normal range, damp hair, and a wet towel against the skin in a cool room. Analyze cues: newborns lose heat easily (large surface area for their weight, limited insulation, immature thermoregulation), and the wet towel and damp head mean evaporative loss is still going on. Prioritize hypotheses: ongoing heat loss is the cause to stop first. Generate solutions and take action: dry promptly, remove wet linens, add a hat and warm blankets, and keep skin-to-skin. Evaluate outcomes: recheck the temperature and watch for signs of hypoglycemia.",
+        "incorrect": [
+          "Cold stress can lead to hypoglycemia, so a glucose check may follow, but checking glucose while the newborn keeps losing heat through wet linen treats a downstream effect before the cause.",
+          "A warm environment helps, but raising the room temperature and waiting 30 minutes leaves the wet towel in place. Removing wet linen and drying the head stops the loss now.",
+          "Separating the newborn from the parent loses skin-to-skin, which is itself an effective warming method, and transport exposes them to more heat loss. Removing wet linen comes first."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse teaches the parents of a 1-day-old about keeping the newborn warm at home. Which parent statement indicates a need for further teaching?",
+      "options": [
+        "\"Babies lose heat fast because they have a lot of skin surface for their small size.\"",
+        "\"I'll change a wet diaper or outfit right away instead of waiting for the next change.\"",
+        "\"After a bath I'll dry her quickly, especially her head, and put a hat on her.\"",
+        "\"She's got plenty of baby fat, so she holds her heat about as well as I do.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the parent's statement contradicts why newborns are at risk. Newborns have limited insulation and immature thermoregulation in addition to a large surface area relative to weight, so they cannot hold heat the way an adult can. Take action: re-teach the three reasons and the measures (dry promptly, remove wet clothing, hat, skin-to-skin or warm blankets, warm room).",
+        "incorrect": [
+          "Correct understanding: a large surface area relative to weight is one of the main reasons newborns lose heat.",
+          "Correct understanding: wet clothing causes evaporative heat loss, so prompt removal is the right measure.",
+          "Correct understanding: prompt drying and a hat limit evaporative loss after a bath, and the head is a large surface for heat loss."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse is about to weigh and measure a 35-minute-old newborn and give the admission medications. The nurse notes RR 76/min, expiratory grunting, nasal flaring, subcostal retractions, and a dusky color around the lips. Which action should the nurse take?",
+      "options": [
+        "Stop the admission tasks, position the airway, assess SpO2, and call the neonatal team now",
+        "Finish the weight and measurements quickly, since they take only a few minutes, and then reassess the breathing",
+        "Place the newborn skin-to-skin and offer the breast, since skin-to-skin helps stabilize heart rate and breathing",
+        "Recheck the respiratory rate in 30 minutes, since a fast rate is common during the first period of transition"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: persistent tachypnea, grunting, flaring, retractions, and duskiness around the lips. Analyze cues: these are concerning signs of respiratory distress, and central cyanosis is never an expected transition finding. Prioritize hypotheses: impaired oxygenation outranks every routine task. Take action: per the NCLEX priority, assess airway and breathing and get immediate help. Keep airway and thermal support, assess oxygenation and work of breathing, and notify the neonatal team promptly. Do not put routine measurements ahead of stabilization.",
+        "incorrect": [
+          "The guide says not to put routine measurements ahead of stabilization. Even a few minutes of handling and exposure delays help and adds cold stress, which raises oxygen use.",
+          "Skin-to-skin supports a stable newborn's transition, but a newborn in distress needs airway positioning, oxygen assessment, and the neonatal team. Breastfeeding also raises the risk of aspiration in a tachypneic newborn.",
+          "Some transient tachypnea can occur, but tachypnea with grunting, flaring, retractions, and duskiness is distress. Waiting 30 minutes delays escalation."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews four term newborns in the mother-baby unit. Which newborn requires immediate escalation?",
+      "options": [
+        "A 1-hour-old with bluish hands and feet, pink lips and trunk, and RR 52/min",
+        "A 40-minute-old who just finished crying, with HR 156/min and RR 58/min",
+        "A 2-hour-old in quiet sleep with HR 118/min, pink color, and good flexed tone",
+        "A 90-minute-old with rosy cheeks, a bluish tongue and gums, and RR 60/min"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a bluish tongue and gums. Analyze cues: the tongue and mucous membranes show central oxygenation, and here they are blue even though the cheeks look rosy. That is central cyanosis, which is not an expected transition finding. Prioritize hypotheses: hypoxemia, possibly respiratory or cardiac, is the most dangerous problem on this list. Take action: assess airway, breathing, and SpO2 and notify the neonatal team promptly.",
+        "incorrect": [
+          "Acrocyanosis (blue hands and feet) with a pink central color is a common, expected finding in the first hours. Normal transition includes improving central color.",
+          "A heart rate and respiratory rate at the upper end of normal right after crying are expected and settle with rest.",
+          "A heart rate in the low normal range during quiet sleep, with pink color and good tone, is a reassuring finding."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse assesses a 4-hour-old term newborn. Which findings should the nurse report to the neonatal team promptly? Select all that apply.",
+      "options": [
+        "Audible grunting on each exhalation",
+        "Nasal flaring with each breath",
+        "Blue hands and feet with a pink tongue and trunk",
+        "A 25-second pause in breathing with color change",
+        "RR 48/min with an irregular rhythm and no retractions",
+        "Limp, floppy tone when the newborn is lifted"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "Concerning newborn signs are persistent tachypnea, grunting, nasal flaring, retractions, cyanosis, apnea, or poor tone. Acrocyanosis with a pink central color and an irregular rate in the normal range without distress are expected.",
+        "incorrect": [
+          "Correct—grunting is the newborn's attempt to keep the alveoli open (auto-PEEP). It is a sign of distress, not an expected transition finding.",
+          "Correct—nasal flaring shows increased work of breathing and is on the guide's list of concerning signs.",
+          "Incorrect—acrocyanosis with a pink tongue and trunk is peripheral, not central, cyanosis. It is expected in the first hours.",
+          "Correct—a pause of 20 seconds or more, or a shorter pause with a color change, is apnea, not periodic breathing. Apnea needs immediate airway assessment and escalation.",
+          "Incorrect—newborn respirations are normally irregular, and 48/min with no retractions is within the normal range of 30–60/min.",
+          "Correct—poor tone in a newborn who should be flexed can signal hypoxia, sepsis, or hypoglycemia and is listed as a concerning sign."
+        ]
+      }
+    },
+    {
+      "stem": "A 1-hour-old with grunting, retractions, and SpO2 89% was placed under a radiant warmer, and the neonatal team started oxygen. Which reassessment finding best indicates the interventions are effective?",
+      "options": [
+        "The newborn has stopped crying, is sleeping deeply, and is difficult to rouse for assessment",
+        "The hands and feet have turned pink, while RR remains 78/min with intermittent grunting",
+        "RR is 56/min, grunting and retractions have resolved, and the tongue and lips are pink",
+        "RR has fallen from 80/min to 28/min, and the newborn has become quiet and less active"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the goal of airway, oxygen, and thermal support is effective, unlabored breathing with central pinkness. A normal rate, no grunting or retractions, and a pink tongue and lips show that work of breathing and oxygenation have both improved, which matches normal transition (effective respirations and improving color).",
+        "incorrect": [
+          "Being hard to rouse is not calm. It may mean worsening hypoxia, fatigue, or hypoglycemia and needs escalation, not reassurance.",
+          "Peripheral color is the least reliable sign. Persistent tachypnea with grunting means the distress continues.",
+          "A sudden drop to below 30/min with decreased activity suggests the newborn is tiring or slowing toward apnea, which is deterioration, not improvement."
+        ]
+      }
+    },
+    {
+      "stem": "A nurse on a mother-baby unit receives four calls at the same time. Which situation should the nurse respond to first?",
+      "options": [
+        "An 18-hour-old breastfed newborn whose parent noticed that the newborn's face and eyes look yellow",
+        "A 3-hour-old newborn whose parent reports a grunting noise with each breath and a chest that \"sinks in\"",
+        "A postpartum client 6 hours after birth with a firm fundus at the umbilicus and moderate lochia rubra",
+        "A parent of a 30-hour-old who reports cracked nipples and asks for a lactation consultant"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: grunting and retractions in a 3-hour-old. Analyze cues: these are classic signs of newborn respiratory distress. Prioritize hypotheses: using airway and breathing first, this newborn's oxygenation is the most immediate threat. Jaundice in the first 24 hours is also concerning but is not an airway problem. Take action: assess airway and breathing and get immediate help, then address the early jaundice promptly.",
+        "incorrect": [
+          "Jaundice in the first 24 hours is pathologic until evaluated and needs prompt bilirubin evaluation, so it is second. A breathing problem comes before it.",
+          "A firm fundus at the umbilicus with moderate lochia rubra at 6 hours is an expected postpartum finding.",
+          "Cracked nipples need lactation support to protect milk transfer, but the problem is not time-critical compared with respiratory distress."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews admissions to the newborn nursery. Which newborns require blood glucose surveillance per protocol? Select all that apply.",
+      "options": [
+        "A 39-week, 4,450-g newborn whose parent had gestational diabetes treated with insulin",
+        "A 36-week, 2,600-g newborn born vaginally after spontaneous labor",
+        "A 39-week, 2,300-g newborn whose parent smoked throughout pregnancy",
+        "A 40-week, 3,500-g newborn whose parent's gestational diabetes was diet-controlled",
+        "A 39-week, 3,400-g newborn born after a long labor with molding of the head",
+        "A 40-week, 3,300-g newborn with a loose nuchal cord and Apgar scores of 8 and 9"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "At-risk newborns include infants of diabetic mothers, large or small for gestational age newborns, and preterm infants. Each of these requires glucose surveillance per protocol, whatever their weight or how the parent's diabetes was managed.",
+        "incorrect": [
+          "Correct—this newborn is both an infant of a diabetic mother and large for gestational age, two risk factors at once.",
+          "Correct—36 weeks is preterm (before 37 weeks). Preterm newborns have limited glycogen stores, even when their weight looks reassuring.",
+          "Correct—2,300 g at 39 weeks is small for gestational age (smoking is a cause of growth restriction). SGA newborns have low glycogen reserves.",
+          "Correct—an infant of a diabetic mother is at risk even with diet-controlled diabetes and a normal birth weight, because fetal insulin production may still be high. Do not skip screening because the weight is normal.",
+          "Incorrect—molding after a long labor is a benign, self-limiting head-shape change. This newborn is term and AGA with no glucose risk factor listed.",
+          "Incorrect—a loose nuchal cord with Apgars of 8 and 9 shows a good transition, and this newborn is term and AGA with no listed risk factor."
+        ]
+      }
+    },
+    {
+      "stem": "A 5-hour-old, 39-week newborn who weighs 2,250 g has slept through two feeding attempts. The axillary temperature is 36.4 °C (97.5 °F). The parent says, \"He's such an easy baby—he just wants to sleep.\" Which conclusion and action by the nurse are best?",
+      "options": [
+        "Lethargy, poor feeding, and low temperature in an SGA newborn suggest hypoglycemia; check glucose now",
+        "Sleepiness is expected in the first day after birth; document the feeding attempts and try again at the next 3-hour feed",
+        "The low temperature is the main problem; add a second blanket and recheck the temperature in 1 hour before feeding",
+        "The newborn may be developing jaundice; ask for a transcutaneous bilirubin before the next feeding attempt"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a term newborn weighing 2,250 g (small for gestational age), two missed feeds, lethargy, and temperature instability. Analyze cues: SGA newborns are on the guide's at-risk list, and poor feeding, lethargy, and temperature instability are all listed signs of hypoglycemia. Prioritize hypotheses: hypoglycemia can progress to apnea or seizures, so it outranks the other explanations. Take action: check glucose per protocol, warm skin-to-skin, and treat and escalate per protocol. Evaluate outcomes: recheck glucose, temperature, and feeding.",
+        "incorrect": [
+          "Some sleepiness is normal, but an at-risk newborn who misses feeds with temperature instability shows warning signs. Waiting 3 hours could let hypoglycemia worsen.",
+          "Warming is needed, but treating the temperature alone misses that the temperature, lethargy, and poor feeding together point to hypoglycemia in an at-risk newborn.",
+          "Jaundice can cause sleepiness, but no yellowing is described and the newborn is only 5 hours old. Glucose is the urgent, testable hypothesis in an SGA newborn."
+        ]
+      }
+    },
+    {
+      "stem": "A 1-hour-old, 4,300-g infant of a mother with type 1 diabetes has a heel-stick glucose just below the unit's treatment threshold. The newborn is pink, has good tone, is not jittery, and is rooting while skin-to-skin. The protocol lists buccal dextrose gel, a feeding, and a recheck. Which action should the nurse take?",
+      "options": [
+        "Call the provider for an immediate IV dextrose bolus because the newborn is an infant of a diabetic mother",
+        "Hold feeding until a repeat glucose confirms the value, so that the result is not falsely raised",
+        "Move the newborn to the warmer for continuous observation and give the dextrose gel there",
+        "Give the dextrose gel, start a breastfeed skin-to-skin, and recheck the glucose per protocol"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: an LGA infant of a diabetic mother, a low glucose, and NO symptoms (pink, good tone, not jittery, rooting). Analyze cues: this is asymptomatic hypoglycemia in a stable newborn. Generate solutions: the guide says to feed early and frequently when stable and treat low glucose according to protocol, and to escalate symptomatic hypoglycemia. Take action: give the gel, start the feed skin-to-skin, and recheck. Evaluate outcomes: the recheck value, plus watching for jitteriness, lethargy, poor feeding, apnea, or seizures, which would trigger escalation.",
+        "incorrect": [
+          "IV dextrose is used to escalate symptomatic or refractory hypoglycemia. This newborn is asymptomatic and stable, so the protocol's first-line steps come first. Being an IDM is the reason for screening, not a reason to skip them.",
+          "Holding the feed delays the main treatment. Feeding is part of the intervention, not something that spoils the result.",
+          "The gel is right, but taking a stable newborn away from the parent gives up skin-to-skin, which supports glucose and temperature, and delays the breastfeed."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse teaches the parent of a 2-hour-old infant of a diabetic mother about the newborn's glucose plan. Which parent statement indicates correct understanding?",
+      "options": [
+        "\"Since my diabetes was well controlled with insulin, his blood sugar checks are just a precaution we can skip.\"",
+        "\"I'll keep him skin-to-skin, breastfeed early and on cue, and tell you if he's shaky or too sleepy to eat.\"",
+        "\"I'll let him sleep through the first night so he can recover from birth, then start regular feeds in the morning.\"",
+        "\"Once he's had one good feed and a normal check, he won't need any more sugar checks while we're here.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: this statement includes all three parts of the plan. Skin-to-skin may help prevent hypoglycemia, early and frequent feeding when stable is the primary measure, and the parent can recognize warning signs (jitteriness, poor feeding, lethargy) and report them so symptomatic hypoglycemia is escalated.",
+        "incorrect": [
+          "Infants of diabetic mothers need glucose surveillance per protocol whatever the parent's control. The newborn's own insulin output can still be high after birth.",
+          "Long gaps without feeding are exactly what lets glucose fall in an at-risk newborn. The guide calls for early and frequent feeding.",
+          "Surveillance continues for the period the protocol sets. One normal value after one feed does not end the risk window."
+        ]
+      }
+    },
+    {
+      "stem": "A 52-hour-old breastfed newborn has yellow skin from the face to the abdomen. The newborn is sleepy at the breast, the parent hears few swallows, and there have been 2 wet diapers in the past 24 hours. Weight is down 9% from birth. Which action should the nurse take?",
+      "options": [
+        "Reassure the parent that jaundice on day 2 to 3 is physiologic and continue the current feeding routine",
+        "Advise giving water between breastfeeds to help flush the bilirubin out through the urine",
+        "Observe a full feeding, report the low output and weight loss, and anticipate a bilirubin level",
+        "Recommend stopping breastfeeding for 48 hours and switching to formula until the jaundice clears"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: jaundice spreading to the abdomen, a sleepy newborn with few swallows, low urine output, and a 9% weight loss. Analyze cues: these point to poor milk transfer, and the guide warns that poor milk transfer can worsen hyperbilirubinemia. Prioritize hypotheses: jaundice made worse by ineffective feeding. Generate solutions and take action: assess bilirubin risk, feeding adequacy, output, and progression (observe a feed, count output, report), and obtain lactation support. Evaluate outcomes: more swallows and diapers, weight trend, and bilirubin trend.",
+        "incorrect": [
+          "Jaundice after 24 hours can be physiologic, but here it is spreading and paired with low output and poor transfer, so an unchanged routine misses a feeding problem that is driving the bilirubin up.",
+          "Water adds no calories and does not increase stooling, which is how bilirubin is mostly cleared. It displaces milk intake and can worsen both jaundice and weight loss.",
+          "Stopping breastfeeding is not the first step. The problem is milk transfer, which is fixed by assessing and improving the latch and supplementing as prescribed, not by stopping."
+        ]
+      }
+    },
+    {
+      "stem": "The nurse reviews four breastfed term newborns at 0600. Which newborn should the nurse report to the provider for prompt bilirubin evaluation first?",
+      "options": [
+        "A 14-hour-old with yellow color on the face and sclera noted at the last assessment",
+        "A 60-hour-old with yellow face and chest who feeds every 2–3 hours and has 6 wet diapers",
+        "A 72-hour-old with yellow face and upper chest whose bilirubin is trending down after feeding support",
+        "A 4-day-old with faint yellow sclera who is alert, feeding well, and has had 4 stools today"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: jaundice that is visible at 14 hours of age. Analyze cues: jaundice in the first 24 hours is concerning and pathologic until evaluated, because it points to a rapid rise in bilirubin (for example, hemolysis). Prioritize hypotheses: early-onset jaundice carries the highest risk of rising quickly to dangerous levels. Take action: report it now and anticipate a bilirubin level and a risk assessment.",
+        "incorrect": [
+          "Jaundice after 24 hours with good feeding and good output is consistent with physiologic jaundice. It still needs monitoring, but it is not the priority.",
+          "A downward bilirubin trend after feeding support shows the intervention is working. This is an expected improvement, not a priority.",
+          "Faint scleral yellowing on day 4 with good feeding and frequent stools (which clear bilirubin) is reassuring."
+        ]
+      }
+    },
+    {
+      "stem": "A 48-hour-old breastfed newborn with mild facial jaundice is being discharged with a bilirubin recheck scheduled in 2 days. Which parent statement indicates a need for further teaching?",
+      "options": [
+        "\"I'll breastfeed at least 8 to 12 times a day and wake her if she sleeps too long.\"",
+        "\"Putting her by a sunny window should clear the yellow, so the recheck probably isn't needed.\"",
+        "\"I'll keep track of her wet and dirty diapers so I know she's getting enough milk.\"",
+        "\"If the yellow spreads to her belly or legs, or she's too sleepy to feed, I'll call right away.\""
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the parent plans to replace the follow-up bilirubin with window sunlight. Sunlight is not a safe or reliable treatment (it can burn or chill the newborn), and skipping the recheck removes the evaluation of jaundice progression. Take action: stress keeping the bilirubin appointment and the feeding and output monitoring that the guide ties to bilirubin risk.",
+        "incorrect": [
+          "Correct understanding: frequent, effective feeding supports milk transfer and stooling, and poor milk transfer worsens hyperbilirubinemia.",
+          "Correct understanding: output shows feeding adequacy, which the guide lists as part of assessing bilirubin risk.",
+          "Correct understanding: spreading jaundice and poor feeding are progression signs that need prompt evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A term newborn is placed on the radiant warmer immediately after birth. At 30 seconds the newborn is limp, is not breathing, and has a heart rate of about 80/min. The nurse is timing the 1-minute Apgar score. Which action should the nurse take?",
+      "options": [
+        "Wait until 1 minute to assign the Apgar score, so the team has a baseline before interventions begin",
+        "Place the newborn skin-to-skin on the parent's chest, since it helps stabilize heart rate and breathing",
+        "Obtain a heel-stick glucose, since poor tone and apnea can be signs of newborn hypoglycemia",
+        "Begin drying and stimulation, open the airway, and call the resuscitation team now"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: apnea, poor tone, and a heart rate below 100/min at 30 seconds. Analyze cues: the newborn is not making a normal transition and needs resuscitation. Prioritize hypotheses: inadequate breathing is the immediate threat to life. Take action: the Apgar describes condition and response to transition at 1 and 5 minutes, but resuscitation should not be delayed to complete the score, so start drying, stimulation, and airway positioning and call for help, then record the score at the scheduled times.",
+        "incorrect": [
+          "The guide is explicit that resuscitation is not delayed to complete the Apgar. Waiting 30 more seconds in an apneic, bradycardic newborn wastes the most important time.",
+          "Skin-to-skin is for a stable newborn. An apneic, limp newborn needs airway support on the warmer, not transfer to the parent.",
+          "Hypoglycemia can cause apnea and poor tone, but breathing comes first. A glucose check can follow once ventilation is established."
+        ]
+      }
+    },
+    {
+      "stem": "A newborn's Apgar scores were 6 at 1 minute and 9 at 5 minutes. The parent asks, \"Does that 6 mean something is wrong with her?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"It shows how she was adjusting to life outside the womb at that moment, and the 9 shows she adjusted well.\"",
+        "\"A score of 6 means she needed resuscitation, so she will go to the NICU for observation as a precaution.\"",
+        "\"The score predicts how she will develop. The 9 at 5 minutes means you can expect normal development.\"",
+        "\"The score is mainly how we decide whether to start resuscitation, and the 6 showed she was close to needing it.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: a moderate 1-minute score that rose to 9 by 5 minutes. Generate solutions: the Apgar, scored at 1 and 5 minutes, describes newborn condition and response to transition. The rise from 6 to 9 is evidence of a successful transition. Take action: give accurate, reassuring information without predicting the future.",
+        "incorrect": [
+          "A 1-minute score of 6 often reflects color and tone that are still transitioning. A 5-minute score of 9 does not call for NICU admission.",
+          "The Apgar describes condition at specific moments. It does not predict long-term development, so this promise overstates what the score means.",
+          "The guide warns that resuscitation is NOT based on waiting for the Apgar. It starts from real-time assessment of breathing, heart rate, and tone, so this misstates the score's purpose."
+        ]
+      }
+    },
+    {
+      "stem": "A client gives birth to live twins at 36 weeks' gestation. Their history includes one birth at 39 weeks (the child is living) and one miscarriage at 10 weeks. The nurse documents the obstetric history after this birth for the newborn admission record. Which GTPAL is correct?",
+      "options": [
+        "G4 T1 P2 A1 L3",
+        "G3 T1 P2 A1 L3",
+        "G3 T1 P1 A1 L3",
+        "G3 T2 P0 A1 L3"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: count each element separately. G = pregnancies: the 39-week birth, the miscarriage, and the twin pregnancy = 3 (G counts pregnancies, not babies). T = 1 (the 39-week birth). P = 1, because the twins were born at 36 weeks, which is before term, and a twin pregnancy is ONE birth event in T or P. A = 1 (the 10-week loss). L = 1 + 2 = 3 living children. Take action: document G3 T1 P1 A1 L3, and note that preterm twins are also at risk for hypoglycemia and need glucose surveillance.",
+        "incorrect": [
+          "Counting the twins as two pregnancies (G4) and two preterm births (P2) breaks the rule that G counts pregnancies and a twin pregnancy is one birth event.",
+          "G is right, but P2 counts each twin as a separate preterm birth. Twins are one birth event in P and two children only in L.",
+          "Thirty-six weeks is before term, so this pregnancy belongs in P, not T. Classifying it as term misses the preterm birth (and the newborns' preterm risks)."
+        ]
+      }
+    },
+    {
+      "stem": "A client's first day of the last menstrual period was August 25, 2025, and their cycles are regular at 28 days. They give birth on April 20, 2026. The nurse uses Naegele's rule to decide whether the newborn needs preterm glucose surveillance. Which conclusion is correct?",
+      "options": [
+        "EDD June 1, 2026; the newborn is about 36 weeks and needs only routine care",
+        "EDD June 1, 2026; the newborn is about 34 weeks and preterm, so glucose surveillance is needed",
+        "EDD May 18, 2026; the newborn is about 36 weeks and preterm, so glucose surveillance is needed",
+        "EDD December 1, 2025; the newborn is post-term, so routine care is appropriate"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Analyze cues: Naegele's rule is LMP + 7 days − 3 months + 1 year. August 25 + 7 days = September 1; − 3 months = June 1; + 1 year = June 1, 2026. April 20 to June 1 is 42 days (10 days left in April + 31 in May + 1 = 42), which is 6 weeks before 40 weeks, so the newborn is about 34 weeks. Prioritize hypotheses: preterm newborns are on the guide's at-risk list for hypoglycemia. Take action: begin glucose surveillance per protocol.",
+        "incorrect": [
+          "The EDD is right, but the gestational age is wrong. Six weeks before 40 weeks is 34 weeks. Even 36 weeks would be preterm and would need surveillance, so 'routine care only' is wrong either way.",
+          "May 18 comes from subtracting 7 days instead of adding them. The guessed gestational age then follows from the wrong due date.",
+          "December 1 comes from adding 3 months without adding the year (the steps reversed). That date is before the LMP plus a pregnancy length, so it cannot be right."
+        ]
+      }
+    }
+  ]
+}

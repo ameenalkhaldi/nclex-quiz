@@ -1,0 +1,388 @@
+{
+  "topic": "matfin-wk09-benign-gyn",
+  "label": "Maternity Final: Week 9 — Benign Gynecologic Issues",
+  "questions": [
+    {
+      "stem": "A 27-year-old client reports a thin, gray-white vaginal discharge with a fishy odor that is worse after intercourse. They have mild discomfort but almost no itching. Vaginal pH is 5.0, the whiff test is positive, and clue cells are seen on microscopy. They have one male partner. Which plan of care should the nurse anticipate?",
+      "options": [
+        "Vaginal clotrimazole cream nightly, with no partner treatment needed",
+        "Oral metronidazole for the client and partner, with no sex until both finish",
+        "Oral metronidazole or vaginal gel for the client, with advice to avoid douching",
+        "Single-dose oral fluconazole, with advice to wear cotton underwear"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: thin gray discharge, fishy odor stronger after sex, little itch, pH above 4.5, positive whiff test, clue cells. Analyze cues: fishy odor + clue cells + elevated pH is the guide's match for bacterial vaginosis (BV), a loss of protective lactobacilli and an overgrowth of other flora. Generate solutions: BV is treated with metronidazole, oral or vaginal gel. Take action: give the prescribed metronidazole, teach the client to avoid douching, and explain that BV is a flora imbalance, not poor hygiene. Routine partner treatment is not indicated for uncomplicated BV.",
+        "incorrect": [
+          "Clotrimazole is an azole antifungal for candida. A pH of 5.0 with clue cells and no itching points to BV, not yeast, so this misreads the cues.",
+          "Metronidazole is the right drug, but treating the partner and abstaining until both finish is the plan for trichomoniasis, which is sexually transmitted. Routine partner treatment is not indicated for uncomplicated BV.",
+          "Fluconazole treats yeast, which presents with intense itching, thick white discharge, and a normal pH (4.5 or below). These cues are BV."
+        ]
+      }
+    },
+    {
+      "stem": "A client at 22 weeks' gestation reports intense vulvar itching and burning with a thick, white, curd-like discharge and no odor. Vaginal pH is 4.2, and the wet mount shows budding yeast and pseudohyphae. Which prescription should the nurse clarify with the provider?",
+      "options": [
+        "Clotrimazole vaginal cream at bedtime for 7 days",
+        "Fluconazole 150 mg by mouth as a single dose",
+        "Miconazole vaginal suppository at bedtime for 7 days",
+        "Return visit if symptoms persist after the course"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: intense itching, thick white 'cottage-cheese' discharge, no odor, normal pH (4.2), budding yeast/pseudohyphae, and a second cue: pregnancy. Analyze cues: this is candida vulvovaginitis. Prioritize hypotheses: the treatment is an azole, but the route matters in pregnancy. Oral fluconazole is reserved for appropriate nonpregnant clients, and topical (vaginal) azoles are generally preferred in pregnancy. Take action: question the oral fluconazole and ask whether a vaginal azole can be used instead.",
+        "incorrect": [
+          "A vaginal azole such as clotrimazole is the generally preferred treatment for yeast in pregnancy, so this order is appropriate.",
+          "Miconazole is also a topical azole, which is appropriate for a pregnant client with candida.",
+          "Follow-up for persistent symptoms is reasonable teaching and does not put the client or fetus at risk."
+        ]
+      }
+    },
+    {
+      "stem": "A 24-year-old client has a frothy, yellow-green, malodorous discharge, dysuria, and vulvar itching. The speculum exam shows small red spots on the cervix. Vaginal pH is 5.8, and NAAT is positive for Trichomonas. Oral metronidazole is prescribed. Which instruction is the priority for the nurse to include?",
+      "options": [
+        "Your partner needs treatment, and avoid sex until you both finish and symptoms resolve.",
+        "Avoid douching and scented washes, because they disrupt your normal vaginal bacteria.",
+        "This is an overgrowth of your own vaginal bacteria, so your partner does not need treatment.",
+        "Wear cotton underwear and change out of damp clothes to keep the area dry."
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: frothy yellow-green discharge, 'strawberry cervix', pH above 4.5, positive NAAT. Analyze cues: trichomoniasis is a sexually transmitted infection. Prioritize hypotheses: the biggest threat to cure is reinfection from an untreated partner. Take action: teach that sexual partners need treatment and that the client should avoid sex until treatment is completed and symptoms are gone. Add STI testing and safer-sex counseling based on risk. Evaluate outcomes: no recurrence after both are treated.",
+        "incorrect": [
+          "Avoiding douching protects the vaginal flora and is reasonable advice, but it does not prevent reinfection from an untreated partner. Right idea, wrong priority.",
+          "This describes BV, a flora imbalance. Trichomoniasis is sexually transmitted, so telling the client the partner needs no treatment invites reinfection.",
+          "Reducing moisture helps prevent yeast overgrowth, but it does nothing for a sexually transmitted protozoal infection."
+        ]
+      }
+    },
+    {
+      "stem": "The clinic nurse is calling four clients with their vaginitis results. For which client should the nurse arrange treatment of the client's sexual partner?",
+      "options": [
+        "A client with a fishy odor, pH 5.2, clue cells, and one long-term partner",
+        "A client with thick white discharge, pH 4.0, and pseudohyphae after antibiotics",
+        "A client with a second BV episode this year, pH 5.4, and a positive whiff test",
+        "A client with frothy green discharge, pH 6.0, and motile organisms on wet mount"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: frothy green discharge, pH 6.0, and motile trichomonads on the wet mount. Analyze cues: this is trichomoniasis. Prioritize hypotheses: of the four, only trichomoniasis is sexually transmitted, so only that partner must be treated to prevent ping-pong reinfection. Take action: arrange partner treatment and teach abstinence until treatment is completed and symptoms resolve.",
+        "incorrect": [
+          "Fishy odor, pH above 4.5, and clue cells are BV. Routine partner treatment is not indicated for uncomplicated BV, even with a long-term partner.",
+          "Thick white discharge, a normal pH, and pseudohyphae after antibiotics are yeast. Routine partner treatment is not indicated for uncomplicated yeast.",
+          "Recurrent BV is tempting because it feels sexually linked, but BV is still a flora imbalance, and the guide does not call for routine partner treatment."
+        ]
+      }
+    },
+    {
+      "stem": "A client with a history of recurrent vaginitis asks how to keep a healthy vaginal environment. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"Taking antibiotics can upset the normal bacteria, so I'll watch for symptoms after a course.\"",
+        "\"Changing out of a wet swimsuit soon after swimming can help prevent an overgrowth.\"",
+        "\"Douching after my period will help restore the acidic pH that keeps infection away.\"",
+        "\"Scented sprays and some hygiene products can throw off my normal vaginal flora.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: the client wants to protect the vaginal flora. Analyze cues: normal vaginal pH is 3.8–4.5, kept acidic by lactobacilli. Antibiotics, the menstrual cycle, sexual activity, contraceptives, hygiene products, STIs, and moisture retention can disrupt that balance. Douching washes out protective lactobacilli and is specifically discouraged (for example, in BV). Take action: correct the douching belief. Evaluate outcomes: the client can name practices that protect the lactobacilli.",
+        "incorrect": [
+          "This is accurate. Antibiotics kill protective lactobacilli and are a classic trigger for yeast overgrowth.",
+          "This is accurate. Moisture retention is a listed disruptor of vaginal flora, so changing out of wet clothing helps.",
+          "This is accurate. Hygiene products are a listed disruptor of the vaginal environment."
+        ]
+      }
+    },
+    {
+      "stem": "A client is diagnosed with bacterial vaginosis and prescribed oral metronidazole. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Avoid douching, because it disrupts the protective vaginal bacteria.",
+        "BV is a shift in your vaginal bacteria, not a sign of poor hygiene.",
+        "Your partner must be treated at the same time to prevent reinfection.",
+        "Take the full course of metronidazole even if the odor clears early.",
+        "Use a scented feminine wash daily until the odor is completely gone.",
+        "Avoid alcohol while taking metronidazole and for a few days after."
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Generate solutions / take action: BV is a flora imbalance (lactobacilli lost, pH above 4.5) treated with metronidazole. Teaching protects the flora (no douching, no scented products), removes stigma, supports adherence to the full course, and covers metronidazole safety. Routine partner treatment is not indicated for uncomplicated BV; that is the trichomoniasis plan.",
+        "incorrect": [
+          "Correct—douching washes out lactobacilli and is specifically discouraged in BV.",
+          "Correct—the guide says to counsel that BV is a flora imbalance, not simply poor hygiene. This reduces shame and pointless over-washing.",
+          "Incorrect—routine partner treatment is not indicated for uncomplicated BV. Partner treatment is the rule for trichomoniasis, which is sexually transmitted.",
+          "Correct—finishing the prescribed course even after symptoms improve is basic antimicrobial adherence and reduces recurrence.",
+          "Incorrect—hygiene products are a listed disruptor of vaginal flora. Scented washes can worsen the imbalance.",
+          "Correct—metronidazole taken with alcohol can cause a disulfiram-like reaction (flushing, nausea, vomiting), so clients avoid alcohol during treatment and for a short time after."
+        ]
+      }
+    },
+    {
+      "stem": "A client finished a 10-day course of amoxicillin for sinusitis 3 days ago. They now have intense vulvar itching and a thick white discharge without odor, and vaginal pH is 4.3. The client asks, \"Did I catch this from my partner?\" Which response by the nurse is most accurate?",
+      "options": [
+        "\"The antibiotic likely reduced your protective bacteria, letting yeast overgrow.\"",
+        "\"This pattern suggests an infection that spreads through sex, so your partner needs testing.\"",
+        "\"The antibiotic raised your vaginal pH, which allowed odor-causing bacteria to grow.\"",
+        "\"This is most likely from your partner, because yeast is passed during intercourse.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: recent antibiotic course, intense itching, thick white discharge, no odor, and a normal pH (4.5 or below). Analyze cues: this matches candida vulvovaginitis. Antibiotics are a listed disruptor of vaginal flora; when lactobacilli are killed, yeast can overgrow. Prioritize hypotheses: yeast, not an STI. Take action: explain the antibiotic link, and note that routine partner treatment is not indicated for uncomplicated yeast.",
+        "incorrect": [
+          "Sexually transmitted vaginitis (trichomoniasis) causes frothy yellow-green malodorous discharge with a pH often above 4.5. These cues do not fit, and the response creates unnecessary alarm.",
+          "A raised pH with odor-causing bacteria describes BV. Here the pH is normal and there is no odor, which fits yeast.",
+          "Uncomplicated yeast is not treated as a sexually transmitted infection, and the antibiotic history is the far more likely trigger."
+        ]
+      }
+    },
+    {
+      "stem": "A 31-year-old client with a known 6-cm right ovarian cyst calls the clinic and is told to come in. On arrival, they report sudden, severe right lower pelvic pain that began 40 minutes ago while exercising, and they have vomited twice. The abdomen is guarded. HR 116, BP 102/64. Which action should the nurse take first?",
+      "options": [
+        "Give the prescribed ibuprofen and recheck the pain in 30 minutes",
+        "Notify the provider at once for urgent evaluation and ultrasound",
+        "Apply a heating pad and position the client with knees flexed",
+        "Schedule a transvaginal ultrasound for the next available day"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a known ovarian cyst, SUDDEN severe unilateral pain, vomiting, guarding, and tachycardia. Analyze cues: the guide flags this cluster as possible ovarian torsion or cyst rupture/hemorrhage, not routine cyst discomfort. Prioritize hypotheses: torsion threatens the ovary's blood supply, and rupture with hemorrhage can cause shock (HR 116 is an early cue). Take action: notify the provider immediately for urgent evaluation (ultrasound, possible laparoscopy). Evaluate outcomes: trend HR, BP, and pain while awaiting evaluation.",
+        "incorrect": [
+          "Analgesia fits the routine unilateral discomfort of an uncomplicated cyst. Treating sudden severe pain with guarding as routine delays care for a possible torsion or hemorrhage.",
+          "Comfort measures may help, but they are not the first action when the cues suggest a surgical emergency.",
+          "A transvaginal ultrasound is the right test, but 'next available day' is far too slow. The guide calls for urgent evaluation."
+        ]
+      }
+    },
+    {
+      "stem": "A 36-year-old client with ultrasound-confirmed uterine fibroids reports heavy periods and pelvic pressure. They plan to try to conceive next year and ask what treatment to expect. Which response by the nurse is most accurate?",
+      "options": [
+        "\"Fibroids are precancerous, so they usually need removal before you conceive.\"",
+        "\"A hysterectomy is the standard treatment once fibroids cause heavy bleeding.\"",
+        "\"Treatment is based on your symptoms and your plans to become pregnant.\"",
+        "\"Fibroids shrink once you become pregnant, so treatment can wait until then.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: symptomatic fibroids (heavy bleeding, pelvic pressure) and a stated fertility goal. Analyze cues: fibroids (leiomyomas) are benign, estrogen-responsive smooth-muscle growths. Generate solutions: management depends on symptoms and fertility goals and ranges from observation to medication/hormonal management, procedures, or surgery. Take action: give an accurate explanation that respects the client's plan to conceive.",
+        "incorrect": [
+          "Fibroids are benign growths. Calling them precancerous is inaccurate and creates unnecessary fear.",
+          "Hysterectomy ends fertility. Management is individualized to symptoms and fertility goals, so a uterus-removing surgery is not the default for this client.",
+          "Fibroids are estrogen-responsive, and they typically shrink after menopause, when estrogen falls, not with pregnancy. Waiting for pregnancy to shrink them is inaccurate."
+        ]
+      }
+    },
+    {
+      "stem": "A 38-year-old client has spotting after intercourse and occasional spotting between periods. Cycles are regular, and Hgb is 13.1 g/dL. The speculum exam shows a small, smooth, red growth protruding from the cervical os. Which plan should the nurse anticipate?",
+      "options": [
+        "Observation only, with a recheck after the client reaches menopause",
+        "Hysterectomy, since bleeding between periods suggests malignancy",
+        "Letrozole to suppress estrogen and shrink the growth over 3 months",
+        "Removal of the growth in the office, with the tissue sent to the lab"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: postcoital and intermenstrual spotting, regular cycles, normal Hgb, and a smooth red growth at the cervical os. Analyze cues: this fits a cervical polyp, a usually benign growth that can cause irregular, intermenstrual, or postcoital bleeding. Generate solutions: polyps are removed when indicated by forceps, hysteroscopy, or D&C. Take action: prepare for a simple office removal, with the tissue sent for evaluation (outside the guide: removed tissue is sent to pathology to confirm it is benign).",
+        "incorrect": [
+          "The polyp is causing symptoms, so removal is indicated. Waiting years for menopause leaves the bleeding untreated and the tissue undiagnosed.",
+          "Polyps are usually benign. Jumping to hysterectomy is an extreme, fertility-ending response to a lesion that is removed simply.",
+          "Letrozole is used for ovulation induction in PMOS. It is not the management for a symptomatic polyp."
+        ]
+      }
+    },
+    {
+      "stem": "A 50-year-old perimenopausal client had fibroids found on a routine ultrasound. They have no heavy bleeding, pain, pressure, or urinary symptoms, and Hgb is 13.4 g/dL. The client asks whether surgery is needed. Which response by the nurse best reflects expected management?",
+      "options": [
+        "\"Observation is reasonable, because fibroids often shrink after menopause.\"",
+        "\"Surgery is advised, because fibroids grow faster as estrogen falls.\"",
+        "\"Hormone therapy is started now to keep the fibroids from growing larger.\"",
+        "\"An endometrial biopsy is needed now to confirm the fibroids are benign.\""
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: asymptomatic fibroids, normal Hgb, and approaching menopause. Analyze cues: fibroids are estrogen-responsive and often shrink after menopause. Generate solutions: management depends on symptoms and fertility goals, and observation is an option. Take action: support observation with follow-up. Evaluate outcomes: the client reports any new heavy bleeding, pressure, or urinary symptoms.",
+        "incorrect": [
+          "This reverses the physiology. Fibroids depend on estrogen, so falling estrogen tends to shrink them, not speed their growth.",
+          "Estrogen-containing hormone therapy would not shrink an estrogen-responsive growth. Asymptomatic fibroids do not need treatment to prevent growth.",
+          "Fibroids are diagnosed by ultrasound. An endometrial biopsy is used for endometrial concerns such as postmenopausal bleeding, which this client does not have."
+        ]
+      }
+    },
+    {
+      "stem": "A 26-year-old client has a 4-cm follicular cyst on transvaginal ultrasound. The plan is observation with a repeat ultrasound in 6–8 weeks. Which statement by the client indicates a need for further teaching?",
+      "options": [
+        "\"Many cysts like mine go away on their own, so watching it makes sense.\"",
+        "\"A dull ache on that side is common, and I can use the pain reliever I was prescribed.\"",
+        "\"I'll go to the ED if I feel faint or my belly suddenly becomes rigid.\"",
+        "\"If sudden severe pain with vomiting starts, I'll rest and mention it at my next scan.\""
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: a functional (follicular) cyst under observation. Analyze cues: functional cysts are often asymptomatic or cause mild unilateral pain or pressure, and observation/analgesia is appropriate. Prioritize hypotheses: sudden severe unilateral pain, nausea/vomiting, guarding, or syncope may signal torsion or rupture/hemorrhage, which needs urgent evaluation. Take action: correct the plan to wait. Evaluate outcomes: the client can state which symptoms need urgent care.",
+        "incorrect": [
+          "This is accurate. Functional cysts often resolve, which is why observation with a repeat ultrasound is used.",
+          "This is accurate. Mild unilateral pain or pressure is a typical symptom and can be managed with analgesia.",
+          "This is accurate. Syncope and abdominal rigidity (guarding) suggest rupture or hemorrhage, which needs emergency care."
+        ]
+      }
+    },
+    {
+      "stem": "A 64-year-old client, para 5 with all vaginal births, worked for years stocking shelves. They report a feeling of 'something coming down' and difficulty emptying the bowel completely. The exam shows a bulge in the posterior vaginal wall that increases with bearing down. The nurse recognizes these findings are most consistent with which condition?",
+      "options": [
+        "Cystocele",
+        "Rectocele",
+        "Enterocele",
+        "Uterine prolapse"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: multiple vaginal births and heavy lifting (listed risk factors), a sense of 'something coming down', bowel-emptying difficulty, and a POSTERIOR vaginal wall bulge. Analyze cues: in a rectocele, the rectum bulges into the posterior vaginal wall, which explains the bowel symptoms. Take action: report the findings and anticipate pelvic floor therapy, lifestyle/dietary changes, a pessary, or surgery as needed.",
+        "incorrect": [
+          "A cystocele is the bladder bulging into the ANTERIOR vaginal wall and usually causes urinary symptoms, not bowel-emptying difficulty.",
+          "An enterocele is small intestine bulging into the vagina, usually at the vaginal apex. It is not the classic posterior-wall bulge with bowel-emptying difficulty.",
+          "Uterine prolapse is the uterus descending into the vaginal canal, typically with the cervix seen low in the canal, not a posterior wall bulge."
+        ]
+      }
+    },
+    {
+      "stem": "A 70-year-old client with uterine prolapse is fitted with a ring pessary because they want to avoid surgery. Which statement by the client indicates the teaching was effective?",
+      "options": [
+        "\"Once it's in place, the pessary stays there permanently and needs no care.\"",
+        "\"The pessary should cure the prolapse, so I won't need my Kegel exercises.\"",
+        "\"I can take the pessary out to clean it, and I'll keep my follow-up visits.\"",
+        "\"If I notice discharge or bleeding, I'll wait until my yearly checkup.\""
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: a pessary is a removable support device. Effective teaching means the client knows it is removed for cleaning and needs ongoing follow-up. Generate solutions: a pessary supports the prolapsed organ but does not repair it, so pelvic floor exercises and lifestyle measures still apply. New discharge or bleeding should be reported (outside the guide: pessaries can irritate or erode vaginal tissue).",
+        "incorrect": [
+          "A pessary is removable and requires cleaning and follow-up. Believing it needs no care risks irritation and infection.",
+          "A pessary supports the organ mechanically but does not cure the prolapse. Pelvic floor therapy/Kegels remain part of management.",
+          "Discharge or bleeding with a pessary needs prompt follow-up, not a wait until the yearly exam."
+        ]
+      }
+    },
+    {
+      "stem": "A 48-year-old client, para 3 with vaginal births and a BMI of 33, has mild pelvic pressure at the end of the day from an early cystocele. They want to avoid surgery and are not bothered enough to want a device yet. Which plan should the nurse reinforce first?",
+      "options": [
+        "Pelvic floor physical therapy with Kegels and weight management",
+        "Surgical repair now, before the prolapse progresses any further",
+        "Anticholinergic medication to relieve the pressure sensation",
+        "Strict bed rest with the hips elevated until the pressure eases"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: mild symptoms, early cystocele, modifiable risk factor (increased body mass), and a preference to avoid surgery and devices. Generate solutions: POP management includes pelvic floor physical therapy/Kegels, lifestyle and dietary changes, pessary, and surgery when needed. Take action: begin with the least invasive options that match the client's goals: pelvic floor training and weight management. Evaluate outcomes: less pressure and no progression at follow-up.",
+        "incorrect": [
+          "Surgery is reserved for when it is needed. Mild symptoms in a client who wants to avoid surgery call for conservative care first.",
+          "Anticholinergics treat urge incontinence/overactive bladder. They do not support pelvic organs and would not relieve prolapse pressure.",
+          "Lying down may ease pressure briefly, but bed rest is not a management strategy and causes deconditioning. It does not strengthen pelvic support."
+        ]
+      }
+    },
+    {
+      "stem": "An 81-year-old client recovering from a hip fracture uses a walker. They are continent when they reach the bathroom, but they have urine leakage on the way most mornings. Urinalysis is normal, and the postvoid residual is 30 mL. Which intervention should the nurse prioritize?",
+      "options": [
+        "Begin pelvic floor muscle training three times a day",
+        "Ask the provider about an anticholinergic medication",
+        "Set up scheduled toileting and a clear path to the toilet",
+        "Insert an indwelling catheter to keep the client dry"
+      ],
+      "answer": 2,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: continent once at the toilet, leakage while trying to get there, limited mobility, normal UA, and a low postvoid residual. Analyze cues: the urinary system works, but mobility prevents reaching the toilet in time, which is functional incontinence. Generate solutions: scheduled toileting, mobility aids, a clear path, clothing adaptations, and caregiver support. Take action: remove the barriers. Evaluate outcomes: fewer leakage episodes on the way to the bathroom.",
+        "incorrect": [
+          "Pelvic floor training targets stress incontinence (weak support/urethral closure). This client's bladder and sphincter work, so the problem is access.",
+          "Anticholinergics treat urge/overactive bladder. There is no urgency pattern here, and these drugs add retention, constipation, and confusion risk in an older adult.",
+          "An indwelling catheter is not a treatment for functional incontinence. It adds infection risk and does not address the mobility barrier."
+        ]
+      }
+    },
+    {
+      "stem": "A 68-year-old client reports constant dribbling of urine, a weak stream, and a feeling that the bladder never fully empties. The bladder is palpable above the symphysis pubis after voiding. Which action should the nurse take first?",
+      "options": [
+        "Teach Kegel exercises to strengthen the urethral sphincter",
+        "Measure a postvoid residual with a bladder scan",
+        "Request an anticholinergic to calm bladder spasms",
+        "Start a timed-voiding schedule every 2 hours"
+      ],
+      "answer": 1,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: dribbling, weak stream, incomplete emptying, and a palpable bladder after voiding. Analyze cues: this is overflow incontinence from retention and an overdistended bladder. Prioritize hypotheses: retention is the problem, not weak support or urgency. Take action: assess the postvoid residual first, then look for the cause (obstruction, medications); catheterization may be needed. Evaluate outcomes: residual volume falls once retention is relieved.",
+        "incorrect": [
+          "Kegels address stress incontinence. Strengthening the outlet does nothing for a bladder that is not emptying.",
+          "Anticholinergics cause urinary retention and would worsen overflow incontinence. This is unsafe given the retention cues.",
+          "Timed voiding helps urge and functional incontinence, but it does not quantify or relieve retention. The residual must be assessed first."
+        ]
+      }
+    },
+    {
+      "stem": "A 72-year-old client started an anticholinergic medication 2 weeks ago for urge incontinence. At the follow-up visit, which finding should the nurse report to the provider before the client continues the drug?",
+      "options": [
+        "The client is unable to void, with lower abdominal fullness since last night",
+        "The client has a dry mouth relieved by sipping water and sugar-free gum",
+        "The client has fewer urgent trips to the bathroom since the drug was started",
+        "The client wakes once to void at night instead of three times as before"
+      ],
+      "answer": 0,
+      "rationale": {
+        "correct": "CJMM — Recognize cues: inability to void with suprapubic fullness in an older adult on an anticholinergic. Analyze cues: the guide warns that anticholinergics can cause dry mouth, constipation, blurred vision, and urinary retention, and should be used cautiously in at-risk clients. Prioritize hypotheses: acute urinary retention is the dangerous adverse effect. Take action: hold further doses pending provider review, assess the bladder, and report. Evaluate outcomes: bladder emptied and medication reconsidered.",
+        "incorrect": [
+          "Dry mouth is an expected, manageable anticholinergic effect. Self-care measures are working, so it does not require stopping the drug.",
+          "Fewer urgency episodes is the therapeutic goal and shows the drug is working, not a reason to report.",
+          "Less nocturia is also evidence of a good response for overactive bladder."
+        ]
+      }
+    },
+    {
+      "stem": "A 45-year-old client reports urine leakage when they jog, sneeze, or lift their toddler. They smoke half a pack a day, their BMI is 32, and they often have constipation. Urinalysis is normal. Which interventions should the nurse discuss? Select all that apply.",
+      "options": [
+        "Daily pelvic floor (Kegel) muscle training",
+        "A gradual weight-loss plan",
+        "Smoking cessation resources",
+        "Fiber and fluid measures to prevent constipation",
+        "An anticholinergic to suppress bladder contractions",
+        "Scheduled toileting with caregiver assistance"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "type": "sata",
+      "rationale": {
+        "correct": "CJMM — Recognize cues: leakage with jogging, sneezing, and lifting (raised intra-abdominal pressure). Analyze cues: this is stress incontinence, a pelvic floor support/urethral closure problem. Generate solutions: the guide lists Kegel/pelvic floor training, weight loss if appropriate, smoking cessation, treating constipation, pessary/weighted cones, and procedures/surgery. Take action: target this client's modifiable contributors (BMI, smoking, constipation) and strengthen the pelvic floor.",
+        "incorrect": [
+          "Correct—pelvic floor training strengthens urethral support and is first-line for stress incontinence.",
+          "Correct—extra body mass raises intra-abdominal pressure. Weight loss is listed when appropriate (BMI 32).",
+          "Correct—stopping smoking is a listed stress incontinence measure (outside the guide: chronic cough adds repeated pressure on the pelvic floor).",
+          "Correct—treating constipation is listed, because straining strains the pelvic floor.",
+          "Incorrect—anticholinergics are for urge incontinence/overactive bladder. This client has no urgency, and the drug adds dry mouth and constipation.",
+          "Incorrect—scheduled toileting with caregiver support is for functional incontinence. This client is independent and mobile."
+        ]
+      }
+    },
+    {
+      "stem": "A 58-year-old client with overactive bladder has done bladder training and timed voiding for 6 weeks. Which finding best shows the plan is working?",
+      "options": [
+        "The client now limits fluids to 750 mL a day to avoid accidents",
+        "The client wears a pad every day and changes it about four times",
+        "The client avoids leaving home for more than an hour at a time",
+        "The client goes 3 hours between voids, with nocturia down from 4 to 1"
+      ],
+      "answer": 3,
+      "rationale": {
+        "correct": "CJMM — Evaluate outcomes: the goal of bladder training in urge incontinence is longer intervals between voids and fewer urgency episodes (including nocturia), with better quality of life. A 3-hour voiding interval and less nocturia are direct evidence of success. Recognize cues: the other findings are coping behaviors that hide ongoing symptoms.",
+        "incorrect": [
+          "Severe fluid restriction is a coping behavior, not evidence of bladder retraining. It concentrates urine and can worsen bladder irritation (outside the guide). It also points to ongoing fear of leakage.",
+          "Needing a pad changed four times a day shows continued leakage, not improvement.",
+          "Staying close to home shows urgency is still limiting quality of life. Supporting quality of life is a stated nursing goal."
+        ]
+      }
+    }
+  ]
+}
